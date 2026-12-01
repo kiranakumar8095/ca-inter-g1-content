@@ -245,6 +245,7 @@ button.pp{text-align:left;color:var(--ink);font:inherit}
 .row2{display:flex;gap:8px;flex-wrap:wrap}.btn:disabled{opacity:.4;cursor:default}
 a.btn{text-decoration:none;display:inline-block}
 .tabs{overflow-x:auto;scrollbar-width:none}.tabs button{white-space:nowrap}
+.updl{display:flex;align-items:center;gap:6px;margin:8px 4px 0;font-size:13px;color:#14532d;font-weight:500}.updl svg{width:14px;height:14px}
 </style>
 <div class="wrap" id="app"><p class="muted">Loading… · ಲೋಡ್ ಆಗುತ್ತಿದೆ… · लोड हो रहा है…</p></div>
 <script>
@@ -482,10 +483,19 @@ const IC={lock:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="tru
 function appBar(){return `<div class="appbar"><div class="brand"><span class="logo">CA</span><span><b>CA Inter</b><small>Group 1</small></span></div>${langBar()}</div>`}
 function nextUp(){for(const k of ["p1","p2","p3a","p3b"]){const c=CH.find(x=>x.paper===k&&x.ready&&isOpen(x)&&!PROG[x.id]?.mockPass);if(c)return c}return null}
 function ring(p){const r=34,C=2*Math.PI*r;return `<svg viewBox="0 0 84 84" width="84" height="84" aria-hidden="true"><circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--soft)" stroke-width="9"/><circle cx="42" cy="42" r="${r}" fill="none" stroke="var(--p1)" stroke-width="9" stroke-linecap="round" stroke-dasharray="${C*p/100} ${C}" transform="rotate(-90 42 42)"/><text x="42" y="47" text-anchor="middle" font-family="var(--mono)" font-size="16" font-weight="600" fill="var(--ink)">${p}%</text></svg>`}
+/* content status line */
+Object.assign(T.en,{updOn:d=>`Study material updated: ${d}`,nReady:n=>`${n} chapters ready`});
+Object.assign(T.kn,{updOn:d=>`ಅಧ್ಯಯನ ಸಾಮಗ್ರಿ ನವೀಕರಣ: ${d}`,nReady:n=>`${n} ಅಧ್ಯಾಯಗಳು ಸಿದ್ಧ`});
+Object.assign(T.hi,{updOn:d=>`अध्ययन सामग्री अपडेट: ${d}`,nReady:n=>`${n} अध्याय तैयार`});
+let UPDV=null;
+fetch("manifest.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.v){UPDV=j.v;if(!location.hash||location.hash==="#")render()}}).catch(()=>{});
+if(window.__contentUpdated){const f0=window.__contentUpdated;window.__contentUpdated=async n=>{try{const j=await (await fetch("manifest.json",{cache:"no-store"})).json();UPDV=j.v}catch(e){}return f0(n)}}
+function updLine(){if(!UPDV)return "";const d=new Date(UPDV*1000).toLocaleString(LANG==="en"?"en-IN":LANG==="kn"?"kn-IN":"hi-IN",{day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
+  return `<p class="updl">${IC.check} ${t().updOn(d)} · ${t().nReady(CH.filter(c=>c.ready).length)}</p>`}
 function renderHome(){
   const passed=CH.filter(c=>PROG[c.id]?.mockPass).length,pct=Math.round(100*passed/CH.length),nu=nextUp();
   let html=appBar()+`<section class="herocard">${ring(pct)}<div class="hc"><span class="eyebrow">${t().overall}</span><b>${t().ofN(passed,CH.length)} ${t().allPassed}</b>${nu?`<a class="btn" href="#ch-${nu.id}">${t().cont}</a><small class="muted">${t().contSub(esc(PAPERS[nu.paper].name)+" · "+esc(nu.label))}</small>`:""}</div></section>`;
-  html+=`<div class="seg" role="tablist">${[["ch",t().chapters],["rm",t().roadmap]].map(([k,l])=>`<button role="tab" aria-selected="${(view.home||"ch")===k}" onclick="view.home='${k}';render()">${l}</button>`).join("")}</div>`;
+  html+=updLine();html+=`<div class="seg" role="tablist">${[["ch",t().chapters],["rm",t().roadmap]].map(([k,l])=>`<button role="tab" aria-selected="${(view.home||"ch")===k}" onclick="view.home='${k}';render()">${l}</button>`).join("")}</div>`;
   if((view.home||"ch")==="rm"){html+=roadmapHTML();document.getElementById("app").innerHTML=html;return}
   html+=`<section class="sum">`+["p1","p2","p3a","p3b"].map(k=>{const l=CH.filter(c=>c.paper===k),d=l.filter(c=>PROG[c.id]?.mockPass).length;const p=PAPERS[k];return `<button class="pp" onclick="document.getElementById('p-${k}').scrollIntoView({behavior:'smooth'})"><b>${p.name}</b><span class="n">${d} / ${l.length}</span><div class="bar"><i style="width:${Math.round(100*d/l.length)}%;background:${p.c}"></i></div></button>`}).join("")+`</section>`;
   html+=`<p class="note">${t().lockNote}</p>`;

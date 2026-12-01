@@ -1,7 +1,7 @@
 {
 "files": {
 "chapters.json": "f3f95a847fa84f0c",
-"index.html": "c4f8aa4095445ca6",
+"index.html": "47cb7d175da20972",
 "lessons/p1-01.json": "801efb33158e7139",
 "lessons/p1-02.json": "71ad9671f7b716e7",
 "lessons/p1-03.json": "97581f21e188604d",
@@ -24,5 +24,5 @@
 "print/p1-03-hi.pdf": "95589ea3a8199199",
 "print/p1-03-kn.pdf": "2046096e0e793cd2"
 },
-"v": 1796127282
+"v": 1796128454
 }
