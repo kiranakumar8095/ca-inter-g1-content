@@ -1,0 +1,713 @@
+[
+ {
+  "id": "p1-01",
+  "paper": "p1",
+  "label": "Ch 1",
+  "title": "Introduction to Accounting Standards",
+  "pages": 36,
+  "week": 1,
+  "ready": true
+ },
+ {
+  "id": "p1-02",
+  "paper": "p1",
+  "label": "Ch 2",
+  "title": "Framework for Financial Statements",
+  "pages": 42,
+  "week": 1,
+  "ready": true
+ },
+ {
+  "id": "p1-03",
+  "paper": "p1",
+  "label": "Ch 3",
+  "title": "Applicability of Accounting Standards",
+  "pages": 23,
+  "week": 1,
+  "ready": true
+ },
+ {
+  "id": "p1-04",
+  "paper": "p1",
+  "label": "Ch 4.1",
+  "title": "AS 1 Disclosure of Accounting Policies",
+  "pages": 19,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p1-05",
+  "paper": "p1",
+  "label": "Ch 4.2",
+  "title": "AS 3 Cash Flow Statement",
+  "pages": 28,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p1-06",
+  "paper": "p1",
+  "label": "Ch 4.3",
+  "title": "AS 17 Segment Reporting",
+  "pages": 30,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p1-07",
+  "paper": "p1",
+  "label": "Ch 4.4",
+  "title": "AS 18 Related Party Disclosures",
+  "pages": 25,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p1-08",
+  "paper": "p1",
+  "label": "Ch 4.5",
+  "title": "AS 20 Earnings Per Share",
+  "pages": 34,
+  "week": 3,
+  "ready": false
+ },
+ {
+  "id": "p1-09",
+  "paper": "p1",
+  "label": "Ch 4.6",
+  "title": "AS 24 Discontinuing Operations",
+  "pages": 16,
+  "week": 3,
+  "ready": false
+ },
+ {
+  "id": "p1-10",
+  "paper": "p1",
+  "label": "Ch 4.7",
+  "title": "AS 25 Interim Financial Reporting",
+  "pages": 20,
+  "week": 3,
+  "ready": false
+ },
+ {
+  "id": "p1-11",
+  "paper": "p1",
+  "label": "Ch 5.1",
+  "title": "AS 2 Valuation of Inventory",
+  "pages": 27,
+  "week": 3,
+  "ready": false
+ },
+ {
+  "id": "p1-12",
+  "paper": "p1",
+  "label": "Ch 5.2",
+  "title": "AS 10 Property, Plant & Equipment",
+  "pages": 58,
+  "week": 4,
+  "ready": false
+ },
+ {
+  "id": "p1-13",
+  "paper": "p1",
+  "label": "Ch 5.3",
+  "title": "AS 13 Investments",
+  "pages": 37,
+  "week": 4,
+  "ready": false
+ },
+ {
+  "id": "p1-14",
+  "paper": "p1",
+  "label": "Ch 5.4",
+  "title": "AS 16 Borrowing Costs",
+  "pages": 27,
+  "week": 5,
+  "ready": false
+ },
+ {
+  "id": "p1-15",
+  "paper": "p1",
+  "label": "Ch 5.5",
+  "title": "AS 19 Leases",
+  "pages": 46,
+  "week": 5,
+  "ready": false
+ },
+ {
+  "id": "p1-16",
+  "paper": "p1",
+  "label": "Ch 5.6",
+  "title": "AS 26 Intangible Assets",
+  "pages": 36,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p1-17",
+  "paper": "p1",
+  "label": "Ch 5.7",
+  "title": "AS 28 Impairment of Assets",
+  "pages": 39,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p1-18",
+  "paper": "p1",
+  "label": "Ch 6.1",
+  "title": "AS 15 Employee Benefits",
+  "pages": 29,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p1-19",
+  "paper": "p1",
+  "label": "Ch 6.2",
+  "title": "AS 29 Provisions & Contingencies",
+  "pages": 27,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p1-20",
+  "paper": "p1",
+  "label": "Ch 7.1",
+  "title": "AS 4 Events after Balance Sheet Date",
+  "pages": 14,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p1-21",
+  "paper": "p1",
+  "label": "Ch 7.2",
+  "title": "AS 5 Prior Period Items & Policy Changes",
+  "pages": 17,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p1-22",
+  "paper": "p1",
+  "label": "Ch 7.3",
+  "title": "AS 11 Foreign Exchange Rates",
+  "pages": 28,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p1-23",
+  "paper": "p1",
+  "label": "Ch 7.4",
+  "title": "AS 22 Taxes on Income",
+  "pages": 19,
+  "week": 8,
+  "ready": false
+ },
+ {
+  "id": "p1-24",
+  "paper": "p1",
+  "label": "Ch 8.1",
+  "title": "AS 7 Construction Contracts",
+  "pages": 35,
+  "week": 8,
+  "ready": false
+ },
+ {
+  "id": "p1-25",
+  "paper": "p1",
+  "label": "Ch 8.2",
+  "title": "AS 9 Revenue Recognition",
+  "pages": 25,
+  "week": 8,
+  "ready": false
+ },
+ {
+  "id": "p1-26",
+  "paper": "p1",
+  "label": "Ch 9.1",
+  "title": "AS 12 Government Grants",
+  "pages": 23,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p1-27",
+  "paper": "p1",
+  "label": "Ch 9.2",
+  "title": "AS 14 Amalgamations",
+  "pages": 23,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p1-28",
+  "paper": "p1",
+  "label": "Ch 10.1",
+  "title": "AS 21 Consolidated Financial Statements",
+  "pages": 115,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p1-29",
+  "paper": "p1",
+  "label": "Ch 10.2",
+  "title": "AS 23 Associates",
+  "pages": 25,
+  "week": 10,
+  "ready": false
+ },
+ {
+  "id": "p1-30",
+  "paper": "p1",
+  "label": "Ch 10.3",
+  "title": "AS 27 Joint Ventures",
+  "pages": 36,
+  "week": 11,
+  "ready": false
+ },
+ {
+  "id": "p1-31",
+  "paper": "p1",
+  "label": "Ch 11.1",
+  "title": "Financial Statements of Companies",
+  "pages": 79,
+  "week": 11,
+  "ready": false
+ },
+ {
+  "id": "p1-32",
+  "paper": "p1",
+  "label": "Ch 11.2",
+  "title": "Cash Flow Statements (+ Schedule III annex)",
+  "pages": 104,
+  "week": 12,
+  "ready": false
+ },
+ {
+  "id": "p1-33",
+  "paper": "p1",
+  "label": "Ch 12",
+  "title": "Buy-back of Securities",
+  "pages": 52,
+  "week": 13,
+  "ready": false
+ },
+ {
+  "id": "p1-34",
+  "paper": "p1",
+  "label": "Ch 13",
+  "title": "Amalgamation of Companies",
+  "pages": 103,
+  "week": 13,
+  "ready": false
+ },
+ {
+  "id": "p1-35",
+  "paper": "p1",
+  "label": "Ch 14",
+  "title": "Reconstruction of Companies",
+  "pages": 74,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p1-36",
+  "paper": "p1",
+  "label": "Ch 15",
+  "title": "Branch Accounts incl. Foreign Branches",
+  "pages": 106,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p2-01",
+  "paper": "p2",
+  "label": "Ch 1",
+  "title": "Preliminary",
+  "pages": 32,
+  "week": 1,
+  "ready": false
+ },
+ {
+  "id": "p2-02",
+  "paper": "p2",
+  "label": "Ch 2",
+  "title": "Incorporation of Company",
+  "pages": 78,
+  "week": 1,
+  "ready": false
+ },
+ {
+  "id": "p2-03",
+  "paper": "p2",
+  "label": "Ch 3",
+  "title": "Prospectus & Allotment of Securities",
+  "pages": 66,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p2-04",
+  "paper": "p2",
+  "label": "Ch 4",
+  "title": "Share Capital & Debentures",
+  "pages": 102,
+  "week": 4,
+  "ready": false
+ },
+ {
+  "id": "p2-05",
+  "paper": "p2",
+  "label": "Ch 5",
+  "title": "Acceptance of Deposits",
+  "pages": 52,
+  "week": 5,
+  "ready": false
+ },
+ {
+  "id": "p2-06",
+  "paper": "p2",
+  "label": "Ch 6",
+  "title": "Registration of Charges",
+  "pages": 34,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p2-07",
+  "paper": "p2",
+  "label": "Ch 7",
+  "title": "Management & Administration",
+  "pages": 118,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p2-08",
+  "paper": "p2",
+  "label": "Ch 8",
+  "title": "Declaration & Payment of Dividend",
+  "pages": 38,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p2-09",
+  "paper": "p2",
+  "label": "Ch 9",
+  "title": "Accounts of Companies",
+  "pages": 96,
+  "week": 10,
+  "ready": false
+ },
+ {
+  "id": "p2-10",
+  "paper": "p2",
+  "label": "Ch 10",
+  "title": "Audit & Auditors",
+  "pages": 66,
+  "week": 11,
+  "ready": false
+ },
+ {
+  "id": "p2-11",
+  "paper": "p2",
+  "label": "Ch 11",
+  "title": "Companies Incorporated Outside India",
+  "pages": 37,
+  "week": 13,
+  "ready": false
+ },
+ {
+  "id": "p2-12",
+  "paper": "p2",
+  "label": "Ch 12",
+  "title": "LLP Act, 2008",
+  "pages": 55,
+  "week": 13,
+  "ready": false
+ },
+ {
+  "id": "p2-13",
+  "paper": "p2",
+  "label": "Other Laws 1",
+  "title": "General Clauses Act, 1897",
+  "pages": 46,
+  "week": 14,
+  "ready": false
+ },
+ {
+  "id": "p2-14",
+  "paper": "p2",
+  "label": "Other Laws 2",
+  "title": "Interpretation of Statutes",
+  "pages": 48,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p2-15",
+  "paper": "p2",
+  "label": "Other Laws 3",
+  "title": "FEMA, 1999",
+  "pages": 44,
+  "week": 16,
+  "ready": false
+ },
+ {
+  "id": "p3a-01",
+  "paper": "p3a",
+  "label": "IT Ch 1",
+  "title": "Basic Concepts",
+  "pages": 108,
+  "week": 1,
+  "ready": false
+ },
+ {
+  "id": "p3a-02",
+  "paper": "p3a",
+  "label": "IT Ch 2",
+  "title": "Residential Status & Scope",
+  "pages": 48,
+  "week": 1,
+  "ready": false
+ },
+ {
+  "id": "p3a-03",
+  "paper": "p3a",
+  "label": "IT Ch 3.1",
+  "title": "Salaries",
+  "pages": 145,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p3a-04",
+  "paper": "p3a",
+  "label": "IT Ch 3.2",
+  "title": "House Property",
+  "pages": 61,
+  "week": 2,
+  "ready": false
+ },
+ {
+  "id": "p3a-05",
+  "paper": "p3a",
+  "label": "IT Ch 3.3",
+  "title": "Business or Profession",
+  "pages": 186,
+  "week": 3,
+  "ready": false
+ },
+ {
+  "id": "p3a-06",
+  "paper": "p3a",
+  "label": "IT Ch 3.4",
+  "title": "Capital Gains",
+  "pages": 134,
+  "week": 4,
+  "ready": false
+ },
+ {
+  "id": "p3a-07",
+  "paper": "p3a",
+  "label": "IT Ch 3.5",
+  "title": "Other Sources",
+  "pages": 63,
+  "week": 5,
+  "ready": false
+ },
+ {
+  "id": "p3a-08",
+  "paper": "p3a",
+  "label": "IT Ch 4",
+  "title": "Clubbing of Income",
+  "pages": 46,
+  "week": 5,
+  "ready": false
+ },
+ {
+  "id": "p3a-09",
+  "paper": "p3a",
+  "label": "IT Ch 5",
+  "title": "Set off & Carry Forward of Losses",
+  "pages": 50,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p3a-10",
+  "paper": "p3a",
+  "label": "IT Ch 6",
+  "title": "Deductions from GTI",
+  "pages": 132,
+  "week": 6,
+  "ready": false
+ },
+ {
+  "id": "p3a-11",
+  "paper": "p3a",
+  "label": "IT Ch 7",
+  "title": "TDS, TCS & Advance Tax",
+  "pages": 127,
+  "week": 7,
+  "ready": false
+ },
+ {
+  "id": "p3a-12",
+  "paper": "p3a",
+  "label": "IT Ch 8",
+  "title": "Return of Income",
+  "pages": 58,
+  "week": 8,
+  "ready": false
+ },
+ {
+  "id": "p3a-13",
+  "paper": "p3a",
+  "label": "IT Ch 9",
+  "title": "Tax Liability Computation",
+  "pages": 76,
+  "week": 8,
+  "ready": false
+ },
+ {
+  "id": "p3b-01",
+  "paper": "p3b",
+  "label": "GST Ch 1",
+  "title": "GST in India: Introduction",
+  "pages": 66,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p3b-02",
+  "paper": "p3b",
+  "label": "GST Ch 2",
+  "title": "Supply",
+  "pages": 100,
+  "week": 9,
+  "ready": false
+ },
+ {
+  "id": "p3b-03",
+  "paper": "p3b",
+  "label": "GST Ch 3",
+  "title": "Charge of GST",
+  "pages": 100,
+  "week": 10,
+  "ready": false
+ },
+ {
+  "id": "p3b-04",
+  "paper": "p3b",
+  "label": "GST Ch 4",
+  "title": "Place of Supply",
+  "pages": 90,
+  "week": 10,
+  "ready": false
+ },
+ {
+  "id": "p3b-05",
+  "paper": "p3b",
+  "label": "GST Ch 5",
+  "title": "Exemptions",
+  "pages": 156,
+  "week": 11,
+  "ready": false
+ },
+ {
+  "id": "p3b-06",
+  "paper": "p3b",
+  "label": "GST Ch 6",
+  "title": "Time of Supply",
+  "pages": 60,
+  "week": 12,
+  "ready": false
+ },
+ {
+  "id": "p3b-07",
+  "paper": "p3b",
+  "label": "GST Ch 7",
+  "title": "Value of Supply",
+  "pages": 46,
+  "week": 12,
+  "ready": false
+ },
+ {
+  "id": "p3b-08",
+  "paper": "p3b",
+  "label": "GST Ch 8",
+  "title": "Input Tax Credit",
+  "pages": 214,
+  "week": 12,
+  "ready": false
+ },
+ {
+  "id": "p3b-09",
+  "paper": "p3b",
+  "label": "GST Ch 9",
+  "title": "Registration",
+  "pages": 120,
+  "week": 14,
+  "ready": false
+ },
+ {
+  "id": "p3b-10",
+  "paper": "p3b",
+  "label": "GST Ch 10",
+  "title": "Tax Invoice, Credit & Debit Notes",
+  "pages": 102,
+  "week": 14,
+  "ready": false
+ },
+ {
+  "id": "p3b-11",
+  "paper": "p3b",
+  "label": "GST Ch 11",
+  "title": "Accounts & Records",
+  "pages": 30,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p3b-12",
+  "paper": "p3b",
+  "label": "GST Ch 12",
+  "title": "E-way Bill",
+  "pages": 44,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p3b-13",
+  "paper": "p3b",
+  "label": "GST Ch 13",
+  "title": "Payment of Tax",
+  "pages": 56,
+  "week": 15,
+  "ready": false
+ },
+ {
+  "id": "p3b-14",
+  "paper": "p3b",
+  "label": "GST Ch 14",
+  "title": "TDS & TCS",
+  "pages": 44,
+  "week": 16,
+  "ready": false
+ },
+ {
+  "id": "p3b-15",
+  "paper": "p3b",
+  "label": "GST Ch 15",
+  "title": "Returns",
+  "pages": 108,
+  "week": 16,
+  "ready": false
+ }
+]

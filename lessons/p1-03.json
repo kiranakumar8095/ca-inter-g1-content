@@ -1,0 +1,462 @@
+{
+ "id": "p1-03",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Does this AS apply? 3 locks",
+    "kn": "ಈ AS ಅನ್ವಯಿಸುತ್ತದೆಯೇ? 3 ಬೀಗಗಳು",
+    "hi": "क्या यह AS लागू है? 3 ताले"
+   },
+   "say": {
+    "en": "To check if an Accounting Standard applies, open three locks in order. First, does it apply to this enterprise? Second, to this financial statement? Third, to this item? Only when all three open does the standard apply.",
+    "kn": "ಲೆಕ್ಕಪತ್ರ ಮಾನದಂಡ ಅನ್ವಯಿಸುತ್ತದೆಯೇ ಎಂದು ನೋಡಲು ಮೂರು ಬೀಗಗಳನ್ನು ಕ್ರಮವಾಗಿ ತೆರೆಯಿರಿ. ಮೊದಲು, ಈ ಉದ್ಯಮಕ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆಯೇ? ಎರಡನೆಯದು, ಈ ಹಣಕಾಸು ಹೇಳಿಕೆಗೆ? ಮೂರನೆಯದು, ಈ ಅಂಶಕ್ಕೆ? ಮೂರೂ ತೆರೆದಾಗ ಮಾತ್ರ ಮಾನದಂಡ ಅನ್ವಯಿಸುತ್ತದೆ.",
+    "hi": "कोई लेखांकन मानक लागू है या नहीं, यह देखने के लिए तीन ताले क्रम से खोलें। पहला, क्या यह इस उद्यम पर लागू है? दूसरा, इस वित्तीय विवरण पर? तीसरा, इस मद पर? तीनों खुलें तभी मानक लागू होता है।"
+   },
+   "items": [
+    {
+     "en": "Enterprise?",
+     "kn": "ಉದ್ಯಮ?",
+     "hi": "उद्यम?"
+    },
+    {
+     "en": "Financial statement?",
+     "kn": "ಹಣಕಾಸು ಹೇಳಿಕೆ?",
+     "hi": "वित्तीय विवरण?"
+    },
+    {
+     "en": "Item?",
+     "kn": "ಅಂಶ?",
+     "hi": "मद?"
+    },
+    {
+     "en": "AS applies ✓",
+     "kn": "AS ಅನ್ವಯ ✓",
+     "hi": "AS लागू ✓"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Charity: AS or not?",
+    "kn": "ದತ್ತಿ: AS ಬೇಕೇ ಬೇಡವೇ?",
+    "hi": "धर्मार्थ: AS या नहीं?"
+   },
+   "say": {
+    "en": "A relief group that only collects donations and gives them to flood victims does no business, so AS do not apply. But a trust that runs a free school and also a small shop selling to the public does some business. So AS apply to all its activities, even the free school.",
+    "kn": "ಕೇವಲ ದೇಣಿಗೆ ಸಂಗ್ರಹಿಸಿ ಪ್ರವಾಹ ಸಂತ್ರಸ್ತರಿಗೆ ಕೊಡುವ ಪರಿಹಾರ ಗುಂಪು ವ್ಯವಹಾರ ಮಾಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ AS ಅನ್ವಯಿಸದು. ಆದರೆ ಉಚಿತ ಶಾಲೆ ಮತ್ತು ಸಾರ್ವಜನಿಕರಿಗೆ ಮಾರುವ ಸಣ್ಣ ಅಂಗಡಿ ನಡೆಸುವ ಟ್ರಸ್ಟ್ ಸ್ವಲ್ಪ ವ್ಯವಹಾರ ಮಾಡುತ್ತದೆ. ಆದ್ದರಿಂದ ಉಚಿತ ಶಾಲೆ ಸೇರಿ ಅದರ ಎಲ್ಲಾ ಚಟುವಟಿಕೆಗಳಿಗೆ AS ಅನ್ವಯಿಸುತ್ತದೆ.",
+    "hi": "जो राहत समूह केवल दान इकट्ठा करके बाढ़ पीड़ितों को देता है, वह व्यवसाय नहीं करता, इसलिए AS लागू नहीं। पर जो ट्रस्ट मुफ्त स्कूल के साथ जनता को बेचने वाली छोटी दुकान चलाता है, वह कुछ व्यवसाय करता है। इसलिए AS उसकी सभी गतिविधियों पर लागू हैं, मुफ्त स्कूल पर भी।"
+   },
+   "left": {
+    "h": {
+     "en": "Relief group",
+     "kn": "ಪರಿಹಾರ ಗುಂಪು",
+     "hi": "राहत समूह"
+    },
+    "p": {
+     "en": "Only donations → no AS",
+     "kn": "ದೇಣಿಗೆ ಮಾತ್ರ → AS ಇಲ್ಲ",
+     "hi": "केवल दान → AS नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Trust with a shop",
+     "kn": "ಅಂಗಡಿಯಿರುವ ಟ್ರಸ್ಟ್",
+     "hi": "दुकान वाला ट्रस्ट"
+    },
+    "p": {
+     "en": "Some business → AS for ALL activities",
+     "kn": "ಸ್ವಲ್ಪ ವ್ಯವಹಾರ → ಎಲ್ಲಾ ಚಟುವಟಿಕೆಗೆ AS",
+     "hi": "कुछ व्यवसाय → सभी गतिविधियों पर AS"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Companies Act, 2013: 4 sections",
+    "kn": "ಕಂಪನಿಗಳ ಕಾಯ್ದೆ, 2013: 4 ಸೆಕ್ಷನ್‌ಗಳು",
+    "hi": "कंपनी अधिनियम, 2013: 4 धाराएँ"
+   },
+   "say": {
+    "en": "For companies, four sections make AS compulsory. Section 129 one: follow AS. Section 133: the government prescribes AS on ICAI's advice, after consulting NFRA. Section 143 three e: the auditor reports on compliance. Section 129 five: if you deviate, disclose the deviation, the reasons and the financial effect.",
+    "kn": "ಕಂಪನಿಗಳಿಗೆ ನಾಲ್ಕು ಸೆಕ್ಷನ್‌ಗಳು AS ಕಡ್ಡಾಯಗೊಳಿಸುತ್ತವೆ. ಸೆಕ್ಷನ್ 129 ಒಂದು: AS ಪಾಲಿಸಿ. ಸೆಕ್ಷನ್ 133: NFRA ಸಮಾಲೋಚನೆಯ ನಂತರ ICAI ಸಲಹೆಯಂತೆ ಸರ್ಕಾರ AS ನಿಗದಿಪಡಿಸುತ್ತದೆ. ಸೆಕ್ಷನ್ 143 ಮೂರು ಇ: ಲೆಕ್ಕಪರಿಶೋಧಕ ಪಾಲನೆಯ ಬಗ್ಗೆ ವರದಿ ಮಾಡುತ್ತಾನೆ. ಸೆಕ್ಷನ್ 129 ಐದು: ವಿಚಲಿಸಿದರೆ, ವಿಚಲನೆ, ಕಾರಣ ಮತ್ತು ಹಣಕಾಸು ಪರಿಣಾಮ ಬಹಿರಂಗಪಡಿಸಿ.",
+    "hi": "कंपनियों के लिए चार धाराएँ AS अनिवार्य बनाती हैं। धारा 129 एक: AS मानें। धारा 133: NFRA से परामर्श के बाद ICAI की सलाह पर सरकार AS तय करती है। धारा 143 तीन ई: ऑडिटर अनुपालन पर रिपोर्ट करता है। धारा 129 पाँच: विचलन हो तो विचलन, कारण और वित्तीय प्रभाव बताएँ।"
+   },
+   "items": [
+    {
+     "k": "129(1)",
+     "l": {
+      "en": "Follow AS",
+      "kn": "AS ಪಾಲಿಸಿ",
+      "hi": "AS मानें"
+     }
+    },
+    {
+     "k": "133",
+     "l": {
+      "en": "Govt prescribes AS (ICAI + NFRA)",
+      "kn": "ಸರ್ಕಾರ AS ನಿಗದಿ (ICAI + NFRA)",
+      "hi": "सरकार AS तय करे (ICAI + NFRA)"
+     }
+    },
+    {
+     "k": "143(3)(e)",
+     "l": {
+      "en": "Auditor reports",
+      "kn": "ಲೆಕ್ಕಪರಿಶೋಧಕ ವರದಿ",
+      "hi": "ऑडिटर रिपोर्ट"
+     }
+    },
+    {
+     "k": "129(5)",
+     "l": {
+      "en": "Deviation + reasons + effect",
+      "kn": "ವಿಚಲನೆ + ಕಾರಣ + ಪರಿಣಾಮ",
+      "hi": "विचलन + कारण + प्रभाव"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Small amount, still material",
+    "kn": "ಸಣ್ಣ ಮೊತ್ತ, ಆದರೂ ಮಹತ್ವದ್ದು",
+    "hi": "छोटी राशि, फिर भी सारवान"
+   },
+   "say": {
+    "en": "A big company pays a fifty thousand rupee penalty for breaking a law, and hides it inside legal charges of two lakh. That is wrong. The penalty is small, but it tells users the company broke the law, so it is material. Show legal charges of one lakh fifty thousand and the penalty of fifty thousand separately.",
+    "kn": "ದೊಡ್ಡ ಕಂಪನಿ ಕಾನೂನು ಉಲ್ಲಂಘನೆಗೆ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ದಂಡ ಕಟ್ಟಿ, ಅದನ್ನು ಎರಡು ಲಕ್ಷದ ಕಾನೂನು ಶುಲ್ಕದೊಳಗೆ ಮರೆಮಾಡುತ್ತದೆ. ಅದು ತಪ್ಪು. ದಂಡ ಸಣ್ಣದು, ಆದರೆ ಕಂಪನಿ ಕಾನೂನು ಮುರಿದಿದೆ ಎಂದು ತಿಳಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಮಹತ್ವದ್ದು. ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ಕಾನೂನು ಶುಲ್ಕ ಮತ್ತು ಐವತ್ತು ಸಾವಿರ ದಂಡವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ತೋರಿಸಿ.",
+    "hi": "एक बड़ी कंपनी कानून तोड़ने पर पचास हज़ार रुपये का जुर्माना भरती है और उसे दो लाख के कानूनी खर्चों में छिपा देती है। यह गलत है। जुर्माना छोटा है, पर बताता है कि कंपनी ने कानून तोड़ा, इसलिए सारवान है। डेढ़ लाख कानूनी खर्च और पचास हज़ार जुर्माना अलग-अलग दिखाएँ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Legal charges (penalty hidden inside)",
+      "kn": "ಕಾನೂನು ಶುಲ್ಕ (ದಂಡ ಒಳಗೆ ಮರೆ)",
+      "hi": "कानूनी खर्च (जुर्माना अंदर छिपा)"
+     },
+     "v": "₹2,00,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Legal charges",
+      "kn": "ಕಾನೂನು ಶುಲ್ಕ",
+      "hi": "कानूनी खर्च"
+     },
+     "v": "₹1,50,000"
+    },
+    {
+     "l": {
+      "en": "Penalty for breach of law (shown separately)",
+      "kn": "ಕಾನೂನು ಉಲ್ಲಂಘನೆ ದಂಡ (ಪ್ರತ್ಯೇಕ)",
+      "hi": "कानून उल्लंघन का जुर्माना (अलग)"
+     },
+     "v": "₹50,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Books vs tax: same machine",
+    "kn": "ಪುಸ್ತಕ vs ತೆರಿಗೆ: ಒಂದೇ ಯಂತ್ರ",
+    "hi": "खाते बनाम कर: एक ही मशीन"
+   },
+   "say": {
+    "en": "Accounting Standards and tax law have different goals. Under a finance lease, the lessee charges depreciation in its books under AS 19. But for income tax, depreciation goes to the lessor, the legal owner. The tax law has its own ten ICDS under section 276 of the Income-tax Act, 2025.",
+    "kn": "ಲೆಕ್ಕಪತ್ರ ಮಾನದಂಡ ಮತ್ತು ತೆರಿಗೆ ಕಾನೂನಿನ ಗುರಿ ಬೇರೆ. ಹಣಕಾಸು ಗುತ್ತಿಗೆಯಲ್ಲಿ lessee AS 19 ಅಡಿ ತನ್ನ ಪುಸ್ತಕಗಳಲ್ಲಿ ಸವಕಳಿ ವಿಧಿಸುತ್ತಾನೆ. ಆದರೆ ಆದಾಯ ತೆರಿಗೆಗೆ ಸವಕಳಿ ಕಾನೂನು ಮಾಲೀಕ lessor ಗೆ. ತೆರಿಗೆ ಕಾನೂನಿಗೆ ಆದಾಯ ತೆರಿಗೆ ಕಾಯ್ದೆ, 2025 ರ ಸೆಕ್ಷನ್ 276 ಅಡಿ ತನ್ನದೇ ಹತ್ತು ICDS ಇವೆ.",
+    "hi": "लेखांकन मानक और कर कानून के लक्ष्य अलग हैं। वित्तीय पट्टे में lessee AS 19 के तहत अपनी पुस्तकों में मूल्यह्रास लगाता है। पर आयकर में मूल्यह्रास कानूनी मालिक lessor को मिलता है। कर कानून के अपने दस ICDS हैं, आयकर अधिनियम, 2025 की धारा 276 के तहत।"
+   },
+   "items": [
+    {
+     "en": "Finance-leased machine",
+     "kn": "ಹಣಕಾಸು ಗುತ್ತಿಗೆ ಯಂತ್ರ",
+     "hi": "वित्तीय पट्टे की मशीन"
+    },
+    {
+     "en": "Books: lessee depreciates (AS 19)",
+     "kn": "ಪುಸ್ತಕ: lessee ಸವಕಳಿ (AS 19)",
+     "hi": "खाते: lessee मूल्यह्रास (AS 19)"
+    },
+    {
+     "en": "Tax: lessor gets depreciation",
+     "kn": "ತೆರಿಗೆ: lessor ಗೆ ಸವಕಳಿ",
+     "hi": "कर: lessor को मूल्यह्रास"
+    },
+    {
+     "en": "Tax uses 10 ICDS (s. 276)",
+     "kn": "ತೆರಿಗೆ 10 ICDS (ಸೆ. 276)",
+     "hi": "कर में 10 ICDS (धारा 276)"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Two worlds, two splits",
+    "kn": "ಎರಡು ಲೋಕ, ಎರಡು ವಿಭಜನೆ",
+    "hi": "दो दुनिया, दो बँटवारे"
+   },
+   "say": {
+    "en": "Companies are split into Small and Medium-sized Companies, called SMCs, and Non-SMCs, under the Companies Accounting Standards Rules, 2021. Non-company entities, like firms, LLPs and trusts, are split into MSMEs and Large entities, under ICAI's scheme from April 2024. The big ones follow every AS in full. The small ones get some relief.",
+    "kn": "ಕಂಪನಿಗಳನ್ನು ಕಂಪನಿಗಳ ಲೆಕ್ಕಪತ್ರ ಮಾನದಂಡ ನಿಯಮಗಳು, 2021 ಅಡಿ ಸಣ್ಣ ಮತ್ತು ಮಧ್ಯಮ ಕಂಪನಿಗಳು, ಅಂದರೆ SMC, ಮತ್ತು Non-SMC ಎಂದು ವಿಂಗಡಿಸಲಾಗಿದೆ. ಸಂಸ್ಥೆ, LLP, ಟ್ರಸ್ಟ್‌ನಂತಹ ಕಂಪನಿಯೇತರ ಘಟಕಗಳನ್ನು ಏಪ್ರಿಲ್ 2024 ರ ICAI ಯೋಜನೆಯಡಿ MSME ಮತ್ತು Large ಎಂದು ವಿಂಗಡಿಸಲಾಗಿದೆ. ದೊಡ್ಡವು ಎಲ್ಲಾ AS ಸಂಪೂರ್ಣ ಪಾಲಿಸುತ್ತವೆ. ಸಣ್ಣವಕ್ಕೆ ಸ್ವಲ್ಪ ರಿಯಾಯಿತಿ.",
+    "hi": "कंपनियाँ कंपनी लेखांकन मानक नियम, 2021 के तहत लघु और मध्यम कंपनियों, यानी SMC, और Non-SMC में बँटती हैं। फर्म, LLP और ट्रस्ट जैसी गैर-कंपनी इकाइयाँ अप्रैल 2024 की ICAI योजना के तहत MSME और Large में बँटती हैं। बड़ी इकाइयाँ हर AS पूरा मानती हैं। छोटी को कुछ राहत मिलती है।"
+   },
+   "items": [
+    {
+     "k": "SMC",
+     "l": {
+      "en": "Company · some relief",
+      "kn": "ಕಂಪನಿ · ಸ್ವಲ್ಪ ರಿಯಾಯಿತಿ",
+      "hi": "कंपनी · कुछ राहत"
+     }
+    },
+    {
+     "k": "Non-SMC",
+     "l": {
+      "en": "Company · all AS in full",
+      "kn": "ಕಂಪನಿ · ಎಲ್ಲಾ AS ಪೂರ್ಣ",
+      "hi": "कंपनी · सभी AS पूरे"
+     }
+    },
+    {
+     "k": "MSME",
+     "l": {
+      "en": "Non-company · some relief",
+      "kn": "ಕಂಪನಿಯೇತರ · ಸ್ವಲ್ಪ ರಿಯಾಯಿತಿ",
+      "hi": "गैर-कंपनी · कुछ राहत"
+     }
+    },
+    {
+     "k": "Large",
+     "l": {
+      "en": "Non-company · all AS in full",
+      "kn": "ಕಂಪನಿಯೇತರ · ಎಲ್ಲಾ AS ಪೂರ್ಣ",
+      "hi": "गैर-कंपनी · सभी AS पूरे"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Is Om Finserv LLP an MSME?",
+    "kn": "ಓಂ ಫಿನ್‌ಸರ್ವ್ LLP MSME ಆಗಿದೆಯೇ?",
+    "hi": "क्या ओम फिनसर्व LLP MSME है?"
+   },
+   "say": {
+    "en": "Check all five conditions. Not listed: pass. Not a bank or insurer: pass. Turnover one hundred eighty crore, within two hundred fifty: pass. Borrowings fifty five crore, above the fifty crore limit: fail. Not a subsidiary: pass. One failure is enough. Om Finserv is a Large entity and must follow all AS.",
+    "kn": "ಐದೂ ಷರತ್ತುಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಪಟ್ಟಿಯಾಗಿಲ್ಲ: ಪಾಸ್. ಬ್ಯಾಂಕ್ ಅಥವಾ ವಿಮೆ ಅಲ್ಲ: ಪಾಸ್. ವಹಿವಾಟು ನೂರ ಎಂಬತ್ತು ಕೋಟಿ, ಇನ್ನೂರ ಐವತ್ತರ ಒಳಗೆ: ಪಾಸ್. ಸಾಲ ಐವತ್ತೈದು ಕೋಟಿ, ಐವತ್ತು ಕೋಟಿ ಮಿತಿಗಿಂತ ಹೆಚ್ಚು: ಫೇಲ್. ಅಂಗಸಂಸ್ಥೆ ಅಲ್ಲ: ಪಾಸ್. ಒಂದು ಫೇಲ್ ಸಾಕು. ಓಂ ಫಿನ್‌ಸರ್ವ್ Large ಘಟಕ, ಎಲ್ಲಾ AS ಪಾಲಿಸಬೇಕು.",
+    "hi": "पाँचों शर्तें जाँचें। सूचीबद्ध नहीं: पास। बैंक या बीमा नहीं: पास। टर्नओवर एक सौ अस्सी करोड़, ढाई सौ के भीतर: पास। उधार पचपन करोड़, पचास करोड़ सीमा से ऊपर: फेल। सहायक नहीं: पास। एक फेल काफी है। ओम फिनसर्व Large इकाई है और सभी AS मानेगी।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Listed?",
+      "kn": "ಪಟ್ಟಿಯಾಗಿದೆಯೇ?",
+      "hi": "सूचीबद्ध?"
+     },
+     "v": {
+      "en": "No ✓",
+      "kn": "ಇಲ್ಲ ✓",
+      "hi": "नहीं ✓"
+     }
+    },
+    {
+     "l": {
+      "en": "Bank / FI / insurer?",
+      "kn": "ಬ್ಯಾಂಕ್ / FI / ವಿಮೆ?",
+      "hi": "बैंक / FI / बीमा?"
+     },
+     "v": {
+      "en": "No ✓",
+      "kn": "ಇಲ್ಲ ✓",
+      "hi": "नहीं ✓"
+     }
+    },
+    {
+     "l": {
+      "en": "Turnover ≤ ₹250 cr?",
+      "kn": "ವಹಿವಾಟು ≤ ₹250 ಕೋ?",
+      "hi": "टर्नओवर ≤ ₹250 क?"
+     },
+     "v": "₹180 cr ✓"
+    },
+    {
+     "l": {
+      "en": "Borrowings ≤ ₹50 cr?",
+      "kn": "ಸಾಲ ≤ ₹50 ಕೋ?",
+      "hi": "उधार ≤ ₹50 क?"
+     },
+     "v": "₹55 cr ✗",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Result",
+      "kn": "ಫಲಿತಾಂಶ",
+      "hi": "परिणाम"
+     },
+     "v": {
+      "en": "Large entity",
+      "kn": "Large ಘಟಕ",
+      "hi": "Large इकाई"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Not for any MSME: 3, 17, 20, 24",
+    "kn": "ಯಾವುದೇ MSME ಗೆ ಇಲ್ಲ: 3, 17, 20, 24",
+    "hi": "किसी MSME पर नहीं: 3, 17, 20, 24"
+   },
+   "say": {
+    "en": "Four standards do not apply to any MSME: AS 3 Cash Flow, AS 17 Segment Reporting, AS 20 Earnings Per Share, and AS 24 Discontinuing Operations. Two more, AS 18 and AS 28, are also excused for smaller MSMEs, with turnover up to fifty crore and borrowings up to ten crore.",
+    "kn": "ನಾಲ್ಕು ಮಾನದಂಡಗಳು ಯಾವುದೇ MSME ಗೆ ಅನ್ವಯಿಸವು: AS 3 ನಗದು ಹರಿವು, AS 17 ವಿಭಾಗ ವರದಿ, AS 20 ಪ್ರತಿ ಷೇರಿನ ಗಳಿಕೆ, AS 24 ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆ. ಇನ್ನೆರಡು, AS 18 ಮತ್ತು AS 28, ಐವತ್ತು ಕೋಟಿ ವರೆಗೆ ವಹಿವಾಟು ಮತ್ತು ಹತ್ತು ಕೋಟಿ ವರೆಗೆ ಸಾಲದ ಸಣ್ಣ MSME ಗಳಿಗೂ ವಿನಾಯಿತಿ.",
+    "hi": "चार मानक किसी MSME पर लागू नहीं: AS 3 नकद प्रवाह, AS 17 खंड रिपोर्टिंग, AS 20 प्रति शेयर आय, और AS 24 बंद होने वाले परिचालन। दो और, AS 18 और AS 28, पचास करोड़ तक टर्नओवर और दस करोड़ तक उधार वाले छोटे MSME के लिए भी छूटे हैं।"
+   },
+   "items": [
+    {
+     "k": "3",
+     "l": {
+      "en": "Cash Flow",
+      "kn": "ನಗದು ಹರಿವು",
+      "hi": "नकद प्रवाह"
+     }
+    },
+    {
+     "k": "17",
+     "l": {
+      "en": "Segment Reporting",
+      "kn": "ವಿಭಾಗ ವರದಿ",
+      "hi": "खंड रिपोर्टिंग"
+     }
+    },
+    {
+     "k": "20",
+     "l": {
+      "en": "EPS",
+      "kn": "EPS",
+      "hi": "EPS"
+     }
+    },
+    {
+     "k": "24",
+     "l": {
+      "en": "Discontinuing Operations",
+      "kn": "ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆ",
+      "hi": "बंद होने वाले परिचालन"
+     }
+    },
+    {
+     "k": "18·28",
+     "l": {
+      "en": "Also excused if ≤ ₹50 cr turnover and ≤ ₹10 cr borrowings",
+      "kn": "≤ ₹50 ಕೋ ವಹಿವಾಟು, ≤ ₹10 ಕೋ ಸಾಲವಿದ್ದರೆ ಇವೂ ವಿನಾಯಿತಿ",
+      "hi": "≤ ₹50 क टर्नओवर और ≤ ₹10 क उधार हो तो ये भी छूटे"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When MSME status is lost",
+    "kn": "MSME ಸ್ಥಾನ ಕಳೆದಾಗ",
+    "hi": "जब MSME दर्जा छूट जाए"
+   },
+   "say": {
+    "en": "ABC and Company was an MSME and used exemptions. Then its turnover crossed three hundred crore. From the current period it must apply all AS in full. It does not restate last year's figures, but it discloses that it was an MSME and did not revise them. And remember: a newly qualifying MSME gets exemptions only after two consecutive years as an MSME.",
+    "kn": "ABC ಮತ್ತು ಕಂಪನಿ MSME ಆಗಿದ್ದು ವಿನಾಯಿತಿ ಬಳಸಿತ್ತು. ನಂತರ ವಹಿವಾಟು ಮುನ್ನೂರು ಕೋಟಿ ದಾಟಿತು. ಪ್ರಸ್ತುತ ಅವಧಿಯಿಂದ ಎಲ್ಲಾ AS ಸಂಪೂರ್ಣ ಅನ್ವಯಿಸಬೇಕು. ಕಳೆದ ವರ್ಷದ ಅಂಕಿಗಳನ್ನು ಪುನಃ ಹೇಳುವುದಿಲ್ಲ, ಆದರೆ MSME ಆಗಿತ್ತು ಮತ್ತು ಪರಿಷ್ಕರಿಸಿಲ್ಲ ಎಂದು ಬಹಿರಂಗಪಡಿಸುತ್ತದೆ. ನೆನಪಿಡಿ: ಹೊಸ MSME ಸತತ ಎರಡು ವರ್ಷ MSME ಆದ ನಂತರ ಮಾತ್ರ ವಿನಾಯಿತಿ ಪಡೆಯುತ್ತದೆ.",
+    "hi": "ABC एंड कंपनी MSME थी और छूट ली। फिर उसका टर्नओवर तीन सौ करोड़ पार कर गया। चालू अवधि से उसे सभी AS पूरे लागू करने होंगे। पिछले वर्ष के आँकड़े दोबारा नहीं बनाएगी, पर बताएगी कि वह MSME थी और आँकड़े नहीं बदले। और याद रखें: नई MSME को लगातार दो वर्ष MSME रहने के बाद ही छूट मिलती है।"
+   },
+   "items": [
+    {
+     "en": "Was MSME, used exemptions",
+     "kn": "MSME ಆಗಿತ್ತು, ವಿನಾಯಿತಿ ಬಳಸಿತ್ತು",
+     "hi": "MSME थी, छूट ली"
+    },
+    {
+     "en": "Turnover > ₹300 cr",
+     "kn": "ವಹಿವಾಟು > ₹300 ಕೋ",
+     "hi": "टर्नओवर > ₹300 क"
+    },
+    {
+     "en": "Full AS from current period",
+     "kn": "ಪ್ರಸ್ತುತ ಅವಧಿಯಿಂದ ಪೂರ್ಣ AS",
+     "hi": "चालू अवधि से पूरे AS"
+    },
+    {
+     "en": "No restating; disclose the fact",
+     "kn": "ಪುನಃ ಹೇಳಿಕೆ ಇಲ್ಲ; ಬಹಿರಂಗ",
+     "hi": "आँकड़े नहीं बदलते; तथ्य बताएँ"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा के लिए याद रखें"
+   },
+   "say": {
+    "en": "Quick recap. Three locks: enterprise, statement, item. Even a small business activity brings all activities under AS. Section 129 five: disclose deviation, reasons and effect. MSME means all five conditions, with two hundred fifty crore turnover and fifty crore borrowings. AS 3, 17, 20 and 24 never apply to MSMEs. And a new MSME waits two consecutive years.",
+    "kn": "ತ್ವರಿತ ಪುನರಾವರ್ತನೆ. ಮೂರು ಬೀಗ: ಉದ್ಯಮ, ಹೇಳಿಕೆ, ಅಂಶ. ಸಣ್ಣ ವ್ಯವಹಾರ ಚಟುವಟಿಕೆಯೂ ಎಲ್ಲಾ ಚಟುವಟಿಕೆಗಳನ್ನು AS ಅಡಿ ತರುತ್ತದೆ. ಸೆಕ್ಷನ್ 129 ಐದು: ವಿಚಲನೆ, ಕಾರಣ, ಪರಿಣಾಮ ಬಹಿರಂಗ. MSME ಎಂದರೆ ಐದೂ ಷರತ್ತು, ಇನ್ನೂರ ಐವತ್ತು ಕೋಟಿ ವಹಿವಾಟು, ಐವತ್ತು ಕೋಟಿ ಸಾಲ. AS 3, 17, 20, 24 MSME ಗೆ ಎಂದಿಗೂ ಇಲ್ಲ. ಹೊಸ MSME ಸತತ ಎರಡು ವರ್ಷ ಕಾಯಬೇಕು.",
+    "hi": "जल्दी दोहराएँ। तीन ताले: उद्यम, विवरण, मद। छोटी व्यावसायिक गतिविधि भी सभी गतिविधियों को AS के दायरे में लाती है। धारा 129 पाँच: विचलन, कारण और प्रभाव बताएँ। MSME यानी पाँचों शर्तें, ढाई सौ करोड़ टर्नओवर और पचास करोड़ उधार। AS 3, 17, 20 और 24 MSME पर कभी लागू नहीं। और नई MSME लगातार दो वर्ष इंतज़ार करती है।"
+   },
+   "items": [
+    {
+     "k": "3🔒",
+     "l": {
+      "en": "Enterprise · statement · item",
+      "kn": "ಉದ್ಯಮ · ಹೇಳಿಕೆ · ಅಂಶ",
+      "hi": "उद्यम · विवरण · मद"
+     }
+    },
+    {
+     "k": "129(5)",
+     "l": {
+      "en": "Deviation + reasons + effect",
+      "kn": "ವಿಚಲನೆ + ಕಾರಣ + ಪರಿಣಾಮ",
+      "hi": "विचलन + कारण + प्रभाव"
+     }
+    },
+    {
+     "k": "250·50",
+     "l": {
+      "en": "MSME limits (crore)",
+      "kn": "MSME ಮಿತಿ (ಕೋಟಿ)",
+      "hi": "MSME सीमाएँ (करोड़)"
+     }
+    },
+    {
+     "k": "3·17·20·24",
+     "l": {
+      "en": "Never for MSMEs",
+      "kn": "MSME ಗೆ ಎಂದಿಗೂ ಇಲ್ಲ",
+      "hi": "MSME पर कभी नहीं"
+     }
+    },
+    {
+     "k": "2 yrs",
+     "l": {
+      "en": "New MSME waits",
+      "kn": "ಹೊಸ MSME ಕಾಯುತ್ತದೆ",
+      "hi": "नई MSME इंतज़ार करे"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,591 @@
+{
+ "id": "p1-02",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Where the Framework sits",
+    "kn": "ಚೌಕಟ್ಟು ಎಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆ",
+    "hi": "फ्रेमवर्क कहाँ खड़ा है"
+   },
+   "say": {
+    "en": "The Framework is the foundation under all Accounting Standards. It explains the basic ideas, such as what an asset is and who uses accounts. But it is not a standard. If the Framework and a specific AS ever conflict, the AS wins.",
+    "kn": "ಚೌಕಟ್ಟು ಎಲ್ಲಾ ಲೆಕ್ಕಪತ್ರ ಮಾನದಂಡಗಳ ಅಡಿಪಾಯ. ಆಸ್ತಿ ಎಂದರೇನು, ಲೆಕ್ಕಗಳನ್ನು ಯಾರು ಬಳಸುತ್ತಾರೆ ಎಂಬಂತಹ ಮೂಲ ಕಲ್ಪನೆಗಳನ್ನು ಇದು ವಿವರಿಸುತ್ತದೆ. ಆದರೆ ಇದು ಮಾನದಂಡವಲ್ಲ. ಚೌಕಟ್ಟು ಮತ್ತು ನಿರ್ದಿಷ್ಟ AS ನಡುವೆ ಸಂಘರ್ಷವಾದರೆ, AS ಗೆಲ್ಲುತ್ತದೆ.",
+    "hi": "फ्रेमवर्क सभी लेखांकन मानकों की नींव है। यह बुनियादी बातें समझाता है, जैसे संपत्ति क्या है और खाते कौन पढ़ता है। लेकिन यह स्वयं मानक नहीं है। अगर फ्रेमवर्क और किसी विशेष AS में टकराव हो, तो AS मान्य होता है।"
+   },
+   "items": [
+    {
+     "en": "Framework = foundation",
+     "kn": "ಚೌಕಟ್ಟು = ಅಡಿಪಾಯ",
+     "hi": "फ्रेमवर्क = नींव"
+    },
+    {
+     "en": "AS built on it",
+     "kn": "ಅದರ ಮೇಲೆ AS",
+     "hi": "उस पर AS बने"
+    },
+    {
+     "en": "Conflict? AS wins",
+     "kn": "ಸಂಘರ್ಷ? AS ಗೆಲ್ಲುತ್ತದೆ",
+     "hi": "टकराव? AS मान्य"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "4 components of financial statements",
+    "kn": "ಹಣಕಾಸು ಹೇಳಿಕೆಗಳ 4 ಭಾಗಗಳು",
+    "hi": "वित्तीय विवरणों के 4 घटक"
+   },
+   "say": {
+    "en": "A full set of financial statements has four parts: the Balance Sheet, the Statement of Profit and Loss, the Cash Flow Statement, and the Notes. Reports like the Directors' Report are not part of the financial statements.",
+    "kn": "ಸಂಪೂರ್ಣ ಹಣಕಾಸು ಹೇಳಿಕೆಗಳಲ್ಲಿ ನಾಲ್ಕು ಭಾಗಗಳಿವೆ: ಆಸ್ತಿ-ಹೊಣೆ ಪಟ್ಟಿ, ಲಾಭ-ನಷ್ಟ ಹೇಳಿಕೆ, ನಗದು ಹರಿವಿನ ಹೇಳಿಕೆ ಮತ್ತು ಟಿಪ್ಪಣಿಗಳು. ನಿರ್ದೇಶಕರ ವರದಿಯಂತಹವು ಹಣಕಾಸು ಹೇಳಿಕೆಗಳ ಭಾಗವಲ್ಲ.",
+    "hi": "पूरे वित्तीय विवरणों के चार हिस्से हैं: तुलन पत्र, लाभ-हानि विवरण, नकद प्रवाह विवरण और टिप्पणियाँ। निदेशकों की रिपोर्ट जैसी रिपोर्टें वित्तीय विवरणों का हिस्सा नहीं हैं।"
+   },
+   "items": [
+    {
+     "k": "BS",
+     "l": {
+      "en": "Balance Sheet",
+      "kn": "ಆಸ್ತಿ-ಹೊಣೆ ಪಟ್ಟಿ (Balance Sheet)",
+      "hi": "तुलन पत्र (Balance Sheet)"
+     }
+    },
+    {
+     "k": "P&L",
+     "l": {
+      "en": "Profit and Loss",
+      "kn": "ಲಾಭ-ನಷ್ಟ (P&L)",
+      "hi": "लाभ-हानि (P&L)"
+     }
+    },
+    {
+     "k": "CF",
+     "l": {
+      "en": "Cash Flow Statement",
+      "kn": "ನಗದು ಹರಿವು (Cash Flow)",
+      "hi": "नकद प्रवाह (Cash Flow)"
+     }
+    },
+    {
+     "k": "N",
+     "l": {
+      "en": "Notes",
+      "kn": "ಟಿಪ್ಪಣಿಗಳು (Notes)",
+      "hi": "टिप्पणियाँ (Notes)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "3 fundamental assumptions",
+    "kn": "3 ಮೂಲಭೂತ ಊಹೆಗಳು",
+    "hi": "3 मूलभूत मान्यताएँ"
+   },
+   "say": {
+    "en": "Three assumptions are taken for granted. Going concern: the business will continue. Accrual: record income and expense when they happen, not when cash moves. Consistency: use the same policies every year. If any one is not followed, it must be disclosed.",
+    "kn": "ಮೂರು ಊಹೆಗಳನ್ನು ಸಹಜವಾಗಿ ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ. ಮುಂದುವರಿಯುವ ಸಂಸ್ಥೆ: ವ್ಯವಹಾರ ಮುಂದುವರಿಯುತ್ತದೆ. ಸಂಚಯ: ನಗದು ಬಂದಾಗ ಅಲ್ಲ, ಘಟನೆ ನಡೆದಾಗ ಆದಾಯ ಮತ್ತು ವೆಚ್ಚ ದಾಖಲಿಸಿ. ಸ್ಥಿರತೆ: ಪ್ರತಿ ವರ್ಷ ಒಂದೇ ನೀತಿಗಳು. ಯಾವುದಾದರೂ ಪಾಲಿಸದಿದ್ದರೆ, ಅದನ್ನು ಬಹಿರಂಗಪಡಿಸಬೇಕು.",
+    "hi": "तीन मान्यताएँ स्वतः मानी जाती हैं। चालू संस्था: व्यवसाय चलता रहेगा। उपार्जन: आय और व्यय तब दर्ज करें जब वे होते हैं, नकद मिलने पर नहीं। निरंतरता: हर साल वही नीतियाँ। अगर कोई एक पालन न हो, तो उसका प्रकटीकरण ज़रूरी है।"
+   },
+   "items": [
+    {
+     "k": "G",
+     "l": {
+      "en": "Going concern",
+      "kn": "ಮುಂದುವರಿಯುವ ಸಂಸ್ಥೆ (Going concern)",
+      "hi": "चालू संस्था (Going concern)"
+     }
+    },
+    {
+     "k": "A",
+     "l": {
+      "en": "Accrual",
+      "kn": "ಸಂಚಯ (Accrual)",
+      "hi": "उपार्जन (Accrual)"
+     }
+    },
+    {
+     "k": "C",
+     "l": {
+      "en": "Consistency",
+      "kn": "ಸ್ಥಿರತೆ (Consistency)",
+      "hi": "निरंतरता (Consistency)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Accrual vs cash: period 1",
+    "kn": "ಸಂಚಯ vs ನಗದು: ಅವಧಿ 1",
+    "hi": "उपार्जन बनाम नकद: अवधि 1"
+   },
+   "say": {
+    "en": "A trader buys A on credit for fifty thousand and B for two thousand cash. He sells A for sixty thousand cash and B for two thousand five hundred on credit. On cash basis, period one shows fifty eight thousand profit, which is false. On accrual basis, income is sixty two thousand five hundred, cost is fifty two thousand, and the true profit is ten thousand five hundred.",
+    "kn": "ವ್ಯಾಪಾರಿ A ಯನ್ನು ಐವತ್ತು ಸಾವಿರಕ್ಕೆ ಸಾಲದಲ್ಲಿ, B ಯನ್ನು ಎರಡು ಸಾವಿರ ನಗದಿಗೆ ಖರೀದಿಸುತ್ತಾನೆ. A ಯನ್ನು ಅರವತ್ತು ಸಾವಿರ ನಗದಿಗೆ, B ಯನ್ನು ಎರಡು ಸಾವಿರದ ಐನೂರಕ್ಕೆ ಸಾಲದಲ್ಲಿ ಮಾರುತ್ತಾನೆ. ನಗದು ಆಧಾರದಲ್ಲಿ ಅವಧಿ ಒಂದರ ಲಾಭ ಐವತ್ತೆಂಟು ಸಾವಿರ, ಇದು ತಪ್ಪು. ಸಂಚಯ ಆಧಾರದಲ್ಲಿ ಆದಾಯ ಅರವತ್ತೆರಡು ಸಾವಿರದ ಐನೂರು, ವೆಚ್ಚ ಐವತ್ತೆರಡು ಸಾವಿರ, ನಿಜವಾದ ಲಾಭ ಹತ್ತು ಸಾವಿರದ ಐನೂರು.",
+    "hi": "व्यापारी A को पचास हज़ार में उधार और B को दो हज़ार नकद में खरीदता है। A को साठ हज़ार नकद में और B को ढाई हज़ार में उधार बेचता है। नकद आधार पर अवधि एक का लाभ अट्ठावन हज़ार दिखता है, जो गलत है। उपार्जन आधार पर आय साढ़े बासठ हज़ार, लागत बावन हज़ार, और सही लाभ साढ़े दस हज़ार है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cash basis: 60,000 − 2,000",
+      "kn": "ನಗದು ಆಧಾರ: 60,000 − 2,000",
+      "hi": "नकद आधार: 60,000 − 2,000"
+     },
+     "v": "₹58,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Accrual income: 60,000 + 2,500",
+      "kn": "ಸಂಚಯ ಆದಾಯ: 60,000 + 2,500",
+      "hi": "उपार्जन आय: 60,000 + 2,500"
+     },
+     "v": "₹62,500"
+    },
+    {
+     "l": {
+      "en": "Less: cost 50,000 + 2,000",
+      "kn": "ಕಳೆಯಿರಿ: ವೆಚ್ಚ 50,000 + 2,000",
+      "hi": "घटाएँ: लागत 50,000 + 2,000"
+     },
+     "v": "− ₹52,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "True profit (accrual)",
+      "kn": "ನಿಜವಾದ ಲಾಭ (ಸಂಚಯ)",
+      "hi": "सही लाभ (उपार्जन)"
+     },
+     "v": "₹10,500",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "4 qualities: U R R C",
+    "kn": "4 ಗುಣಗಳು: U R R C",
+    "hi": "4 गुण: U R R C"
+   },
+   "say": {
+    "en": "Good financial statements have four main qualities. Understandability: users can follow them. Relevance: they help decisions, and materiality matters here. Reliability: free from error and bias, so faithful, neutral and prudent. Comparability: they can be compared year to year and with other firms.",
+    "kn": "ಉತ್ತಮ ಹಣಕಾಸು ಹೇಳಿಕೆಗಳಿಗೆ ನಾಲ್ಕು ಮುಖ್ಯ ಗುಣಗಳು. ಅರ್ಥವಾಗುವಿಕೆ: ಬಳಕೆದಾರರಿಗೆ ಅರ್ಥವಾಗಬೇಕು. ಪ್ರಸ್ತುತತೆ: ನಿರ್ಧಾರಕ್ಕೆ ಸಹಾಯ, ಇಲ್ಲಿ ಮಹತ್ವ (materiality) ಮುಖ್ಯ. ವಿಶ್ವಾಸಾರ್ಹತೆ: ತಪ್ಪು ಮತ್ತು ಪಕ್ಷಪಾತ ಇಲ್ಲದ್ದು, ನಿಷ್ಠ, ತಟಸ್ಥ, ವಿವೇಕಪೂರ್ಣ. ಹೋಲಿಕೆ: ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಮತ್ತು ಇತರ ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ ಹೋಲಿಸಬಹುದು.",
+    "hi": "अच्छे वित्तीय विवरणों के चार मुख्य गुण हैं। बोधगम्यता: उपयोगकर्ता समझ सकें। प्रासंगिकता: निर्णय में मदद करें, यहाँ सारवानता (materiality) अहम है। विश्वसनीयता: त्रुटि और पक्षपात से मुक्त, यानी सच्चे, तटस्थ और विवेकपूर्ण। तुलनीयता: साल-दर-साल और दूसरी कंपनियों से तुलना हो सके।"
+   },
+   "items": [
+    {
+     "k": "U",
+     "l": {
+      "en": "Understandability",
+      "kn": "ಅರ್ಥವಾಗುವಿಕೆ (Understandability)",
+      "hi": "बोधगम्यता (Understandability)"
+     }
+    },
+    {
+     "k": "R",
+     "l": {
+      "en": "Relevance · materiality",
+      "kn": "ಪ್ರಸ್ತುತತೆ · materiality",
+      "hi": "प्रासंगिकता · materiality"
+     }
+    },
+    {
+     "k": "R",
+     "l": {
+      "en": "Reliability · neutral, prudent",
+      "kn": "ವಿಶ್ವಾಸಾರ್ಹತೆ · ತಟಸ್ಥ, ವಿವೇಕ",
+      "hi": "विश्वसनीयता · तटस्थ, विवेकपूर्ण"
+     }
+    },
+    {
+     "k": "C",
+     "l": {
+      "en": "Comparability",
+      "kn": "ಹೋಲಿಕೆ (Comparability)",
+      "hi": "तुलनीयता (Comparability)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "5 elements",
+    "kn": "5 ಅಂಶಗಳು",
+    "hi": "5 तत्व"
+   },
+   "say": {
+    "en": "Everything in the statements falls into five elements. Asset: a resource controlled, giving future benefit. Liability: a present obligation that will cause an outflow. Equity: assets minus liabilities. Income: an increase in benefit that raises equity, other than owner's capital. Expense: a decrease in benefit that lowers equity, other than drawings.",
+    "kn": "ಹೇಳಿಕೆಗಳಲ್ಲಿನ ಎಲ್ಲವೂ ಐದು ಅಂಶಗಳಲ್ಲಿ ಬರುತ್ತದೆ. ಆಸ್ತಿ: ನಿಯಂತ್ರಿತ ಸಂಪನ್ಮೂಲ, ಭವಿಷ್ಯದ ಲಾಭ ನೀಡುತ್ತದೆ. ಹೊಣೆ: ಹೊರಹರಿವು ಉಂಟುಮಾಡುವ ಪ್ರಸ್ತುತ ಬಾಧ್ಯತೆ. ಈಕ್ವಿಟಿ: ಆಸ್ತಿ ಕಳೆ ಹೊಣೆ. ಆದಾಯ: ಮಾಲೀಕರ ಬಂಡವಾಳ ಹೊರತುಪಡಿಸಿ, ಈಕ್ವಿಟಿ ಹೆಚ್ಚಿಸುವ ಲಾಭದ ಏರಿಕೆ. ವೆಚ್ಚ: ಡ್ರಾಯಿಂಗ್ಸ್ ಹೊರತುಪಡಿಸಿ, ಈಕ್ವಿಟಿ ಕಡಿಮೆ ಮಾಡುವ ಇಳಿಕೆ.",
+    "hi": "विवरणों की हर चीज़ पाँच तत्वों में आती है। संपत्ति: नियंत्रित संसाधन, जिससे भविष्य में लाभ मिले। दायित्व: वर्तमान बाध्यता, जिससे संसाधन बाहर जाएँगे। इक्विटी: संपत्ति घटा दायित्व। आय: लाभ में वृद्धि जो इक्विटी बढ़ाए, मालिक की पूँजी को छोड़कर। व्यय: लाभ में कमी जो इक्विटी घटाए, आहरण को छोड़कर।"
+   },
+   "items": [
+    {
+     "k": "A",
+     "l": {
+      "en": "Asset",
+      "kn": "ಆಸ್ತಿ (Asset)",
+      "hi": "संपत्ति (Asset)"
+     }
+    },
+    {
+     "k": "L",
+     "l": {
+      "en": "Liability",
+      "kn": "ಹೊಣೆ (Liability)",
+      "hi": "दायित्व (Liability)"
+     }
+    },
+    {
+     "k": "E",
+     "l": {
+      "en": "Equity = A − L",
+      "kn": "ಈಕ್ವಿಟಿ = A − L",
+      "hi": "इक्विटी = A − L"
+     }
+    },
+    {
+     "k": "I",
+     "l": {
+      "en": "Income",
+      "kn": "ಆದಾಯ (Income)",
+      "hi": "आय (Income)"
+     }
+    },
+    {
+     "k": "X",
+     "l": {
+      "en": "Expense",
+      "kn": "ವೆಚ್ಚ (Expense)",
+      "hi": "व्यय (Expense)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Finance lease: whose asset?",
+    "kn": "ಹಣಕಾಸು ಗುತ್ತಿಗೆ: ಯಾರ ಆಸ್ತಿ?",
+    "hi": "वित्तीय पट्टा: किसकी संपत्ति?"
+   },
+   "say": {
+    "en": "Under a finance lease, the lessor still owns the machine legally. But the lessee controls it and gets almost all its benefits. Accounting follows substance over form, so the lessee shows it as an asset. Control matters, not ownership.",
+    "kn": "ಹಣಕಾಸು ಗುತ್ತಿಗೆಯಲ್ಲಿ ಯಂತ್ರದ ಕಾನೂನು ಮಾಲೀಕ ಗುತ್ತಿಗೆದಾರ (lessor). ಆದರೆ ಅದನ್ನು ನಿಯಂತ್ರಿಸಿ ಬಹುತೇಕ ಎಲ್ಲ ಲಾಭ ಪಡೆಯುವವನು ಗುತ್ತಿಗೆ ಪಡೆದವನು (lessee). ಲೆಕ್ಕಪತ್ರ ರೂಪಕ್ಕಿಂತ ಸಾರವನ್ನು ಅನುಸರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ lessee ಅದನ್ನು ಆಸ್ತಿಯಾಗಿ ತೋರಿಸುತ್ತಾನೆ. ಮಾಲೀಕತ್ವವಲ್ಲ, ನಿಯಂತ್ರಣ ಮುಖ್ಯ.",
+    "hi": "वित्तीय पट्टे में मशीन का कानूनी मालिक पट्टादाता (lessor) रहता है। लेकिन उसे नियंत्रित पट्टेदार (lessee) करता है और लगभग सारे लाभ उसे मिलते हैं। लेखांकन में रूप से ऊपर सार माना जाता है, इसलिए lessee इसे संपत्ति दिखाता है। स्वामित्व नहीं, नियंत्रण मायने रखता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Lessor",
+     "kn": "ಗುತ್ತಿಗೆದಾರ (Lessor)",
+     "hi": "पट्टादाता (Lessor)"
+    },
+    "p": {
+     "en": "Legal owner only",
+     "kn": "ಕೇವಲ ಕಾನೂನು ಮಾಲೀಕ",
+     "hi": "केवल कानूनी मालिक"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Lessee",
+     "kn": "ಗುತ್ತಿಗೆ ಪಡೆದವ (Lessee)",
+     "hi": "पट्टेदार (Lessee)"
+    },
+    "p": {
+     "en": "Controls it → shows the asset",
+     "kn": "ನಿಯಂತ್ರಣ → ಆಸ್ತಿ ತೋರಿಸುತ್ತಾನೆ",
+     "hi": "नियंत्रण → संपत्ति दिखाता है"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "A − L = E, step by step",
+    "kn": "A − L = E, ಹಂತ ಹಂತವಾಗಿ",
+    "hi": "A − L = E, कदम दर कदम"
+   },
+   "say": {
+    "en": "Start with assets five lakh, liabilities two lakh, so equity is three lakh. Add capital of twenty thousand, and equity rises to three point two zero lakh. Earn investment income of eight thousand: three point two eight. Settle a thirty one thousand liability for thirty thousand: three point two nine. Pay wages two thousand: three point two seven. Rent outstanding one thousand: three point two six. Drawings four thousand: three point two two. The equation always balances.",
+    "kn": "ಆಸ್ತಿ ಐದು ಲಕ್ಷ, ಹೊಣೆ ಎರಡು ಲಕ್ಷ, ಆದ್ದರಿಂದ ಈಕ್ವಿಟಿ ಮೂರು ಲಕ್ಷ. ಇಪ್ಪತ್ತು ಸಾವಿರ ಬಂಡವಾಳ ಸೇರಿಸಿ, ಈಕ್ವಿಟಿ ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಸೊನ್ನೆ ಲಕ್ಷ. ಎಂಟು ಸಾವಿರ ಹೂಡಿಕೆ ಆದಾಯ: ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಎಂಟು. ಮೂವತ್ತೊಂದು ಸಾವಿರ ಹೊಣೆಯನ್ನು ಮೂವತ್ತು ಸಾವಿರಕ್ಕೆ ತೀರಿಸಿ: ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಒಂಬತ್ತು. ಕೂಲಿ ಎರಡು ಸಾವಿರ: ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಏಳು. ಬಾಕಿ ಬಾಡಿಗೆ ಒಂದು ಸಾವಿರ: ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಆರು. ಡ್ರಾಯಿಂಗ್ಸ್ ನಾಲ್ಕು ಸಾವಿರ: ಮೂರು ಪಾಯಿಂಟ್ ಎರಡು ಎರಡು. ಸಮೀಕರಣ ಯಾವಾಗಲೂ ಸಮತೋಲನದಲ್ಲಿರುತ್ತದೆ.",
+    "hi": "संपत्ति पाँच लाख, दायित्व दो लाख, तो इक्विटी तीन लाख। बीस हज़ार पूँजी लाएँ, इक्विटी तीन दशमलव दो शून्य लाख। आठ हज़ार निवेश आय: तीन दशमलव दो आठ। इकतीस हज़ार का दायित्व तीस हज़ार में चुकाएँ: तीन दशमलव दो नौ। मज़दूरी दो हज़ार: तीन दशमलव दो सात। बकाया किराया एक हज़ार: तीन दशमलव दो छह। आहरण चार हज़ार: तीन दशमलव दो दो। समीकरण हमेशा संतुलित रहता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Opening: 5.00 − 2.00",
+      "kn": "ಆರಂಭ: 5.00 − 2.00",
+      "hi": "प्रारंभ: 5.00 − 2.00"
+     },
+     "v": "3.00"
+    },
+    {
+     "l": {
+      "en": "Capital +20,000",
+      "kn": "ಬಂಡವಾಳ +20,000",
+      "hi": "पूँजी +20,000"
+     },
+     "v": "3.20"
+    },
+    {
+     "l": {
+      "en": "Investment income +8,000",
+      "kn": "ಹೂಡಿಕೆ ಆದಾಯ +8,000",
+      "hi": "निवेश आय +8,000"
+     },
+     "v": "3.28",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Liability 31,000 settled for 30,000",
+      "kn": "31,000 ಹೊಣೆ 30,000 ಕ್ಕೆ ತೀರಿಕೆ",
+      "hi": "31,000 दायित्व 30,000 में चुकाया"
+     },
+     "v": "3.29",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Wages −2,000 · rent due −1,000",
+      "kn": "ಕೂಲಿ −2,000 · ಬಾಕಿ ಬಾಡಿಗೆ −1,000",
+      "hi": "मज़दूरी −2,000 · बकाया किराया −1,000"
+     },
+     "v": "3.26",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Drawings −4,000 → closing E (₹ lakh)",
+      "kn": "ಡ್ರಾಯಿಂಗ್ಸ್ −4,000 → ಅಂತಿಮ E (₹ ಲಕ್ಷ)",
+      "hi": "आहरण −4,000 → अंतिम E (₹ लाख)"
+     },
+     "v": "3.22",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "4 measurement bases",
+    "kn": "4 ಮಾಪನ ಆಧಾರಗಳು",
+    "hi": "4 मापन आधार"
+   },
+   "say": {
+    "en": "Assets and liabilities can be measured in four ways. Historical cost: what was paid. Current cost: what it would cost today. Realisable value: what it would sell for now. Present value: today's value of future cash flows. Historical cost is the most common.",
+    "kn": "ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆಗಳನ್ನು ನಾಲ್ಕು ರೀತಿಯಲ್ಲಿ ಅಳೆಯಬಹುದು. ಐತಿಹಾಸಿಕ ವೆಚ್ಚ: ಕೊಟ್ಟ ಬೆಲೆ. ಪ್ರಸ್ತುತ ವೆಚ್ಚ: ಇಂದು ಕೊಳ್ಳಲು ಆಗುವ ಬೆಲೆ. ಸಾಕ್ಷಾತ್ಕರಣ ಮೌಲ್ಯ: ಈಗ ಮಾರಿದರೆ ಸಿಗುವ ಬೆಲೆ. ಪ್ರಸ್ತುತ ಮೌಲ್ಯ: ಭವಿಷ್ಯದ ನಗದು ಹರಿವಿನ ಇಂದಿನ ಮೌಲ್ಯ. ಐತಿಹಾಸಿಕ ವೆಚ್ಚ ಹೆಚ್ಚು ಬಳಕೆಯಲ್ಲಿದೆ.",
+    "hi": "संपत्तियों और दायित्वों को चार तरह से मापा जाता है। ऐतिहासिक लागत: जो चुकाया गया। चालू लागत: आज खरीदने की कीमत। वसूली योग्य मूल्य: अभी बेचने पर क्या मिले। वर्तमान मूल्य: भविष्य के नकद प्रवाह का आज का मूल्य। ऐतिहासिक लागत सबसे आम है।"
+   },
+   "items": [
+    {
+     "k": "HC",
+     "l": {
+      "en": "Historical cost",
+      "kn": "ಐತಿಹಾಸಿಕ ವೆಚ್ಚ (Historical cost)",
+      "hi": "ऐतिहासिक लागत (Historical cost)"
+     }
+    },
+    {
+     "k": "CC",
+     "l": {
+      "en": "Current cost",
+      "kn": "ಪ್ರಸ್ತುತ ವೆಚ್ಚ (Current cost)",
+      "hi": "चालू लागत (Current cost)"
+     }
+    },
+    {
+     "k": "RV",
+     "l": {
+      "en": "Realisable value",
+      "kn": "ಸಾಕ್ಷಾತ್ಕರಣ ಮೌಲ್ಯ (Realisable value)",
+      "hi": "वसूली योग्य मूल्य (Realisable value)"
+     }
+    },
+    {
+     "k": "PV",
+     "l": {
+      "en": "Present value",
+      "kn": "ಪ್ರಸ್ತುತ ಮೌಲ್ಯ (Present value)",
+      "hi": "वर्तमान मूल्य (Present value)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Is the machine overstated?",
+    "kn": "ಯಂತ್ರ ಹೆಚ್ಚಾಗಿ ತೋರಿಸಲಾಗಿದೆಯೇ?",
+    "hi": "क्या मशीन बढ़ाकर दिखाई गई?"
+   },
+   "say": {
+    "en": "A machine is shown at forty thousand. It will earn ten thousand a year for five years at ten percent, so its value in use is thirty seven thousand nine hundred. Its net selling price is thirty five thousand. Take the higher, thirty seven thousand nine hundred. So the machine is overstated by two thousand one hundred.",
+    "kn": "ಯಂತ್ರವನ್ನು ನಲವತ್ತು ಸಾವಿರಕ್ಕೆ ತೋರಿಸಲಾಗಿದೆ. ಹತ್ತು ಶೇಕಡಾ ದರದಲ್ಲಿ ಐದು ವರ್ಷ ವರ್ಷಕ್ಕೆ ಹತ್ತು ಸಾವಿರ ಗಳಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಬಳಕೆ ಮೌಲ್ಯ ಮೂವತ್ತೇಳು ಸಾವಿರದ ಒಂಬೈನೂರು. ನಿವ್ವಳ ಮಾರಾಟ ಬೆಲೆ ಮೂವತ್ತೈದು ಸಾವಿರ. ಹೆಚ್ಚಿನದು, ಮೂವತ್ತೇಳು ಸಾವಿರದ ಒಂಬೈನೂರು ತೆಗೆದುಕೊಳ್ಳಿ. ಆದ್ದರಿಂದ ಯಂತ್ರ ಎರಡು ಸಾವಿರದ ನೂರು ಹೆಚ್ಚಾಗಿ ತೋರಿಸಲಾಗಿದೆ.",
+    "hi": "मशीन चालीस हज़ार पर दिखाई गई है। यह दस प्रतिशत पर पाँच साल तक हर साल दस हज़ार कमाएगी, तो उपयोग मूल्य सैंतीस हज़ार नौ सौ है। शुद्ध विक्रय मूल्य पैंतीस हज़ार है। दोनों में अधिक, सैंतीस हज़ार नौ सौ लें। इसलिए मशीन दो हज़ार एक सौ अधिक दिखाई गई है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Value in use: 10,000 × 3.790",
+      "kn": "ಬಳಕೆ ಮೌಲ್ಯ (Value in use): 10,000 × 3.790",
+      "hi": "उपयोग मूल्य (Value in use): 10,000 × 3.790"
+     },
+     "v": "₹37,900",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Net selling price",
+      "kn": "ನಿವ್ವಳ ಮಾರಾಟ ಬೆಲೆ",
+      "hi": "शुद्ध विक्रय मूल्य"
+     },
+     "v": "₹35,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಪುಸ್ತಕ ಮೌಲ್ಯ (Carrying amount)",
+      "hi": "अग्रणीत राशि (Carrying amount)"
+     },
+     "v": "₹40,000"
+    },
+    {
+     "l": {
+      "en": "Overstated by",
+      "kn": "ಹೆಚ್ಚಾಗಿ ತೋರಿಸಿದ್ದು",
+      "hi": "अधिक दिखाया"
+     },
+     "v": "₹2,100",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "title": {
+    "en": "Capital maintenance: 3 views",
+    "kn": "ಬಂಡವಾಳ ಸಂರಕ್ಷಣೆ: 3 ದೃಷ್ಟಿಕೋನ",
+    "hi": "पूँजी अनुरक्षण: 3 दृष्टिकोण"
+   },
+   "say": {
+    "en": "A trader starts and ends with twelve thousand of capital. Under historical cost, twelve thousand is needed, so capital is maintained. Under purchasing power, prices rose twenty percent, so fourteen thousand four hundred is needed, a shortfall of two thousand four hundred. Under physical capital, the same six thousand units now cost fifteen thousand, a shortfall of three thousand.",
+    "kn": "ವ್ಯಾಪಾರಿ ಹನ್ನೆರಡು ಸಾವಿರ ಬಂಡವಾಳದಿಂದ ಆರಂಭಿಸಿ ಅಷ್ಟರಲ್ಲೇ ಮುಗಿಸುತ್ತಾನೆ. ಐತಿಹಾಸಿಕ ವೆಚ್ಚದಲ್ಲಿ ಹನ್ನೆರಡು ಸಾವಿರ ಬೇಕು, ಆದ್ದರಿಂದ ಬಂಡವಾಳ ಸಂರಕ್ಷಿತ. ಕೊಳ್ಳುವ ಶಕ್ತಿಯಲ್ಲಿ ಬೆಲೆ ಇಪ್ಪತ್ತು ಶೇಕಡಾ ಏರಿದೆ, ಹದಿನಾಲ್ಕು ಸಾವಿರದ ನಾನೂರು ಬೇಕು, ಎರಡು ಸಾವಿರದ ನಾನೂರು ಕೊರತೆ. ಭೌತಿಕ ಬಂಡವಾಳದಲ್ಲಿ ಅದೇ ಆರು ಸಾವಿರ ಘಟಕಗಳಿಗೆ ಈಗ ಹದಿನೈದು ಸಾವಿರ, ಮೂರು ಸಾವಿರ ಕೊರತೆ.",
+    "hi": "व्यापारी बारह हज़ार पूँजी से शुरू करता है और उतने पर ही खत्म। ऐतिहासिक लागत में बारह हज़ार चाहिए, तो पूँजी बनी रही। क्रय शक्ति में कीमतें बीस प्रतिशत बढ़ीं, तो चौदह हज़ार चार सौ चाहिए, यानी दो हज़ार चार सौ की कमी। भौतिक पूँजी में वही छह हज़ार इकाइयाँ अब पंद्रह हज़ार की हैं, यानी तीन हज़ार की कमी।"
+   },
+   "bars": [
+    {
+     "en": "Closing capital",
+     "kn": "ಅಂತಿಮ ಬಂಡವಾಳ",
+     "hi": "अंतिम पूँजी"
+    },
+    {
+     "en": "Capital to maintain",
+     "kn": "ಸಂರಕ್ಷಿಸಬೇಕಾದ ಬಂಡವಾಳ",
+     "hi": "बनाए रखनी पूँजी"
+    }
+   ],
+   "max": 15000,
+   "steps": [
+    {
+     "v": [
+      12000,
+      12000
+     ],
+     "note": {
+      "en": "Historical cost: maintained ✓",
+      "kn": "ಐತಿಹಾಸಿಕ ವೆಚ್ಚ: ಸಂರಕ್ಷಿತ ✓",
+      "hi": "ऐतिहासिक लागत: बनी रही ✓"
+     }
+    },
+    {
+     "v": [
+      12000,
+      14400
+     ],
+     "note": {
+      "en": "Purchasing power (CPP): short ₹2,400",
+      "kn": "ಕೊಳ್ಳುವ ಶಕ್ತಿ (CPP): ₹2,400 ಕೊರತೆ",
+      "hi": "क्रय शक्ति (CPP): ₹2,400 कमी"
+     }
+    },
+    {
+     "v": [
+      12000,
+      15000
+     ],
+     "note": {
+      "en": "Physical capital: short ₹3,000",
+      "kn": "ಭೌತಿಕ ಬಂಡವಾಳ: ₹3,000 ಕೊರತೆ",
+      "hi": "भौतिक पूँजी: ₹3,000 कमी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा के लिए याद रखें"
+   },
+   "say": {
+    "en": "Quick recap. The Framework is not an AS, and an AS wins in a conflict. Three assumptions: going concern, accrual, consistency. Four qualities: U, R, R, C. Five elements, with A minus L equals E. Four measurement bases. And three ways to see capital maintenance.",
+    "kn": "ತ್ವರಿತ ಪುನರಾವರ್ತನೆ. ಚೌಕಟ್ಟು AS ಅಲ್ಲ, ಸಂಘರ್ಷದಲ್ಲಿ AS ಗೆಲ್ಲುತ್ತದೆ. ಮೂರು ಊಹೆಗಳು: ಮುಂದುವರಿಯುವ ಸಂಸ್ಥೆ, ಸಂಚಯ, ಸ್ಥಿರತೆ. ನಾಲ್ಕು ಗುಣಗಳು: U, R, R, C. ಐದು ಅಂಶಗಳು, A ಕಳೆ L ಸಮ E. ನಾಲ್ಕು ಮಾಪನ ಆಧಾರಗಳು. ಮತ್ತು ಬಂಡವಾಳ ಸಂರಕ್ಷಣೆಯ ಮೂರು ದೃಷ್ಟಿಕೋನಗಳು.",
+    "hi": "जल्दी दोहराएँ। फ्रेमवर्क AS नहीं है, टकराव में AS मान्य है। तीन मान्यताएँ: चालू संस्था, उपार्जन, निरंतरता। चार गुण: U, R, R, C। पाँच तत्व, और A घटा L बराबर E। चार मापन आधार। और पूँजी अनुरक्षण के तीन दृष्टिकोण।"
+   },
+   "items": [
+    {
+     "k": "AS>F",
+     "l": {
+      "en": "Framework is not an AS",
+      "kn": "ಚೌಕಟ್ಟು AS ಅಲ್ಲ",
+      "hi": "फ्रेमवर्क AS नहीं"
+     }
+    },
+    {
+     "k": "GAC",
+     "l": {
+      "en": "3 assumptions",
+      "kn": "3 ಊಹೆಗಳು",
+      "hi": "3 मान्यताएँ"
+     }
+    },
+    {
+     "k": "URRC",
+     "l": {
+      "en": "4 qualities",
+      "kn": "4 ಗುಣಗಳು",
+      "hi": "4 गुण"
+     }
+    },
+    {
+     "k": "5",
+     "l": {
+      "en": "Elements · A − L = E",
+      "kn": "ಅಂಶಗಳು · A − L = E",
+      "hi": "तत्व · A − L = E"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Capital maintenance views",
+      "kn": "ಬಂಡವಾಳ ಸಂರಕ್ಷಣೆ ದೃಷ್ಟಿ",
+      "hi": "पूँजी अनुरक्षण दृष्टिकोण"
+     }
+    }
+   ]
+  }
+ ]
+}
