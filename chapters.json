@@ -330,7 +330,7 @@
   "title": "Preliminary",
   "pages": 32,
   "week": 1,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-02",
@@ -339,7 +339,7 @@
   "title": "Incorporation of Company",
   "pages": 78,
   "week": 1,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-03",

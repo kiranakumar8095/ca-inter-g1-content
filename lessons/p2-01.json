@@ -1,0 +1,429 @@
+{
+ "id": "p2-01",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Companies Act, 2013: the journey",
+    "kn": "ಕಂಪನಿಗಳ ಕಾಯ್ದೆ, 2013: ಪಯಣ",
+    "hi": "कंपनी अधिनियम, 2013: यात्रा"
+   },
+   "say": {
+    "en": "The Companies Act, 2013 replaced the old 1956 Act. It got the President's assent on twenty ninth August 2013. It has 29 chapters, 470 sections and 7 schedules, and the Ministry of Corporate Affairs runs it.",
+    "kn": "ಕಂಪನಿಗಳ ಕಾಯ್ದೆ, 2013 ಹಳೆಯ 1956 ರ ಕಾಯ್ದೆಯನ್ನು ಬದಲಿಸಿತು. 2013 ಆಗಸ್ಟ್ ಇಪ್ಪತ್ತೊಂಬತ್ತರಂದು ರಾಷ್ಟ್ರಪತಿಗಳ ಒಪ್ಪಿಗೆ ಪಡೆಯಿತು. ಇದರಲ್ಲಿ 29 ಅಧ್ಯಾಯ, 470 ಸೆಕ್ಷನ್ ಮತ್ತು 7 ಅನುಸೂಚಿಗಳಿವೆ. ಕಾರ್ಪೊರೇಟ್ ವ್ಯವಹಾರಗಳ ಸಚಿವಾಲಯ ಇದನ್ನು ನಡೆಸುತ್ತದೆ.",
+    "hi": "कंपनी अधिनियम, 2013 ने पुराने 1956 के अधिनियम की जगह ली। इसे उनतीस अगस्त 2013 को राष्ट्रपति की स्वीकृति मिली। इसमें 29 अध्याय, 470 धाराएँ और 7 अनुसूचियाँ हैं, और कॉर्पोरेट कार्य मंत्रालय इसे चलाता है।"
+   },
+   "items": [
+    {
+     "y": "1956",
+     "l": {
+      "en": "Old Companies Act",
+      "kn": "ಹಳೆಯ ಕಂಪನಿಗಳ ಕಾಯ್ದೆ",
+      "hi": "पुराना कंपनी अधिनियम"
+     }
+    },
+    {
+     "y": "29 Aug 2013",
+     "l": {
+      "en": "President's assent",
+      "kn": "ರಾಷ್ಟ್ರಪತಿ ಒಪ್ಪಿಗೆ",
+      "hi": "राष्ट्रपति की स्वीकृति"
+     }
+    },
+    {
+     "y": "29·470·7",
+     "l": {
+      "en": "Chapters · sections · schedules",
+      "kn": "ಅಧ್ಯಾಯ · ಸೆಕ್ಷನ್ · ಅನುಸೂಚಿ",
+      "hi": "अध्याय · धाराएँ · अनुसूचियाँ"
+     }
+    },
+    {
+     "y": "MCA",
+     "l": {
+      "en": "Administers the Act",
+      "kn": "ಕಾಯ್ದೆ ನಿರ್ವಹಣೆ",
+      "hi": "अधिनियम का प्रशासन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Section 1: whole of India",
+    "kn": "ಸೆಕ್ಷನ್ 1: ಇಡೀ ಭಾರತ",
+    "hi": "धारा 1: पूरा भारत"
+   },
+   "say": {
+    "en": "Section 1 says the Act extends to the whole of India. Different sections can start on different dates, by notification. Section 2 is the dictionary of the Act, with its definitions.",
+    "kn": "ಸೆಕ್ಷನ್ 1 ಪ್ರಕಾರ ಕಾಯ್ದೆ ಇಡೀ ಭಾರತಕ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆ. ಅಧಿಸೂಚನೆಯ ಮೂಲಕ ಬೇರೆ ಬೇರೆ ಸೆಕ್ಷನ್‌ಗಳು ಬೇರೆ ದಿನಾಂಕಗಳಲ್ಲಿ ಆರಂಭವಾಗಬಹುದು. ಸೆಕ್ಷನ್ 2 ಕಾಯ್ದೆಯ ನಿಘಂಟು, ಅದರಲ್ಲಿ ವ್ಯಾಖ್ಯಾನಗಳಿವೆ.",
+    "hi": "धारा 1 कहती है कि अधिनियम पूरे भारत पर लागू है। अधिसूचना से अलग-अलग धाराएँ अलग तारीखों पर शुरू हो सकती हैं। धारा 2 अधिनियम का शब्दकोश है, जिसमें परिभाषाएँ हैं।"
+   },
+   "items": [
+    {
+     "k": "S.1",
+     "l": {
+      "en": "Name, extent, start",
+      "kn": "ಹೆಸರು, ವ್ಯಾಪ್ತಿ, ಆರಂಭ",
+      "hi": "नाम, विस्तार, आरंभ"
+     }
+    },
+    {
+     "k": "India",
+     "l": {
+      "en": "Whole of India",
+      "kn": "ಇಡೀ ಭಾರತ",
+      "hi": "पूरा भारत"
+     }
+    },
+    {
+     "k": "S.2",
+     "l": {
+      "en": "Definitions (dictionary)",
+      "kn": "ವ್ಯಾಖ್ಯಾನಗಳು (ನಿಘಂಟು)",
+      "hi": "परिभाषाएँ (शब्दकोश)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Private or public?",
+    "kn": "ಖಾಸಗಿ ಅಥವಾ ಸಾರ್ವಜನಿಕ?",
+    "hi": "प्राइवेट या पब्लिक?"
+   },
+   "say": {
+    "en": "A private company restricts share transfer, has at most two hundred members, and cannot invite the public to buy its securities. A public company is not private. And remember: a private company that is a subsidiary of a public company is treated as public.",
+    "kn": "ಖಾಸಗಿ ಕಂಪನಿ ಷೇರು ವರ್ಗಾವಣೆ ನಿರ್ಬಂಧಿಸುತ್ತದೆ, ಗರಿಷ್ಠ ಇನ್ನೂರು ಸದಸ್ಯರು, ಮತ್ತು ಸಾರ್ವಜನಿಕರನ್ನು ತನ್ನ ಭದ್ರತೆಗಳನ್ನು ಖರೀದಿಸಲು ಆಹ್ವಾನಿಸುವಂತಿಲ್ಲ. ಸಾರ್ವಜನಿಕ ಕಂಪನಿ ಎಂದರೆ ಖಾಸಗಿಯಲ್ಲದ್ದು. ನೆನಪಿಡಿ: ಸಾರ್ವಜನಿಕ ಕಂಪನಿಯ ಅಂಗಸಂಸ್ಥೆಯಾದ ಖಾಸಗಿ ಕಂಪನಿಯನ್ನು ಸಾರ್ವಜನಿಕ ಎಂದು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+    "hi": "प्राइवेट कंपनी शेयर अंतरण पर रोक लगाती है, अधिकतम दो सौ सदस्य रखती है, और जनता को अपनी प्रतिभूतियाँ खरीदने का निमंत्रण नहीं दे सकती। पब्लिक कंपनी वह है जो प्राइवेट नहीं है। याद रखें: पब्लिक कंपनी की सहायक प्राइवेट कंपनी को पब्लिक माना जाता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Private: s. 2(68)",
+     "kn": "ಖಾಸಗಿ: ಸೆ. 2(68)",
+     "hi": "प्राइवेट: धारा 2(68)"
+    },
+    "p": {
+     "en": "Restricts transfer · max 200 members · no public invite",
+     "kn": "ವರ್ಗಾವಣೆ ನಿರ್ಬಂಧ · ಗರಿಷ್ಠ 200 · ಸಾರ್ವಜನಿಕ ಆಹ್ವಾನ ಇಲ್ಲ",
+     "hi": "अंतरण पर रोक · अधिकतम 200 · जनता को निमंत्रण नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Public: s. 2(71)",
+     "kn": "ಸಾರ್ವಜನಿಕ: ಸೆ. 2(71)",
+     "hi": "पब्लिक: धारा 2(71)"
+    },
+    "p": {
+     "en": "Not private · subsidiary of a public company counts as public",
+     "kn": "ಖಾಸಗಿಯಲ್ಲ · ಸಾರ್ವಜನಿಕ ಕಂಪನಿಯ ಅಂಗಸಂಸ್ಥೆ = ಸಾರ್ವಜನಿಕ",
+     "hi": "प्राइवेट नहीं · पब्लिक कंपनी की सहायक = पब्लिक"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Is it a small company?",
+    "kn": "ಇದು ಸಣ್ಣ ಕಂಪನಿಯೇ?",
+    "hi": "क्या यह लघु कंपनी है?"
+   },
+   "say": {
+    "en": "A small company is a private company with paid-up capital up to ten crore rupees and turnover up to one hundred crore rupees. Both limits must be met. Here, capital is six crore and turnover is one hundred twenty crore. Turnover fails, so it is not a small company. Public, section 8 and holding or subsidiary companies can never be small.",
+    "kn": "ಸಣ್ಣ ಕಂಪನಿ ಎಂದರೆ ಹತ್ತು ಕೋಟಿ ವರೆಗೆ ಪಾವತಿಸಿದ ಬಂಡವಾಳ ಮತ್ತು ನೂರು ಕೋಟಿ ವರೆಗೆ ವಹಿವಾಟು ಇರುವ ಖಾಸಗಿ ಕಂಪನಿ. ಎರಡೂ ಮಿತಿಗಳು ಪೂರೈಸಬೇಕು. ಇಲ್ಲಿ ಬಂಡವಾಳ ಆರು ಕೋಟಿ, ವಹಿವಾಟು ನೂರ ಇಪ್ಪತ್ತು ಕೋಟಿ. ವಹಿವಾಟು ವಿಫಲ, ಆದ್ದರಿಂದ ಸಣ್ಣ ಕಂಪನಿ ಅಲ್ಲ. ಸಾರ್ವಜನಿಕ, ಸೆಕ್ಷನ್ 8, ಹೋಲ್ಡಿಂಗ್ ಅಥವಾ ಅಂಗಸಂಸ್ಥೆ ಕಂಪನಿಗಳು ಎಂದಿಗೂ ಸಣ್ಣದಲ್ಲ.",
+    "hi": "लघु कंपनी वह प्राइवेट कंपनी है जिसकी चुकता पूँजी दस करोड़ तक और टर्नओवर सौ करोड़ तक हो। दोनों सीमाएँ पूरी होनी चाहिए। यहाँ पूँजी छह करोड़ और टर्नओवर एक सौ बीस करोड़ है। टर्नओवर फेल, इसलिए लघु कंपनी नहीं। पब्लिक, धारा 8 और होल्डिंग या सहायक कंपनी कभी लघु नहीं हो सकती।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Private company?",
+      "kn": "ಖಾಸಗಿ ಕಂಪನಿ?",
+      "hi": "प्राइवेट कंपनी?"
+     },
+     "v": {
+      "en": "Yes ✓",
+      "kn": "ಹೌದು ✓",
+      "hi": "हाँ ✓"
+     }
+    },
+    {
+     "l": {
+      "en": "Paid-up capital ≤ ₹10 cr?",
+      "kn": "ಪಾವತಿ ಬಂಡವಾಳ ≤ ₹10 ಕೋ?",
+      "hi": "चुकता पूँजी ≤ ₹10 क?"
+     },
+     "v": "₹6 cr ✓"
+    },
+    {
+     "l": {
+      "en": "Turnover ≤ ₹100 cr?",
+      "kn": "ವಹಿವಾಟು ≤ ₹100 ಕೋ?",
+      "hi": "टर्नओवर ≤ ₹100 क?"
+     },
+     "v": "₹120 cr ✗",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Result",
+      "kn": "ಫಲಿತಾಂಶ",
+      "hi": "परिणाम"
+     },
+     "v": {
+      "en": "Not small",
+      "kn": "ಸಣ್ಣದಲ್ಲ",
+      "hi": "लघु नहीं"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Government company: 51% test",
+    "kn": "ಸರ್ಕಾರಿ ಕಂಪನಿ: 51% ಪರೀಕ್ಷೆ",
+    "hi": "सरकारी कंपनी: 51% परीक्षण"
+   },
+   "say": {
+    "en": "A government company is one where the central government, state governments, or both together hold at least fifty one percent of the paid-up share capital. Here the centre holds thirty percent and a state holds twenty five. Together that is fifty five percent, so it is a government company.",
+    "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರ, ರಾಜ್ಯ ಸರ್ಕಾರಗಳು ಅಥವಾ ಎರಡೂ ಸೇರಿ ಪಾವತಿಸಿದ ಷೇರು ಬಂಡವಾಳದ ಕನಿಷ್ಠ ಐವತ್ತೊಂದು ಶೇಕಡಾ ಹೊಂದಿದ್ದರೆ ಅದು ಸರ್ಕಾರಿ ಕಂಪನಿ. ಇಲ್ಲಿ ಕೇಂದ್ರ ಮೂವತ್ತು ಶೇಕಡಾ, ರಾಜ್ಯ ಇಪ್ಪತ್ತೈದು. ಒಟ್ಟು ಐವತ್ತೈದು ಶೇಕಡಾ, ಆದ್ದರಿಂದ ಸರ್ಕಾರಿ ಕಂಪನಿ.",
+    "hi": "सरकारी कंपनी वह है जिसमें केंद्र सरकार, राज्य सरकारें या दोनों मिलकर चुकता शेयर पूँजी का कम से कम इक्यावन प्रतिशत रखें। यहाँ केंद्र के पास तीस प्रतिशत और राज्य के पास पच्चीस। कुल पचपन प्रतिशत, इसलिए यह सरकारी कंपनी है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Central government",
+      "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರ",
+      "hi": "केंद्र सरकार"
+     },
+     "v": "30%"
+    },
+    {
+     "l": {
+      "en": "State government",
+      "kn": "ರಾಜ್ಯ ಸರ್ಕಾರ",
+      "hi": "राज्य सरकार"
+     },
+     "v": "25%"
+    },
+    {
+     "l": {
+      "en": "Together (need ≥ 51%)",
+      "kn": "ಒಟ್ಟು (≥ 51% ಬೇಕು)",
+      "hi": "कुल (≥ 51% चाहिए)"
+     },
+     "v": "55% ✓",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Holding and subsidiary",
+    "kn": "ಹೋಲ್ಡಿಂಗ್ ಮತ್ತು ಅಂಗಸಂಸ್ಥೆ",
+    "hi": "होल्डिंग और सहायक"
+   },
+   "say": {
+    "en": "A company is a subsidiary if another company controls the composition of its board, or holds more than one half of its total voting power, alone or with its subsidiaries. A company holding twenty percent or more of voting power, or with significant influence, has an associate.",
+    "kn": "ಇನ್ನೊಂದು ಕಂಪನಿ ಅದರ ಮಂಡಳಿಯ ರಚನೆಯನ್ನು ನಿಯಂತ್ರಿಸಿದರೆ, ಅಥವಾ ಒಟ್ಟು ಮತದಾನ ಶಕ್ತಿಯ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ತಾನೇ ಅಥವಾ ತನ್ನ ಅಂಗಸಂಸ್ಥೆಗಳೊಂದಿಗೆ ಹೊಂದಿದ್ದರೆ, ಅದು ಅಂಗಸಂಸ್ಥೆ. ಇಪ್ಪತ್ತು ಶೇಕಡಾ ಅಥವಾ ಹೆಚ್ಚು ಮತದಾನ ಶಕ್ತಿ ಅಥವಾ ಗಮನಾರ್ಹ ಪ್ರಭಾವ ಇದ್ದರೆ ಅದು ಸಹವರ್ತಿ ಕಂಪನಿ.",
+    "hi": "कोई कंपनी सहायक है यदि दूसरी कंपनी उसके बोर्ड की संरचना नियंत्रित करे, या अकेले या अपनी सहायकों के साथ कुल मतदान शक्ति का आधे से अधिक रखे। बीस प्रतिशत या अधिक मतदान शक्ति या महत्वपूर्ण प्रभाव हो तो वह सहयोगी कंपनी है।"
+   },
+   "items": [
+    {
+     "en": "Controls board, OR",
+     "kn": "ಮಂಡಳಿ ನಿಯಂತ್ರಣ, ಅಥವಾ",
+     "hi": "बोर्ड पर नियंत्रण, या"
+    },
+    {
+     "en": "> 50% of total voting power",
+     "kn": "ಒಟ್ಟು ಮತ ಶಕ್ತಿ > 50%",
+     "hi": "कुल मतदान शक्ति > 50%"
+    },
+    {
+     "en": "→ Subsidiary",
+     "kn": "→ ಅಂಗಸಂಸ್ಥೆ",
+     "hi": "→ सहायक"
+    },
+    {
+     "en": "≥ 20% voting → Associate",
+     "kn": "≥ 20% ಮತ → ಸಹವರ್ತಿ",
+     "hi": "≥ 20% मत → सहयोगी"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Key Managerial Personnel",
+    "kn": "ಪ್ರಮುಖ ವ್ಯವಸ್ಥಾಪಕ ಸಿಬ್ಬಂದಿ",
+    "hi": "प्रमुख प्रबंधकीय कार्मिक"
+   },
+   "say": {
+    "en": "Section 2 fifty one lists the Key Managerial Personnel: the CEO or managing director or manager, the company secretary, the whole-time director, the CFO, and officers one level below the directors who are whole-time and named KMP by the board.",
+    "kn": "ಸೆಕ್ಷನ್ 2 ಐವತ್ತೊಂದು ಪ್ರಮುಖ ವ್ಯವಸ್ಥಾಪಕ ಸಿಬ್ಬಂದಿಯನ್ನು ಪಟ್ಟಿ ಮಾಡುತ್ತದೆ: CEO ಅಥವಾ ವ್ಯವಸ್ಥಾಪಕ ನಿರ್ದೇಶಕ ಅಥವಾ ಮ್ಯಾನೇಜರ್, ಕಂಪನಿ ಕಾರ್ಯದರ್ಶಿ, ಪೂರ್ಣಾವಧಿ ನಿರ್ದೇಶಕ, CFO, ಮತ್ತು ಮಂಡಳಿ KMP ಎಂದು ಹೆಸರಿಸಿದ ನಿರ್ದೇಶಕರಿಗಿಂತ ಒಂದು ಹಂತ ಕೆಳಗಿನ ಪೂರ್ಣಾವಧಿ ಅಧಿಕಾರಿಗಳು.",
+    "hi": "धारा 2 इक्यावन प्रमुख प्रबंधकीय कार्मिकों की सूची देती है: CEO या प्रबंध निदेशक या प्रबंधक, कंपनी सचिव, पूर्णकालिक निदेशक, CFO, और निदेशकों से एक स्तर नीचे के पूर्णकालिक अधिकारी जिन्हें बोर्ड KMP नामित करे।"
+   },
+   "items": [
+    {
+     "k": "CEO/MD",
+     "l": {
+      "en": "or Manager",
+      "kn": "ಅಥವಾ ಮ್ಯಾನೇಜರ್",
+      "hi": "या प्रबंधक"
+     }
+    },
+    {
+     "k": "CS",
+     "l": {
+      "en": "Company secretary",
+      "kn": "ಕಂಪನಿ ಕಾರ್ಯದರ್ಶಿ",
+      "hi": "कंपनी सचिव"
+     }
+    },
+    {
+     "k": "WTD",
+     "l": {
+      "en": "Whole-time director",
+      "kn": "ಪೂರ್ಣಾವಧಿ ನಿರ್ದೇಶಕ",
+      "hi": "पूर्णकालिक निदेशक"
+     }
+    },
+    {
+     "k": "CFO",
+     "l": {
+      "en": "Chief financial officer",
+      "kn": "ಮುಖ್ಯ ಹಣಕಾಸು ಅಧಿಕಾರಿ",
+      "hi": "मुख्य वित्तीय अधिकारी"
+     }
+    },
+    {
+     "k": "+1",
+     "l": {
+      "en": "Officer named by board",
+      "kn": "ಮಂಡಳಿ ಹೆಸರಿಸಿದ ಅಧಿಕಾರಿ",
+      "hi": "बोर्ड द्वारा नामित अधिकारी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Net worth",
+    "kn": "ನಿವ್ವಳ ಮೌಲ್ಯ",
+    "hi": "निवल मूल्य"
+   },
+   "say": {
+    "en": "Net worth is paid-up capital plus reserves from profits and securities premium, minus accumulated losses, deferred expenditure and miscellaneous expenditure not written off. Revaluation reserve and amalgamation reserve are not included.",
+    "kn": "ನಿವ್ವಳ ಮೌಲ್ಯ ಎಂದರೆ ಪಾವತಿ ಬಂಡವಾಳ, ಲಾಭದಿಂದ ಬಂದ ಮೀಸಲು ಮತ್ತು ಭದ್ರತಾ ಪ್ರೀಮಿಯಂ ಕೂಡಿಸಿ, ಸಂಚಿತ ನಷ್ಟ, ಮುಂದೂಡಿದ ವೆಚ್ಚ ಮತ್ತು ಬರೆದು ತೆಗೆಯದ ವಿವಿಧ ವೆಚ್ಚ ಕಳೆಯುವುದು. ಮರುಮೌಲ್ಯ ಮೀಸಲು ಮತ್ತು ವಿಲೀನ ಮೀಸಲು ಸೇರುವುದಿಲ್ಲ.",
+    "hi": "निवल मूल्य = चुकता पूँजी + लाभ से बने रिज़र्व और प्रतिभूति प्रीमियम, घटाएँ संचित हानि, आस्थगित व्यय और बट्टे खाते न डाले गए विविध व्यय। पुनर्मूल्यांकन रिज़र्व और समामेलन रिज़र्व शामिल नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Paid-up capital",
+      "kn": "ಪಾವತಿ ಬಂಡವಾಳ",
+      "hi": "चुकता पूँजी"
+     },
+     "v": "₹50 L"
+    },
+    {
+     "l": {
+      "en": "+ General reserve + securities premium",
+      "kn": "+ ಸಾಮಾನ್ಯ ಮೀಸಲು + ಭದ್ರತಾ ಪ್ರೀಮಿಯಂ",
+      "hi": "+ सामान्य रिज़र्व + प्रतिभूति प्रीमियम"
+     },
+     "v": "₹30 L"
+    },
+    {
+     "l": {
+      "en": "+ Revaluation reserve (not allowed)",
+      "kn": "+ ಮರುಮೌಲ್ಯ ಮೀಸಲು (ಇಲ್ಲ)",
+      "hi": "+ पुनर्मूल्यांकन रिज़र्व (नहीं)"
+     },
+     "v": "₹10 L",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "− Accumulated losses",
+      "kn": "− ಸಂಚಿತ ನಷ್ಟ",
+      "hi": "− संचित हानि"
+     },
+     "v": "₹15 L",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Net worth",
+      "kn": "ನಿವ್ವಳ ಮೌಲ್ಯ",
+      "hi": "निवल मूल्य"
+     },
+     "v": "₹65 L",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा के लिए याद रखें"
+   },
+   "say": {
+    "en": "Quick recap. Private: at most two hundred members. Small company: ten crore capital and one hundred crore turnover. Government company: fifty one percent. Subsidiary: more than half the total voting power or control of the board. Associate: twenty percent. Net worth leaves out revaluation reserve.",
+    "kn": "ತ್ವರಿತ ಪುನರಾವರ್ತನೆ. ಖಾಸಗಿ: ಗರಿಷ್ಠ ಇನ್ನೂರು ಸದಸ್ಯರು. ಸಣ್ಣ ಕಂಪನಿ: ಹತ್ತು ಕೋಟಿ ಬಂಡವಾಳ, ನೂರು ಕೋಟಿ ವಹಿವಾಟು. ಸರ್ಕಾರಿ ಕಂಪನಿ: ಐವತ್ತೊಂದು ಶೇಕಡಾ. ಅಂಗಸಂಸ್ಥೆ: ಒಟ್ಟು ಮತ ಶಕ್ತಿಯ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ಅಥವಾ ಮಂಡಳಿ ನಿಯಂತ್ರಣ. ಸಹವರ್ತಿ: ಇಪ್ಪತ್ತು ಶೇಕಡಾ. ನಿವ್ವಳ ಮೌಲ್ಯದಲ್ಲಿ ಮರುಮೌಲ್ಯ ಮೀಸಲು ಇಲ್ಲ.",
+    "hi": "जल्दी दोहराएँ। प्राइवेट: अधिकतम दो सौ सदस्य। लघु कंपनी: दस करोड़ पूँजी और सौ करोड़ टर्नओवर। सरकारी कंपनी: इक्यावन प्रतिशत। सहायक: कुल मतदान शक्ति का आधे से अधिक या बोर्ड पर नियंत्रण। सहयोगी: बीस प्रतिशत। निवल मूल्य में पुनर्मूल्यांकन रिज़र्व नहीं।"
+   },
+   "items": [
+    {
+     "k": "200",
+     "l": {
+      "en": "Private: max members",
+      "kn": "ಖಾಸಗಿ: ಗರಿಷ್ಠ ಸದಸ್ಯರು",
+      "hi": "प्राइवेट: अधिकतम सदस्य"
+     }
+    },
+    {
+     "k": "10·100",
+     "l": {
+      "en": "Small company (crore)",
+      "kn": "ಸಣ್ಣ ಕಂಪನಿ (ಕೋಟಿ)",
+      "hi": "लघु कंपनी (करोड़)"
+     }
+    },
+    {
+     "k": "51%",
+     "l": {
+      "en": "Government company",
+      "kn": "ಸರ್ಕಾರಿ ಕಂಪನಿ",
+      "hi": "सरकारी कंपनी"
+     }
+    },
+    {
+     "k": ">50%",
+     "l": {
+      "en": "Subsidiary",
+      "kn": "ಅಂಗಸಂಸ್ಥೆ",
+      "hi": "सहायक"
+     }
+    },
+    {
+     "k": "20%",
+     "l": {
+      "en": "Associate",
+      "kn": "ಸಹವರ್ತಿ",
+      "hi": "सहयोगी"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "id": "p2-02",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "How many people to start? (s. 3)",
+    "kn": "ಆರಂಭಿಸಲು ಎಷ್ಟು ಜನ? (ಸೆ. 3)",
+    "hi": "शुरू करने को कितने लोग? (धारा 3)"
+   },
+   "say": {
+    "en": "Under section 3, people form a company for a lawful purpose by signing the memorandum. A public company needs at least seven persons. A private company needs at least two. A One Person Company needs just one.",
+    "kn": "ಸೆಕ್ಷನ್ 3 ರ ಪ್ರಕಾರ, ಕಾನೂನುಬದ್ಧ ಉದ್ದೇಶಕ್ಕಾಗಿ ಮೆಮೊರಾಂಡಮ್‌ಗೆ ಸಹಿ ಮಾಡಿ ಕಂಪನಿ ರಚಿಸುತ್ತಾರೆ. ಸಾರ್ವಜನಿಕ ಕಂಪನಿಗೆ ಕನಿಷ್ಠ ಏಳು ಜನ. ಖಾಸಗಿ ಕಂಪನಿಗೆ ಕನಿಷ್ಠ ಇಬ್ಬರು. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಕಂಪನಿಗೆ ಒಬ್ಬರೇ ಸಾಕು.",
+    "hi": "धारा 3 के तहत लोग वैध उद्देश्य के लिए ज्ञापन पर हस्ताक्षर करके कंपनी बनाते हैं। पब्लिक कंपनी के लिए कम से कम सात व्यक्ति चाहिए। प्राइवेट कंपनी के लिए कम से कम दो। एक व्यक्ति कंपनी के लिए बस एक।"
+   },
+   "items": [
+    {
+     "k": "7+",
+     "l": {
+      "en": "Public company",
+      "kn": "ಸಾರ್ವಜನಿಕ ಕಂಪನಿ",
+      "hi": "पब्लिक कंपनी"
+     }
+    },
+    {
+     "k": "2+",
+     "l": {
+      "en": "Private company",
+      "kn": "ಖಾಸಗಿ ಕಂಪನಿ",
+      "hi": "प्राइवेट कंपनी"
+     }
+    },
+    {
+     "k": "1",
+     "l": {
+      "en": "One Person Company",
+      "kn": "ಒಬ್ಬ ವ್ಯಕ್ತಿ ಕಂಪನಿ",
+      "hi": "एक व्यक्ति कंपनी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "OPC: member and nominee",
+    "kn": "OPC: ಸದಸ್ಯ ಮತ್ತು ನಾಮನಿರ್ದೇಶಿತ",
+    "hi": "OPC: सदस्य और नामिती"
+   },
+   "say": {
+    "en": "Only a natural person who is an Indian citizen, and not a minor, can form an OPC, whether resident in India or not. The memorandum names a nominee, with written consent. If the member dies or becomes incapable, the nominee becomes the member. A person can be a member of only one OPC at a time.",
+    "kn": "ಭಾರತೀಯ ನಾಗರಿಕರಾದ, ಅಪ್ರಾಪ್ತರಲ್ಲದ ನೈಸರ್ಗಿಕ ವ್ಯಕ್ತಿ ಮಾತ್ರ OPC ರಚಿಸಬಹುದು, ಭಾರತದಲ್ಲಿ ವಾಸಿಸಲಿ ಇಲ್ಲದಿರಲಿ. ಮೆಮೊರಾಂಡಮ್ ಲಿಖಿತ ಒಪ್ಪಿಗೆಯೊಂದಿಗೆ ನಾಮನಿರ್ದೇಶಿತರನ್ನು ಹೆಸರಿಸುತ್ತದೆ. ಸದಸ್ಯ ಮರಣಹೊಂದಿದರೆ ಅಥವಾ ಅಸಮರ್ಥರಾದರೆ ನಾಮನಿರ್ದೇಶಿತ ಸದಸ್ಯರಾಗುತ್ತಾರೆ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಒಂದೇ ಸಮಯದಲ್ಲಿ ಒಂದೇ OPC ಯ ಸದಸ್ಯರಾಗಬಹುದು.",
+    "hi": "केवल वह प्राकृतिक व्यक्ति जो भारतीय नागरिक हो और नाबालिग न हो, OPC बना सकता है, चाहे भारत में निवासी हो या नहीं। ज्ञापन में लिखित सहमति के साथ एक नामिती का नाम होता है। सदस्य की मृत्यु या अक्षमता पर नामिती सदस्य बन जाता है। एक व्यक्ति एक समय में केवल एक OPC का सदस्य हो सकता है।"
+   },
+   "items": [
+    {
+     "en": "Indian citizen, natural person, not a minor",
+     "kn": "ಭಾರತೀಯ ನಾಗರಿಕ, ನೈಸರ್ಗಿಕ ವ್ಯಕ್ತಿ, ಅಪ್ರಾಪ್ತರಲ್ಲ",
+     "hi": "भारतीय नागरिक, प्राकृतिक व्यक्ति, नाबालिग नहीं"
+    },
+    {
+     "en": "Names a nominee (written consent)",
+     "kn": "ನಾಮನಿರ್ದೇಶಿತರನ್ನು ಹೆಸರಿಸು (ಲಿಖಿತ ಒಪ್ಪಿಗೆ)",
+     "hi": "नामिती चुनें (लिखित सहमति)"
+    },
+    {
+     "en": "Member dies or incapable",
+     "kn": "ಸದಸ್ಯ ಮರಣ ಅಥವಾ ಅಸಮರ್ಥ",
+     "hi": "सदस्य की मृत्यु या अक्षमता"
+    },
+    {
+     "en": "Nominee becomes member",
+     "kn": "ನಾಮನಿರ್ದೇಶಿತ ಸದಸ್ಯರಾಗುತ್ತಾರೆ",
+     "hi": "नामिती सदस्य बनता है"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Section 3A: the 6-month trap",
+    "kn": "ಸೆಕ್ಷನ್ 3A: 6 ತಿಂಗಳ ಬಲೆ",
+    "hi": "धारा 3A: 6 महीने का जाल"
+   },
+   "say": {
+    "en": "A private company's members fall from two to one on first January. The company carries on business. For six months nothing changes. After six months, the remaining member who knows this becomes personally liable for all debts the company takes on after that date, and can be sued alone.",
+    "kn": "ಖಾಸಗಿ ಕಂಪನಿಯ ಸದಸ್ಯರು ಜನವರಿ ಒಂದರಂದು ಇಬ್ಬರಿಂದ ಒಬ್ಬರಿಗೆ ಇಳಿಯುತ್ತಾರೆ. ಕಂಪನಿ ವ್ಯವಹಾರ ಮುಂದುವರಿಸುತ್ತದೆ. ಆರು ತಿಂಗಳವರೆಗೆ ಏನೂ ಬದಲಾಗದು. ಆರು ತಿಂಗಳ ನಂತರ, ಇದನ್ನು ತಿಳಿದಿರುವ ಉಳಿದ ಸದಸ್ಯ ಆ ದಿನಾಂಕದ ನಂತರ ಕಂಪನಿ ಮಾಡುವ ಎಲ್ಲಾ ಸಾಲಗಳಿಗೆ ವೈಯಕ್ತಿಕವಾಗಿ ಹೊಣೆಗಾರರಾಗುತ್ತಾರೆ ಮತ್ತು ಅವರ ಮೇಲೆ ಪ್ರತ್ಯೇಕವಾಗಿ ದಾವೆ ಹೂಡಬಹುದು.",
+    "hi": "एक प्राइवेट कंपनी के सदस्य पहली जनवरी को दो से घटकर एक रह जाते हैं। कंपनी व्यापार जारी रखती है। छह महीने तक कुछ नहीं बदलता। छह महीने के बाद, जो बचा सदस्य यह जानता है, वह उस तारीख के बाद कंपनी द्वारा लिए गए सभी ऋणों के लिए व्यक्तिगत रूप से उत्तरदायी होता है, और उस पर अकेले मुकदमा हो सकता है।"
+   },
+   "items": [
+    {
+     "y": "1 Jan",
+     "l": {
+      "en": "Members fall to 1 (private)",
+      "kn": "ಸದಸ್ಯರು 1ಕ್ಕೆ ಇಳಿತ (ಖಾಸಗಿ)",
+      "hi": "सदस्य घटकर 1 (प्राइवेट)"
+     }
+    },
+    {
+     "y": "Jan–Jun",
+     "l": {
+      "en": "6 months: no personal liability",
+      "kn": "6 ತಿಂಗಳು: ವೈಯಕ್ತಿಕ ಹೊಣೆ ಇಲ್ಲ",
+      "hi": "6 महीने: व्यक्तिगत दायित्व नहीं"
+     }
+    },
+    {
+     "y": "1 Jul →",
+     "l": {
+      "en": "Member who knows: liable for new debts",
+      "kn": "ತಿಳಿದ ಸದಸ್ಯ: ಹೊಸ ಸಾಲಗಳಿಗೆ ಹೊಣೆ",
+      "hi": "जानने वाला सदस्य: नए ऋणों का दायी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Incorporation step by step (s. 7)",
+    "kn": "ನೋಂದಣಿ ಹಂತ ಹಂತವಾಗಿ (ಸೆ. 7)",
+    "hi": "निगमन चरण-दर-चरण (धारा 7)"
+   },
+   "say": {
+    "en": "To incorporate, file SPICe plus with the Registrar of the State where the registered office will be. Attach the e-memorandum and e-articles, the declaration of compliance by a professional and a named director, and declarations by subscribers and first directors. The Registrar registers the company and issues a certificate of incorporation with a Corporate Identity Number, the CIN. That certificate is conclusive evidence.",
+    "kn": "ನೋಂದಣಿಗೆ, ನೋಂದಾಯಿತ ಕಚೇರಿ ಇರುವ ರಾಜ್ಯದ ರಿಜಿಸ್ಟ್ರಾರ್ ಬಳಿ SPICe ಪ್ಲಸ್ ಸಲ್ಲಿಸಿ. ಇ-ಮೆಮೊರಾಂಡಮ್, ಇ-ಆರ್ಟಿಕಲ್ಸ್, ವೃತ್ತಿಪರರು ಮತ್ತು ಹೆಸರಿಸಿದ ನಿರ್ದೇಶಕರ ಅನುಸರಣಾ ಘೋಷಣೆ, ಚಂದಾದಾರರು ಮತ್ತು ಮೊದಲ ನಿರ್ದೇಶಕರ ಘೋಷಣೆಗಳನ್ನು ಲಗತ್ತಿಸಿ. ರಿಜಿಸ್ಟ್ರಾರ್ ಕಂಪನಿಯನ್ನು ನೋಂದಾಯಿಸಿ ಕಾರ್ಪೊರೇಟ್ ಗುರುತಿನ ಸಂಖ್ಯೆ CIN ಇರುವ ನೋಂದಣಿ ಪ್ರಮಾಣಪತ್ರ ನೀಡುತ್ತಾರೆ. ಆ ಪ್ರಮಾಣಪತ್ರ ನಿರ್ಣಾಯಕ ಸಾಕ್ಷ್ಯ.",
+    "hi": "निगमन के लिए, जिस राज्य में पंजीकृत कार्यालय होगा उसके रजिस्ट्रार के पास SPICe प्लस फाइल करें। ई-ज्ञापन, ई-अंतर्नियम, पेशेवर और नामित निदेशक की अनुपालन घोषणा, और अभिदाताओं व प्रथम निदेशकों की घोषणाएँ लगाएँ। रजिस्ट्रार कंपनी पंजीकृत करके कॉर्पोरेट पहचान संख्या, CIN, के साथ निगमन प्रमाणपत्र जारी करता है। वह प्रमाणपत्र निर्णायक साक्ष्य है।"
+   },
+   "items": [
+    {
+     "en": "SPICe+ (INC-32) to ROC",
+     "kn": "SPICe+ (INC-32) ROC ಗೆ",
+     "hi": "SPICe+ (INC-32) ROC को"
+    },
+    {
+     "en": "e-MOA + e-AOA",
+     "kn": "ಇ-MOA + ಇ-AOA",
+     "hi": "ई-MOA + ई-AOA"
+    },
+    {
+     "en": "Declarations (INC-8, INC-9)",
+     "kn": "ಘೋಷಣೆಗಳು (INC-8, INC-9)",
+     "hi": "घोषणाएँ (INC-8, INC-9)"
+    },
+    {
+     "en": "Certificate + CIN ✓",
+     "kn": "ಪ್ರಮಾಣಪತ್ರ + CIN ✓",
+     "hi": "प्रमाणपत्र + CIN ✓"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Section 8: charity companies",
+    "kn": "ಸೆಕ್ಷನ್ 8: ದತ್ತಿ ಕಂಪನಿಗಳು",
+    "hi": "धारा 8: धर्मार्थ कंपनियाँ"
+   },
+   "say": {
+    "en": "A section 8 company gets a licence for objects like education, art, science, sports, charity or the environment. It uses its profits only for its objects and pays no dividend. Its CIN shows N P L, and it need not add Limited to its name.",
+    "kn": "ಶಿಕ್ಷಣ, ಕಲೆ, ವಿಜ್ಞಾನ, ಕ್ರೀಡೆ, ದತ್ತಿ ಅಥವಾ ಪರಿಸರದಂತಹ ಉದ್ದೇಶಗಳಿಗಾಗಿ ಸೆಕ್ಷನ್ 8 ಕಂಪನಿ ಪರವಾನಗಿ ಪಡೆಯುತ್ತದೆ. ಲಾಭವನ್ನು ತನ್ನ ಉದ್ದೇಶಗಳಿಗೆ ಮಾತ್ರ ಬಳಸುತ್ತದೆ, ಲಾಭಾಂಶ ನೀಡುವುದಿಲ್ಲ. ಅದರ CIN ನಲ್ಲಿ N P L ಇರುತ್ತದೆ, ಹೆಸರಿಗೆ ಲಿಮಿಟೆಡ್ ಸೇರಿಸಬೇಕಿಲ್ಲ.",
+    "hi": "धारा 8 कंपनी शिक्षा, कला, विज्ञान, खेल, दान या पर्यावरण जैसे उद्देश्यों के लिए लाइसेंस पाती है। वह लाभ केवल अपने उद्देश्यों पर लगाती है और लाभांश नहीं देती। उसके CIN में N P L दिखता है, और नाम में लिमिटेड जोड़ना ज़रूरी नहीं।"
+   },
+   "items": [
+    {
+     "k": "Licence",
+     "l": {
+      "en": "From Central Govt (ROC)",
+      "kn": "ಕೇಂದ್ರ ಸರ್ಕಾರದಿಂದ (ROC)",
+      "hi": "केंद्र सरकार से (ROC)"
+     }
+    },
+    {
+     "k": "Profits",
+     "l": {
+      "en": "Only for its objects",
+      "kn": "ಉದ್ದೇಶಗಳಿಗೆ ಮಾತ್ರ",
+      "hi": "केवल उद्देश्यों पर"
+     }
+    },
+    {
+     "k": "₹0",
+     "l": {
+      "en": "No dividend",
+      "kn": "ಲಾಭಾಂಶ ಇಲ್ಲ",
+      "hi": "लाभांश नहीं"
+     }
+    },
+    {
+     "k": "NPL",
+     "l": {
+      "en": "In CIN; 'Limited' not needed",
+      "kn": "CIN ನಲ್ಲಿ; 'ಲಿಮಿಟೆಡ್' ಬೇಡ",
+      "hi": "CIN में; 'लिमिटेड' ज़रूरी नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Memorandum: the clauses",
+    "kn": "ಮೆಮೊರಾಂಡಮ್: ಕಲಮುಗಳು",
+    "hi": "ज्ञापन: खंड"
+   },
+   "say": {
+    "en": "The memorandum is the company's charter. It has the name clause, the situation clause naming the State of the registered office, the objects clause, the liability clause, the capital clause and the subscription clause. An OPC also has a nomination clause.",
+    "kn": "ಮೆಮೊರಾಂಡಮ್ ಕಂಪನಿಯ ಸನ್ನದು. ಇದರಲ್ಲಿ ಹೆಸರು ಕಲಮು, ನೋಂದಾಯಿತ ಕಚೇರಿಯ ರಾಜ್ಯ ತಿಳಿಸುವ ಸ್ಥಳ ಕಲಮು, ಉದ್ದೇಶ ಕಲಮು, ಹೊಣೆಗಾರಿಕೆ ಕಲಮು, ಬಂಡವಾಳ ಕಲಮು ಮತ್ತು ಚಂದಾದಾರಿಕೆ ಕಲಮು ಇವೆ. OPC ಗೆ ನಾಮನಿರ್ದೇಶನ ಕಲಮು ಕೂಡ ಇದೆ.",
+    "hi": "ज्ञापन कंपनी का चार्टर है। इसमें नाम खंड, पंजीकृत कार्यालय का राज्य बताने वाला स्थिति खंड, उद्देश्य खंड, दायित्व खंड, पूँजी खंड और अभिदान खंड होते हैं। OPC में नामांकन खंड भी होता है।"
+   },
+   "items": [
+    {
+     "k": "N",
+     "l": {
+      "en": "Name",
+      "kn": "ಹೆಸರು",
+      "hi": "नाम"
+     }
+    },
+    {
+     "k": "S",
+     "l": {
+      "en": "Situation (State)",
+      "kn": "ಸ್ಥಳ (ರಾಜ್ಯ)",
+      "hi": "स्थिति (राज्य)"
+     }
+    },
+    {
+     "k": "O",
+     "l": {
+      "en": "Objects",
+      "kn": "ಉದ್ದೇಶ",
+      "hi": "उद्देश्य"
+     }
+    },
+    {
+     "k": "L",
+     "l": {
+      "en": "Liability",
+      "kn": "ಹೊಣೆಗಾರಿಕೆ",
+      "hi": "दायित्व"
+     }
+    },
+    {
+     "k": "C",
+     "l": {
+      "en": "Capital",
+      "kn": "ಬಂಡವಾಳ",
+      "hi": "पूँजी"
+     }
+    },
+    {
+     "k": "S",
+     "l": {
+      "en": "Subscription",
+      "kn": "ಚಂದಾದಾರಿಕೆ",
+      "hi": "अभिदान"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Ultra vires: can members approve it?",
+    "kn": "ಅಲ್ಟ್ರಾ ವೈರಸ್: ಸದಸ್ಯರು ಅನುಮೋದಿಸಬಹುದೇ?",
+    "hi": "अल्ट्रा वायर्स: क्या सदस्य मंजूरी दे सकते हैं?"
+   },
+   "say": {
+    "en": "In Ashbury Railway Carriage, the company was formed to make railway carriages, but its directors agreed to finance a railway line. That was outside the objects, so it was ultra vires and void, and even all the shareholders could not ratify it. But an act only beyond the directors' powers, still within the memorandum, can be ratified by the shareholders.",
+    "kn": "ಆಶ್‌ಬರಿ ರೈಲ್ವೇ ಕ್ಯಾರೇಜ್ ಪ್ರಕರಣದಲ್ಲಿ ಕಂಪನಿ ರೈಲ್ವೇ ಬೋಗಿಗಳನ್ನು ತಯಾರಿಸಲು ರಚನೆಯಾಗಿತ್ತು, ಆದರೆ ನಿರ್ದೇಶಕರು ರೈಲು ಮಾರ್ಗಕ್ಕೆ ಹಣಕಾಸು ನೀಡಲು ಒಪ್ಪಿದರು. ಅದು ಉದ್ದೇಶಗಳ ಹೊರಗೆ, ಆದ್ದರಿಂದ ಅಲ್ಟ್ರಾ ವೈರಸ್ ಮತ್ತು ಅನೂರ್ಜಿತ; ಎಲ್ಲಾ ಷೇರುದಾರರೂ ಅನುಮೋದಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ. ಆದರೆ ಮೆಮೊರಾಂಡಮ್ ಒಳಗಿದ್ದು ಕೇವಲ ನಿರ್ದೇಶಕರ ಅಧಿಕಾರ ಮೀರಿದ ಕೃತ್ಯವನ್ನು ಷೇರುದಾರರು ಅನುಮೋದಿಸಬಹುದು.",
+    "hi": "ऐशबरी रेलवे कैरिज मामले में कंपनी रेलवे डिब्बे बनाने के लिए बनी थी, पर निदेशकों ने एक रेल लाइन को वित्त देने का समझौता किया। यह उद्देश्यों से बाहर था, इसलिए अल्ट्रा वायर्स और शून्य था, और सभी शेयरधारक भी इसकी पुष्टि नहीं कर सकते थे। पर जो कार्य ज्ञापन के भीतर हो और केवल निदेशकों की शक्ति से बाहर हो, उसकी शेयरधारक पुष्टि कर सकते हैं।"
+   },
+   "left": {
+    "h": {
+     "en": "Beyond the MOA",
+     "kn": "MOA ಮೀರಿದ್ದು",
+     "hi": "MOA से बाहर"
+    },
+    "p": {
+     "en": "Void · cannot be ratified, even by all members",
+     "kn": "ಅನೂರ್ಜಿತ · ಎಲ್ಲಾ ಸದಸ್ಯರೂ ಅನುಮೋದಿಸಲಾಗದು",
+     "hi": "शून्य · सभी सदस्य भी पुष्टि नहीं कर सकते"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Beyond directors' powers only",
+     "kn": "ಕೇವಲ ನಿರ್ದೇಶಕರ ಅಧಿಕಾರ ಮೀರಿದ್ದು",
+     "hi": "केवल निदेशकों की शक्ति से बाहर"
+    },
+    "p": {
+     "en": "Within MOA · shareholders CAN ratify",
+     "kn": "MOA ಒಳಗೆ · ಷೇರುದಾರರು ಅನುಮೋದಿಸಬಹುದು",
+     "hi": "MOA के भीतर · शेयरधारक पुष्टि कर सकते हैं"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Constructive notice vs indoor management",
+    "kn": "ರಚನಾತ್ಮಕ ಸೂಚನೆ vs ಆಂತರಿಕ ನಿರ್ವಹಣೆ",
+    "hi": "रचनात्मक सूचना बनाम आंतरिक प्रबंधन"
+   },
+   "say": {
+    "en": "Constructive notice says outsiders are deemed to know the memorandum and articles, because they are public documents. It protects the company. Indoor management, from Royal British Bank versus Turquand, says outsiders may assume internal steps like resolutions were properly done. It protects the outsider, and is the exception.",
+    "kn": "ರಚನಾತ್ಮಕ ಸೂಚನೆ ಪ್ರಕಾರ ಮೆಮೊರಾಂಡಮ್ ಮತ್ತು ಆರ್ಟಿಕಲ್ಸ್ ಸಾರ್ವಜನಿಕ ದಾಖಲೆಗಳಾದ್ದರಿಂದ ಹೊರಗಿನವರಿಗೆ ಅವು ತಿಳಿದಿವೆ ಎಂದು ಭಾವಿಸಲಾಗುತ್ತದೆ. ಇದು ಕಂಪನಿಯನ್ನು ರಕ್ಷಿಸುತ್ತದೆ. ರಾಯಲ್ ಬ್ರಿಟಿಷ್ ಬ್ಯಾಂಕ್ ವಿರುದ್ಧ ಟರ್ಕ್ವಾಂಡ್‌ನಿಂದ ಬಂದ ಆಂತರಿಕ ನಿರ್ವಹಣೆ ತತ್ವ ಪ್ರಕಾರ ನಿರ್ಣಯಗಳಂತಹ ಆಂತರಿಕ ಹಂತಗಳು ಸರಿಯಾಗಿ ನಡೆದಿವೆ ಎಂದು ಹೊರಗಿನವರು ಊಹಿಸಬಹುದು. ಇದು ಹೊರಗಿನವರನ್ನು ರಕ್ಷಿಸುತ್ತದೆ, ಮತ್ತು ಇದು ಅಪವಾದ.",
+    "hi": "रचनात्मक सूचना कहती है कि ज्ञापन और अंतर्नियम सार्वजनिक दस्तावेज़ हैं, इसलिए बाहरी लोग इन्हें जानते हुए माने जाते हैं। यह कंपनी की रक्षा करती है। रॉयल ब्रिटिश बैंक बनाम टरक्वांड से आया आंतरिक प्रबंधन सिद्धांत कहता है कि बाहरी लोग मान सकते हैं कि प्रस्ताव जैसे आंतरिक कदम ठीक से हुए। यह बाहरी व्यक्ति की रक्षा करता है, और अपवाद है।"
+   },
+   "left": {
+    "h": {
+     "en": "Constructive notice",
+     "kn": "ರಚನಾತ್ಮಕ ಸೂಚನೆ",
+     "hi": "रचनात्मक सूचना"
+    },
+    "p": {
+     "en": "Outsider deemed to know MOA/AOA · protects company",
+     "kn": "ಹೊರಗಿನವರಿಗೆ MOA/AOA ತಿಳಿದಿದೆ · ಕಂಪನಿಗೆ ರಕ್ಷಣೆ",
+     "hi": "बाहरी MOA/AOA जानता माना · कंपनी की रक्षा"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Indoor management (Turquand)",
+     "kn": "ಆಂತರಿಕ ನಿರ್ವಹಣೆ (ಟರ್ಕ್ವಾಂಡ್)",
+     "hi": "आंतरिक प्रबंधन (टरक्वांड)"
+    },
+    "p": {
+     "en": "Outsider may assume inside steps are done · protects outsider",
+     "kn": "ಒಳಗಿನ ಹಂತ ಆಗಿದೆ ಎಂದು ಊಹಿಸಬಹುದು · ಹೊರಗಿನವರಿಗೆ ರಕ್ಷಣೆ",
+     "hi": "आंतरिक कदम हुए माने · बाहरी की रक्षा"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा के लिए याद रखें"
+   },
+   "say": {
+    "en": "Quick recap. Seven, two, one persons to form. Section 3A: six months, then personal liability. Section 8: no dividend. Ultra vires acts cannot be ratified. Registered office within thirty days. INC 20A within one hundred eighty days before starting business. Public to private needs the Regional Director's order.",
+    "kn": "ತ್ವರಿತ ಪುನರಾವರ್ತನೆ. ರಚನೆಗೆ ಏಳು, ಇಬ್ಬರು, ಒಬ್ಬರು. ಸೆಕ್ಷನ್ 3A: ಆರು ತಿಂಗಳು, ನಂತರ ವೈಯಕ್ತಿಕ ಹೊಣೆ. ಸೆಕ್ಷನ್ 8: ಲಾಭಾಂಶ ಇಲ್ಲ. ಅಲ್ಟ್ರಾ ವೈರಸ್ ಕೃತ್ಯಗಳನ್ನು ಅನುಮೋದಿಸಲಾಗದು. ನೋಂದಾಯಿತ ಕಚೇರಿ ಮೂವತ್ತು ದಿನಗಳಲ್ಲಿ. ವ್ಯವಹಾರ ಆರಂಭಕ್ಕೆ ಮೊದಲು ನೂರ ಎಂಬತ್ತು ದಿನಗಳಲ್ಲಿ INC 20A. ಸಾರ್ವಜನಿಕದಿಂದ ಖಾಸಗಿಗೆ ಪ್ರಾದೇಶಿಕ ನಿರ್ದೇಶಕರ ಆದೇಶ ಬೇಕು.",
+    "hi": "जल्दी दोहराएँ। बनाने के लिए सात, दो, एक व्यक्ति। धारा 3A: छह महीने, फिर व्यक्तिगत दायित्व। धारा 8: कोई लाभांश नहीं। अल्ट्रा वायर्स कार्य की पुष्टि नहीं हो सकती। पंजीकृत कार्यालय तीस दिनों में। व्यापार शुरू करने से पहले एक सौ अस्सी दिनों में INC 20A। पब्लिक से प्राइवेट के लिए क्षेत्रीय निदेशक का आदेश चाहिए।"
+   },
+   "items": [
+    {
+     "k": "7·2·1",
+     "l": {
+      "en": "Persons to form",
+      "kn": "ರಚನೆಗೆ ವ್ಯಕ್ತಿಗಳು",
+      "hi": "बनाने को व्यक्ति"
+     }
+    },
+    {
+     "k": "3A",
+     "l": {
+      "en": "6 months, then liable",
+      "kn": "6 ತಿಂಗಳು, ನಂತರ ಹೊಣೆ",
+      "hi": "6 महीने, फिर दायी"
+     }
+    },
+    {
+     "k": "S.8",
+     "l": {
+      "en": "No dividend",
+      "kn": "ಲಾಭಾಂಶ ಇಲ್ಲ",
+      "hi": "लाभांश नहीं"
+     }
+    },
+    {
+     "k": "30",
+     "l": {
+      "en": "Days: registered office",
+      "kn": "ದಿನ: ನೋಂದಾಯಿತ ಕಚೇರಿ",
+      "hi": "दिन: पंजीकृत कार्यालय"
+     }
+    },
+    {
+     "k": "180",
+     "l": {
+      "en": "Days: INC-20A",
+      "kn": "ದಿನ: INC-20A",
+      "hi": "दिन: INC-20A"
+     }
+    },
+    {
+     "k": "RD",
+     "l": {
+      "en": "Order for public → private",
+      "kn": "ಸಾರ್ವಜನಿಕ → ಖಾಸಗಿ ಆದೇಶ",
+      "hi": "पब्लिक → प्राइवेट आदेश"
+     }
+    }
+   ]
+  }
+ ]
+}
