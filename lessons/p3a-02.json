@@ -1,0 +1,459 @@
+{
+ "id": "p3a-02",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Why residential status first?",
+    "kn": "ಮೊದಲು ವಾಸ ಸ್ಥಿತಿ ಏಕೆ?",
+    "hi": "पहले निवासी स्थिति क्यों?"
+   },
+   "say": {
+    "en": "Before you compute any income, you must know the person's residential status for that tax year. Status decides the scope, meaning which income is taxed in India. Status can change every year.",
+    "kn": "ಯಾವುದೇ ಆದಾಯ ಲೆಕ್ಕಿಸುವ ಮೊದಲು ಆ ತೆರಿಗೆ ವರ್ಷದ ವಾಸ ಸ್ಥಿತಿ ತಿಳಿಯಬೇಕು. ಸ್ಥಿತಿ ವ್ಯಾಪ್ತಿಯನ್ನು, ಅಂದರೆ ಭಾರತದಲ್ಲಿ ಯಾವ ಆದಾಯಕ್ಕೆ ತೆರಿಗೆ ಎಂದು ನಿರ್ಧರಿಸುತ್ತದೆ. ಸ್ಥಿತಿ ಪ್ರತಿ ವರ್ಷ ಬದಲಾಗಬಹುದು.",
+    "hi": "कोई भी आय गिनने से पहले उस कर वर्ष की निवासी स्थिति जाननी होगी। स्थिति दायरा तय करती है, यानी भारत में कौन-सी आय पर कर। स्थिति हर वर्ष बदल सकती है।"
+   },
+   "items": [
+    {
+     "en": "Tax year",
+     "kn": "ತೆರಿಗೆ ವರ್ಷ",
+     "hi": "कर वर्ष"
+    },
+    {
+     "en": "Residential status (ROR / RNOR / NR)",
+     "kn": "ವಾಸ ಸ್ಥಿತಿ (ROR / RNOR / NR)",
+     "hi": "निवासी स्थिति (ROR / RNOR / NR)"
+    },
+    {
+     "en": "Scope of total income (s. 5)",
+     "kn": "ಒಟ್ಟು ಆದಾಯದ ವ್ಯಾಪ್ತಿ (ಸೆ. 5)",
+     "hi": "कुल आय का दायरा (धारा 5)"
+    },
+    {
+     "en": "Tax",
+     "kn": "ತೆರಿಗೆ",
+     "hi": "कर"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Two tests for an individual [s. 6(2)]",
+    "kn": "ವ್ಯಕ್ತಿಗೆ ಎರಡು ಪರೀಕ್ಷೆ [ಸೆ. 6(2)]",
+    "hi": "व्यष्टि हेतु दो परीक्षण [धारा 6(2)]"
+   },
+   "say": {
+    "en": "An individual is resident if either test is met. Test one: 182 days or more in India in the tax year. Test two: 60 days or more in the year, and 365 days or more in the four years before. Count both the arrival and departure days.",
+    "kn": "ಯಾವುದಾದರೂ ಒಂದು ಪರೀಕ್ಷೆ ಪೂರೈಸಿದರೆ ವ್ಯಕ್ತಿ ನಿವಾಸಿ. ಮೊದಲನೆಯದು: ತೆರಿಗೆ ವರ್ಷದಲ್ಲಿ 182 ದಿನ ಅಥವಾ ಹೆಚ್ಚು. ಎರಡನೆಯದು: ವರ್ಷದಲ್ಲಿ 60 ದಿನ ಅಥವಾ ಹೆಚ್ಚು, ಮತ್ತು ಹಿಂದಿನ ನಾಲ್ಕು ವರ್ಷದಲ್ಲಿ 365 ದಿನ ಅಥವಾ ಹೆಚ್ಚು. ಆಗಮನ ಮತ್ತು ನಿರ್ಗಮನ ದಿನ ಎರಡನ್ನೂ ಎಣಿಸಿ.",
+    "hi": "कोई एक परीक्षण पूरा हो तो व्यष्टि निवासी। पहला: कर वर्ष में 182 दिन या अधिक। दूसरा: वर्ष में 60 दिन या अधिक, और पिछले चार वर्षों में 365 दिन या अधिक। आगमन और प्रस्थान दोनों दिन गिनें।"
+   },
+   "left": {
+    "h": {
+     "en": "Test 1",
+     "kn": "ಪರೀಕ್ಷೆ 1",
+     "hi": "परीक्षण 1"
+    },
+    "p": {
+     "en": "≥ 182 days this year",
+     "kn": "ಈ ವರ್ಷ ≥ 182 ದಿನ",
+     "hi": "इस वर्ष ≥ 182 दिन"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Test 2",
+     "kn": "ಪರೀಕ್ಷೆ 2",
+     "hi": "परीक्षण 2"
+    },
+    "p": {
+     "en": "≥ 60 days this year + ≥ 365 days in 4 earlier years",
+     "kn": "ಈ ವರ್ಷ ≥ 60 ದಿನ + ಹಿಂದಿನ 4 ವರ್ಷದಲ್ಲಿ ≥ 365",
+     "hi": "इस वर्ष ≥ 60 दिन + पिछले 4 वर्षों में ≥ 365"
+    }
+   }
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Leaving for a job: only 182 days",
+    "kn": "ಉದ್ಯೋಗಕ್ಕೆ ಹೊರಡುವವರು: 182 ದಿನ ಮಾತ್ರ",
+    "hi": "नौकरी हेतु जाना: केवल 182 दिन"
+   },
+   "say": {
+    "en": "For an Indian citizen leaving India for a job abroad, test two does not apply. Mr. Ram left on 22 September. April to 22 September is 175 days. 175 is less than 182, so he is a non-resident, even if he had many days in earlier years.",
+    "kn": "ವಿದೇಶಿ ಉದ್ಯೋಗಕ್ಕೆ ಹೊರಡುವ ಭಾರತೀಯ ಪೌರನಿಗೆ ಪರೀಕ್ಷೆ ಎರಡು ಅನ್ವಯಿಸದು. ಶ್ರೀ ರಾಮ್ 22 ಸೆಪ್ಟೆಂಬರ್ ರಂದು ಹೊರಟರು. ಏಪ್ರಿಲ್ ರಿಂದ 22 ಸೆಪ್ಟೆಂಬರ್ 175 ದಿನ. 175 < 182, ಆದ್ದರಿಂದ ಹಿಂದಿನ ವರ್ಷಗಳಲ್ಲಿ ಹೆಚ್ಚು ದಿನವಿದ್ದರೂ ಅನಿವಾಸಿ.",
+    "hi": "विदेश में नौकरी हेतु जाने वाले भारतीय नागरिक पर परीक्षण दो लागू नहीं। श्री राम 22 सितंबर को गए। अप्रैल से 22 सितंबर तक 175 दिन। 175 < 182, अतः पिछले वर्षों में अधिक दिन हों तब भी अनिवासी।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Apr + May + Jun",
+      "kn": "ಏಪ್ರಿಲ್ + ಮೇ + ಜೂನ್",
+      "hi": "अप्रैल + मई + जून"
+     },
+     "v": {
+      "en": "30 + 31 + 30",
+      "kn": "30 + 31 + 30",
+      "hi": "30 + 31 + 30"
+     }
+    },
+    {
+     "l": {
+      "en": "Jul + Aug + 22 Sep",
+      "kn": "ಜುಲೈ + ಆಗಸ್ಟ್ + 22 ಸೆಪ್ಟೆಂಬರ್",
+      "hi": "जुलाई + अगस्त + 22 सितंबर"
+     },
+     "v": {
+      "en": "31 + 31 + 22",
+      "kn": "31 + 31 + 22",
+      "hi": "31 + 31 + 22"
+     }
+    },
+    {
+     "l": {
+      "en": "Days in India",
+      "kn": "ಭಾರತದ ದಿನ",
+      "hi": "भारत में दिन"
+     },
+     "v": {
+      "en": "175",
+      "kn": "175",
+      "hi": "175"
+     }
+    },
+    {
+     "l": {
+      "en": "60 + 365 test",
+      "kn": "60 + 365 ಪರೀಕ್ಷೆ",
+      "hi": "60 + 365 परीक्षण"
+     },
+     "v": {
+      "en": "Not applicable",
+      "kn": "ಅನ್ವಯಿಸದು",
+      "hi": "लागू नहीं"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Status",
+      "kn": "ಸ್ಥಿತಿ",
+      "hi": "स्थिति"
+     },
+     "v": {
+      "en": "175 < 182 → Non-resident",
+      "kn": "175 < 182 → ಅನಿವಾಸಿ",
+      "hi": "175 < 182 → अनिवासी"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Visiting citizen or PIO: the ₹15 lakh rule",
+    "kn": "ಭೇಟಿ ನೀಡುವ ಪೌರ/PIO: ₹15 ಲಕ್ಷ ನಿಯಮ",
+    "hi": "आगंतुक नागरिक/PIO: ₹15 लाख नियम"
+   },
+   "say": {
+    "en": "When a citizen or person of Indian origin living abroad visits India, the 60 days in test two becomes 182 days. But if their Indian income is above 15 lakh, it becomes 120 days instead, and if they become resident this way, they are always RNOR.",
+    "kn": "ವಿದೇಶದಲ್ಲಿ ವಾಸಿಸುವ ಪೌರ ಅಥವಾ ಭಾರತೀಯ ಮೂಲದವರು ಭಾರತಕ್ಕೆ ಭೇಟಿ ನೀಡಿದಾಗ, ಪರೀಕ್ಷೆ ಎರಡರ 60 ದಿನ 182 ದಿನವಾಗುತ್ತದೆ. ಆದರೆ ಭಾರತೀಯ ಆದಾಯ 15 ಲಕ್ಷ ಮೀರಿದರೆ 120 ದಿನ; ಹೀಗೆ ನಿವಾಸಿಯಾದರೆ ಯಾವಾಗಲೂ RNOR.",
+    "hi": "विदेश में रहने वाला नागरिक या भारतीय मूल का व्यक्ति भारत आए तो परीक्षण दो के 60 दिन 182 दिन हो जाते हैं। पर भारतीय आय 15 लाख से अधिक हो तो 120 दिन; इस तरह निवासी बने तो सदा RNOR।"
+   },
+   "items": [
+    {
+     "k": "182",
+     "l": {
+      "en": "Indian income ≤ ₹15 L",
+      "kn": "ಭಾರತೀಯ ಆದಾಯ ≤ ₹15 ಲ",
+      "hi": "भारतीय आय ≤ ₹15 ला"
+     }
+    },
+    {
+     "k": "120",
+     "l": {
+      "en": "Indian income > ₹15 L (+ 365 in 4 years)",
+      "kn": "ಭಾರತೀಯ ಆದಾಯ > ₹15 ಲ (+ 4 ವರ್ಷದಲ್ಲಿ 365)",
+      "hi": "भारतीय आय > ₹15 ला (+ 4 वर्षों में 365)"
+     }
+    },
+    {
+     "k": "RNOR",
+     "l": {
+      "en": "Status if resident via 120 days",
+      "kn": "120 ದಿನದಿಂದ ನಿವಾಸಿಯಾದರೆ ಸ್ಥಿತಿ",
+      "hi": "120 दिन से निवासी होने पर स्थिति"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Dhanush: visitor with ₹14.3 lakh",
+    "kn": "ಶ್ರೀ ಧನುಷ್: ₹14.3 ಲಕ್ಷದ ಭೇಟಿಗಾರ",
+    "hi": "श्री धनुष: ₹14.3 लाख वाले आगंतुक"
+   },
+   "say": {
+    "en": "Dhanush works in the USA and visits India for 121 days. His Indian income is dividend 5.5 lakh, rent 2.8 lakh after the 30 percent deduction, and a profession set up in India 6 lakh: 14.3 lakh. That is not above 15 lakh, so the 182 day test applies, and he is a non-resident.",
+    "kn": "ಧನುಷ್ ಅಮೆರಿಕದಲ್ಲಿ ಕೆಲಸ ಮಾಡಿ 121 ದಿನ ಭಾರತಕ್ಕೆ ಬರುತ್ತಾರೆ. ಭಾರತೀಯ ಆದಾಯ: ಲಾಭಾಂಶ 5.5 ಲಕ್ಷ, 30 ಶೇಕಡಾ ಕಡಿತದ ನಂತರ ಬಾಡಿಗೆ 2.8 ಲಕ್ಷ, ಭಾರತದಲ್ಲಿ ಸ್ಥಾಪಿತ ವೃತ್ತಿ 6 ಲಕ್ಷ: 14.3 ಲಕ್ಷ. 15 ಲಕ್ಷ ಮೀರಿಲ್ಲ, ಆದ್ದರಿಂದ 182 ದಿನ ಪರೀಕ್ಷೆ, ಅವರು ಅನಿವಾಸಿ.",
+    "hi": "धनुष अमेरिका में काम करते हैं और 121 दिन भारत आते हैं। भारतीय आय: लाभांश 5.5 लाख, 30 प्रतिशत कटौती के बाद किराया 2.8 लाख, भारत में स्थापित पेशा 6 लाख: 14.3 लाख। 15 लाख से अधिक नहीं, अतः 182 दिन परीक्षण, वह अनिवासी।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Dividend from Indian companies",
+      "kn": "ಭಾರತೀಯ ಕಂಪನಿ ಲಾಭಾಂಶ",
+      "hi": "भारतीय कंपनियों से लाभांश"
+     },
+     "v": "₹5,50,000"
+    },
+    {
+     "l": {
+      "en": "Lucknow rent less 30%",
+      "kn": "ಲಕ್ನೋ ಬಾಡಿಗೆ – 30%",
+      "hi": "लखनऊ किराया – 30%"
+     },
+     "v": "₹2,80,000"
+    },
+    {
+     "l": {
+      "en": "Profession set up in India",
+      "kn": "ಭಾರತದಲ್ಲಿ ಸ್ಥಾಪಿತ ವೃತ್ತಿ",
+      "hi": "भारत में स्थापित पेशा"
+     },
+     "v": "₹6,00,000"
+    },
+    {
+     "l": {
+      "en": "Indian income (≤ ₹15 L)",
+      "kn": "ಭಾರತೀಯ ಆದಾಯ (≤ ₹15 ಲ)",
+      "hi": "भारतीय आय (≤ ₹15 ला)"
+     },
+     "v": "₹14,30,000"
+    },
+    {
+     "l": {
+      "en": "121 days < 182",
+      "kn": "121 ದಿನ < 182",
+      "hi": "121 दिन < 182"
+     },
+     "v": {
+      "en": "Non-resident",
+      "kn": "ಅನಿವಾಸಿ",
+      "hi": "अनिवासी"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Resident: ROR or RNOR? [s. 6(13)]",
+    "kn": "ನಿವಾಸಿ: ROR ಅಥವಾ RNOR? [ಸೆ. 6(13)]",
+    "hi": "निवासी: ROR या RNOR? [धारा 6(13)]"
+   },
+   "say": {
+    "en": "A resident is RNOR if either: non-resident in 9 of the 10 earlier years, or in India 729 days or less in the 7 earlier years. Mr. Dey lived in the US and came back in 2025. He was non-resident in 9 of 10 years, so in 2026-27 he is RNOR.",
+    "kn": "ನಿವಾಸಿ RNOR, ಯಾವುದಾದರೂ ಒಂದಿದ್ದರೆ: ಹಿಂದಿನ 10 ರಲ್ಲಿ 9 ವರ್ಷ ಅನಿವಾಸಿ, ಅಥವಾ ಹಿಂದಿನ 7 ವರ್ಷದಲ್ಲಿ 729 ದಿನ ಅಥವಾ ಕಡಿಮೆ. ಶ್ರೀ ಡೇ ಅಮೆರಿಕದಲ್ಲಿದ್ದು 2025 ರಲ್ಲಿ ಮರಳಿದರು. 10 ರಲ್ಲಿ 9 ವರ್ಷ ಅನಿವಾಸಿ, ಆದ್ದರಿಂದ 2026-27 ರಲ್ಲಿ RNOR.",
+    "hi": "निवासी RNOR है यदि कोई एक: पिछले 10 में से 9 वर्ष अनिवासी, या पिछले 7 वर्षों में 729 दिन या कम। श्री डे अमेरिका में थे और 2025 में लौटे। 10 में से 9 वर्ष अनिवासी, अतः 2026-27 में RNOR।"
+   },
+   "left": {
+    "h": {
+     "en": "ROR",
+     "kn": "ROR",
+     "hi": "ROR"
+    },
+    "p": {
+     "en": "Resident in ≥ 2 of 10 years AND ≥ 730 days in 7 years",
+     "kn": "10 ರಲ್ಲಿ ≥ 2 ವರ್ಷ ನಿವಾಸಿ ಮತ್ತು 7 ವರ್ಷದಲ್ಲಿ ≥ 730 ದಿನ",
+     "hi": "10 में ≥ 2 वर्ष निवासी और 7 वर्षों में ≥ 730 दिन"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "RNOR (Mr. Dey)",
+     "kn": "RNOR (ಶ್ರೀ ಡೇ)",
+     "hi": "RNOR (श्री डे)"
+    },
+    "p": {
+     "en": "NR in 9 of 10 years, OR ≤ 729 days in 7 years",
+     "kn": "10 ರಲ್ಲಿ 9 ವರ್ಷ NR, ಅಥವಾ 7 ವರ್ಷದಲ್ಲಿ ≤ 729 ದಿನ",
+     "hi": "10 में 9 वर्ष NR, या 7 वर्षों में ≤ 729 दिन"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Others: control and management",
+    "kn": "ಇತರರು: ನಿಯಂತ್ರಣ ಮತ್ತು ನಿರ್ವಹಣೆ",
+    "hi": "अन्य: नियंत्रण और प्रबंधन"
+   },
+   "say": {
+    "en": "An HUF, firm or AOP is resident if control and management is even partly in India. An Indian company is always resident. A foreign company is resident only if its place of effective management is in India.",
+    "kn": "HUF, ಸಂಸ್ಥೆ ಅಥವಾ AOP ನಿಯಂತ್ರಣ ಮತ್ತು ನಿರ್ವಹಣೆ ಭಾಗಶಃ ಭಾರತದಲ್ಲಿದ್ದರೂ ನಿವಾಸಿ. ಭಾರತೀಯ ಕಂಪನಿ ಯಾವಾಗಲೂ ನಿವಾಸಿ. ವಿದೇಶಿ ಕಂಪನಿಯ ಪರಿಣಾಮಕಾರಿ ನಿರ್ವಹಣೆಯ ಸ್ಥಳ ಭಾರತದಲ್ಲಿದ್ದರೆ ಮಾತ್ರ ನಿವಾಸಿ.",
+    "hi": "HUF, फ़र्म या AOP का नियंत्रण और प्रबंधन अंशतः भी भारत में हो तो निवासी। भारतीय कंपनी सदा निवासी। विदेशी कंपनी तभी निवासी जब प्रभावी प्रबंधन का स्थान भारत में हो।"
+   },
+   "items": [
+    {
+     "k": "HUF",
+     "l": {
+      "en": "Partly in India → resident; Karta decides ROR/RNOR",
+      "kn": "ಭಾಗಶಃ ಭಾರತದಲ್ಲಿ → ನಿವಾಸಿ; ಕರ್ತ ROR/RNOR ನಿರ್ಧರಿಸುತ್ತಾರೆ",
+      "hi": "अंशतः भारत में → निवासी; कर्ता से ROR/RNOR"
+     }
+    },
+    {
+     "k": "Firm",
+     "l": {
+      "en": "Partly in India → resident",
+      "kn": "ಭಾಗಶಃ ಭಾರತದಲ್ಲಿ → ನಿವಾಸಿ",
+      "hi": "अंशतः भारत में → निवासी"
+     }
+    },
+    {
+     "k": "Co.",
+     "l": {
+      "en": "Indian company, or POEM in India",
+      "kn": "ಭಾರತೀಯ ಕಂಪನಿ, ಅಥವಾ POEM ಭಾರತದಲ್ಲಿ",
+      "hi": "भारतीय कंपनी, या POEM भारत में"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Scope of total income (s. 5)",
+    "kn": "ಒಟ್ಟು ಆದಾಯದ ವ್ಯಾಪ್ತಿ (ಸೆ. 5)",
+    "hi": "कुल आय का दायरा (धारा 5)"
+   },
+   "say": {
+    "en": "Everyone pays tax on income received in India or accruing in India. RNOR also pays on foreign income from a business controlled in India. Only ROR pays on all other foreign income. Ashutosh's Nepal farm income: taxed if ROR, not if NR.",
+    "kn": "ಭಾರತದಲ್ಲಿ ಪಡೆದ ಅಥವಾ ಉದ್ಭವಿಸಿದ ಆದಾಯಕ್ಕೆ ಎಲ್ಲರೂ ತೆರಿಗೆ ಕಟ್ಟುತ್ತಾರೆ. RNOR ಭಾರತ-ನಿಯಂತ್ರಿತ ವ್ಯವಹಾರದ ವಿದೇಶಿ ಆದಾಯಕ್ಕೂ ಕಟ್ಟುತ್ತಾರೆ. ಉಳಿದ ವಿದೇಶಿ ಆದಾಯಕ್ಕೆ ROR ಮಾತ್ರ. ಆಶುತೋಷ್‌ರ ನೇಪಾಳ ಕೃಷಿ ಆದಾಯ: ROR ಆದರೆ ತೆರಿಗೆ, NR ಆದರೆ ಇಲ್ಲ.",
+    "hi": "भारत में प्राप्त या प्रोद्भूत आय पर सभी कर देते हैं। RNOR भारत-नियंत्रित व्यवसाय की विदेशी आय पर भी देता है। शेष विदेशी आय पर केवल ROR। आशुतोष की नेपाल कृषि आय: ROR हो तो कर, NR हो तो नहीं।"
+   },
+   "items": [
+    {
+     "en": "Received / accrues in India → ROR, RNOR, NR",
+     "kn": "ಭಾರತದಲ್ಲಿ ಪಡೆದ / ಉದ್ಭವ → ROR, RNOR, NR",
+     "hi": "भारत में प्राप्त / प्रोद्भूत → ROR, RNOR, NR"
+    },
+    {
+     "en": "Foreign, business controlled from India → ROR, RNOR",
+     "kn": "ವಿದೇಶಿ, ಭಾರತ-ನಿಯಂತ್ರಿತ ವ್ಯವಹಾರ → ROR, RNOR",
+     "hi": "विदेशी, भारत-नियंत्रित व्यवसाय → ROR, RNOR"
+    },
+    {
+     "en": "Any other foreign income → ROR only",
+     "kn": "ಇತರ ವಿದೇಶಿ ಆದಾಯ → ROR ಮಾತ್ರ",
+     "hi": "अन्य विदेशी आय → केवल ROR"
+    },
+    {
+     "en": "Ashutosh: ROR ₹3,79,000 · NR ₹2,87,000",
+     "kn": "ಆಶುತೋಷ್: ROR ₹3,79,000 · NR ₹2,87,000",
+     "hi": "आशुतोष: ROR ₹3,79,000 · NR ₹2,87,000"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Deemed to accrue in India (s. 9)",
+    "kn": "ಭಾರತದಲ್ಲಿ ಉದ್ಭವಿಸಿದೆಂದು ಭಾವನೆ (ಸೆ. 9)",
+    "hi": "भारत में प्रोद्भूत मानी गई (धारा 9)"
+   },
+   "say": {
+    "en": "Some income is treated as Indian even if paid abroad: income from a business connection or property in India, salary for work in India, Government salary to a citizen abroad, dividend from an Indian company. Interest, royalty and technical fees used in India are taxable even if the service was given outside India.",
+    "kn": "ಕೆಲವು ಆದಾಯ ಹೊರಗೆ ಪಾವತಿಸಿದರೂ ಭಾರತೀಯ: ಭಾರತದ ವ್ಯವಹಾರ ಸಂಬಂಧ ಅಥವಾ ಆಸ್ತಿಯ ಆದಾಯ, ಭಾರತದ ಕೆಲಸದ ಸಂಬಳ, ಹೊರಗಿರುವ ಪೌರನಿಗೆ ಸರ್ಕಾರದ ಸಂಬಳ, ಭಾರತೀಯ ಕಂಪನಿ ಲಾಭಾಂಶ. ಭಾರತದಲ್ಲಿ ಬಳಸಿದ ಬಡ್ಡಿ, ರಾಯಲ್ಟಿ, ತಾಂತ್ರಿಕ ಶುಲ್ಕ ಸೇವೆ ಹೊರಗೆ ನೀಡಿದರೂ ತೆರಿಗೆಯೋಗ್ಯ.",
+    "hi": "कुछ आय बाहर भुगतान होने पर भी भारतीय: भारत में व्यापारिक संबंध या संपत्ति की आय, भारत में कार्य का वेतन, विदेश में नागरिक को सरकारी वेतन, भारतीय कंपनी का लाभांश। भारत में प्रयुक्त ब्याज, रॉयल्टी व तकनीकी शुल्क सेवा बाहर दी हो तब भी कर योग्य।"
+   },
+   "items": [
+    {
+     "k": "🏭",
+     "l": {
+      "en": "Business connection / asset in India",
+      "kn": "ಭಾರತದ ವ್ಯವಹಾರ ಸಂಬಂಧ / ಆಸ್ತಿ",
+      "hi": "भारत में व्यापारिक संबंध / आस्ति"
+     }
+    },
+    {
+     "k": "💼",
+     "l": {
+      "en": "Salary for work in India; Govt salary to citizen abroad",
+      "kn": "ಭಾರತದ ಕೆಲಸದ ಸಂಬಳ; ಹೊರಗೆ ಪೌರನಿಗೆ ಸರ್ಕಾರಿ ಸಂಬಳ",
+      "hi": "भारत में कार्य का वेतन; विदेश में नागरिक को सरकारी वेतन"
+     }
+    },
+    {
+     "k": "📈",
+     "l": {
+      "en": "Dividend from Indian company",
+      "kn": "ಭಾರತೀಯ ಕಂಪನಿ ಲಾಭಾಂಶ",
+      "hi": "भारतीय कंपनी का लाभांश"
+     }
+    },
+    {
+     "k": "9(11)",
+     "l": {
+      "en": "Interest, royalty, FTS used in India",
+      "kn": "ಭಾರತದಲ್ಲಿ ಬಳಸಿದ ಬಡ್ಡಿ, ರಾಯಲ್ಟಿ, FTS",
+      "hi": "भारत में प्रयुक्त ब्याज, रॉयल्टी, FTS"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Recap: Chapter 2",
+    "kn": "ಪುನರಾವರ್ತನೆ: ಅಧ್ಯಾಯ 2",
+    "hi": "पुनरावृत्ति: अध्याय 2"
+   },
+   "say": {
+    "en": "Remember the key numbers: 182 days, 60 plus 365 days, 120 days for a visitor with over 15 lakh Indian income, and 9 of 10 years or 729 days for RNOR.",
+    "kn": "ಮುಖ್ಯ ಸಂಖ್ಯೆಗಳನ್ನು ನೆನಪಿಡಿ: 182 ದಿನ, 60 + 365 ದಿನ, 15 ಲಕ್ಷ ಮೀರಿದ ಭಾರತೀಯ ಆದಾಯದ ಭೇಟಿಗಾರನಿಗೆ 120 ದಿನ, RNOR ಗೆ 10 ರಲ್ಲಿ 9 ವರ್ಷ ಅಥವಾ 729 ದಿನ.",
+    "hi": "मुख्य संख्याएँ याद रखें: 182 दिन, 60 + 365 दिन, 15 लाख से अधिक भारतीय आय वाले आगंतुक हेतु 120 दिन, और RNOR हेतु 10 में 9 वर्ष या 729 दिन।"
+   },
+   "items": [
+    {
+     "k": "182",
+     "l": {
+      "en": "Days: basic test",
+      "kn": "ದಿನ: ಮೂಲ ಪರೀಕ್ಷೆ",
+      "hi": "दिन: मूल परीक्षण"
+     }
+    },
+    {
+     "k": "60+365",
+     "l": {
+      "en": "Second test",
+      "kn": "ಎರಡನೇ ಪರೀಕ್ಷೆ",
+      "hi": "दूसरा परीक्षण"
+     }
+    },
+    {
+     "k": "120",
+     "l": {
+      "en": "Visitor, Indian income > ₹15 L",
+      "kn": "ಭೇಟಿಗಾರ, ಭಾರತೀಯ ಆದಾಯ > ₹15 ಲ",
+      "hi": "आगंतुक, भारतीय आय > ₹15 ला"
+     }
+    },
+    {
+     "k": "9/10 · 729",
+     "l": {
+      "en": "RNOR conditions",
+      "kn": "RNOR ಷರತ್ತುಗಳು",
+      "hi": "RNOR शर्तें"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -465,7 +465,7 @@
   "title": "Basic Concepts",
   "pages": 108,
   "week": 1,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-02",
@@ -474,7 +474,7 @@
   "title": "Residential Status & Scope",
   "pages": 48,
   "week": 1,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-03",
