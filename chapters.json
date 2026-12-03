@@ -33,7 +33,7 @@
   "title": "AS 1 Disclosure of Accounting Policies",
   "pages": 19,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-05",
@@ -42,7 +42,7 @@
   "title": "AS 3 Cash Flow Statement",
   "pages": 28,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-06",

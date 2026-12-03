@@ -1,0 +1,423 @@
+{
+ "id": "p1-05",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Where did the cash go?",
+    "kn": "ನಗದು ಎಲ್ಲಿಗೆ ಹೋಯಿತು?",
+    "hi": "नकद कहाँ गया?"
+   },
+   "say": {
+    "en": "Profit is not cash. A company can earn a profit and still run out of money. The cash flow statement starts with opening cash, adds and subtracts cash from three activities, and ends with closing cash.",
+    "kn": "ಲಾಭ ನಗದಲ್ಲ. ಕಂಪನಿ ಲಾಭ ಗಳಿಸಿಯೂ ಹಣ ಖಾಲಿಯಾಗಬಹುದು. ನಗದು ಹರಿವು ಹೇಳಿಕೆ ಆರಂಭಿಕ ನಗದಿನಿಂದ ಶುರುವಾಗಿ, ಮೂರು ಚಟುವಟಿಕೆಗಳ ನಗದು ಸೇರಿಸಿ/ಕಳೆದು, ಅಂತಿಮ ನಗದಿನಲ್ಲಿ ಮುಗಿಯುತ್ತದೆ.",
+    "hi": "लाभ नकद नहीं है। कंपनी लाभ कमाकर भी पैसे से खाली हो सकती है। नकद प्रवाह विवरण आरंभिक नकद से शुरू होकर, तीन गतिविधियों का नकद जोड़/घटाकर, अंतिम नकद पर समाप्त होता है।"
+   },
+   "items": [
+    {
+     "en": "Opening cash",
+     "kn": "ಆರಂಭಿಕ ನಗದು",
+     "hi": "आरंभिक नकद"
+    },
+    {
+     "en": "± Operating",
+     "kn": "± ಕಾರ್ಯಾಚರಣೆ",
+     "hi": "± परिचालन"
+    },
+    {
+     "en": "± Investing",
+     "kn": "± ಹೂಡಿಕೆ",
+     "hi": "± निवेश"
+    },
+    {
+     "en": "± Financing",
+     "kn": "± ಹಣಕಾಸು",
+     "hi": "± वित्तपोषण"
+    },
+    {
+     "en": "= Closing cash",
+     "kn": "= ಅಂತಿಮ ನಗದು",
+     "hi": "= अंतिम नकद"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "What counts as cash?",
+    "kn": "ಯಾವುದು ನಗದು?",
+    "hi": "नकद किसे मानें?"
+   },
+   "say": {
+    "en": "Cash means cash in hand and demand deposits in banks. Cash equivalents are very liquid investments with almost no risk, maturing within three months from the day you bought them. Shares are not cash equivalents, and a bank loan is never cash.",
+    "kn": "ನಗದು ಎಂದರೆ ಕೈಯಲ್ಲಿನ ನಗದು ಮತ್ತು ಬ್ಯಾಂಕಿನ ಬೇಡಿಕೆ ಠೇವಣಿ. ನಗದು ಸಮಾನ ಎಂದರೆ ಬಹುತೇಕ ಅಪಾಯವಿಲ್ಲದ, ಖರೀದಿಸಿದ ದಿನದಿಂದ ಮೂರು ತಿಂಗಳೊಳಗೆ ಪಕ್ವವಾಗುವ ಹೆಚ್ಚು ದ್ರವ ಹೂಡಿಕೆ. ಷೇರು ನಗದು ಸಮಾನವಲ್ಲ, ಬ್ಯಾಂಕ್ ಸಾಲ ಎಂದಿಗೂ ನಗದಲ್ಲ.",
+    "hi": "नकद यानी हाथ में नकद और बैंकों में माँग जमा। नकद समतुल्य यानी लगभग जोखिम रहित अत्यधिक तरल निवेश, खरीद के दिन से तीन महीने में परिपक्व। शेयर नकद समतुल्य नहीं, और बैंक ऋण कभी नकद नहीं।"
+   },
+   "items": [
+    {
+     "k": "✓",
+     "l": {
+      "en": "Cash in hand, demand deposits",
+      "kn": "ಕೈ ನಗದು, ಬೇಡಿಕೆ ಠೇವಣಿ",
+      "hi": "हाथ में नकद, माँग जमा"
+     }
+    },
+    {
+     "k": "✓",
+     "l": {
+      "en": "≤ 3 months from acquisition, low risk",
+      "kn": "ಖರೀದಿಯಿಂದ ≤ 3 ತಿಂಗಳು, ಕಡಿಮೆ ಅಪಾಯ",
+      "hi": "अर्जन से ≤ 3 महीने, कम जोखिम"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Shares, long FDs, bank loans",
+      "kn": "ಷೇರು, ದೀರ್ಘ FD, ಬ್ಯಾಂಕ್ ಸಾಲ",
+      "hi": "शेयर, लंबी FD, बैंक ऋण"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "XYZ Ltd.: cash and cash equivalents",
+    "kn": "XYZ ಲಿ.: ನಗದು ಮತ್ತು ನಗದು ಸಮಾನ",
+    "hi": "XYZ लि.: नकद और नकद समतुल्य"
+   },
+   "say": {
+    "en": "Bank shows 25,000 but a cheque of 15,000 is not yet presented, so take 10,000. Liquid shares: out. A fixed deposit longer than 3 months at the start: out. A debt fund under 3 months: 1 lakh, in. A dollar account at the closing rate: 70,000, in. Total 1,80,000.",
+    "kn": "ಬ್ಯಾಂಕ್ 25,000 ತೋರಿಸುತ್ತದೆ, ಆದರೆ 15,000 ಚೆಕ್ ಇನ್ನೂ ಹಾಜರಾಗಿಲ್ಲ, ಆದ್ದರಿಂದ 10,000. ದ್ರವ ಷೇರು: ಹೊರಗೆ. ಆರಂಭದಲ್ಲೇ 3 ತಿಂಗಳು ಮೀರಿದ FD: ಹೊರಗೆ. 3 ತಿಂಗಳೊಳಗಿನ ಸಾಲ ನಿಧಿ: 1 ಲಕ್ಷ, ಒಳಗೆ. ಡಾಲರ್ ಖಾತೆ ಅಂತಿಮ ದರದಲ್ಲಿ: 70,000, ಒಳಗೆ. ಒಟ್ಟು 1,80,000.",
+    "hi": "बैंक 25,000 दिखाता है पर 15,000 का चेक अभी प्रस्तुत नहीं, इसलिए 10,000 लें। तरल शेयर: बाहर। आरंभ में 3 महीने से लंबी FD: बाहर। 3 महीने से कम का डेट फ़ंड: 1 लाख, अंदर। डॉलर खाता अंतिम दर पर: 70,000, अंदर। कुल 1,80,000।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Bank 25,000 − unpresented cheque 15,000",
+      "kn": "ಬ್ಯಾಂಕ್ 25,000 − ಹಾಜರಾಗದ ಚೆಕ್ 15,000",
+      "hi": "बैंक 25,000 − अप्रस्तुत चेक 15,000"
+     },
+     "v": "₹10,000"
+    },
+    {
+     "l": {
+      "en": "Liquid equity shares",
+      "kn": "ದ್ರವ ಈಕ್ವಿಟಿ ಷೇರು",
+      "hi": "तरल इक्विटी शेयर"
+     },
+     "v": "₹50,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "FD over 3 months",
+      "kn": "3 ತಿಂಗಳು ಮೀರಿದ FD",
+      "hi": "3 महीने से लंबी FD"
+     },
+     "v": "₹75,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Debt fund < 3 months",
+      "kn": "< 3 ತಿಂಗಳ ಸಾಲ ನಿಧಿ",
+      "hi": "< 3 महीने डेट फ़ंड"
+     },
+     "v": "₹1,00,000"
+    },
+    {
+     "l": {
+      "en": "$1,000 × ₹70",
+      "kn": "$1,000 × ₹70",
+      "hi": "$1,000 × ₹70"
+     },
+     "v": "₹70,000"
+    },
+    {
+     "l": {
+      "en": "Cash and cash equivalents",
+      "kn": "ನಗದು ಮತ್ತು ನಗದು ಸಮಾನ",
+      "hi": "नकद और नकद समतुल्य"
+     },
+     "v": "₹1,80,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "The three boxes",
+    "kn": "ಮೂರು ಪೆಟ್ಟಿಗೆಗಳು",
+    "hi": "तीन खाने"
+   },
+   "say": {
+    "en": "Operating is the main business: sales, suppliers, wages, tax. Investing is long-term assets and investments: machines, goodwill, interest and dividends received. Financing is owners and lenders: shares, loans, interest and dividends paid.",
+    "kn": "ಕಾರ್ಯಾಚರಣೆ ಮುಖ್ಯ ವ್ಯವಹಾರ: ಮಾರಾಟ, ಪೂರೈಕೆದಾರರು, ಕೂಲಿ, ತೆರಿಗೆ. ಹೂಡಿಕೆ ದೀರ್ಘಾವಧಿ ಆಸ್ತಿ ಮತ್ತು ಹೂಡಿಕೆ: ಯಂತ್ರ, ಸದ್ಭಾವನೆ, ಪಡೆದ ಬಡ್ಡಿ ಮತ್ತು ಲಾಭಾಂಶ. ಹಣಕಾಸು ಮಾಲೀಕರು ಮತ್ತು ಸಾಲದಾತರು: ಷೇರು, ಸಾಲ, ಕೊಟ್ಟ ಬಡ್ಡಿ ಮತ್ತು ಲಾಭಾಂಶ.",
+    "hi": "परिचालन मुख्य व्यवसाय है: बिक्री, आपूर्तिकर्ता, मज़दूरी, कर। निवेश दीर्घकालिक परिसंपत्तियाँ और निवेश: मशीनें, ख्याति, प्राप्त ब्याज व लाभांश। वित्तपोषण स्वामी और ऋणदाता: शेयर, ऋण, दिया ब्याज व लाभांश।"
+   },
+   "items": [
+    {
+     "k": "O",
+     "l": {
+      "en": "Operating: sales, suppliers, wages, tax",
+      "kn": "ಕಾರ್ಯಾಚರಣೆ: ಮಾರಾಟ, ಪೂರೈಕೆದಾರರು, ಕೂಲಿ, ತೆರಿಗೆ",
+      "hi": "परिचालन: बिक्री, आपूर्तिकर्ता, मज़दूरी, कर"
+     }
+    },
+    {
+     "k": "I",
+     "l": {
+      "en": "Investing: assets, investments, interest/dividend received",
+      "kn": "ಹೂಡಿಕೆ: ಆಸ್ತಿ, ಹೂಡಿಕೆ, ಪಡೆದ ಬಡ್ಡಿ/ಲಾಭಾಂಶ",
+      "hi": "निवेश: परिसंपत्तियाँ, निवेश, प्राप्त ब्याज/लाभांश"
+     }
+    },
+    {
+     "k": "F",
+     "l": {
+      "en": "Financing: shares, loans, interest/dividend paid",
+      "kn": "ಹಣಕಾಸು: ಷೇರು, ಸಾಲ, ಕೊಟ್ಟ ಬಡ್ಡಿ/ಲಾಭಾಂಶ",
+      "hi": "वित्तपोषण: शेयर, ऋण, दिया ब्याज/लाभांश"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Interest received: factory or bank?",
+    "kn": "ಪಡೆದ ಬಡ್ಡಿ: ಕಾರ್ಖಾನೆ ಅಥವಾ ಬ್ಯಾಂಕ್?",
+    "hi": "प्राप्त ब्याज: कारखाना या बैंक?"
+   },
+   "say": {
+    "en": "For a factory, interest and dividends received are investing, and interest paid is financing. For a bank or NBFC, lending and borrowing is the main business, so all of these are operating. Dividends paid are financing for everyone.",
+    "kn": "ಕಾರ್ಖಾನೆಗೆ ಪಡೆದ ಬಡ್ಡಿ ಮತ್ತು ಲಾಭಾಂಶ ಹೂಡಿಕೆ, ಕೊಟ್ಟ ಬಡ್ಡಿ ಹಣಕಾಸು. ಬ್ಯಾಂಕ್ ಅಥವಾ NBFC ಗೆ ಸಾಲ ಕೊಡುವುದು-ಪಡೆಯುವುದು ಮುಖ್ಯ ವ್ಯವಹಾರ, ಆದ್ದರಿಂದ ಇವೆಲ್ಲ ಕಾರ್ಯಾಚರಣೆ. ಕೊಟ್ಟ ಲಾಭಾಂಶ ಎಲ್ಲರಿಗೂ ಹಣಕಾಸು.",
+    "hi": "कारखाने हेतु प्राप्त ब्याज व लाभांश निवेश, और दिया ब्याज वित्तपोषण। बैंक या NBFC हेतु ऋण देना-लेना मुख्य व्यवसाय है, इसलिए ये सब परिचालन। दिया लाभांश सबके लिए वित्तपोषण।"
+   },
+   "left": {
+    "h": {
+     "en": "Factory (non-financial)",
+     "kn": "ಕಾರ್ಖಾನೆ (ಹಣಕಾಸೇತರ)",
+     "hi": "कारखाना (गैर-वित्तीय)"
+    },
+    "p": {
+     "en": "Received → investing · Paid → financing",
+     "kn": "ಪಡೆದದ್ದು → ಹೂಡಿಕೆ · ಕೊಟ್ಟದ್ದು → ಹಣಕಾಸು",
+     "hi": "प्राप्त → निवेश · दिया → वित्तपोषण"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Bank / NBFC",
+     "kn": "ಬ್ಯಾಂಕ್ / NBFC",
+     "hi": "बैंक / NBFC"
+    },
+    "p": {
+     "en": "Received and paid → operating",
+     "kn": "ಪಡೆದದ್ದು ಮತ್ತು ಕೊಟ್ಟದ್ದು → ಕಾರ್ಯಾಚರಣೆ",
+     "hi": "प्राप्त और दिया → परिचालन"
+    }
+   }
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Indirect method: Fox Ltd.",
+    "kn": "ಪರೋಕ್ಷ ವಿಧಾನ: ಫಾಕ್ಸ್ ಲಿ.",
+    "hi": "अप्रत्यक्ष विधि: फ़ॉक्स लि."
+   },
+   "say": {
+    "en": "Start from profit before tax, 28,000. Add back depreciation, 40,000, because no cash left. Receivables, inventory and other assets went up, which uses cash; payables went up, which saves cash. Net working capital takes away 88,000. Pay last year's tax of 5,000. Operating cash: minus 25,000.",
+    "kn": "ತೆರಿಗೆ ಮೊದಲಿನ ಲಾಭ 28,000 ದಿಂದ ಆರಂಭ. ಸವಕಳಿ 40,000 ಸೇರಿಸಿ, ನಗದು ಹೋಗಿಲ್ಲ. ಸಾಲಗಾರರು, ದಾಸ್ತಾನು, ಇತರ ಆಸ್ತಿ ಹೆಚ್ಚಿದವು, ನಗದು ಬಳಕೆ; ಸಾಲದಾತರು ಹೆಚ್ಚಿದರು, ನಗದು ಉಳಿತಾಯ. ನಿವ್ವಳ ಕಾರ್ಯ ಬಂಡವಾಳ 88,000 ಕಳೆಯುತ್ತದೆ. ಕಳೆದ ವರ್ಷದ ತೆರಿಗೆ 5,000 ಕೊಡಿ. ಕಾರ್ಯಾಚರಣೆ ನಗದು: ಮೈನಸ್ 25,000.",
+    "hi": "कर-पूर्व लाभ 28,000 से शुरू। मूल्यह्रास 40,000 जोड़ें, नकद नहीं गया। प्राप्य, स्टॉक और अन्य परिसंपत्तियाँ बढ़ीं, नकद लगा; देय बढ़े, नकद बचा। शुद्ध कार्यशील पूँजी 88,000 घटाती है। पिछले वर्ष का कर 5,000 चुकाएँ। परिचालन नकद: माइनस 25,000।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Profit before tax",
+      "kn": "ತೆರಿಗೆ ಮೊದಲಿನ ಲಾಭ",
+      "hi": "कर-पूर्व लाभ"
+     },
+     "v": "₹28,000"
+    },
+    {
+     "l": {
+      "en": "+ Depreciation",
+      "kn": "+ ಸವಕಳಿ",
+      "hi": "+ मूल्यह्रास"
+     },
+     "v": "₹40,000"
+    },
+    {
+     "l": {
+      "en": "− Receivables, other CA, inventory up",
+      "kn": "− ಸಾಲಗಾರರು, ಇತರ CA, ದಾಸ್ತಾನು ಹೆಚ್ಚಳ",
+      "hi": "− प्राप्य, अन्य CA, स्टॉक में वृद्धि"
+     },
+     "v": "(₹1,78,000)"
+    },
+    {
+     "l": {
+      "en": "+ Payables up",
+      "kn": "+ ಸಾಲದಾತರು ಹೆಚ್ಚಳ",
+      "hi": "+ देय में वृद्धि"
+     },
+     "v": "₹90,000"
+    },
+    {
+     "l": {
+      "en": "− Tax paid",
+      "kn": "− ಕೊಟ್ಟ ತೆರಿಗೆ",
+      "hi": "− चुकाया कर"
+     },
+     "v": "(₹5,000)"
+    },
+    {
+     "l": {
+      "en": "Net cash from operating",
+      "kn": "ಕಾರ್ಯಾಚರಣೆಯ ನಿವ್ವಳ ನಗದು",
+      "hi": "परिचालन से शुद्ध नकद"
+     },
+     "v": "(₹25,000)",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Gross, not net",
+    "kn": "ನಿವ್ವಳವಲ್ಲ, ಒಟ್ಟು",
+    "hi": "शुद्ध नहीं, सकल"
+   },
+   "say": {
+    "en": "Mayuri buys plant for 25 lakh and sells furniture for 4 lakh. It cannot show just 21 lakh. Investing and financing flows are shown gross. Netting is allowed only for customer-related flows and quick, large, short-term items.",
+    "kn": "ಮಯೂರಿ 25 ಲಕ್ಷಕ್ಕೆ ಯಂತ್ರ ಖರೀದಿಸಿ 4 ಲಕ್ಷಕ್ಕೆ ಪೀಠೋಪಕರಣ ಮಾರುತ್ತದೆ. ಕೇವಲ 21 ಲಕ್ಷ ತೋರಿಸಲಾಗದು. ಹೂಡಿಕೆ ಮತ್ತು ಹಣಕಾಸು ಹರಿವು ಒಟ್ಟಾಗಿ. ಗ್ರಾಹಕ ಸಂಬಂಧಿತ ಮತ್ತು ವೇಗದ, ದೊಡ್ಡ, ಅಲ್ಪಾವಧಿ ಅಂಶಗಳಿಗೆ ಮಾತ್ರ ನಿವ್ವಳ.",
+    "hi": "मयूरी 25 लाख का प्लांट खरीदती और 4 लाख का फ़र्नीचर बेचती है। केवल 21 लाख नहीं दिखा सकती। निवेश व वित्तपोषण प्रवाह सकल दिखाए जाते हैं। शुद्ध केवल ग्राहक-संबंधी और तेज़, बड़ी, अल्पकालिक मदों हेतु।"
+   },
+   "left": {
+    "h": {
+     "en": "Wrong",
+     "kn": "ತಪ್ಪು",
+     "hi": "गलत"
+    },
+    "p": {
+     "en": "Net outflow ₹21 lakh",
+     "kn": "ನಿವ್ವಳ ಹೊರಹರಿವು ₹21 ಲಕ್ಷ",
+     "hi": "शुद्ध बहिर्वाह ₹21 लाख"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Right",
+     "kn": "ಸರಿ",
+     "hi": "सही"
+    },
+    "p": {
+     "en": "Outflow ₹25 lakh · inflow ₹4 lakh",
+     "kn": "ಹೊರಹರಿವು ₹25 ಲಕ್ಷ · ಒಳಹರಿವು ₹4 ಲಕ್ಷ",
+     "hi": "बहिर्वाह ₹25 लाख · अंतर्वाह ₹4 लाख"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "No cash moved? Keep it out",
+    "kn": "ನಗದು ಚಲಿಸಿಲ್ಲವೇ? ಹೊರಗಿಡಿ",
+    "hi": "नकद नहीं हिला? बाहर रखें"
+   },
+   "say": {
+    "en": "Bonus shares, buying a machine by giving shares, and exchange gains on a dollar bank account all change the books, but no cash moved. They stay out of the cash flow statement. Non-cash deals are disclosed in notes, and exchange differences are reconciled in a note.",
+    "kn": "ಬೋನಸ್ ಷೇರು, ಷೇರು ಕೊಟ್ಟು ಯಂತ್ರ ಖರೀದಿ, ಡಾಲರ್ ಖಾತೆಯ ವಿನಿಮಯ ಲಾಭ ಇವೆಲ್ಲ ಪುಸ್ತಕ ಬದಲಿಸುತ್ತವೆ, ಆದರೆ ನಗದು ಚಲಿಸಿಲ್ಲ. ನಗದು ಹರಿವು ಹೇಳಿಕೆಯಿಂದ ಹೊರಗೆ. ನಗದೇತರ ವ್ಯವಹಾರ ಟಿಪ್ಪಣಿಯಲ್ಲಿ, ವಿನಿಮಯ ವ್ಯತ್ಯಾಸ ಟಿಪ್ಪಣಿಯಲ್ಲಿ ಹೊಂದಾಣಿಕೆ.",
+    "hi": "बोनस शेयर, शेयर देकर मशीन खरीदना, और डॉलर बैंक खाते पर विनिमय लाभ, सब बही बदलते हैं पर नकद नहीं हिला। ये नकद प्रवाह विवरण से बाहर। गैर-नकद सौदे टिप्पणियों में, और विनिमय अंतर टिप्पणी में मिलाया जाता है।"
+   },
+   "items": [
+    {
+     "k": "🎁",
+     "l": {
+      "en": "Bonus shares",
+      "kn": "ಬೋನಸ್ ಷೇರು",
+      "hi": "बोनस शेयर"
+     }
+    },
+    {
+     "k": "⚙",
+     "l": {
+      "en": "Machine bought for shares/debentures",
+      "kn": "ಷೇರು/ಡಿಬೆಂಚರ್‌ಗೆ ಯಂತ್ರ",
+      "hi": "शेयर/ऋणपत्र के बदले मशीन"
+     }
+    },
+    {
+     "k": "$",
+     "l": {
+      "en": "Exchange gain on cash: ₹18,750 (Ruby Exports)",
+      "kn": "ನಗದಿನ ವಿನಿಮಯ ಲಾಭ: ₹18,750 (ರೂಬಿ)",
+      "hi": "नकद पर विनिमय लाभ: ₹18,750 (रूबी)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Alpha Ltd.: the full statement",
+    "kn": "ಆಲ್ಫಾ ಲಿ.: ಪೂರ್ಣ ಹೇಳಿಕೆ",
+    "hi": "अल्फ़ा लि.: पूरा विवरण"
+   },
+   "say": {
+    "en": "Alpha's operating cash is 1,65,000. Investing uses 3,30,000. Financing brings 1,00,000. Net, cash falls by 65,000, from 80,000 to 15,000, matching the closing balance.",
+    "kn": "ಆಲ್ಫಾದ ಕಾರ್ಯಾಚರಣೆ ನಗದು 1,65,000. ಹೂಡಿಕೆ 3,30,000 ಬಳಸುತ್ತದೆ. ಹಣಕಾಸು 1,00,000 ತರುತ್ತದೆ. ನಿವ್ವಳವಾಗಿ ನಗದು 65,000 ಇಳಿದು 80,000 ರಿಂದ 15,000 ಆಗುತ್ತದೆ, ಅಂತಿಮ ಶಿಲ್ಕಿಗೆ ಸರಿಹೊಂದುತ್ತದೆ.",
+    "hi": "अल्फ़ा का परिचालन नकद 1,65,000। निवेश 3,30,000 लेता है। वित्तपोषण 1,00,000 लाता है। शुद्ध रूप से नकद 65,000 घटकर 80,000 से 15,000, जो अंतिम शेष से मेल खाता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Opening cash + bank",
+      "kn": "ಆರಂಭಿಕ ನಗದು + ಬ್ಯಾಂಕ್",
+      "hi": "आरंभिक नकद + बैंक"
+     },
+     "v": "₹80,000"
+    },
+    {
+     "l": {
+      "en": "Operating",
+      "kn": "ಕಾರ್ಯಾಚರಣೆ",
+      "hi": "परिचालन"
+     },
+     "v": "₹1,65,000"
+    },
+    {
+     "l": {
+      "en": "Investing",
+      "kn": "ಹೂಡಿಕೆ",
+      "hi": "निवेश"
+     },
+     "v": "(₹3,30,000)"
+    },
+    {
+     "l": {
+      "en": "Financing",
+      "kn": "ಹಣಕಾಸು",
+      "hi": "वित्तपोषण"
+     },
+     "v": "₹1,00,000"
+    },
+    {
+     "l": {
+      "en": "Closing cash",
+      "kn": "ಅಂತಿಮ ನಗದು",
+      "hi": "अंतिम नकद"
+     },
+     "v": "₹15,000",
+     "good": true
+    }
+   ]
+  }
+ ]
+}

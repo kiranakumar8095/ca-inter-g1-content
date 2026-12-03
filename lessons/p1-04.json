@@ -1,0 +1,376 @@
+{
+ "id": "p1-04",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Same business, different profit",
+    "kn": "ಒಂದೇ ವ್ಯವಹಾರ, ಬೇರೆ ಲಾಭ",
+    "hi": "एक ही व्यवसाय, अलग लाभ"
+   },
+   "say": {
+    "en": "Alpha and Beta have exactly the same transactions. Alpha values stock by FIFO, Beta by weighted average. Their profits come out different. Uniform policy is impossible, so AS 1 says: tell users which policies you used.",
+    "kn": "ಆಲ್ಫಾ ಮತ್ತು ಬೀಟಾಗಳ ವ್ಯವಹಾರಗಳು ಒಂದೇ. ಆಲ್ಫಾ FIFO, ಬೀಟಾ ತೂಕದ ಸರಾಸರಿಯಲ್ಲಿ ದಾಸ್ತಾನು ಮೌಲ್ಯಮಾಪನ ಮಾಡುತ್ತವೆ. ಲಾಭ ಬೇರೆ ಬರುತ್ತದೆ. ಏಕರೂಪ ನೀತಿ ಅಸಾಧ್ಯ, ಆದ್ದರಿಂದ AS 1 ಹೇಳುತ್ತದೆ: ಯಾವ ನೀತಿ ಬಳಸಿದಿರಿ ಎಂದು ಬಳಕೆದಾರರಿಗೆ ತಿಳಿಸಿ.",
+    "hi": "अल्फ़ा और बीटा के लेन-देन बिल्कुल समान हैं। अल्फ़ा FIFO से, बीटा भारित औसत से स्टॉक आँकती है। लाभ अलग आता है। एकरूप नीति असंभव है, इसलिए AS 1 कहता है: उपयोगकर्ताओं को बताइए कौन-सी नीतियाँ अपनाईं।"
+   },
+   "left": {
+    "h": {
+     "en": "Alpha Ltd.",
+     "kn": "Alpha Ltd.",
+     "hi": "Alpha Ltd."
+    },
+    "p": {
+     "en": "FIFO → profit A",
+     "kn": "FIFO → ಲಾಭ A",
+     "hi": "FIFO → लाभ A"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Beta Ltd.",
+     "kn": "Beta Ltd.",
+     "hi": "Beta Ltd."
+    },
+    "p": {
+     "en": "Weighted average → profit B",
+     "kn": "ತೂಕದ ಸರಾಸರಿ → ಲಾಭ B",
+     "hi": "भारित औसत → लाभ B"
+    }
+   }
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three fundamental assumptions",
+    "kn": "ಮೂರು ಮೂಲಭೂತ ಊಹೆಗಳು",
+    "hi": "तीन मौलिक मान्यताएँ"
+   },
+   "say": {
+    "en": "Going concern: the business will continue. Consistency: same policies every year. Accrual: record when it happens, not when cash moves. If you follow them, you say nothing. If you do not, you must disclose it.",
+    "kn": "Going concern: ವ್ಯವಹಾರ ಮುಂದುವರಿಯುತ್ತದೆ. ಸ್ಥಿರತೆ: ಪ್ರತಿ ವರ್ಷ ಒಂದೇ ನೀತಿ. ಸಂಚಯ: ನಗದು ಚಲಿಸಿದಾಗ ಅಲ್ಲ, ನಡೆದಾಗ ದಾಖಲಿಸಿ. ಪಾಲಿಸಿದರೆ ಏನೂ ಹೇಳಬೇಕಿಲ್ಲ. ಪಾಲಿಸದಿದ್ದರೆ ಪ್ರಕಟಿಸಬೇಕು.",
+    "hi": "चालू संस्था: व्यवसाय चलता रहेगा। संगति: हर वर्ष समान नीतियाँ। उपार्जन: नकद हिलने पर नहीं, घटना होने पर दर्ज करें। पालन करें तो कुछ न कहें। न करें तो प्रकट करना होगा।"
+   },
+   "items": [
+    {
+     "k": "GC",
+     "l": {
+      "en": "Going concern",
+      "kn": "ಮುಂದುವರಿಯುವ ಉದ್ಯಮ",
+      "hi": "चालू संस्था"
+     }
+    },
+    {
+     "k": "C",
+     "l": {
+      "en": "Consistency",
+      "kn": "ಸ್ಥಿರತೆ",
+      "hi": "संगति"
+     }
+    },
+    {
+     "k": "A",
+     "l": {
+      "en": "Accrual (s. 128(1) for companies)",
+      "kn": "ಸಂಚಯ (ಕಂಪನಿಗಳಿಗೆ ಸೆ. 128(1))",
+      "hi": "उपार्जन (कंपनियों हेतु धारा 128(1))"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When can a policy change?",
+    "kn": "ನೀತಿ ಯಾವಾಗ ಬದಲಾಗಬಹುದು?",
+    "hi": "नीति कब बदल सकती है?"
+   },
+   "say": {
+    "en": "Consistency is the rule. A policy may change only for one of three reasons: a statute requires it, an accounting standard requires it, or it gives a more appropriate presentation. Any one reason is enough, but the change is always disclosed.",
+    "kn": "ಸ್ಥಿರತೆ ನಿಯಮ. ಮೂರು ಕಾರಣಗಳಲ್ಲಿ ಒಂದಕ್ಕೆ ಮಾತ್ರ ನೀತಿ ಬದಲಾಗಬಹುದು: ಕಾನೂನು ಬಯಸಿದರೆ, ಲೆಕ್ಕ ಮಾನದಂಡ ಬಯಸಿದರೆ, ಅಥವಾ ಹೆಚ್ಚು ಸೂಕ್ತ ಪ್ರಸ್ತುತಿ ನೀಡಿದರೆ. ಯಾವುದಾದರೂ ಒಂದು ಸಾಕು, ಆದರೆ ಬದಲಾವಣೆ ಯಾವಾಗಲೂ ಪ್ರಕಟಿಸಬೇಕು.",
+    "hi": "संगति नियम है। नीति केवल तीन में से एक कारण से बदल सकती है: विधि अपेक्षित करे, लेखांकन मानक अपेक्षित करे, या अधिक उपयुक्त प्रस्तुति मिले। कोई एक कारण पर्याप्त है, पर परिवर्तन सदा प्रकट होता है।"
+   },
+   "items": [
+    {
+     "en": "Required by statute",
+     "kn": "ಕಾನೂನು ಬಯಸಿದರೆ",
+     "hi": "विधि द्वारा अपेक्षित"
+    },
+    {
+     "en": "Required by an accounting standard",
+     "kn": "ಲೆಕ್ಕ ಮಾನದಂಡ ಬಯಸಿದರೆ",
+     "hi": "लेखांकन मानक द्वारा अपेक्षित"
+    },
+    {
+     "en": "More appropriate presentation",
+     "kn": "ಹೆಚ್ಚು ಸೂಕ್ತ ಪ್ರಸ್ತುತಿ",
+     "hi": "अधिक उपयुक्त प्रस्तुति"
+    },
+    {
+     "en": "→ Change allowed, disclose it",
+     "kn": "→ ಬದಲಾವಣೆ ಸರಿ, ಪ್ರಕಟಿಸಿ",
+     "hi": "→ परिवर्तन अनुमत, प्रकट करें"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Prudence: lower of cost and NRV",
+    "kn": "ವಿವೇಕ: ವೆಚ್ಚ ಮತ್ತು NRV ಯಲ್ಲಿ ಕಡಿಮೆ",
+    "hi": "विवेक: लागत और NRV में कम"
+   },
+   "say": {
+    "en": "A trader buys 500 units at 10 rupees and sells 400 at 15. If the remaining 100 can now fetch only 8 rupees each, value them at 8, not 10. Profit becomes 1,800 instead of 2,000. We book the possible loss, but never the possible gain.",
+    "kn": "ವ್ಯಾಪಾರಿ 500 ಘಟಕಗಳನ್ನು 10 ರೂಪಾಯಿಗೆ ಖರೀದಿಸಿ 400 ಅನ್ನು 15 ಕ್ಕೆ ಮಾರುತ್ತಾನೆ. ಉಳಿದ 100 ಈಗ 8 ರೂಪಾಯಿಗೆ ಮಾತ್ರ ಮಾರಾಟವಾದರೆ, 10 ಅಲ್ಲ 8 ರಲ್ಲಿ ಮೌಲ್ಯಮಾಪನ. ಲಾಭ 2,000 ಬದಲು 1,800. ಸಂಭಾವ್ಯ ನಷ್ಟ ದಾಖಲಿಸುತ್ತೇವೆ, ಸಂಭಾವ್ಯ ಲಾಭ ಎಂದಿಗೂ ಇಲ್ಲ.",
+    "hi": "व्यापारी 500 इकाइयाँ 10 रुपये पर खरीदकर 400 को 15 पर बेचता है। शेष 100 अब केवल 8 रुपये में बिकें तो 10 नहीं, 8 पर आँकें। लाभ 2,000 की जगह 1,800। संभावित हानि दर्ज करते हैं, संभावित लाभ कभी नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sales 400 × ₹15",
+      "kn": "ಮಾರಾಟ 400 × ₹15",
+      "hi": "बिक्री 400 × ₹15"
+     },
+     "v": "₹6,000"
+    },
+    {
+     "l": {
+      "en": "Purchases 500 × ₹10",
+      "kn": "ಖರೀದಿ 500 × ₹10",
+      "hi": "खरीद 500 × ₹10"
+     },
+     "v": "₹5,000"
+    },
+    {
+     "l": {
+      "en": "Closing stock at cost ₹10",
+      "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು ವೆಚ್ಚ ₹10",
+      "hi": "अंतिम स्टॉक लागत ₹10"
+     },
+     "v": "₹1,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Closing stock at NRV ₹8",
+      "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು NRV ₹8",
+      "hi": "अंतिम स्टॉक NRV ₹8"
+     },
+     "v": "₹800"
+    },
+    {
+     "l": {
+      "en": "Profit",
+      "kn": "ಲಾಭ",
+      "hi": "लाभ"
+     },
+     "v": "₹1,800",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Substance over form",
+    "kn": "ರೂಪಕ್ಕಿಂತ ಸತ್ವ",
+    "hi": "रूप पर सार"
+   },
+   "say": {
+    "en": "Company X sells its factory to a bank for 5 crore and leases it back for its whole life, getting it back for 1 rupee. On paper it is a sale. In reality it is a loan. AS 1 says follow the reality: keep the asset, show a loan.",
+    "kn": "ಕಂಪನಿ X ತನ್ನ ಕಾರ್ಖಾನೆಯನ್ನು ಬ್ಯಾಂಕಿಗೆ 5 ಕೋಟಿಗೆ ಮಾರಿ, ಅದರ ಸಂಪೂರ್ಣ ಆಯುಷ್ಯಕ್ಕೆ ಮರುಗುತ್ತಿಗೆ ಪಡೆದು, 1 ರೂಪಾಯಿಗೆ ಹಿಂಪಡೆಯುತ್ತದೆ. ಕಾಗದದಲ್ಲಿ ಮಾರಾಟ. ವಾಸ್ತವದಲ್ಲಿ ಸಾಲ. AS 1 ಹೇಳುತ್ತದೆ ವಾಸ್ತವ ಅನುಸರಿಸಿ: ಆಸ್ತಿ ಇಟ್ಟುಕೊಳ್ಳಿ, ಸಾಲ ತೋರಿಸಿ.",
+    "hi": "कंपनी X अपना कारखाना बैंक को 5 करोड़ में बेचकर पूरी आयु हेतु वापस पट्टे पर लेती है और 1 रुपये में वापस पाती है। कागज़ पर बिक्री। वास्तव में ऋण। AS 1 कहता है वास्तविकता अपनाएँ: परिसंपत्ति रखें, ऋण दिखाएँ।"
+   },
+   "left": {
+    "h": {
+     "en": "Legal form",
+     "kn": "ಕಾನೂನು ರೂಪ",
+     "hi": "कानूनी रूप"
+    },
+    "p": {
+     "en": "Sale · profit on sale",
+     "kn": "ಮಾರಾಟ · ಮಾರಾಟ ಲಾಭ",
+     "hi": "बिक्री · बिक्री पर लाभ"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Substance",
+     "kn": "ಸತ್ವ",
+     "hi": "सार"
+    },
+    "p": {
+     "en": "Loan of ₹5 crore · asset stays · interest",
+     "kn": "₹5 ಕೋಟಿ ಸಾಲ · ಆಸ್ತಿ ಉಳಿಯುತ್ತದೆ · ಬಡ್ಡಿ",
+     "hi": "₹5 करोड़ ऋण · परिसंपत्ति बनी रहती · ब्याज"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Materiality: numbers in Schedule III",
+    "kn": "ಮಹತ್ವ: ಅನುಸೂಚಿ III ಸಂಖ್ಯೆಗಳು",
+    "hi": "महत्त्व: अनुसूची III की संख्याएँ"
+   },
+   "say": {
+    "en": "Material means it could change a user's decision, and it is not only about size: a small fraud can be material. Schedule III gives two numbers: show separately any income or expense above 1 percent of revenue or 1 lakh, whichever is higher, and list every shareholder with more than 5 percent.",
+    "kn": "ಮಹತ್ವ ಎಂದರೆ ಬಳಕೆದಾರರ ನಿರ್ಧಾರ ಬದಲಿಸಬಹುದಾದದ್ದು, ಗಾತ್ರ ಮಾತ್ರವಲ್ಲ: ಸಣ್ಣ ವಂಚನೆಯೂ ಮಹತ್ವದ್ದಾಗಬಹುದು. ಅನುಸೂಚಿ III ಎರಡು ಸಂಖ್ಯೆ ನೀಡುತ್ತದೆ: ಆದಾಯದ 1 ಶೇಕಡಾ ಅಥವಾ 1 ಲಕ್ಷ, ಯಾವುದು ಹೆಚ್ಚೋ ಅದನ್ನು ಮೀರಿದ ಆದಾಯ/ವೆಚ್ಚ ಪ್ರತ್ಯೇಕ, ಮತ್ತು 5 ಶೇಕಡಾಕ್ಕಿಂತ ಹೆಚ್ಚು ಹೊಂದಿರುವ ಪ್ರತಿ ಷೇರುದಾರ.",
+    "hi": "महत्वपूर्ण यानी जो उपयोगकर्ता का निर्णय बदल सके, और यह केवल आकार नहीं: छोटी धोखाधड़ी भी महत्वपूर्ण हो सकती है। अनुसूची III दो संख्याएँ देती है: आगम का 1 प्रतिशत या 1 लाख, जो अधिक हो, से ऊपर की आय/व्यय अलग, और 5 प्रतिशत से अधिक वाले हर शेयरधारक की सूची।"
+   },
+   "items": [
+    {
+     "k": "1% / ₹1 L",
+     "l": {
+      "en": "Income or expense item (higher of)",
+      "kn": "ಆದಾಯ/ವೆಚ್ಚ ಅಂಶ (ಹೆಚ್ಚಿನದು)",
+      "hi": "आय/व्यय मद (जो अधिक)"
+     }
+    },
+    {
+     "k": "> 5%",
+     "l": {
+      "en": "Shareholders listed by name",
+      "kn": "ಷೇರುದಾರರ ಹೆಸರು ಪಟ್ಟಿ",
+      "hi": "शेयरधारकों की सूची"
+     }
+    },
+    {
+     "k": "⚠",
+     "l": {
+      "en": "Small fraud can still be material",
+      "kn": "ಸಣ್ಣ ವಂಚನೆಯೂ ಮಹತ್ವದ್ದಾಗಬಹುದು",
+      "hi": "छोटी धोखाधड़ी भी महत्वपूर्ण हो सकती"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Change in policy: Prashant Ltd.",
+    "kn": "ನೀತಿ ಬದಲಾವಣೆ: ಪ್ರಶಾಂತ್ ಲಿ.",
+    "hi": "नीति परिवर्तन: प्रशांत लि."
+   },
+   "say": {
+    "en": "Prashant moves from FIFO to weighted average. FIFO stock is 1,63,000; weighted average 1,47,000; NRV 1,95,000 is higher, so stock stays at cost. The note must say the change reduced profit and inventory by 16,000.",
+    "kn": "ಪ್ರಶಾಂತ್ FIFO ಯಿಂದ ತೂಕದ ಸರಾಸರಿಗೆ ಬದಲಿಸುತ್ತದೆ. FIFO ದಾಸ್ತಾನು 1,63,000; ತೂಕದ ಸರಾಸರಿ 1,47,000; NRV 1,95,000 ಹೆಚ್ಚು, ಆದ್ದರಿಂದ ದಾಸ್ತಾನು ವೆಚ್ಚದಲ್ಲಿ. ಟಿಪ್ಪಣಿ ಹೇಳಬೇಕು: ಬದಲಾವಣೆಯಿಂದ ಲಾಭ ಮತ್ತು ದಾಸ್ತಾನು 16,000 ಕಡಿಮೆಯಾಗಿದೆ.",
+    "hi": "प्रशांत FIFO से भारित औसत पर जाती है। FIFO स्टॉक 1,63,000; भारित औसत 1,47,000; NRV 1,95,000 अधिक है, इसलिए स्टॉक लागत पर। टिप्पणी कहे: परिवर्तन से लाभ और स्टॉक 16,000 घटे।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Closing stock, FIFO",
+      "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು, FIFO",
+      "hi": "अंतिम स्टॉक, FIFO"
+     },
+     "v": "₹1,63,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Closing stock, weighted average",
+      "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು, ತೂಕದ ಸರಾಸರಿ",
+      "hi": "अंतिम स्टॉक, भारित औसत"
+     },
+     "v": "₹1,47,000"
+    },
+    {
+     "l": {
+      "en": "NRV (higher, so use cost)",
+      "kn": "NRV (ಹೆಚ್ಚು, ವೆಚ್ಚ ಬಳಸಿ)",
+      "hi": "NRV (अधिक, लागत लें)"
+     },
+     "v": "₹1,95,000"
+    },
+    {
+     "l": {
+      "en": "Disclose: profit and stock reduced by",
+      "kn": "ಪ್ರಕಟಿಸಿ: ಲಾಭ ಮತ್ತು ದಾಸ್ತಾನು ಇಳಿಕೆ",
+      "hi": "प्रकट करें: लाभ व स्टॉक में कमी"
+     },
+     "v": "₹16,000",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "What to disclose for a change",
+    "kn": "ಬದಲಾವಣೆಗೆ ಏನು ಪ್ರಕಟಿಸಬೇಕು",
+    "hi": "परिवर्तन हेतु क्या प्रकट करें"
+   },
+   "say": {
+    "en": "If the effect is material now and you know the amount, disclose the change and the amount. If you cannot work out the amount, say so. If it matters only in future years, disclose the fact of the change now, in the year you make it.",
+    "kn": "ಪರಿಣಾಮ ಈಗ ಮಹತ್ವದ್ದಾಗಿದ್ದು ಮೊತ್ತ ಗೊತ್ತಿದ್ದರೆ, ಬದಲಾವಣೆ ಮತ್ತು ಮೊತ್ತ ಪ್ರಕಟಿಸಿ. ಮೊತ್ತ ಲೆಕ್ಕಿಸಲಾಗದಿದ್ದರೆ ಹಾಗೆ ಹೇಳಿ. ಮುಂದಿನ ವರ್ಷಗಳಲ್ಲಿ ಮಾತ್ರ ಮಹತ್ವದ್ದಾದರೆ, ಬದಲಾವಣೆ ಮಾಡಿದ ವರ್ಷದಲ್ಲೇ ಸಂಗತಿ ಪ್ರಕಟಿಸಿ.",
+    "hi": "प्रभाव अभी महत्वपूर्ण हो और राशि ज्ञात हो, तो परिवर्तन और राशि प्रकट करें। राशि निकाल न सकें तो यह बताएँ। केवल भविष्य में महत्वपूर्ण हो तो परिवर्तन का तथ्य अभी, उसी वर्ष प्रकट करें।"
+   },
+   "items": [
+    {
+     "en": "Material now + amount known → change + amount",
+     "kn": "ಈಗ ಮಹತ್ವ + ಮೊತ್ತ ಗೊತ್ತು → ಬದಲಾವಣೆ + ಮೊತ್ತ",
+     "hi": "अभी महत्वपूर्ण + राशि ज्ञात → परिवर्तन + राशि"
+    },
+    {
+     "en": "Material now + amount unknown → say so",
+     "kn": "ಈಗ ಮಹತ್ವ + ಮೊತ್ತ ಗೊತ್ತಿಲ್ಲ → ಹಾಗೆ ಹೇಳಿ",
+     "hi": "अभी महत्वपूर्ण + राशि अज्ञात → यह बताएँ"
+    },
+    {
+     "en": "Material later only → disclose fact now",
+     "kn": "ಮುಂದೆ ಮಾತ್ರ ಮಹತ್ವ → ಈಗಲೇ ಸಂಗತಿ",
+     "hi": "केवल बाद में महत्वपूर्ण → तथ्य अभी"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Recap: AS 1",
+    "kn": "ಪುನರಾವರ್ತನೆ: AS 1",
+    "hi": "पुनरावृत्ति: AS 1"
+   },
+   "say": {
+    "en": "Remember: three assumptions, disclosed only if not followed. Three considerations: prudence, substance over form, materiality. All significant policies, as part of the statements, in one place. And every material change, with its rupee effect.",
+    "kn": "ನೆನಪಿಡಿ: ಮೂರು ಊಹೆಗಳು, ಪಾಲಿಸದಿದ್ದಾಗ ಮಾತ್ರ ಪ್ರಕಟಣೆ. ಮೂರು ಪರಿಗಣನೆಗಳು: ವಿವೇಕ, ರೂಪಕ್ಕಿಂತ ಸತ್ವ, ಮಹತ್ವ. ಎಲ್ಲಾ ಪ್ರಮುಖ ನೀತಿಗಳು, ಹೇಳಿಕೆಯ ಭಾಗವಾಗಿ, ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ. ಪ್ರತಿ ಮಹತ್ವದ ಬದಲಾವಣೆ, ರೂಪಾಯಿ ಪರಿಣಾಮದೊಂದಿಗೆ.",
+    "hi": "याद रखें: तीन मान्यताएँ, पालन न होने पर ही प्रकटीकरण। तीन विचार: विवेक, रूप पर सार, महत्त्व। सभी महत्वपूर्ण नीतियाँ, विवरणों के भाग के रूप में, एक स्थान पर। और हर महत्वपूर्ण परिवर्तन, रुपये के प्रभाव सहित।"
+   },
+   "items": [
+    {
+     "k": "3",
+     "l": {
+      "en": "Assumptions: GC, consistency, accrual",
+      "kn": "ಊಹೆಗಳು: GC, ಸ್ಥಿರತೆ, ಸಂಚಯ",
+      "hi": "मान्यताएँ: GC, संगति, उपार्जन"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Considerations: prudence, substance, materiality",
+      "kn": "ಪರಿಗಣನೆ: ವಿವೇಕ, ಸತ್ವ, ಮಹತ್ವ",
+      "hi": "विचार: विवेक, सार, महत्त्व"
+     }
+    },
+    {
+     "k": "1",
+     "l": {
+      "en": "Place for all significant policies",
+      "kn": "ಎಲ್ಲಾ ಪ್ರಮುಖ ನೀತಿಗೆ ಒಂದೇ ಸ್ಥಳ",
+      "hi": "सभी महत्वपूर्ण नीतियों हेतु एक स्थान"
+     }
+    },
+    {
+     "k": "₹",
+     "l": {
+      "en": "Show the effect of every material change",
+      "kn": "ಪ್ರತಿ ಮಹತ್ವದ ಬದಲಾವಣೆಯ ಪರಿಣಾಮ ತೋರಿಸಿ",
+      "hi": "हर महत्वपूर्ण परिवर्तन का प्रभाव दिखाएँ"
+     }
+    }
+   ]
+  }
+ ]
+}
