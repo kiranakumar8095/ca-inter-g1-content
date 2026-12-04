@@ -51,7 +51,7 @@
   "title": "AS 17 Segment Reporting",
   "pages": 30,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-07",
@@ -60,7 +60,7 @@
   "title": "AS 18 Related Party Disclosures",
   "pages": 25,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-08",

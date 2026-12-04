@@ -1,0 +1,379 @@
+{
+ "id": "p1-06",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "One profit hides two stories",
+    "kn": "ಒಂದು ಲಾಭ ಎರಡು ಕಥೆ ಮುಚ್ಚುತ್ತದೆ",
+    "hi": "एक लाभ दो कहानियाँ छिपाता है"
+   },
+   "say": {
+    "en": "A group shows a profit of fifty crore. Break it up and you see hotels earning sixty crore while tyres lose ten. AS 17 makes the company show this split, so users can see where the risk and return really are.",
+    "kn": "ಒಂದು ಗುಂಪು ಐವತ್ತು ಕೋಟಿ ಲಾಭ ತೋರಿಸುತ್ತದೆ. ಒಡೆದು ನೋಡಿದರೆ ಹೋಟೆಲ್ ಅರವತ್ತು ಕೋಟಿ ಗಳಿಸುತ್ತಿದೆ, ಟೈರ್ ಹತ್ತು ಕೋಟಿ ನಷ್ಟ. ಅಪಾಯ ಮತ್ತು ಪ್ರತಿಫಲ ನಿಜವಾಗಿ ಎಲ್ಲಿದೆ ಎಂದು ಬಳಕೆದಾರರು ನೋಡಲು AS 17 ಈ ವಿಭಜನೆ ತೋರಿಸುವಂತೆ ಮಾಡುತ್ತದೆ.",
+    "hi": "एक समूह पचास करोड़ लाभ दिखाता है। तोड़कर देखें तो होटल साठ करोड़ कमा रहे हैं और टायर दस करोड़ घाटे में हैं। AS 17 कंपनी से यह बँटवारा दिखवाता है, ताकि उपयोगकर्ता देखें जोखिम और प्रतिफल वास्तव में कहाँ है।"
+   },
+   "left": {
+    "h": {
+     "en": "One figure",
+     "kn": "ಒಂದು ಅಂಕಿ",
+     "hi": "एक आँकड़ा"
+    },
+    "p": {
+     "en": "Profit ₹50 cr",
+     "kn": "ಲಾಭ ₹50 ಕೋಟಿ",
+     "hi": "लाभ ₹50 करोड़"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "By segment",
+     "kn": "ವಿಭಾಗವಾರು",
+     "hi": "खंडवार"
+    },
+    "p": {
+     "en": "Hotels +₹60 cr · Tyres −₹10 cr",
+     "kn": "ಹೋಟೆಲ್ +₹60 · ಟೈರ್ −₹10 ಕೋಟಿ",
+     "hi": "होटल +₹60 · टायर −₹10 करोड़"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Two kinds of segment",
+    "kn": "ಎರಡು ಬಗೆಯ ವಿಭಾಗ",
+    "hi": "दो प्रकार के खंड"
+   },
+   "say": {
+    "en": "A business segment is split by product or service. A geographical segment is split by economic environment: a country, a group of countries, or even a region inside one country. Each must have its own risks and returns.",
+    "kn": "ವ್ಯವಹಾರ ವಿಭಾಗ ಉತ್ಪನ್ನ ಅಥವಾ ಸೇವೆಯಂತೆ. ಭೌಗೋಳಿಕ ವಿಭಾಗ ಆರ್ಥಿಕ ಪರಿಸರದಂತೆ: ದೇಶ, ದೇಶಗಳ ಗುಂಪು, ಅಥವಾ ಒಂದು ದೇಶದೊಳಗಿನ ಪ್ರದೇಶ. ಪ್ರತಿಯೊಂದಕ್ಕೂ ತನ್ನದೇ ಅಪಾಯ-ಪ್ರತಿಫಲ ಇರಬೇಕು.",
+    "hi": "व्यावसायिक खंड उत्पाद या सेवा से बँटता है। भौगोलिक खंड आर्थिक वातावरण से: एक देश, देशों का समूह, या देश के भीतर एक क्षेत्र। हर एक के अपने जोखिम-प्रतिफल होने चाहिए।"
+   },
+   "items": [
+    {
+     "k": "5",
+     "l": {
+      "en": "Business factors: product, process, customers, distribution, regulation",
+      "kn": "ವ್ಯವಹಾರ ಅಂಶ: ಉತ್ಪನ್ನ, ಪ್ರಕ್ರಿಯೆ, ಗ್ರಾಹಕ, ವಿತರಣೆ, ನಿಯಂತ್ರಣ",
+      "hi": "व्यावसायिक कारक: उत्पाद, प्रक्रिया, ग्राहक, वितरण, नियमन"
+     }
+    },
+    {
+     "k": "6",
+     "l": {
+      "en": "Geographical factors incl. currency risk, exchange control",
+      "kn": "ಭೌಗೋಳಿಕ ಅಂಶ, ಕರೆನ್ಸಿ ಅಪಾಯ, ವಿನಿಮಯ ನಿಯಂತ್ರಣ ಸೇರಿ",
+      "hi": "भौगोलिक कारक, मुद्रा जोखिम, विनिमय नियंत्रण सहित"
+     }
+    },
+    {
+     "k": "🇮🇳",
+     "l": {
+      "en": "Rural vs urban can be segments (judgement)",
+      "kn": "ಗ್ರಾಮೀಣ-ನಗರ ವಿಭಾಗವಾಗಬಹುದು (ತೀರ್ಮಾನ)",
+      "hi": "ग्रामीण-शहरी खंड हो सकते हैं (विवेक)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Primary or secondary?",
+    "kn": "ಪ್ರಾಥಮಿಕವೇ ದ್ವಿತೀಯವೇ?",
+    "hi": "प्राथमिक या द्वितीयक?"
+   },
+   "say": {
+    "en": "Where does most of the risk come from? If from products, business segments are primary. If from countries, geographical segments are primary. If both, business wins. The primary format gets full disclosure; the secondary gets just three items.",
+    "kn": "ಹೆಚ್ಚಿನ ಅಪಾಯ ಎಲ್ಲಿಂದ? ಉತ್ಪನ್ನದಿಂದಾದರೆ ವ್ಯವಹಾರ ವಿಭಾಗ ಪ್ರಾಥಮಿಕ. ದೇಶಗಳಿಂದಾದರೆ ಭೌಗೋಳಿಕ ಪ್ರಾಥಮಿಕ. ಎರಡೂ ಆದರೆ ವ್ಯವಹಾರ ಗೆಲ್ಲುತ್ತದೆ. ಪ್ರಾಥಮಿಕಕ್ಕೆ ಪೂರ್ಣ ಪ್ರಕಟಣೆ; ದ್ವಿತೀಯಕ್ಕೆ ಮೂರೇ ಅಂಶ.",
+    "hi": "अधिकांश जोखिम कहाँ से है? उत्पादों से तो व्यावसायिक खंड प्राथमिक। देशों से तो भौगोलिक प्राथमिक। दोनों से तो व्यावसायिक जीतता है। प्राथमिक को पूर्ण प्रकटीकरण; द्वितीयक को केवल तीन मदें।"
+   },
+   "left": {
+    "h": {
+     "en": "Secondary",
+     "kn": "ದ್ವಿತೀಯ",
+     "hi": "द्वितीयक"
+    },
+    "p": {
+     "en": "Revenue · assets · capex",
+     "kn": "ಆದಾಯ · ಆಸ್ತಿ · ಬಂಡವಾಳ ವೆಚ್ಚ",
+     "hi": "आगम · परिसंपत्ति · पूँजीगत व्यय"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Primary",
+     "kn": "ಪ್ರಾಥಮಿಕ",
+     "hi": "प्राथमिक"
+    },
+    "p": {
+     "en": "Revenue · result · assets · liabilities · capex · depreciation · reconciliation",
+     "kn": "ಆದಾಯ · ಫಲಿತಾಂಶ · ಆಸ್ತಿ · ಹೊಣೆ · ಬಂಡವಾಳ ವೆಚ್ಚ · ಸವಕಳಿ · ಹೊಂದಾಣಿಕೆ",
+     "hi": "आगम · परिणाम · परिसंपत्ति · देयता · पूँजीगत व्यय · मूल्यह्रास · समाधान"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "What stays out of a segment",
+    "kn": "ವಿಭಾಗದಿಂದ ಹೊರಗುಳಿಯುವುದು",
+    "hi": "खंड से बाहर क्या रहता है"
+   },
+   "say": {
+    "en": "Segments hold only operating items. Nathan Limited shows fifteen crore of segment assets, but two crore and seventy lakh of that is deferred tax. Strike it out. The true total is twelve point three crore.",
+    "kn": "ವಿಭಾಗದಲ್ಲಿ ಕಾರ್ಯಾಚರಣಾ ಅಂಶಗಳು ಮಾತ್ರ. ನೇಥನ್ ಲಿಮಿಟೆಡ್ ಹದಿನೈದು ಕೋಟಿ ವಿಭಾಗ ಆಸ್ತಿ ತೋರಿಸುತ್ತದೆ, ಆದರೆ ಅದರಲ್ಲಿ ಎರಡು ಕೋಟಿ ಎಪ್ಪತ್ತು ಲಕ್ಷ ಮುಂದೂಡಿದ ತೆರಿಗೆ. ಅದನ್ನು ಕಳೆಯಿರಿ. ನಿಜವಾದ ಒಟ್ಟು ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಮೂರು ಕೋಟಿ.",
+    "hi": "खंडों में केवल परिचालन मदें होती हैं। नाथन लिमिटेड पंद्रह करोड़ खंड परिसंपत्तियाँ दिखाती है, पर उसमें दो करोड़ सत्तर लाख आस्थगित कर है। उसे काटिए। सही कुल बारह दशमलव तीन करोड़ है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Segment assets as given",
+      "kn": "ನೀಡಿದ ವಿಭಾಗ ಆಸ್ತಿ",
+      "hi": "दी गई खंड परिसंपत्तियाँ"
+     },
+     "v": {
+      "en": "₹15 cr",
+      "kn": "₹15 cr",
+      "hi": "₹15 cr"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Less deferred tax (1 + 0.9 + 0.8)",
+      "kn": "ಕಳೆಯಿರಿ ಮುಂದೂಡಿದ ತೆರಿಗೆ (1 + 0.9 + 0.8)",
+      "hi": "घटाएँ आस्थगित कर (1 + 0.9 + 0.8)"
+     },
+     "v": {
+      "en": "− ₹2.7 cr",
+      "kn": "− ₹2.7 cr",
+      "hi": "− ₹2.7 cr"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "True segment assets · 10% = ₹1.23 cr",
+      "kn": "ನಿಜ ವಿಭಾಗ ಆಸ್ತಿ · 10% = ₹1.23 ಕೋಟಿ",
+      "hi": "सही खंड परिसंपत्तियाँ · 10% = ₹1.23 करोड़"
+     },
+     "v": {
+      "en": "₹12.3 cr",
+      "kn": "₹12.3 cr",
+      "hi": "₹12.3 cr"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The three 10% tests",
+    "kn": "ಮೂರು 10% ಪರೀಕ್ಷೆಗಳು",
+    "hi": "तीन 10% परीक्षण"
+   },
+   "say": {
+    "en": "A segment becomes reportable if it passes any one test. Revenue: ten percent of total revenue, internal plus external. Result: ten percent of the bigger of total profits or total losses. Assets: ten percent of total segment assets.",
+    "kn": "ಯಾವುದಾದರೂ ಒಂದು ಪರೀಕ್ಷೆ ಪಾಸಾದರೆ ವಿಭಾಗ ವರದಿ ಮಾಡಬೇಕಾದದ್ದು. ಆದಾಯ: ಒಟ್ಟು ಆದಾಯದ ಹತ್ತು ಪ್ರತಿಶತ, ಆಂತರಿಕ ಸೇರಿ. ಫಲಿತಾಂಶ: ಒಟ್ಟು ಲಾಭ ಅಥವಾ ಒಟ್ಟು ನಷ್ಟದಲ್ಲಿ ದೊಡ್ಡದರ ಹತ್ತು ಪ್ರತಿಶತ. ಆಸ್ತಿ: ಒಟ್ಟು ವಿಭಾಗ ಆಸ್ತಿಯ ಹತ್ತು ಪ್ರತಿಶತ.",
+    "hi": "कोई एक परीक्षण पास करने पर खंड रिपोर्ट योग्य बनता है। आगम: कुल आगम का दस प्रतिशत, आंतरिक सहित। परिणाम: कुल लाभ या कुल हानि में बड़े का दस प्रतिशत। परिसंपत्ति: कुल खंड परिसंपत्तियों का दस प्रतिशत।"
+   },
+   "items": [
+    {
+     "en": "Revenue ≥ 10% (external + internal)",
+     "kn": "ಆದಾಯ ≥ 10% (ಬಾಹ್ಯ + ಆಂತರಿಕ)",
+     "hi": "आगम ≥ 10% (बाहरी + आंतरिक)"
+    },
+    {
+     "en": "Result ≥ 10% of bigger of profits / losses",
+     "kn": "ಫಲಿತಾಂಶ ≥ ಲಾಭ/ನಷ್ಟದಲ್ಲಿ ದೊಡ್ಡದರ 10%",
+     "hi": "परिणाम ≥ लाभ/हानि में बड़े का 10%"
+    },
+    {
+     "en": "Assets ≥ 10% of segment assets",
+     "kn": "ಆಸ್ತಿ ≥ ವಿಭಾಗ ಆಸ್ತಿಯ 10%",
+     "hi": "परिसंपत्ति ≥ खंड परिसंपत्तियों का 10%"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Result test, step by step",
+    "kn": "ಫಲಿತಾಂಶ ಪರೀಕ್ಷೆ, ಹಂತ ಹಂತವಾಗಿ",
+    "hi": "परिणाम परीक्षण, चरण दर चरण"
+   },
+   "say": {
+    "en": "Segments: A plus 225, B plus 25, C minus 175, D minus 20, E minus 105. Profits add to 250. Losses add to 300. Take the bigger, 300. Ten percent is 30. A, C and E pass. B and D fail.",
+    "kn": "ವಿಭಾಗ: A ಪ್ಲಸ್ 225, B ಪ್ಲಸ್ 25, C ಮೈನಸ್ 175, D ಮೈನಸ್ 20, E ಮೈನಸ್ 105. ಲಾಭ ಒಟ್ಟು 250. ನಷ್ಟ ಒಟ್ಟು 300. ದೊಡ್ಡದು 300. ಹತ್ತು ಪ್ರತಿಶತ 30. A, C, E ಪಾಸ್. B, D ವಿಫಲ.",
+    "hi": "खंड: A धन 225, B धन 25, C ऋण 175, D ऋण 20, E ऋण 105। लाभ का योग 250। हानि का योग 300। बड़ा 300। दस प्रतिशत 30। A, C और E पास। B और D विफल।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Profits: A 225 + B 25",
+      "kn": "ಲಾಭ: A 225 + B 25",
+      "hi": "लाभ: A 225 + B 25"
+     },
+     "v": {
+      "en": "250",
+      "kn": "250",
+      "hi": "250"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Losses: C 175 + D 20 + E 105",
+      "kn": "ನಷ್ಟ: C 175 + D 20 + E 105",
+      "hi": "हानि: C 175 + D 20 + E 105"
+     },
+     "v": {
+      "en": "300",
+      "kn": "300",
+      "hi": "300"
+     }
+    },
+    {
+     "l": {
+      "en": "Threshold 10% of 300 → A, C, E pass",
+      "kn": "ಮಿತಿ 300 ರ 10% → A, C, E ಪಾಸ್",
+      "hi": "सीमा 300 का 10% → A, C, E पास"
+     },
+     "v": {
+      "en": "30",
+      "kn": "30",
+      "hi": "30"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "The 75% check",
+    "kn": "75% ಪರಿಶೀಲನೆ",
+    "hi": "75% जाँच"
+   },
+   "say": {
+    "en": "After the 10% tests, add up the external revenue of the reportable segments. If it is below seventy-five percent of the company's revenue, keep adding segments until you reach seventy-five percent. This test uses external revenue only.",
+    "kn": "10% ಪರೀಕ್ಷೆ ನಂತರ ವರದಿ ವಿಭಾಗಗಳ ಬಾಹ್ಯ ಆದಾಯ ಕೂಡಿಸಿ. ಕಂಪನಿ ಆದಾಯದ ಎಪ್ಪತ್ತೈದು ಪ್ರತಿಶತಕ್ಕಿಂತ ಕಡಿಮೆ ಇದ್ದರೆ, ಎಪ್ಪತ್ತೈದು ತಲುಪುವವರೆಗೆ ವಿಭಾಗ ಸೇರಿಸುತ್ತಿರಿ. ಈ ಪರೀಕ್ಷೆ ಬಾಹ್ಯ ಆದಾಯ ಮಾತ್ರ ಬಳಸುತ್ತದೆ.",
+    "hi": "10% परीक्षणों के बाद रिपोर्ट योग्य खंडों का बाहरी आगम जोड़िए। यदि यह कंपनी आगम के पचहत्तर प्रतिशत से कम है, तो पचहत्तर तक पहुँचने तक खंड जोड़ते रहिए। यह परीक्षण केवल बाहरी आगम लेता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Reportable segments' external revenue",
+      "kn": "ವರದಿ ವಿಭಾಗಗಳ ಬಾಹ್ಯ ಆದಾಯ",
+      "hi": "रिपोर्ट योग्य खंडों का बाहरी आगम"
+     },
+     "v": {
+      "en": "68%",
+      "kn": "68%",
+      "hi": "68%"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Add the next segment(s)",
+      "kn": "ಮುಂದಿನ ವಿಭಾಗ ಸೇರಿಸಿ",
+      "hi": "अगला खंड जोड़ें"
+     },
+     "v": {
+      "en": "+ 9%",
+      "kn": "+ 9%",
+      "hi": "+ 9%"
+     }
+    },
+    {
+     "l": {
+      "en": "Coverage reached",
+      "kn": "ತಲುಪಿದ ವ್ಯಾಪ್ತಿ",
+      "hi": "प्राप्त कवरेज"
+     },
+     "v": {
+      "en": "77% ✓",
+      "kn": "77% ✓",
+      "hi": "77% ✓"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Other rules to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಇತರ ನಿಯಮಗಳು",
+    "hi": "याद रखने योग्य अन्य नियम"
+   },
+   "say": {
+    "en": "A small segment can still be reported if management chooses; otherwise it goes into the reconciliation. A segment reportable last year stays reportable if it is still significant. Inter-segment transfers use the price the company actually uses.",
+    "kn": "ನಿರ್ವಹಣೆ ಬಯಸಿದರೆ ಸಣ್ಣ ವಿಭಾಗವನ್ನೂ ವರದಿ ಮಾಡಬಹುದು; ಇಲ್ಲದಿದ್ದರೆ ಅದು ಹೊಂದಾಣಿಕೆಗೆ ಹೋಗುತ್ತದೆ. ಕಳೆದ ವರ್ಷ ವರದಿಯಾದ ವಿಭಾಗ ಇನ್ನೂ ಮಹತ್ವದ್ದಾದರೆ ಮುಂದುವರಿಯುತ್ತದೆ. ಅಂತರ-ವಿಭಾಗ ವರ್ಗಾವಣೆ ಕಂಪನಿ ನಿಜವಾಗಿ ಬಳಸುವ ಬೆಲೆಯಲ್ಲಿ.",
+    "hi": "प्रबंधन चाहे तो छोटा खंड भी रिपोर्ट हो सकता है; अन्यथा वह समाधान में जाता है। पिछले वर्ष रिपोर्ट योग्य खंड अब भी महत्वपूर्ण हो तो जारी रहता है। अंतर-खंड हस्तांतरण उसी मूल्य पर जो कंपनी वास्तव में प्रयोग करती है।"
+   },
+   "items": [
+    {
+     "en": "Small segment → designate, or unallocated",
+     "kn": "ಸಣ್ಣ ವಿಭಾಗ → ಗೊತ್ತುಪಡಿಸಿ, ಅಥವಾ ಹಂಚದ ಅಂಶ",
+     "hi": "छोटा खंड → नामित करें, या अनावंटित"
+    },
+    {
+     "en": "Last year's segment → continues if significant",
+     "kn": "ಕಳೆದ ವರ್ಷದ ವಿಭಾಗ → ಮಹತ್ವದ್ದಾದರೆ ಮುಂದುವರಿಕೆ",
+     "hi": "पिछले वर्ष का खंड → महत्वपूर्ण हो तो जारी"
+    },
+    {
+     "en": "Transfers → actual pricing basis, disclosed",
+     "kn": "ವರ್ಗಾವಣೆ → ನಿಜ ಬೆಲೆ ಆಧಾರ, ಪ್ರಕಟಿತ",
+     "hi": "हस्तांतरण → वास्तविक मूल्य आधार, प्रकट"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा हेतु याद रखें"
+   },
+   "say": {
+    "en": "Three tests at ten percent, pass any one. One check at seventy-five percent, external revenue only. And never net profits against losses in the result test.",
+    "kn": "ಹತ್ತು ಪ್ರತಿಶತದ ಮೂರು ಪರೀಕ್ಷೆ, ಯಾವುದಾದರೂ ಒಂದು ಸಾಕು. ಎಪ್ಪತ್ತೈದು ಪ್ರತಿಶತದ ಒಂದು ಪರಿಶೀಲನೆ, ಬಾಹ್ಯ ಆದಾಯ ಮಾತ್ರ. ಫಲಿತಾಂಶ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಲಾಭ-ನಷ್ಟ ಎಂದೂ ಸರಿದೂಗಿಸಬೇಡಿ.",
+    "hi": "दस प्रतिशत के तीन परीक्षण, कोई एक पर्याप्त। पचहत्तर प्रतिशत की एक जाँच, केवल बाहरी आगम। और परिणाम परीक्षण में लाभ-हानि का कभी शुद्ध न करें।"
+   },
+   "items": [
+    {
+     "k": "10%",
+     "l": {
+      "en": "Revenue · result · assets (any one)",
+      "kn": "ಆದಾಯ · ಫಲಿತಾಂಶ · ಆಸ್ತಿ (ಯಾವುದಾದರೂ ಒಂದು)",
+      "hi": "आगम · परिणाम · परिसंपत्ति (कोई एक)"
+     }
+    },
+    {
+     "k": "75%",
+     "l": {
+      "en": "External revenue coverage",
+      "kn": "ಬಾಹ್ಯ ಆದಾಯ ವ್ಯಾಪ್ತಿ",
+      "hi": "बाहरी आगम कवरेज"
+     }
+    },
+    {
+     "k": "✗±",
+     "l": {
+      "en": "Never net profits and losses",
+      "kn": "ಲಾಭ-ನಷ್ಟ ಸರಿದೂಗಿಸಬೇಡಿ",
+      "hi": "लाभ-हानि का शुद्ध न करें"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "id": "p1-07",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "A deal with your own boss",
+    "kn": "ನಿಮ್ಮ ಬಾಸ್‌ನೊಂದಿಗೆ ವ್ಯವಹಾರ",
+    "hi": "अपने ही बॉस से सौदा"
+   },
+   "say": {
+    "en": "Narmada Limited sells ninety lakh rupees of goods to Ganga Limited. Ganga is fully owned by Narmada's managing director. Even at normal prices, users deserve to know. AS 18 does not stop such deals; it makes them visible.",
+    "kn": "ನರ್ಮದಾ ಲಿಮಿಟೆಡ್ ತೊಂಬತ್ತು ಲಕ್ಷ ರೂಪಾಯಿ ಸರಕನ್ನು ಗಂಗಾ ಲಿಮಿಟೆಡ್‌ಗೆ ಮಾರುತ್ತದೆ. ಗಂಗಾ ಸಂಪೂರ್ಣವಾಗಿ ನರ್ಮದಾದ ವ್ಯವಸ್ಥಾಪಕ ನಿರ್ದೇಶಕನದ್ದು. ಸಾಮಾನ್ಯ ಬೆಲೆಯಾದರೂ ಬಳಕೆದಾರರು ತಿಳಿಯಬೇಕು. AS 18 ಇಂತಹ ವ್ಯವಹಾರ ನಿಲ್ಲಿಸುವುದಿಲ್ಲ; ಅವನ್ನು ಕಾಣುವಂತೆ ಮಾಡುತ್ತದೆ.",
+    "hi": "नर्मदा लिमिटेड नब्बे लाख रुपये का माल गंगा लिमिटेड को बेचती है। गंगा पूरी तरह नर्मदा के प्रबंध निदेशक की है। सामान्य मूल्य पर भी उपयोगकर्ताओं को जानने का हक है। AS 18 ऐसे सौदे रोकता नहीं; उन्हें दिखाई देने योग्य बनाता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Hidden",
+     "kn": "ಮರೆಮಾಡಿದ",
+     "hi": "छिपा"
+    },
+    "p": {
+     "en": "Sales ₹90 L · just 'revenue'",
+     "kn": "ಮಾರಾಟ ₹90 ಲ · ಕೇವಲ 'ಆದಾಯ'",
+     "hi": "बिक्री ₹90 लाख · केवल 'आगम'"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Disclosed",
+     "kn": "ಪ್ರಕಟಿತ",
+     "hi": "प्रकट"
+    },
+    "p": {
+     "en": "Sales ₹90 L to Ganga Ltd., owned by our MD",
+     "kn": "ನಮ್ಮ MD ಒಡೆತನದ ಗಂಗಾ ಲಿ.ಗೆ ₹90 ಲ ಮಾರಾಟ",
+     "hi": "हमारे MD के स्वामित्व वाली गंगा लि. को ₹90 लाख बिक्री"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The test: control or significant influence",
+    "kn": "ಪರೀಕ್ಷೆ: ನಿಯಂತ್ರಣ ಅಥವಾ ಗಮನಾರ್ಹ ಪ್ರಭಾವ",
+    "hi": "परीक्षण: नियंत्रण या महत्वपूर्ण प्रभाव"
+   },
+   "say": {
+    "en": "Ask one question: at any time in the year, could one party control the other, or significantly influence its decisions? Control means more than half the votes, or control of the board, or twenty percent plus power to direct policies. Twenty percent alone is presumed to be significant influence.",
+    "kn": "ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿ: ವರ್ಷದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ಒಂದು ಪಕ್ಷ ಇನ್ನೊಂದನ್ನು ನಿಯಂತ್ರಿಸಬಹುದೇ, ಅಥವಾ ಅದರ ನಿರ್ಧಾರಗಳನ್ನು ಗಮನಾರ್ಹವಾಗಿ ಪ್ರಭಾವಿಸಬಹುದೇ? ನಿಯಂತ್ರಣ ಎಂದರೆ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ, ಅಥವಾ ಮಂಡಳಿ ನಿಯಂತ್ರಣ, ಅಥವಾ ಇಪ್ಪತ್ತು ಪ್ರತಿಶತ ಜೊತೆಗೆ ನೀತಿ ನಿರ್ದೇಶನ ಅಧಿಕಾರ. ಇಪ್ಪತ್ತು ಪ್ರತಿಶತ ಮಾತ್ರ ಇದ್ದರೆ ಗಮನಾರ್ಹ ಪ್ರಭಾವ ಎಂದು ಭಾವಿಸಲಾಗುತ್ತದೆ.",
+    "hi": "एक प्रश्न पूछिए: वर्ष में किसी भी समय क्या एक पक्ष दूसरे को नियंत्रित कर सकता था, या उसके निर्णयों पर महत्वपूर्ण प्रभाव डाल सकता था? नियंत्रण का अर्थ है आधे से अधिक मत, या बोर्ड पर नियंत्रण, या बीस प्रतिशत के साथ नीति निर्देशन की शक्ति। केवल बीस प्रतिशत को महत्वपूर्ण प्रभाव माना जाता है।"
+   },
+   "items": [
+    {
+     "en": "Control: >50% · board · 20% + power",
+     "kn": "ನಿಯಂತ್ರಣ: >50% · ಮಂಡಳಿ · 20% + ಅಧಿಕಾರ",
+     "hi": "नियंत्रण: >50% · बोर्ड · 20% + शक्ति"
+    },
+    {
+     "en": "Significant influence: 20% presumed",
+     "kn": "ಗಮನಾರ್ಹ ಪ್ರಭಾವ: 20% ಊಹೆ",
+     "hi": "महत्वपूर्ण प्रभाव: 20% पर माना"
+    },
+    {
+     "en": "Any time in the year → related",
+     "kn": "ವರ್ಷದ ಯಾವುದೇ ಸಮಯ → ಸಂಬಂಧಿತ",
+     "hi": "वर्ष में कभी भी → संबंधित"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Five related party relationships",
+    "kn": "ಐದು ಸಂಬಂಧಿತ ಪಕ್ಷ ಸಂಬಂಧಗಳು",
+    "hi": "पाँच संबंधित पक्ष संबंध"
+   },
+   "say": {
+    "en": "AS 18 covers only five relationships. Group companies: holding, subsidiary, fellow subsidiary. Associates and joint ventures. Individuals with control or influence, and their relatives. Key management personnel and their relatives. And enterprises influenced by those individuals.",
+    "kn": "AS 18 ಐದು ಸಂಬಂಧಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಳ್ಳುತ್ತದೆ. ಗುಂಪು ಕಂಪನಿಗಳು: ಹೋಲ್ಡಿಂಗ್, ಅಂಗಸಂಸ್ಥೆ, ಸಹ-ಅಂಗಸಂಸ್ಥೆ. ಸಹವರ್ತಿ ಮತ್ತು ಜಂಟಿ ಉದ್ಯಮ. ನಿಯಂತ್ರಣ ಅಥವಾ ಪ್ರಭಾವ ಇರುವ ವ್ಯಕ್ತಿಗಳು ಮತ್ತು ಸಂಬಂಧಿಕರು. ಪ್ರಮುಖ ನಿರ್ವಹಣಾ ಸಿಬ್ಬಂದಿ ಮತ್ತು ಸಂಬಂಧಿಕರು. ಮತ್ತು ಆ ವ್ಯಕ್ತಿಗಳ ಪ್ರಭಾವದ ಉದ್ಯಮಗಳು.",
+    "hi": "AS 18 केवल पाँच संबंध लेता है। समूह कंपनियाँ: धारक, सहायक, सह-सहायक। सहयोगी और संयुक्त उद्यम। नियंत्रण या प्रभाव वाले व्यक्ति और उनके संबंधी। प्रमुख प्रबंधन कार्मिक और उनके संबंधी। और उन व्यक्तियों से प्रभावित उद्यम।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Holding · subsidiary · fellow subsidiary",
+      "kn": "ಹೋಲ್ಡಿಂಗ್ · ಅಂಗಸಂಸ್ಥೆ · ಸಹ-ಅಂಗಸಂಸ್ಥೆ",
+      "hi": "धारक · सहायक · सह-सहायक"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Associates · joint ventures",
+      "kn": "ಸಹವರ್ತಿ · ಜಂಟಿ ಉದ್ಯಮ",
+      "hi": "सहयोगी · संयुक्त उद्यम"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Controlling individuals + relatives",
+      "kn": "ನಿಯಂತ್ರಕ ವ್ಯಕ್ತಿಗಳು + ಸಂಬಂಧಿಕರು",
+      "hi": "नियंत्रक व्यक्ति + संबंधी"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "KMP + relatives",
+      "kn": "KMP + ಸಂಬಂಧಿಕರು",
+      "hi": "KMP + संबंधी"
+     }
+    },
+    {
+     "k": "5",
+     "l": {
+      "en": "Enterprises influenced by 3 or 4",
+      "kn": "3 ಅಥವಾ 4 ಪ್ರಭಾವದ ಉದ್ಯಮಗಳು",
+      "hi": "3 या 4 से प्रभावित उद्यम"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "KMP and the seven relatives",
+    "kn": "KMP ಮತ್ತು ಏಳು ಸಂಬಂಧಿಕರು",
+    "hi": "KMP और सात संबंधी"
+   },
+   "say": {
+    "en": "Key management personnel are those who plan, direct and control: the managing director, a whole-time director, or the manager. A relative means only seven people: spouse, son, daughter, brother, sister, father and mother.",
+    "kn": "ಯೋಜಿಸುವ, ನಿರ್ದೇಶಿಸುವ, ನಿಯಂತ್ರಿಸುವವರು ಪ್ರಮುಖ ನಿರ್ವಹಣಾ ಸಿಬ್ಬಂದಿ: ವ್ಯವಸ್ಥಾಪಕ ನಿರ್ದೇಶಕ, ಪೂರ್ಣಾವಧಿ ನಿರ್ದೇಶಕ ಅಥವಾ ಮ್ಯಾನೇಜರ್. ಸಂಬಂಧಿಕ ಎಂದರೆ ಏಳು ಜನ ಮಾತ್ರ: ಪತಿ/ಪತ್ನಿ, ಮಗ, ಮಗಳು, ಸಹೋದರ, ಸಹೋದರಿ, ತಂದೆ, ತಾಯಿ.",
+    "hi": "प्रमुख प्रबंधन कार्मिक वे हैं जो योजना, निर्देशन और नियंत्रण करते हैं: प्रबंध निदेशक, पूर्णकालिक निदेशक या प्रबंधक। संबंधी का अर्थ केवल सात लोग: पति/पत्नी, पुत्र, पुत्री, भाई, बहन, पिता और माता।"
+   },
+   "items": [
+    {
+     "k": "KMP",
+     "l": {
+      "en": "MD · whole-time director · manager",
+      "kn": "MD · ಪೂರ್ಣಾವಧಿ ನಿರ್ದೇಶಕ · ಮ್ಯಾನೇಜರ್",
+      "hi": "MD · पूर्णकालिक निदेशक · प्रबंधक"
+     }
+    },
+    {
+     "k": "7",
+     "l": {
+      "en": "Spouse, son, daughter, brother, sister, father, mother",
+      "kn": "ಪತಿ/ಪತ್ನಿ, ಮಗ, ಮಗಳು, ಸಹೋದರ, ಸಹೋದರಿ, ತಂದೆ, ತಾಯಿ",
+      "hi": "पति/पत्नी, पुत्र, पुत्री, भाई, बहन, पिता, माता"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Non-executive director is not KMP by title alone",
+      "kn": "ಕಾರ್ಯನಿರ್ವಾಹಕವಲ್ಲದ ನಿರ್ದೇಶಕ ಹುದ್ದೆಯಿಂದ ಮಾತ್ರ KMP ಅಲ್ಲ",
+      "hi": "गैर-कार्यकारी निदेशक केवल पद से KMP नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Not related merely because…",
+    "kn": "ಕೇವಲ ಇದರಿಂದ ಸಂಬಂಧಿತವಲ್ಲ…",
+    "hi": "केवल इससे संबंधित नहीं…"
+   },
+   "say": {
+    "en": "Some connections look close but do not count on their own. A common director, a big supplier, a lending bank, a trade union, the electricity board, a government department. But if a bank also owns twenty-three percent of the shares, it becomes related because of the shares.",
+    "kn": "ಕೆಲವು ಸಂಪರ್ಕಗಳು ಹತ್ತಿರ ಕಾಣುತ್ತವೆ, ಆದರೆ ತಾವಾಗಿ ಲೆಕ್ಕಕ್ಕೆ ಬರುವುದಿಲ್ಲ. ಸಾಮಾನ್ಯ ನಿರ್ದೇಶಕ, ದೊಡ್ಡ ಪೂರೈಕೆದಾರ, ಸಾಲ ನೀಡುವ ಬ್ಯಾಂಕ್, ಕಾರ್ಮಿಕ ಸಂಘ, ವಿದ್ಯುತ್ ಮಂಡಳಿ, ಸರ್ಕಾರಿ ಇಲಾಖೆ. ಆದರೆ ಬ್ಯಾಂಕ್ ಇಪ್ಪತ್ತಮೂರು ಪ್ರತಿಶತ ಷೇರು ಹೊಂದಿದ್ದರೆ, ಷೇರಿನಿಂದ ಸಂಬಂಧಿತವಾಗುತ್ತದೆ.",
+    "hi": "कुछ जुड़ाव निकट दिखते हैं पर अपने आप में नहीं गिने जाते। समान निदेशक, बड़ा आपूर्तिकर्ता, ऋण देने वाला बैंक, श्रमिक संघ, बिजली बोर्ड, सरकारी विभाग। पर यदि बैंक के पास तेईस प्रतिशत शेयर भी हों, तो शेयरों के कारण वह संबंधित हो जाता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Common director (no influence on mutual dealings)",
+      "kn": "ಸಾಮಾನ್ಯ ನಿರ್ದೇಶಕ (ಪರಸ್ಪರ ವ್ಯವಹಾರದ ಮೇಲೆ ಪ್ರಭಾವ ಇಲ್ಲ)",
+      "hi": "समान निदेशक (आपसी लेन-देन पर प्रभाव नहीं)"
+     },
+     "v": {
+      "en": "✗",
+      "kn": "✗",
+      "hi": "✗"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Supplier of 70% of goods",
+      "kn": "70% ಸರಕು ಪೂರೈಕೆದಾರ",
+      "hi": "70% माल आपूर्तिकर्ता"
+     },
+     "v": {
+      "en": "✗",
+      "kn": "✗",
+      "hi": "✗"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Bank: normal loan only",
+      "kn": "ಬ್ಯಾಂಕ್: ಸಾಮಾನ್ಯ ಸಾಲ ಮಾತ್ರ",
+      "hi": "बैंक: केवल सामान्य ऋण"
+     },
+     "v": {
+      "en": "✗",
+      "kn": "✗",
+      "hi": "✗"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Bank with 23% shares + loan",
+      "kn": "23% ಷೇರು + ಸಾಲದ ಬ್ಯಾಂಕ್",
+      "hi": "23% शेयर + ऋण वाला बैंक"
+     },
+     "v": {
+      "en": "✓ related",
+      "kn": "✓ related",
+      "hi": "✓ related"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Confidentiality: which kind counts?",
+    "kn": "ಗೌಪ್ಯತೆ: ಯಾವುದು ಲೆಕ್ಕಕ್ಕೆ?",
+    "hi": "गोपनीयता: कौन-सी गिनी जाती है?"
+   },
+   "say": {
+    "en": "A bank's legal duty to keep customer dealings secret is a valid reason to skip disclosure. A confidentiality clause in a customer contract is not. ABC Limited must still disclose.",
+    "kn": "ಗ್ರಾಹಕ ವ್ಯವಹಾರ ಗೌಪ್ಯವಾಗಿಡುವ ಬ್ಯಾಂಕಿನ ಕಾನೂನು ಕರ್ತವ್ಯ ಪ್ರಕಟಣೆ ಬಿಡಲು ಮಾನ್ಯ ಕಾರಣ. ಗ್ರಾಹಕ ಒಪ್ಪಂದದ ಗೌಪ್ಯತೆ ಷರತ್ತು ಅಲ್ಲ. ABC ಲಿಮಿಟೆಡ್ ಪ್ರಕಟಿಸಲೇಬೇಕು.",
+    "hi": "ग्राहक लेन-देन गुप्त रखने का बैंक का वैधानिक कर्तव्य प्रकटीकरण छोड़ने का मान्य कारण है। ग्राहक अनुबंध का गोपनीयता खंड नहीं। ABC लिमिटेड को फिर भी प्रकट करना होगा।"
+   },
+   "left": {
+    "h": {
+     "en": "Commercial contract clause",
+     "kn": "ವಾಣಿಜ್ಯ ಒಪ್ಪಂದ ಷರತ್ತು",
+     "hi": "वाणिज्यिक अनुबंध खंड"
+    },
+    "p": {
+     "en": "No exemption · disclose",
+     "kn": "ವಿನಾಯಿತಿ ಇಲ್ಲ · ಪ್ರಕಟಿಸಿ",
+     "hi": "छूट नहीं · प्रकट करें"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Statute / regulator",
+     "kn": "ಕಾನೂನು / ನಿಯಂತ್ರಕ",
+     "hi": "विधि / नियामक"
+    },
+    "p": {
+     "en": "Exempt (e.g. bank secrecy)",
+     "kn": "ವಿನಾಯಿತಿ (ಉದಾ: ಬ್ಯಾಂಕ್ ಗೌಪ್ಯತೆ)",
+     "hi": "छूट (जैसे बैंक गोपनीयता)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "What to disclose",
+    "kn": "ಏನನ್ನು ಪ್ರಕಟಿಸಬೇಕು",
+    "hi": "क्या प्रकट करें"
+   },
+   "say": {
+    "en": "Where control exists, give the name and the relationship, even if nothing was traded. Where there were transactions, give the name, the relationship, the nature and volume of the deals, balances outstanding with bad debt provisions, and amounts written off. A transaction counts even if no price was charged.",
+    "kn": "ನಿಯಂತ್ರಣ ಇರುವಲ್ಲಿ ಏನೂ ವ್ಯಾಪಾರವಾಗದಿದ್ದರೂ ಹೆಸರು ಮತ್ತು ಸಂಬಂಧ ನೀಡಿ. ವ್ಯವಹಾರಗಳಾಗಿದ್ದರೆ ಹೆಸರು, ಸಂಬಂಧ, ವ್ಯವಹಾರದ ಸ್ವರೂಪ ಮತ್ತು ಪ್ರಮಾಣ, ಬಾಕಿ ಮತ್ತು ಸಂಶಯಾಸ್ಪದ ಸಾಲ ಪ್ರಾವಧಾನ, ಬರೆದು ತೆಗೆದ ಮೊತ್ತ ನೀಡಿ. ಬೆಲೆ ಇಲ್ಲದಿದ್ದರೂ ವ್ಯವಹಾರ ಲೆಕ್ಕಕ್ಕೆ ಬರುತ್ತದೆ.",
+    "hi": "जहाँ नियंत्रण है वहाँ नाम और संबंध दें, भले कोई व्यापार न हुआ हो। लेन-देन हुए हों तो नाम, संबंध, सौदों की प्रकृति और मात्रा, बकाया व संदिग्ध ऋण प्रावधान, और अपलिखित राशि दें। मूल्य न लिया गया हो तब भी लेन-देन गिना जाता है।"
+   },
+   "items": [
+    {
+     "en": "Control → name + relationship, always",
+     "kn": "ನಿಯಂತ್ರಣ → ಹೆಸರು + ಸಂಬಂಧ, ಯಾವಾಗಲೂ",
+     "hi": "नियंत्रण → नाम + संबंध, सदा"
+    },
+    {
+     "en": "Transactions → nature, volume, balances",
+     "kn": "ವ್ಯವಹಾರ → ಸ್ವರೂಪ, ಪ್ರಮಾಣ, ಬಾಕಿ",
+     "hi": "लेन-देन → प्रकृति, मात्रा, बकाया"
+    },
+    {
+     "en": "Doubtful debts and write-offs",
+     "kn": "ಸಂಶಯಾಸ್ಪದ ಸಾಲ ಮತ್ತು ಬರೆದು ತೆಗೆದದ್ದು",
+     "hi": "संदिग्ध ऋण और अपलेखन"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Two clocks in one year",
+    "kn": "ಒಂದು ವರ್ಷದಲ್ಲಿ ಎರಡು ಗಡಿಯಾರ",
+    "hi": "एक वर्ष में दो घड़ियाँ"
+   },
+   "say": {
+    "en": "P Limited held twenty-two percent of Q until thirtieth June, then sold it. Q is a related party for this year. But only the five lakh of sales up to June are disclosed. The fifteen lakh after June are ordinary sales.",
+    "kn": "P ಲಿಮಿಟೆಡ್ ಜೂನ್ ಮೂವತ್ತರವರೆಗೆ Q ನ ಇಪ್ಪತ್ತೆರಡು ಪ್ರತಿಶತ ಹೊಂದಿತ್ತು, ನಂತರ ಮಾರಿತು. ಈ ವರ್ಷಕ್ಕೆ Q ಸಂಬಂಧಿತ ಪಕ್ಷ. ಆದರೆ ಜೂನ್‌ವರೆಗಿನ ಐದು ಲಕ್ಷ ಮಾರಾಟ ಮಾತ್ರ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ. ಜೂನ್ ನಂತರದ ಹದಿನೈದು ಲಕ್ಷ ಸಾಮಾನ್ಯ ಮಾರಾಟ.",
+    "hi": "P लिमिटेड के पास तीस जून तक Q का बाईस प्रतिशत था, फिर बेच दिया। इस वर्ष के लिए Q संबंधित पक्ष है। पर जून तक की पाँच लाख की बिक्री ही प्रकट होगी। जून के बाद की पंद्रह लाख सामान्य बिक्री है।"
+   },
+   "items": [
+    {
+     "y": "1 Apr",
+     "l": {
+      "en": "P holds 22% of Q · related",
+      "kn": "P ಬಳಿ Q ನ 22% · ಸಂಬಂಧಿತ",
+      "hi": "P के पास Q का 22% · संबंधित"
+     }
+    },
+    {
+     "y": "30 Jun",
+     "l": {
+      "en": "Stake sold · sales so far ₹5 L → disclose",
+      "kn": "ಪಾಲು ಮಾರಾಟ · ಇದುವರೆಗೆ ₹5 ಲ → ಪ್ರಕಟಿಸಿ",
+      "hi": "हिस्सा बेचा · अब तक ₹5 लाख → प्रकट करें"
+     }
+    },
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Later sales ₹15 L → not disclosed",
+      "kn": "ನಂತರದ ₹15 ಲ → ಪ್ರಕಟಿಸಬೇಕಿಲ್ಲ",
+      "hi": "बाद की ₹15 लाख → प्रकट नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा हेतु याद रखें"
+   },
+   "say": {
+    "en": "Related if control or significant influence at any time in the year. Price or no price, it is a transaction. Disclose transactions only while the relationship lasted. And watch the word merely in the not-related list.",
+    "kn": "ವರ್ಷದ ಯಾವುದೇ ಸಮಯದಲ್ಲಿ ನಿಯಂತ್ರಣ ಅಥವಾ ಗಮನಾರ್ಹ ಪ್ರಭಾವ ಇದ್ದರೆ ಸಂಬಂಧಿತ. ಬೆಲೆ ಇರಲಿ ಇಲ್ಲದಿರಲಿ ವ್ಯವಹಾರ. ಸಂಬಂಧ ಇದ್ದಾಗಿನ ವ್ಯವಹಾರ ಮಾತ್ರ ಪ್ರಕಟಿಸಿ. ಸಂಬಂಧಿತವಲ್ಲದವರ ಪಟ್ಟಿಯಲ್ಲಿ 'ಕೇವಲ' ಪದ ಗಮನಿಸಿ.",
+    "hi": "वर्ष में कभी भी नियंत्रण या महत्वपूर्ण प्रभाव हो तो संबंधित। मूल्य हो या न हो, लेन-देन है। केवल संबंध रहने तक के लेन-देन प्रकट करें। और असंबंधित सूची में 'केवल' शब्द पर ध्यान दें।"
+   },
+   "items": [
+    {
+     "k": "20%",
+     "l": {
+      "en": "Significant influence presumed",
+      "kn": "ಗಮನಾರ್ಹ ಪ್ರಭಾವ ಊಹೆ",
+      "hi": "महत्वपूर्ण प्रभाव माना"
+     }
+    },
+    {
+     "k": "₹0",
+     "l": {
+      "en": "No price, still a transaction",
+      "kn": "ಬೆಲೆ ಇಲ್ಲದಿದ್ದರೂ ವ್ಯವಹಾರ",
+      "hi": "मूल्य नहीं, फिर भी लेन-देन"
+     }
+    },
+    {
+     "k": "⏱",
+     "l": {
+      "en": "Only while related",
+      "kn": "ಸಂಬಂಧ ಇದ್ದಾಗ ಮಾತ್ರ",
+      "hi": "केवल संबंध रहते"
+     }
+    }
+   ]
+  }
+ ]
+}
