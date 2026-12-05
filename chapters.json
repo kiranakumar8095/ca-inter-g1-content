@@ -348,7 +348,7 @@
   "title": "Prospectus & Allotment of Securities",
   "pages": 66,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-04",
@@ -483,7 +483,7 @@
   "title": "Salaries",
   "pages": 145,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-04",

@@ -1,0 +1,459 @@
+{
+ "id": "p3a-03",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Salary or not?",
+    "kn": "ಸಂಬಳವೇ ಅಲ್ಲವೇ?",
+    "hi": "वेतन या नहीं?"
+   },
+   "say": {
+    "en": "Salary needs an employer and an employee. An actress on the payroll of a film company earns salary. The same actress taking fees directly from producers earns professional income. A partner's salary from the firm is business income, and an MP's pay is income from other sources.",
+    "kn": "ಸಂಬಳಕ್ಕೆ ಉದ್ಯೋಗದಾತ ಮತ್ತು ಉದ್ಯೋಗಿ ಬೇಕು. ಚಲನಚಿತ್ರ ಕಂಪನಿಯ ವೇತನ ಪಟ್ಟಿಯಲ್ಲಿರುವ ನಟಿ ಸಂಬಳ ಗಳಿಸುತ್ತಾರೆ. ಅದೇ ನಟಿ ನಿರ್ಮಾಪಕರಿಂದ ನೇರ ಶುಲ್ಕ ಪಡೆದರೆ ವೃತ್ತಿ ಆದಾಯ. ಪಾಲುದಾರನ ಸಂಬಳ ವ್ಯವಹಾರ ಆದಾಯ, ಸಂಸದರ ಸಂಭಾವನೆ ಇತರ ಮೂಲಗಳ ಆದಾಯ.",
+    "hi": "वेतन के लिए नियोक्ता और कर्मचारी चाहिए। फ़िल्म कंपनी के वेतन-पत्र पर अभिनेत्री वेतन कमाती है। वही अभिनेत्री निर्माताओं से सीधे फीस ले तो पेशेवर आय। साझेदार का फर्म से वेतन व्यवसाय आय है, और सांसद का पारिश्रमिक अन्य स्रोतों से आय।"
+   },
+   "left": {
+    "h": {
+     "en": "Not salary",
+     "kn": "ಸಂಬಳ ಅಲ್ಲ",
+     "hi": "वेतन नहीं"
+    },
+    "p": {
+     "en": "Partner · MP · fees from producers",
+     "kn": "ಪಾಲುದಾರ · ಸಂಸದ · ನಿರ್ಮಾಪಕರ ಶುಲ್ಕ",
+     "hi": "साझेदार · सांसद · निर्माताओं से फीस"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Salary",
+     "kn": "ಸಂಬಳ",
+     "hi": "वेतन"
+    },
+    "p": {
+     "en": "Employer–employee · full or part time",
+     "kn": "ಉದ್ಯೋಗದಾತ–ಉದ್ಯೋಗಿ · ಪೂರ್ಣ ಅಥವಾ ಅರೆಕಾಲಿಕ",
+     "hi": "नियोक्ता–कर्मचारी · पूर्ण या अंशकालिक"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The salary chapter in five sections",
+    "kn": "ಐದು ಸೆಕ್ಷನ್‌ಗಳಲ್ಲಿ ಸಂಬಳ ಅಧ್ಯಾಯ",
+    "hi": "पाँच धाराओं में वेतन अध्याय"
+   },
+   "say": {
+    "en": "Section fifteen charges salary on due or receipt basis, whichever is earlier. Section sixteen says what salary includes. Section seventeen values perquisites. Section eighteen covers profits in lieu of salary. Section nineteen gives the deductions.",
+    "kn": "ಸೆಕ್ಷನ್ ಹದಿನೈದು ಬಾಕಿ ಅಥವಾ ಸ್ವೀಕೃತಿ, ಯಾವುದು ಮೊದಲೋ ಅದರಲ್ಲಿ ತೆರಿಗೆ ವಿಧಿಸುತ್ತದೆ. ಹದಿನಾರು ಸಂಬಳದಲ್ಲಿ ಏನಿದೆ ಎನ್ನುತ್ತದೆ. ಹದಿನೇಳು ಪರ್ಕ್ವಿಸಿಟ್ ಮೌಲ್ಯ. ಹದಿನೆಂಟು ಸಂಬಳದ ಬದಲಿಗೆ ಲಾಭ. ಹತ್ತೊಂಬತ್ತು ಕಡಿತಗಳು.",
+    "hi": "धारा पंद्रह देय या प्राप्ति, जो पहले हो, पर कर लगाती है। सोलह बताती है वेतन में क्या है। सत्रह परिलब्धियों का मूल्य। अठारह वेतन के बदले लाभ। उन्नीस कटौतियाँ देती है।"
+   },
+   "items": [
+    {
+     "en": "s. 15 · charge: due or receipt, earlier",
+     "kn": "15 · ತೆರಿಗೆ: ಬಾಕಿ/ಸ್ವೀಕೃತಿ, ಮೊದಲು",
+     "hi": "15 · प्रभार: देय/प्राप्ति, पहले"
+    },
+    {
+     "en": "s. 16 · meaning of salary",
+     "kn": "16 · ಸಂಬಳದ ಅರ್ಥ",
+     "hi": "16 · वेतन का अर्थ"
+    },
+    {
+     "en": "s. 17 · perquisites",
+     "kn": "17 · ಪರ್ಕ್ವಿಸಿಟ್",
+     "hi": "17 · परिलब्धियाँ"
+    },
+    {
+     "en": "s. 18 · profits in lieu",
+     "kn": "18 · ಬದಲಿ ಲಾಭ",
+     "hi": "18 · बदले में लाभ"
+    },
+    {
+     "en": "s. 19 · deductions",
+     "kn": "19 · ಕಡಿತಗಳು",
+     "hi": "19 · कटौतियाँ"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Which year is it taxed?",
+    "kn": "ಯಾವ ವರ್ಷ ತೆರಿಗೆ?",
+    "hi": "किस वर्ष कर?"
+   },
+   "say": {
+    "en": "April twenty twenty-seven salary drawn in advance in March is taxed in tax year twenty-six twenty-seven, because receipt came first. March salary received late in April stays in the March year, because it was due then.",
+    "kn": "ಮಾರ್ಚ್‌ನಲ್ಲಿ ಮುಂಗಡವಾಗಿ ಪಡೆದ ಏಪ್ರಿಲ್ 2027 ಸಂಬಳ T.Y. 2026-27 ರಲ್ಲಿ, ಏಕೆಂದರೆ ಸ್ವೀಕೃತಿ ಮೊದಲು. ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ತಡವಾಗಿ ಪಡೆದ ಮಾರ್ಚ್ ಸಂಬಳ ಮಾರ್ಚ್ ವರ್ಷದಲ್ಲೇ, ಏಕೆಂದರೆ ಆಗ ಬಾಕಿ.",
+    "hi": "मार्च में अग्रिम लिया अप्रैल 2027 का वेतन T.Y. 2026-27 में, क्योंकि प्राप्ति पहले हुई। अप्रैल में देर से मिला मार्च का वेतन मार्च वाले वर्ष में ही, क्योंकि तब देय था।"
+   },
+   "items": [
+    {
+     "y": "Mar 2027",
+     "l": {
+      "en": "Due: March salary · received: April advance",
+      "kn": "ಬಾಕಿ: ಮಾರ್ಚ್ ಸಂಬಳ · ಸ್ವೀಕೃತಿ: ಏಪ್ರಿಲ್ ಮುಂಗಡ",
+      "hi": "देय: मार्च वेतन · प्राप्त: अप्रैल अग्रिम"
+     }
+    },
+    {
+     "y": "T.Y. 26-27",
+     "l": {
+      "en": "Both taxed here (earlier of due or receipt)",
+      "kn": "ಎರಡೂ ಇಲ್ಲಿ ತೆರಿಗೆ (ಬಾಕಿ/ಸ್ವೀಕೃತಿ ಮೊದಲು)",
+      "hi": "दोनों यहीं कर-योग्य (देय/प्राप्ति जो पहले)"
+     }
+    },
+    {
+     "y": "T.Y. 27-28",
+     "l": {
+      "en": "Not taxed again · s. 157 relief if rate rises",
+      "kn": "ಮತ್ತೆ ತೆರಿಗೆ ಇಲ್ಲ · ದರ ಏರಿದರೆ 157 ಪರಿಹಾರ",
+      "hi": "दोबारा कर नहीं · दर बढ़े तो 157 राहत"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "HRA exemption: Raj Kumar, Kanpur",
+    "kn": "HRA ವಿನಾಯಿತಿ: ರಾಜ್ ಕುಮಾರ್, ಕಾನ್ಪುರ",
+    "hi": "HRA छूट: राज कुमार, कानपुर"
+   },
+   "say": {
+    "en": "Raj Kumar opted out of the default regime. He gets HRA of one lakh eighty thousand a year. Rent minus ten percent of salary is one lakh thirty-six thousand eight hundred, the least of the three. So forty-three thousand two hundred is taxable. In the default regime the whole HRA would be taxable.",
+    "kn": "ರಾಜ್ ಕುಮಾರ್ ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿಯಿಂದ ಹೊರಬಂದಿದ್ದಾರೆ. ವರ್ಷಕ್ಕೆ ಒಂದು ಲಕ್ಷ ಎಂಬತ್ತು ಸಾವಿರ HRA. ಬಾಡಿಗೆ ಕಳೆ ಸಂಬಳದ ಹತ್ತು ಪ್ರತಿಶತ ಒಂದು ಲಕ್ಷ ಮೂವತ್ತಾರು ಸಾವಿರದ ಎಂಟು ನೂರು, ಮೂರರಲ್ಲಿ ಕನಿಷ್ಠ. ಆದ್ದರಿಂದ ನಲವತ್ತಮೂರು ಸಾವಿರದ ಇನ್ನೂರು ತೆರಿಗೆ. ಡೀಫಾಲ್ಟ್‌ನಲ್ಲಿ ಪೂರ್ಣ HRA ತೆರಿಗೆ.",
+    "hi": "राज कुमार डिफ़ॉल्ट व्यवस्था से बाहर हैं। वर्ष का HRA एक लाख अस्सी हज़ार। किराया घटा वेतन का दस प्रतिशत एक लाख छत्तीस हज़ार आठ सौ, तीनों में न्यूनतम। अतः तैंतालीस हज़ार दो सौ कर-योग्य। डिफ़ॉल्ट में पूरा HRA कर-योग्य होता।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "HRA received",
+      "kn": "ಪಡೆದ HRA",
+      "hi": "प्राप्त HRA"
+     },
+     "v": {
+      "en": "₹1,80,000",
+      "kn": "₹1,80,000",
+      "hi": "₹1,80,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Rent ₹1,92,000 − 10% of salary ₹55,200",
+      "kn": "ಬಾಡಿಗೆ ₹1,92,000 − 10% ಸಂಬಳ ₹55,200",
+      "hi": "किराया ₹1,92,000 − 10% वेतन ₹55,200"
+     },
+     "v": {
+      "en": "₹1,36,800",
+      "kn": "₹1,36,800",
+      "hi": "₹1,36,800"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "40% of salary (not a metro)",
+      "kn": "ಸಂಬಳದ 40% (ಮೆಟ್ರೋ ಅಲ್ಲ)",
+      "hi": "वेतन का 40% (महानगर नहीं)"
+     },
+     "v": {
+      "en": "₹2,20,800",
+      "kn": "₹2,20,800",
+      "hi": "₹2,20,800"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Taxable HRA",
+      "kn": "ತೆರಿಗೆಯ HRA",
+      "hi": "कर-योग्य HRA"
+     },
+     "v": {
+      "en": "₹43,200",
+      "kn": "₹43,200",
+      "hi": "₹43,200"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Retirement benefits: the caps",
+    "kn": "ನಿವೃತ್ತಿ ಸೌಲಭ್ಯ: ಮಿತಿಗಳು",
+    "hi": "सेवानिवृत्ति लाभ: सीमाएँ"
+   },
+   "say": {
+    "en": "Under the new Act, retirement lump sums are deductions under section nineteen one, in both regimes. Government employees get full deduction. Others are capped: gratuity twenty lakh, leave encashment twenty-five lakh, retrenchment and voluntary retirement five lakh each.",
+    "kn": "ಹೊಸ ಕಾಯ್ದೆಯಲ್ಲಿ ನಿವೃತ್ತಿ ಒಟ್ಟು ಮೊತ್ತಗಳು ಸೆಕ್ಷನ್ ಹತ್ತೊಂಬತ್ತು ಒಂದರ ಕಡಿತಗಳು, ಎರಡೂ ಪದ್ಧತಿಯಲ್ಲಿ. ಸರ್ಕಾರಿ ಉದ್ಯೋಗಿಗೆ ಪೂರ್ಣ ಕಡಿತ. ಇತರರಿಗೆ ಮಿತಿ: ಗ್ರಾಚ್ಯುಟಿ ಇಪ್ಪತ್ತು ಲಕ್ಷ, ರಜೆ ನಗದೀಕರಣ ಇಪ್ಪತ್ತೈದು ಲಕ್ಷ, ರಿಟ್ರೆಂಚ್‌ಮೆಂಟ್ ಮತ್ತು ಸ್ವಯಂ ನಿವೃತ್ತಿ ತಲಾ ಐದು ಲಕ್ಷ.",
+    "hi": "नए अधिनियम में सेवानिवृत्ति की एकमुश्त राशियाँ धारा उन्नीस एक की कटौतियाँ हैं, दोनों व्यवस्थाओं में। सरकारी कर्मचारी को पूरी कटौती। अन्य पर सीमा: उपदान बीस लाख, अवकाश नकदीकरण पच्चीस लाख, छँटनी और स्वैच्छिक सेवानिवृत्ति पाँच-पाँच लाख।"
+   },
+   "items": [
+    {
+     "k": "₹20L",
+     "l": {
+      "en": "Gratuity (15/26 or ½ month rule)",
+      "kn": "ಗ್ರಾಚ್ಯುಟಿ (15/26 ಅಥವಾ ½ ತಿಂಗಳು)",
+      "hi": "उपदान (15/26 या ½ माह नियम)"
+     }
+    },
+    {
+     "k": "₹25L",
+     "l": {
+      "en": "Leave encashment on retirement",
+      "kn": "ನಿವೃತ್ತಿ ರಜೆ ನಗದೀಕರಣ",
+      "hi": "सेवानिवृत्ति पर अवकाश नकदीकरण"
+     }
+    },
+    {
+     "k": "₹5L",
+     "l": {
+      "en": "Retrenchment compensation",
+      "kn": "ರಿಟ್ರೆಂಚ್‌ಮೆಂಟ್ ಪರಿಹಾರ",
+      "hi": "छँटनी क्षतिपूर्ति"
+     }
+    },
+    {
+     "k": "₹5L",
+     "l": {
+      "en": "VRS · once in a life · no s. 157",
+      "kn": "VRS · ಜೀವನದಲ್ಲಿ ಒಮ್ಮೆ · 157 ಇಲ್ಲ",
+      "hi": "VRS · जीवन में एक बार · 157 नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Commuted pension: Mr. Sagar",
+    "kn": "ಕಮ್ಯೂಟೆಡ್ ಪಿಂಚಣಿ: ಶ್ರೀ ಸಾಗರ್",
+    "hi": "संराशीकृत पेंशन: श्री सागर"
+   },
+   "say": {
+    "en": "Mr. Sagar, a private employee who also got gratuity, commuted sixty percent of his pension for three lakh. The full value is five lakh. One third of that, one lakh sixty-six thousand six hundred sixty-seven, is deductible. The rest is taxable.",
+    "kn": "ಗ್ರಾಚ್ಯುಟಿಯನ್ನೂ ಪಡೆದ ಖಾಸಗಿ ಉದ್ಯೋಗಿ ಶ್ರೀ ಸಾಗರ್ ಅರವತ್ತು ಪ್ರತಿಶತ ಪಿಂಚಣಿಯನ್ನು ಮೂರು ಲಕ್ಷಕ್ಕೆ ಕಮ್ಯೂಟ್ ಮಾಡಿದರು. ಪೂರ್ಣ ಮೌಲ್ಯ ಐದು ಲಕ್ಷ. ಅದರ ಮೂರನೇ ಒಂದು, ಒಂದು ಲಕ್ಷ ಅರವತ್ತಾರು ಸಾವಿರದ ಆರು ನೂರ ಅರವತ್ತೇಳು, ಕಡಿತ. ಉಳಿದದ್ದು ತೆರಿಗೆ.",
+    "hi": "उपदान भी पाने वाले निजी कर्मचारी श्री सागर ने साठ प्रतिशत पेंशन तीन लाख में संराशीकृत की। पूर्ण मूल्य पाँच लाख। उसका एक-तिहाई, एक लाख छियासठ हज़ार छह सौ सड़सठ, कटौती योग्य। शेष कर-योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Commuted pension received (60%)",
+      "kn": "ಪಡೆದ ಕಮ್ಯೂಟೆಡ್ ಪಿಂಚಣಿ (60%)",
+      "hi": "प्राप्त संराशीकृत पेंशन (60%)"
+     },
+     "v": {
+      "en": "₹3,00,000",
+      "kn": "₹3,00,000",
+      "hi": "₹3,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Full value = 3,00,000 ÷ 60%",
+      "kn": "ಪೂರ್ಣ ಮೌಲ್ಯ = 3,00,000 ÷ 60%",
+      "hi": "पूर्ण मूल्य = 3,00,000 ÷ 60%"
+     },
+     "v": {
+      "en": "₹5,00,000",
+      "kn": "₹5,00,000",
+      "hi": "₹5,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Deduction: 1/3 (gratuity received)",
+      "kn": "ಕಡಿತ: 1/3 (ಗ್ರಾಚ್ಯುಟಿ ಪಡೆದಿದ್ದಾರೆ)",
+      "hi": "कटौती: 1/3 (उपदान मिला)"
+     },
+     "v": {
+      "en": "₹1,66,667",
+      "kn": "₹1,66,667",
+      "hi": "₹1,66,667"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Taxable",
+      "kn": "ತೆರಿಗೆ",
+      "hi": "कर-योग्य"
+     },
+     "v": {
+      "en": "₹1,33,333",
+      "kn": "₹1,33,333",
+      "hi": "₹1,33,333"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Perquisites: who pays?",
+    "kn": "ಪರ್ಕ್ವಿಸಿಟ್: ಯಾರು ತೆರಿಗೆ ಕೊಡುತ್ತಾರೆ?",
+    "hi": "परिलब्धियाँ: कर कौन दे?"
+   },
+   "say": {
+    "en": "Rent-free accommodation and the employee's own bills paid by the employer are taxed for everyone. Facilities like a car, a gardener or free education are taxed only for specified employees: directors, twenty percent holders, or those with monetary salary above four lakh.",
+    "kn": "ಉಚಿತ ವಸತಿ ಮತ್ತು ಉದ್ಯೋಗಿಯ ಸ್ವಂತ ಬಿಲ್ ಉದ್ಯೋಗದಾತ ಕೊಟ್ಟರೆ ಎಲ್ಲರಿಗೂ ತೆರಿಗೆ. ಕಾರು, ತೋಟಗಾರ, ಉಚಿತ ಶಿಕ್ಷಣದಂತಹ ಸೌಲಭ್ಯಗಳು ನಿರ್ದಿಷ್ಟ ಉದ್ಯೋಗಿಗೆ ಮಾತ್ರ: ನಿರ್ದೇಶಕರು, ಇಪ್ಪತ್ತು ಪ್ರತಿಶತ ಹೊಂದಿರುವವರು, ಅಥವಾ ನಾಲ್ಕು ಲಕ್ಷ ಮೀರಿದ ಹಣದ ಸಂಬಳದವರು.",
+    "hi": "किराया-मुक्त आवास और नियोक्ता द्वारा चुकाए कर्मचारी के अपने बिल सभी के लिए कर-योग्य। कार, माली या निःशुल्क शिक्षा जैसी सुविधाएँ केवल विनिर्दिष्ट कर्मचारियों पर: निदेशक, बीस प्रतिशत धारक, या चार लाख से अधिक मौद्रिक वेतन वाले।"
+   },
+   "left": {
+    "h": {
+     "en": "All employees",
+     "kn": "ಎಲ್ಲ ಉದ್ಯೋಗಿಗಳು",
+     "hi": "सभी कर्मचारी"
+    },
+    "p": {
+     "en": "Rent-free house · obligations paid · LIC premium",
+     "kn": "ಉಚಿತ ಮನೆ · ಹೊಣೆ ಪಾವತಿ · LIC ಪ್ರೀಮಿಯಂ",
+     "hi": "किराया-मुक्त मकान · दायित्व भुगतान · LIC प्रीमियम"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Specified only",
+     "kn": "ನಿರ್ದಿಷ್ಟರು ಮಾತ್ರ",
+     "hi": "केवल विनिर्दिष्ट"
+    },
+    "p": {
+     "en": "Car · servants · gas & power · education",
+     "kn": "ಕಾರು · ಸೇವಕರು · ಅನಿಲ ಮತ್ತು ವಿದ್ಯುತ್ · ಶಿಕ್ಷಣ",
+     "hi": "कार · नौकर · गैस व बिजली · शिक्षा"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Perquisite numbers to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಪರ್ಕ್ವಿಸಿಟ್ ಸಂಖ್ಯೆಗಳು",
+    "hi": "याद रखने योग्य परिलब्धि संख्याएँ"
+   },
+   "say": {
+    "en": "Company house in a big city: ten percent of salary. Car above one point six litres: seven thousand a month, plus three thousand for a driver. Loans up to two lakh, gifts under fifteen thousand, and meals up to two hundred are free. Employer's PF and NPS above seven and a half lakh is taxed.",
+    "kn": "ದೊಡ್ಡ ನಗರದಲ್ಲಿ ಕಂಪನಿ ಮನೆ: ಸಂಬಳದ ಹತ್ತು ಪ್ರತಿಶತ. ಒಂದು ಪಾಯಿಂಟ್ ಆರು ಲೀಟರ್ ಮೇಲಿನ ಕಾರು: ತಿಂಗಳಿಗೆ ಏಳು ಸಾವಿರ, ಚಾಲಕನಿಗೆ ಮೂರು ಸಾವಿರ ಹೆಚ್ಚು. ಎರಡು ಲಕ್ಷದವರೆಗಿನ ಸಾಲ, ಹದಿನೈದು ಸಾವಿರಕ್ಕಿಂತ ಕಡಿಮೆ ಉಡುಗೊರೆ, ಇನ್ನೂರುವರೆಗಿನ ಊಟ ಉಚಿತ. ಏಳೂವರೆ ಲಕ್ಷ ಮೀರಿದ ಉದ್ಯೋಗದಾತನ PF, NPS ತೆರಿಗೆ.",
+    "hi": "बड़े शहर में कंपनी का मकान: वेतन का दस प्रतिशत। एक दशमलव छह लीटर से बड़ी कार: सात हज़ार प्रति माह, चालक के तीन हज़ार अलग। दो लाख तक ऋण, पंद्रह हज़ार से कम उपहार, और दो सौ तक भोजन मुफ़्त। साढ़े सात लाख से अधिक नियोक्ता PF और NPS कर-योग्य।"
+   },
+   "items": [
+    {
+     "k": "10%",
+     "l": {
+      "en": "House, city > 40 lakh people",
+      "kn": "ಮನೆ, ನಗರ > 40 ಲಕ್ಷ ಜನ",
+      "hi": "मकान, शहर > 40 लाख लोग"
+     }
+    },
+    {
+     "k": "₹7k+3k",
+     "l": {
+      "en": "Car > 1.6 L + chauffeur, per month",
+      "kn": "ಕಾರು > 1.6 ಲೀ + ಚಾಲಕ, ತಿಂಗಳಿಗೆ",
+      "hi": "कार > 1.6 ली + चालक, प्रति माह"
+     }
+    },
+    {
+     "k": "₹2L",
+     "l": {
+      "en": "Loans up to this: no perquisite",
+      "kn": "ಇಷ್ಟರವರೆಗೆ ಸಾಲ: ಪರ್ಕ್ವಿಸಿಟ್ ಇಲ್ಲ",
+      "hi": "इतने तक ऋण: परिलब्धि नहीं"
+     }
+    },
+    {
+     "k": "₹15k",
+     "l": {
+      "en": "Gifts below this: no perquisite",
+      "kn": "ಇದಕ್ಕಿಂತ ಕಡಿಮೆ ಉಡುಗೊರೆ: ಇಲ್ಲ",
+      "hi": "इससे कम उपहार: परिलब्धि नहीं"
+     }
+    },
+    {
+     "k": "₹7.5L",
+     "l": {
+      "en": "Employer PF + NPS + superannuation cap",
+      "kn": "ಉದ್ಯೋಗದಾತ PF + NPS + ಸೂಪರ್‌ಆನ್ಯುಯೇಶನ್ ಮಿತಿ",
+      "hi": "नियोक्ता PF + NPS + अधिवर्षिता सीमा"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Goyal: default vs optional",
+    "kn": "ಶ್ರೀ ಗೋಯಲ್: ಡೀಫಾಲ್ಟ್ vs ಐಚ್ಛಿಕ",
+    "hi": "श्री गोयल: डिफ़ॉल्ट बनाम वैकल्पिक"
+   },
+   "say": {
+    "en": "Mr. Goyal's gross salary is seven lakh sixteen thousand. In the default regime only the standard deduction of seventy-five thousand applies, leaving six lakh forty-one thousand. In the optional regime he deducts professional tax of two thousand and fifty thousand standard deduction, leaving six lakh sixty-four thousand.",
+    "kn": "ಶ್ರೀ ಗೋಯಲ್ ಅವರ ಒಟ್ಟು ಸಂಬಳ ಏಳು ಲಕ್ಷ ಹದಿನಾರು ಸಾವಿರ. ಡೀಫಾಲ್ಟ್‌ನಲ್ಲಿ ಎಪ್ಪತ್ತೈದು ಸಾವಿರ ಪ್ರಮಾಣಿತ ಕಡಿತ ಮಾತ್ರ, ಉಳಿಯುವುದು ಆರು ಲಕ್ಷ ನಲವತ್ತೊಂದು ಸಾವಿರ. ಐಚ್ಛಿಕದಲ್ಲಿ ಎರಡು ಸಾವಿರ ವೃತ್ತಿ ತೆರಿಗೆ ಮತ್ತು ಐವತ್ತು ಸಾವಿರ ಪ್ರಮಾಣಿತ ಕಡಿತ, ಉಳಿಯುವುದು ಆರು ಲಕ್ಷ ಅರವತ್ತನಾಲ್ಕು ಸಾವಿರ.",
+    "hi": "श्री गोयल का सकल वेतन सात लाख सोलह हज़ार। डिफ़ॉल्ट में केवल पचहत्तर हज़ार की मानक कटौती, शेष छह लाख इकतालीस हज़ार। वैकल्पिक में दो हज़ार व्यवसाय कर और पचास हज़ार मानक कटौती, शेष छह लाख चौंसठ हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Gross salary",
+      "kn": "ಒಟ್ಟು ಸಂಬಳ",
+      "hi": "सकल वेतन"
+     },
+     "v": {
+      "en": "₹7,16,000",
+      "kn": "₹7,16,000",
+      "hi": "₹7,16,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Default: − standard deduction ₹75,000",
+      "kn": "ಡೀಫಾಲ್ಟ್: − ಪ್ರಮಾಣಿತ ₹75,000",
+      "hi": "डिफ़ॉल्ट: − मानक ₹75,000"
+     },
+     "v": {
+      "en": "₹6,41,000",
+      "kn": "₹6,41,000",
+      "hi": "₹6,41,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Optional: − PT ₹2,000 − standard ₹50,000",
+      "kn": "ಐಚ್ಛಿಕ: − PT ₹2,000 − ಪ್ರಮಾಣಿತ ₹50,000",
+      "hi": "वैकल्पिक: − PT ₹2,000 − मानक ₹50,000"
+     },
+     "v": {
+      "en": "₹6,64,000",
+      "kn": "₹6,64,000",
+      "hi": "₹6,64,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Employee's own RPF ₹5,000",
+      "kn": "ಉದ್ಯೋಗಿಯ ಸ್ವಂತ RPF ₹5,000",
+      "hi": "कर्मचारी का अपना RPF ₹5,000"
+     },
+     "v": {
+      "en": "not salary",
+      "kn": "ಸಂಬಳ ಅಲ್ಲ",
+      "hi": "वेतन नहीं"
+     },
+     "strike": true
+    }
+   ]
+  }
+ ]
+}

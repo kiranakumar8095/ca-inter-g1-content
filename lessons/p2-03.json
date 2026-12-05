@@ -1,0 +1,395 @@
+{
+ "id": "p2-03",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Two ways to raise money",
+    "kn": "ಹಣ ಸಂಗ್ರಹಿಸಲು ಎರಡು ದಾರಿ",
+    "hi": "धन जुटाने के दो रास्ते"
+   },
+   "say": {
+    "en": "A company can invite the whole public through a prospectus. Or it can quietly offer to a small group of up to two hundred chosen people. That is private placement. A private company can only use the quiet route.",
+    "kn": "ಕಂಪನಿ ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಮೂಲಕ ಇಡೀ ಸಾರ್ವಜನಿಕರನ್ನು ಆಹ್ವಾನಿಸಬಹುದು. ಅಥವಾ ಇನ್ನೂರು ಜನರವರೆಗಿನ ಆಯ್ದ ಗುಂಪಿಗೆ ಸದ್ದಿಲ್ಲದೆ ಆಫರ್ ನೀಡಬಹುದು. ಅದೇ ಖಾಸಗಿ ಹಂಚಿಕೆ. ಖಾಸಗಿ ಕಂಪನಿ ಈ ಎರಡನೇ ದಾರಿ ಮಾತ್ರ ಬಳಸಬಹುದು.",
+    "hi": "कंपनी प्रविवरण से पूरी जनता को आमंत्रित कर सकती है। या दो सौ तक चुने हुए लोगों के छोटे समूह को चुपचाप प्रस्ताव दे सकती है। यही निजी नियोजन है। निजी कंपनी केवल दूसरा रास्ता अपना सकती है।"
+   },
+   "left": {
+    "h": {
+     "en": "Private placement",
+     "kn": "ಖಾಸಗಿ ಹಂಚಿಕೆ",
+     "hi": "निजी नियोजन"
+    },
+    "p": {
+     "en": "≤ 200 identified persons · no ads",
+     "kn": "≤ 200 ಗುರುತಿಸಿದವರು · ಜಾಹೀರಾತು ಇಲ್ಲ",
+     "hi": "≤ 200 पहचाने व्यक्ति · विज्ञापन नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Public offer",
+     "kn": "ಸಾರ್ವಜನಿಕ ಆಫರ್",
+     "hi": "सार्वजनिक प्रस्ताव"
+    },
+    "p": {
+     "en": "IPO · FPO · OFS through a prospectus",
+     "kn": "ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಮೂಲಕ IPO · FPO · OFS",
+     "hi": "प्रविवरण से IPO · FPO · OFS"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Kinds of prospectus",
+    "kn": "ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಬಗೆಗಳು",
+    "hi": "प्रविवरण के प्रकार"
+   },
+   "say": {
+    "en": "A deemed prospectus is an offer document after allotment made with a view to sell to the public. A shelf prospectus covers many issues for up to a year. A red herring has no final price. An abridged prospectus is the short version that goes with every application form.",
+    "kn": "ಪರಿಗಣಿತ ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಸಾರ್ವಜನಿಕ ಮಾರಾಟದ ಉದ್ದೇಶದ ಹಂಚಿಕೆ ನಂತರದ ಆಫರ್ ದಾಖಲೆ. ಶೆಲ್ಫ್ ಒಂದು ವರ್ಷದವರೆಗೆ ಹಲವು ಇಶ್ಯೂ. ರೆಡ್ ಹೆರಿಂಗ್‌ಗೆ ಅಂತಿಮ ಬೆಲೆ ಇಲ್ಲ. ಸಂಕ್ಷಿಪ್ತ ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಪ್ರತಿ ಅರ್ಜಿಯೊಂದಿಗೆ ಹೋಗುವ ಚಿಕ್ಕ ರೂಪ.",
+    "hi": "मानित प्रविवरण जनता को बेचने के उद्देश्य से आवंटन के बाद का प्रस्ताव दस्तावेज़ है। शेल्फ़ एक वर्ष तक कई निर्गम। रेड हेरिंग में अंतिम मूल्य नहीं। संक्षिप्त प्रविवरण हर आवेदन पत्र के साथ जाने वाला छोटा रूप है।"
+   },
+   "items": [
+    {
+     "k": "25",
+     "l": {
+      "en": "Deemed · 6-month test · 2 directors sign",
+      "kn": "ಪರಿಗಣಿತ · 6 ತಿಂಗಳು · 2 ನಿರ್ದೇಶಕರ ಸಹಿ",
+      "hi": "मानित · 6 माह · 2 निदेशक हस्ताक्षर"
+     }
+    },
+    {
+     "k": "31",
+     "l": {
+      "en": "Shelf · valid 1 year",
+      "kn": "ಶೆಲ್ಫ್ · 1 ವರ್ಷ",
+      "hi": "शेल्फ़ · 1 वर्ष"
+     }
+    },
+    {
+     "k": "32",
+     "l": {
+      "en": "Red herring · filed 3 days before",
+      "kn": "ರೆಡ್ ಹೆರಿಂಗ್ · 3 ದಿನ ಮೊದಲು",
+      "hi": "रेड हेरिंग · 3 दिन पहले"
+     }
+    },
+    {
+     "k": "33",
+     "l": {
+      "en": "Abridged · with every form",
+      "kn": "ಸಂಕ್ಷಿಪ್ತ · ಪ್ರತಿ ಅರ್ಜಿಯೊಂದಿಗೆ",
+      "hi": "संक्षिप्त · हर आवेदन के साथ"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Filing and the 90-day clock",
+    "kn": "ದಾಖಲಾತಿ ಮತ್ತು 90 ದಿನದ ಗಡಿಯಾರ",
+    "hi": "फ़ाइलिंग और 90 दिन की घड़ी"
+   },
+   "say": {
+    "en": "Every director and proposed director signs the copy for the Registrar. Once filed, the prospectus is good for ninety days. ABC Pharma filed on first January and issued on fifth April. Too late. It must file a fresh copy.",
+    "kn": "ರಿಜಿಸ್ಟ್ರಾರ್ ಪ್ರತಿಗೆ ಪ್ರತಿ ನಿರ್ದೇಶಕ ಮತ್ತು ಪ್ರಸ್ತಾವಿತ ನಿರ್ದೇಶಕ ಸಹಿ ಮಾಡುತ್ತಾರೆ. ದಾಖಲಿಸಿದ ನಂತರ ತೊಂಬತ್ತು ದಿನ ಮಾನ್ಯ. ABC ಫಾರ್ಮಾ ಜನವರಿ ಒಂದರಂದು ದಾಖಲಿಸಿ ಏಪ್ರಿಲ್ ಐದರಂದು ನೀಡಿತು. ತಡವಾಯಿತು. ಹೊಸ ಪ್ರತಿ ದಾಖಲಿಸಬೇಕು.",
+    "hi": "रजिस्ट्रार की प्रति पर हर निदेशक और प्रस्तावित निदेशक हस्ताक्षर करता है। फ़ाइल होने के बाद प्रविवरण नब्बे दिन वैध है। ABC फ़ार्मा ने एक जनवरी को फ़ाइल किया और पाँच अप्रैल को जारी किया। देर हो गई। नई प्रति फ़ाइल करनी होगी।"
+   },
+   "items": [
+    {
+     "y": "1 Jan",
+     "l": {
+      "en": "Signed copy filed with Registrar",
+      "kn": "ಸಹಿ ಪ್ರತಿ ರಿಜಿಸ್ಟ್ರಾರ್‌ಗೆ",
+      "hi": "हस्ताक्षरित प्रति रजिस्ट्रार को"
+     }
+    },
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Day 90: last day to issue",
+      "kn": "90ನೇ ದಿನ: ನೀಡಲು ಕೊನೆಯ ದಿನ",
+      "hi": "90वाँ दिन: जारी करने का अंतिम दिन"
+     }
+    },
+    {
+     "y": "5 Apr",
+     "l": {
+      "en": "Too late → file afresh, else s. 26(9) fine",
+      "kn": "ತಡ → ಹೊಸದಾಗಿ ದಾಖಲಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ 26(9) ದಂಡ",
+      "hi": "देर → नई फ़ाइलिंग, अन्यथा 26(9) जुर्माना"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Civil or criminal liability?",
+    "kn": "ಸಿವಿಲ್ ಅಥವಾ ಕ್ರಿಮಿನಲ್ ಹೊಣೆ?",
+    "hi": "सिविल या आपराधिक दायित्व?"
+   },
+   "say": {
+    "en": "For a false prospectus, section thirty-five makes the company, directors, promoters and experts pay compensation to investors who lost money. Section thirty-four punishes everyone who authorised the issue under section four forty-seven, even if nobody lost money.",
+    "kn": "ಸುಳ್ಳು ಪ್ರಾಸ್ಪೆಕ್ಟಸ್‌ಗೆ ಸೆಕ್ಷನ್ ಮೂವತ್ತೈದು ಕಂಪನಿ, ನಿರ್ದೇಶಕರು, ಪ್ರವರ್ತಕರು, ತಜ್ಞರಿಂದ ನಷ್ಟಕ್ಕೊಳಗಾದ ಹೂಡಿಕೆದಾರರಿಗೆ ಪರಿಹಾರ ಕೊಡಿಸುತ್ತದೆ. ಸೆಕ್ಷನ್ ಮೂವತ್ತನಾಲ್ಕು, ಯಾರಿಗೂ ನಷ್ಟವಾಗದಿದ್ದರೂ, ಇಶ್ಯೂ ಅಧಿಕೃತಗೊಳಿಸಿದ ಎಲ್ಲರನ್ನು ನಾನೂರ ನಲವತ್ತೇಳರ ಅಡಿ ಶಿಕ್ಷಿಸುತ್ತದೆ.",
+    "hi": "झूठे प्रविवरण पर धारा पैंतीस कंपनी, निदेशकों, प्रवर्तकों और विशेषज्ञों से हानि उठाने वाले निवेशकों को प्रतिकर दिलाती है। धारा चौंतीस निर्गम अधिकृत करने वाले हर व्यक्ति को धारा चार सौ सैंतालीस के अंतर्गत दंडित करती है, भले किसी को हानि न हुई हो।"
+   },
+   "left": {
+    "h": {
+     "en": "Civil · s. 35",
+     "kn": "ಸಿವಿಲ್ · 35",
+     "hi": "सिविल · 35"
+    },
+    "p": {
+     "en": "Compensation for loss",
+     "kn": "ನಷ್ಟಕ್ಕೆ ಪರಿಹಾರ",
+     "hi": "हानि का प्रतिकर"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Criminal · s. 34",
+     "kn": "ಕ್ರಿಮಿನಲ್ · 34",
+     "hi": "आपराधिक · 34"
+    },
+    "p": {
+     "en": "Punishment under s. 447 · loss not needed",
+     "kn": "447 ಅಡಿ ಶಿಕ್ಷೆ · ನಷ್ಟ ಬೇಕಿಲ್ಲ",
+     "hi": "447 के अंतर्गत दंड · हानि आवश्यक नहीं"
+    }
+   }
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Escape routes under section 35",
+    "kn": "ಸೆಕ್ಷನ್ 35 ರಿಂದ ಪಾರಾಗುವ ದಾರಿ",
+    "hi": "धारा 35 से बचने के रास्ते"
+   },
+   "say": {
+    "en": "A person escapes civil liability if he withdrew consent before issue, or gave public notice as soon as he learned it was issued without his consent, or relied on a competent expert. Saying I just trusted the promoters is not a defence.",
+    "kn": "ಇಶ್ಯೂಗೆ ಮೊದಲು ಒಪ್ಪಿಗೆ ಹಿಂಪಡೆದರೆ, ಅಥವಾ ತನ್ನ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಇಶ್ಯೂ ಆಯಿತೆಂದು ತಿಳಿದ ತಕ್ಷಣ ಸಾರ್ವಜನಿಕ ಸೂಚನೆ ನೀಡಿದರೆ, ಅಥವಾ ಸಮರ್ಥ ತಜ್ಞರನ್ನು ನಂಬಿದ್ದರೆ ಸಿವಿಲ್ ಹೊಣೆಯಿಂದ ಪಾರು. ಪ್ರವರ್ತಕರನ್ನು ನಂಬಿದೆ ಎನ್ನುವುದು ರಕ್ಷಣೆಯಲ್ಲ.",
+    "hi": "यदि व्यक्ति ने निर्गम से पहले सहमति वापस ली, या पता चलते ही सार्वजनिक सूचना दी कि बिना सहमति जारी हुआ, या सक्षम विशेषज्ञ पर भरोसा किया, तो वह सिविल दायित्व से बचता है। मैंने बस प्रवर्तकों पर भरोसा किया, यह बचाव नहीं है।"
+   },
+   "items": [
+    {
+     "en": "Withdrew consent before issue",
+     "kn": "ಇಶ್ಯೂಗೆ ಮೊದಲು ಒಪ್ಪಿಗೆ ಹಿಂಪಡೆದ",
+     "hi": "निर्गम से पहले सहमति वापस"
+    },
+    {
+     "en": "Public notice on becoming aware",
+     "kn": "ತಿಳಿದ ತಕ್ಷಣ ಸಾರ್ವಜನಿಕ ಸೂಚನೆ",
+     "hi": "पता चलते ही सार्वजनिक सूचना"
+    },
+    {
+     "en": "Relied on competent expert",
+     "kn": "ಸಮರ್ಥ ತಜ್ಞರ ಮೇಲೆ ನಂಬಿಕೆ",
+     "hi": "सक्षम विशेषज्ञ पर भरोसा"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Allotment checks",
+    "kn": "ಹಂಚಿಕೆ ಪರಿಶೀಲನೆ",
+    "hi": "आवंटन की जाँच"
+   },
+   "say": {
+    "en": "Raksha Detective Instruments got only eighty percent of its minimum subscription and still allotted shares. That allotment is irregular. The money must go back within fifteen days of closure, or directors pay fifteen percent interest.",
+    "kn": "ರಕ್ಷಾ ಡಿಟೆಕ್ಟಿವ್ ಇನ್‌ಸ್ಟ್ರುಮೆಂಟ್ಸ್ ಕನಿಷ್ಠ ಚಂದಾದ ಎಂಬತ್ತು ಪ್ರತಿಶತ ಮಾತ್ರ ಪಡೆದರೂ ಹಂಚಿಕೆ ಮಾಡಿತು. ಅದು ಅನಿಯಮಿತ. ಮುಚ್ಚಿದ ಹದಿನೈದು ದಿನಗಳಲ್ಲಿ ಹಣ ವಾಪಸ್, ಇಲ್ಲದಿದ್ದರೆ ನಿರ್ದೇಶಕರು ಹದಿನೈದು ಪ್ರತಿಶತ ಬಡ್ಡಿ.",
+    "hi": "रक्षा डिटेक्टिव इंस्ट्रूमेंट्स को न्यूनतम अभिदान का केवल अस्सी प्रतिशत मिला, फिर भी आवंटन किया। यह अनियमित है। बंद होने के पंद्रह दिन में धन वापस, अन्यथा निदेशक पंद्रह प्रतिशत ब्याज दें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Minimum subscription received?",
+      "kn": "ಕನಿಷ್ಠ ಚಂದಾ ಬಂತೇ?",
+      "hi": "न्यूनतम अभिदान मिला?"
+     },
+     "v": {
+      "en": "80% ✗",
+      "kn": "80% ✗",
+      "hi": "80% ✗"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Application money ≥ 5% (SEBI 25%)?",
+      "kn": "ಅರ್ಜಿ ಹಣ ≥ 5% (SEBI 25%)?",
+      "hi": "आवेदन राशि ≥ 5% (SEBI 25%)?"
+     },
+     "v": {
+      "en": "✓",
+      "kn": "✓",
+      "hi": "✓"
+     }
+    },
+    {
+     "l": {
+      "en": "Listing permission from every exchange?",
+      "kn": "ಪ್ರತಿ ವಿನಿಮಯ ಕೇಂದ್ರದ ಅನುಮತಿ?",
+      "hi": "हर एक्सचेंज की अनुमति?"
+     },
+     "v": {
+      "en": "✓",
+      "kn": "✓",
+      "hi": "✓"
+     }
+    },
+    {
+     "l": {
+      "en": "Result: refund in 15 days, else 15% interest",
+      "kn": "ಫಲಿತಾಂಶ: 15 ದಿನದಲ್ಲಿ ವಾಪಸ್, ಇಲ್ಲದಿದ್ದರೆ 15% ಬಡ್ಡಿ",
+      "hi": "परिणाम: 15 दिन में वापसी, अन्यथा 15% ब्याज"
+     },
+     "v": {
+      "en": "Refund",
+      "kn": "Refund",
+      "hi": "Refund"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Underwriting commission cap",
+    "kn": "ಅಂಡರ್‌ರೈಟಿಂಗ್ ಕಮಿಷನ್ ಮಿತಿ",
+    "hi": "हामीदारी कमीशन की सीमा"
+   },
+   "say": {
+    "en": "The law allows up to five percent on shares and two and a half on debentures. But the articles can set a lower rate, and the lower one wins. If the articles say four percent, paying five is invalid.",
+    "kn": "ಕಾನೂನು ಷೇರಿಗೆ ಐದು ಪ್ರತಿಶತ, ಡಿಬೆಂಚರ್‌ಗೆ ಎರಡೂವರೆ ಅನುಮತಿಸುತ್ತದೆ. ಆದರೆ ಆರ್ಟಿಕಲ್ಸ್ ಕಡಿಮೆ ದರ ನಿಗದಿಪಡಿಸಬಹುದು, ಕಡಿಮೆಯದೇ ಗೆಲ್ಲುತ್ತದೆ. ಆರ್ಟಿಕಲ್ಸ್ ನಾಲ್ಕು ಎಂದರೆ ಐದು ಕೊಡುವುದು ಅಮಾನ್ಯ.",
+    "hi": "विधि शेयरों पर पाँच प्रतिशत और डिबेंचर पर ढाई प्रतिशत तक देती है। पर अंतर्नियम कम दर रख सकते हैं, और कम दर ही मान्य है। अंतर्नियम चार कहें तो पाँच देना अवैध है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Legal cap on shares",
+      "kn": "ಷೇರಿಗೆ ಕಾನೂನು ಮಿತಿ",
+      "hi": "शेयरों पर विधिक सीमा"
+     },
+     "v": {
+      "en": "5%",
+      "kn": "5%",
+      "hi": "5%"
+     }
+    },
+    {
+     "l": {
+      "en": "Articles allow",
+      "kn": "ಆರ್ಟಿಕಲ್ಸ್ ಅನುಮತಿ",
+      "hi": "अंतर्नियम अनुमति"
+     },
+     "v": {
+      "en": "4%",
+      "kn": "4%",
+      "hi": "4%"
+     }
+    },
+    {
+     "l": {
+      "en": "Board decides",
+      "kn": "ಮಂಡಳಿ ನಿರ್ಧಾರ",
+      "hi": "बोर्ड का निर्णय"
+     },
+     "v": {
+      "en": "5%",
+      "kn": "5%",
+      "hi": "5%"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Maximum allowed",
+      "kn": "ಗರಿಷ್ಠ ಅನುಮತಿ",
+      "hi": "अधिकतम अनुमत"
+     },
+     "v": {
+      "en": "4%",
+      "kn": "4%",
+      "hi": "4%"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Private placement steps",
+    "kn": "ಖಾಸಗಿ ಹಂಚಿಕೆ ಹಂತಗಳು",
+    "hi": "निजी नियोजन के चरण"
+   },
+   "say": {
+    "en": "Pass a special resolution. Send a PAS-4 letter to each identified person within thirty days. Take money only by bank from the subscriber's own account. Allot within sixty days. File PAS-3 within fifteen days. And no fresh offer until the earlier one is allotted.",
+    "kn": "ವಿಶೇಷ ನಿರ್ಣಯ ಮಾಡಿ. ಮೂವತ್ತು ದಿನಗಳಲ್ಲಿ ಪ್ರತಿ ಗುರುತಿಸಿದವರಿಗೆ PAS-4 ಪತ್ರ. ಚಂದಾದಾರನ ಸ್ವಂತ ಖಾತೆಯಿಂದ ಬ್ಯಾಂಕ್ ಮೂಲಕ ಮಾತ್ರ ಹಣ. ಅರವತ್ತು ದಿನಗಳಲ್ಲಿ ಹಂಚಿಕೆ. ಹದಿನೈದು ದಿನಗಳಲ್ಲಿ PAS-3. ಹಿಂದಿನ ಹಂಚಿಕೆ ಮುಗಿಯದೆ ಹೊಸ ಆಫರ್ ಇಲ್ಲ.",
+    "hi": "विशेष संकल्प पारित करें। तीस दिन में हर पहचाने व्यक्ति को PAS-4 पत्र भेजें। अभिदाता के अपने खाते से बैंक द्वारा ही धन लें। साठ दिन में आवंटन करें। पंद्रह दिन में PAS-3 फ़ाइल करें। और पिछला आवंटन पूरा होने तक नया प्रस्ताव नहीं।"
+   },
+   "items": [
+    {
+     "en": "Special resolution → PAS-4 within 30 days",
+     "kn": "ವಿಶೇಷ ನಿರ್ಣಯ → 30 ದಿನದಲ್ಲಿ PAS-4",
+     "hi": "विशेष संकल्प → 30 दिन में PAS-4"
+    },
+    {
+     "en": "Bank payment, own account · allot in 60 days",
+     "kn": "ಸ್ವಂತ ಖಾತೆಯಿಂದ ಬ್ಯಾಂಕ್ · 60 ದಿನದಲ್ಲಿ ಹಂಚಿಕೆ",
+     "hi": "अपने खाते से बैंक भुगतान · 60 दिन में आवंटन"
+    },
+    {
+     "en": "PAS-3 in 15 days · no fresh offer till done",
+     "kn": "15 ದಿನದಲ್ಲಿ PAS-3 · ಮುಗಿಯುವವರೆಗೆ ಹೊಸ ಆಫರ್ ಇಲ್ಲ",
+     "hi": "15 दिन में PAS-3 · पूरा होने तक नया प्रस्ताव नहीं"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा हेतु याद रखें"
+   },
+   "say": {
+    "en": "Ninety days for a prospectus. Two hundred persons a year for private placement, not counting QIBs and ESOP staff. Five percent and two and a half percent commission, or lower if the articles say so.",
+    "kn": "ಪ್ರಾಸ್ಪೆಕ್ಟಸ್‌ಗೆ ತೊಂಬತ್ತು ದಿನ. ಖಾಸಗಿ ಹಂಚಿಕೆಗೆ ವರ್ಷಕ್ಕೆ ಇನ್ನೂರು ಜನ, QIB ಮತ್ತು ESOP ಸಿಬ್ಬಂದಿ ಹೊರತು. ಐದು ಮತ್ತು ಎರಡೂವರೆ ಪ್ರತಿಶತ ಕಮಿಷನ್, ಆರ್ಟಿಕಲ್ಸ್ ಕಡಿಮೆ ಹೇಳಿದರೆ ಕಡಿಮೆ.",
+    "hi": "प्रविवरण के लिए नब्बे दिन। निजी नियोजन में वर्ष में दो सौ व्यक्ति, QIB और ESOP कर्मचारियों को छोड़कर। पाँच और ढाई प्रतिशत कमीशन, या अंतर्नियम कहें तो कम।"
+   },
+   "items": [
+    {
+     "k": "90",
+     "l": {
+      "en": "Days a prospectus stays valid",
+      "kn": "ಪ್ರಾಸ್ಪೆಕ್ಟಸ್ ಮಾನ್ಯ ದಿನಗಳು",
+      "hi": "प्रविवरण की वैधता के दिन"
+     }
+    },
+    {
+     "k": "200",
+     "l": {
+      "en": "Private placement persons / year",
+      "kn": "ಖಾಸಗಿ ಹಂಚಿಕೆ ಜನ / ವರ್ಷ",
+      "hi": "निजी नियोजन व्यक्ति / वर्ष"
+     }
+    },
+    {
+     "k": "5·2.5",
+     "l": {
+      "en": "Max commission % (shares · debentures)",
+      "kn": "ಗರಿಷ್ಠ ಕಮಿಷನ್ % (ಷೇರು · ಡಿಬೆಂಚರ್)",
+      "hi": "अधिकतम कमीशन % (शेयर · डिबेंचर)"
+     }
+    }
+   ]
+  }
+ ]
+}
