@@ -1,0 +1,452 @@
+{
+ "id": "p3a-04",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three tests for this head",
+    "kn": "ಈ ಶೀರ್ಷಿಕೆಗೆ ಮೂರು ಪರೀಕ್ಷೆಗಳು",
+    "hi": "इस शीर्ष के तीन परीक्षण"
+   },
+   "say": {
+    "en": "Income is taxed as house property only when three things are true. There is a building or land attached to it. You own it. And you do not use it for your own business. Rent from vacant land or from sub-letting goes to other heads.",
+    "kn": "ಮೂರು ವಿಷಯ ನಿಜವಾದಾಗ ಮಾತ್ರ ಮನೆ ಆಸ್ತಿ ಆದಾಯ. ಕಟ್ಟಡ ಅಥವಾ ಅದಕ್ಕೆ ಸೇರಿದ ಭೂಮಿ ಇದೆ. ನೀವು ಮಾಲೀಕರು. ಸ್ವಂತ ವ್ಯವಹಾರಕ್ಕೆ ಬಳಸುತ್ತಿಲ್ಲ. ಖಾಲಿ ಭೂಮಿ ಅಥವಾ ಉಪ-ಬಾಡಿಗೆಯ ಆದಾಯ ಬೇರೆ ಶೀರ್ಷಿಕೆಗೆ.",
+    "hi": "आय गृह संपत्ति के रूप में तभी कर-योग्य जब तीन बातें सच हों। भवन या उससे लगी भूमि है। आप स्वामी हैं। और आप उसे अपने व्यवसाय में प्रयोग नहीं करते। खाली भूमि या उप-किराए की आय अन्य शीर्षों में जाती है।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Building or land appurtenant",
+      "kn": "ಕಟ್ಟಡ ಅಥವಾ ಸೇರಿದ ಭೂಮಿ",
+      "hi": "भवन या संलग्न भूमि"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Assessee is owner (or deemed owner, s. 25)",
+      "kn": "ಮಾಲೀಕ (ಅಥವಾ ಪರಿಗಣಿತ, ಸೆ. 25)",
+      "hi": "स्वामी (या मानित, धारा 25)"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Not used for own business",
+      "kn": "ಸ್ವಂತ ವ್ಯವಹಾರಕ್ಕೆ ಬಳಕೆ ಇಲ್ಲ",
+      "hi": "अपने व्यवसाय में नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Composite rent: can it be split?",
+    "kn": "ಸಂಯೋಜಿತ ಬಾಡಿಗೆ: ವಿಭಜಿಸಬಹುದೇ?",
+    "hi": "संयुक्त किराया: बँट सकता है?"
+   },
+   "say": {
+    "en": "If the tenant cannot take the building without the furniture, the whole rent is business income or other sources. If he could take the building alone, the building rent is house property and the furniture rent goes to another head.",
+    "kn": "ಬಾಡಿಗೆದಾರ ಪೀಠೋಪಕರಣವಿಲ್ಲದೆ ಕಟ್ಟಡ ತೆಗೆದುಕೊಳ್ಳಲಾಗದಿದ್ದರೆ ಪೂರ್ಣ ಬಾಡಿಗೆ ವ್ಯವಹಾರ ಅಥವಾ ಇತರ ಮೂಲ. ಕಟ್ಟಡ ಮಾತ್ರ ತೆಗೆದುಕೊಳ್ಳಬಹುದಾದರೆ ಕಟ್ಟಡದ ಬಾಡಿಗೆ ಮನೆ ಆಸ್ತಿ, ಪೀಠೋಪಕರಣದ್ದು ಬೇರೆ ಶೀರ್ಷಿಕೆ.",
+    "hi": "यदि किरायेदार फर्नीचर के बिना भवन नहीं ले सकता, पूरा किराया व्यवसाय या अन्य स्रोत। यदि केवल भवन ले सकता था, तो भवन का किराया गृह संपत्ति और फर्नीचर का अन्य शीर्ष।"
+   },
+   "left": {
+    "h": {
+     "en": "Inseparable",
+     "kn": "ಬೇರ್ಪಡಿಸಲಾಗದ",
+     "hi": "अविभाज्य"
+    },
+    "p": {
+     "en": "All rent → business / other sources",
+     "kn": "ಎಲ್ಲ ಬಾಡಿಗೆ → ವ್ಯವಹಾರ / ಇತರ ಮೂಲ",
+     "hi": "पूरा किराया → व्यवसाय / अन्य स्रोत"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Separable",
+     "kn": "ಬೇರ್ಪಡಿಸಬಹುದಾದ",
+     "hi": "विभाज्य"
+    },
+    "p": {
+     "en": "Building → house property · furniture → other head",
+     "kn": "ಕಟ್ಟಡ → ಮನೆ ಆಸ್ತಿ · ಪೀಠೋಪಕರಣ → ಬೇರೆ",
+     "hi": "भवन → गृह संपत्ति · फर्नीचर → अन्य शीर्ष"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The house property ladder",
+    "kn": "ಮನೆ ಆಸ್ತಿಯ ಏಣಿ",
+    "hi": "गृह संपत्ति की सीढ़ी"
+   },
+   "say": {
+    "en": "Every question follows the same ladder. Find expected rent. Compare it with actual rent to get gross annual value. Subtract municipal taxes paid to get net annual value. Subtract thirty percent and interest. What remains is income from house property.",
+    "kn": "ಪ್ರತಿ ಪ್ರಶ್ನೆ ಇದೇ ಏಣಿ. ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆ ಕಂಡುಹಿಡಿಯಿರಿ. ನಿಜವಾದ ಬಾಡಿಗೆಯೊಂದಿಗೆ ಹೋಲಿಸಿ ಒಟ್ಟು ವಾರ್ಷಿಕ ಮೌಲ್ಯ. ಪಾವತಿಸಿದ ಪುರಸಭೆ ತೆರಿಗೆ ಕಳೆದು ನಿವ್ವಳ ವಾರ್ಷಿಕ ಮೌಲ್ಯ. ಮೂವತ್ತು ಪ್ರತಿಶತ ಮತ್ತು ಬಡ್ಡಿ ಕಳೆಯಿರಿ. ಉಳಿದದ್ದು ಮನೆ ಆಸ್ತಿ ಆದಾಯ.",
+    "hi": "हर प्रश्न एक ही सीढ़ी। प्रत्याशित किराया निकालें। वास्तविक किराए से तुलना कर सकल वार्षिक मूल्य। चुकाए नगरपालिका कर घटाकर शुद्ध वार्षिक मूल्य। तीस प्रतिशत और ब्याज घटाएँ। बचा हुआ गृह संपत्ति से आय।"
+   },
+   "items": [
+    {
+     "en": "ER = max(MV, FR), capped at SR",
+     "kn": "ER = max(MV, FR), SR ಮಿತಿ",
+     "hi": "ER = max(MV, FR), SR तक"
+    },
+    {
+     "en": "GAV = higher of ER and actual rent",
+     "kn": "GAV = ER, ನಿಜವಾದ ಬಾಡಿಗೆಯಲ್ಲಿ ಹೆಚ್ಚು",
+     "hi": "GAV = ER और वास्तविक किराए में अधिक"
+    },
+    {
+     "en": "NAV = GAV − municipal tax paid",
+     "kn": "NAV = GAV − ಪಾವತಿಸಿದ ಪುರಸಭೆ ತೆರಿಗೆ",
+     "hi": "NAV = GAV − चुकाया नगरपालिका कर"
+    },
+    {
+     "en": "Less 30% of NAV + interest",
+     "kn": "ಕಳೆ NAV ಯ 30% + ಬಡ್ಡಿ",
+     "hi": "घटाएँ NAV का 30% + ब्याज"
+    },
+    {
+     "en": "= Income from house property",
+     "kn": "= ಮನೆ ಆಸ್ತಿ ಆದಾಯ",
+     "hi": "= गृह संपत्ति से आय"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Expected rent: Mr. Arpit",
+    "kn": "ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆ: ಶ್ರೀ ಅರ್ಪಿತ್",
+    "hi": "प्रत्याशित किराया: श्री अर्पित"
+   },
+   "say": {
+    "en": "Fair rent is thirty-six thousand, higher than municipal value. But standard rent caps it at twenty-eight thousand. Actual rent is only twenty-five thousand. So the gross annual value is twenty-eight thousand.",
+    "kn": "ನ್ಯಾಯಯುತ ಬಾಡಿಗೆ ಮೂವತ್ತಾರು ಸಾವಿರ, ಪುರಸಭೆ ಮೌಲ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚು. ಆದರೆ ಪ್ರಮಾಣಿತ ಬಾಡಿಗೆ ಇಪ್ಪತ್ತೆಂಟು ಸಾವಿರಕ್ಕೆ ಸೀಮಿತಗೊಳಿಸುತ್ತದೆ. ನಿಜವಾದ ಬಾಡಿಗೆ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ಮಾತ್ರ. ಆದ್ದರಿಂದ ಒಟ್ಟು ವಾರ್ಷಿಕ ಮೌಲ್ಯ ಇಪ್ಪತ್ತೆಂಟು ಸಾವಿರ.",
+    "hi": "उचित किराया छत्तीस हज़ार, नगरपालिका मूल्य से अधिक। पर मानक किराया इसे अट्ठाईस हज़ार तक सीमित करता है। वास्तविक किराया केवल पच्चीस हज़ार। अतः सकल वार्षिक मूल्य अट्ठाईस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Higher of MV 30,000 and FR 36,000",
+      "kn": "MV 30,000, FR 36,000 ರಲ್ಲಿ ಹೆಚ್ಚು",
+      "hi": "MV 30,000 और FR 36,000 में अधिक"
+     },
+     "v": {
+      "en": "₹36,000",
+      "kn": "₹36,000",
+      "hi": "₹36,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Capped at standard rent → ER",
+      "kn": "ಪ್ರಮಾಣಿತ ಬಾಡಿಗೆ ಮಿತಿ → ER",
+      "hi": "मानक किराए तक → ER"
+     },
+     "v": {
+      "en": "₹28,000",
+      "kn": "₹28,000",
+      "hi": "₹28,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Actual rent",
+      "kn": "ನಿಜವಾದ ಬಾಡಿಗೆ",
+      "hi": "वास्तविक किराया"
+     },
+     "v": {
+      "en": "₹25,000",
+      "kn": "₹25,000",
+      "hi": "₹25,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "GAV (higher of ER and actual)",
+      "kn": "GAV (ER, ನಿಜವಾದದಲ್ಲಿ ಹೆಚ್ಚು)",
+      "hi": "GAV (ER और वास्तविक में अधिक)"
+     },
+     "v": {
+      "en": "₹28,000",
+      "kn": "₹28,000",
+      "hi": "₹28,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Vacancy: is the shortfall really due to vacancy?",
+    "kn": "ಖಾಲಿ: ಕೊರತೆ ನಿಜವಾಗಿ ಖಾಲಿಯಿಂದಲೇ?",
+    "hi": "रिक्ति: क्या कमी सच में रिक्ति से है?"
+   },
+   "say": {
+    "en": "Expected rent is five lakh seventy-six thousand. At forty-nine thousand a month, a full year would beat it, so the lower rent after a vacant month is due to vacancy, and actual rent is taken. At forty-six thousand, even a full year falls short, so expected rent is taken.",
+    "kn": "ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆ ಐದು ಲಕ್ಷ ಎಪ್ಪತ್ತಾರು ಸಾವಿರ. ತಿಂಗಳಿಗೆ ನಲವತ್ತೊಂಬತ್ತು ಸಾವಿರದಲ್ಲಿ ಪೂರ್ಣ ವರ್ಷ ಅದನ್ನು ಮೀರುತ್ತಿತ್ತು, ಆದ್ದರಿಂದ ಖಾಲಿ ತಿಂಗಳಿನ ನಂತರದ ಕಡಿಮೆ ಬಾಡಿಗೆ ಖಾಲಿಯಿಂದ, ನಿಜವಾದ ಬಾಡಿಗೆ ತೆಗೆದುಕೊಳ್ಳಿ. ನಲವತ್ತಾರು ಸಾವಿರದಲ್ಲಿ ಪೂರ್ಣ ವರ್ಷವೂ ಕಡಿಮೆ, ಆದ್ದರಿಂದ ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆ.",
+    "hi": "प्रत्याशित किराया पाँच लाख छिहत्तर हज़ार। उनचास हज़ार प्रति माह पर पूरा वर्ष इससे अधिक होता, अतः खाली माह के बाद कम किराया रिक्ति के कारण, वास्तविक किराया लें। छियालीस हज़ार पर पूरा वर्ष भी कम, अतः प्रत्याशित किराया।"
+   },
+   "left": {
+    "h": {
+     "en": "₹46,000 p.m.",
+     "kn": "ತಿಂಗಳಿಗೆ ₹46,000",
+     "hi": "₹46,000 प्रति माह"
+    },
+    "p": {
+     "en": "12 months 5,52,000 < ER → GAV 5,76,000",
+     "kn": "12 ತಿಂಗಳು 5,52,000 < ER → GAV 5,76,000",
+     "hi": "12 माह 5,52,000 < ER → GAV 5,76,000"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹49,000 p.m.",
+     "kn": "ತಿಂಗಳಿಗೆ ₹49,000",
+     "hi": "₹49,000 प्रति माह"
+    },
+    "p": {
+     "en": "12 months 5,88,000 ≥ ER → GAV 5,39,000 (11 months)",
+     "kn": "12 ತಿಂಗಳು 5,88,000 ≥ ER → GAV 5,39,000 (11 ತಿಂಗಳು)",
+     "hi": "12 माह 5,88,000 ≥ ER → GAV 5,39,000 (11 माह)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Self-occupied houses",
+    "kn": "ಸ್ವಂತ ವಾಸ ಮನೆಗಳು",
+    "hi": "स्व-अधिभोगी मकान"
+   },
+   "say": {
+    "en": "An individual or HUF can treat two self-occupied or empty houses as having nil annual value. No municipal tax and no thirty percent on them. A third house is deemed let out at expected rent. Interest on the nil houses is allowed only in the optional regime.",
+    "kn": "ವ್ಯಕ್ತಿ ಅಥವಾ HUF ಎರಡು ಸ್ವಂತ ವಾಸ ಅಥವಾ ಖಾಲಿ ಮನೆಗಳಿಗೆ ಶೂನ್ಯ ವಾರ್ಷಿಕ ಮೌಲ್ಯ ಪಡೆಯಬಹುದು. ಅವುಗಳಿಗೆ ಪುರಸಭೆ ತೆರಿಗೆ ಮತ್ತು ಮೂವತ್ತು ಪ್ರತಿಶತ ಇಲ್ಲ. ಮೂರನೇ ಮನೆ ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆಯಲ್ಲಿ ಪರಿಗಣಿತ ಬಾಡಿಗೆ. ಶೂನ್ಯ ಮನೆಗಳ ಬಡ್ಡಿ ಐಚ್ಛಿಕ ಪದ್ಧತಿಯಲ್ಲಿ ಮಾತ್ರ.",
+    "hi": "व्यष्टि या HUF दो स्व-अधिभोगी या खाली मकानों का वार्षिक मूल्य शून्य मान सकता है। उन पर नगरपालिका कर और तीस प्रतिशत नहीं। तीसरा मकान प्रत्याशित किराए पर मानित किराए पर। शून्य मकानों का ब्याज केवल वैकल्पिक व्यवस्था में।"
+   },
+   "items": [
+    {
+     "k": "2",
+     "l": {
+      "en": "Houses with Nil annual value",
+      "kn": "ಶೂನ್ಯ ವಾರ್ಷಿಕ ಮೌಲ್ಯದ ಮನೆಗಳು",
+      "hi": "शून्य वार्षिक मूल्य वाले मकान"
+     }
+    },
+    {
+     "k": "3rd",
+     "l": {
+      "en": "Deemed let out: GAV = ER",
+      "kn": "ಪರಿಗಣಿತ ಬಾಡಿಗೆ: GAV = ER",
+      "hi": "मानित किराए पर: GAV = ER"
+     }
+    },
+    {
+     "k": "₹2L",
+     "l": {
+      "en": "Interest cap: acquisition or construction (optional)",
+      "kn": "ಬಡ್ಡಿ ಮಿತಿ: ಖರೀದಿ/ನಿರ್ಮಾಣ (ಐಚ್ಛಿಕ)",
+      "hi": "ब्याज सीमा: अर्जन या निर्माण (वैकल्पिक)"
+     }
+    },
+    {
+     "k": "₹30k",
+     "l": {
+      "en": "Interest cap: repairs or late completion",
+      "kn": "ಬಡ್ಡಿ ಮಿತಿ: ದುರಸ್ತಿ ಅಥವಾ ತಡ ಪೂರ್ಣ",
+      "hi": "ब्याज सीमा: मरम्मत या देर से पूर्णता"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Pre-construction interest: Mr. Ram",
+    "kn": "ನಿರ್ಮಾಣ-ಪೂರ್ವ ಬಡ್ಡಿ: ಶ್ರೀ ರಾಮ್",
+    "hi": "निर्माण-पूर्व ब्याज: श्री राम"
+   },
+   "say": {
+    "en": "Mr. Ram borrowed six lakh at ten percent in July twenty twenty-three. The house was finished in June twenty twenty-four. Interest up to thirty-first March twenty twenty-four, forty-five thousand, is claimed in five equal parts of nine thousand from the year of completion.",
+    "kn": "ಶ್ರೀ ರಾಮ್ ಜುಲೈ ಇಪ್ಪತ್ತು ಇಪ್ಪತ್ತಮೂರರಲ್ಲಿ ಹತ್ತು ಪ್ರತಿಶತಕ್ಕೆ ಆರು ಲಕ್ಷ ಸಾಲ ಪಡೆದರು. ಮನೆ ಜೂನ್ ಇಪ್ಪತ್ತು ಇಪ್ಪತ್ನಾಲ್ಕರಲ್ಲಿ ಪೂರ್ಣ. ಮಾರ್ಚ್ ಮೂವತ್ತೊಂದು ಇಪ್ಪತ್ತು ಇಪ್ಪತ್ನಾಲ್ಕರವರೆಗಿನ ಬಡ್ಡಿ ನಲವತ್ತೈದು ಸಾವಿರ, ಪೂರ್ಣಗೊಳಿಸಿದ ವರ್ಷದಿಂದ ಒಂಬತ್ತು ಸಾವಿರದ ಐದು ಸಮ ಭಾಗಗಳಲ್ಲಿ.",
+    "hi": "श्री राम ने जुलाई दो हज़ार तेईस में दस प्रतिशत पर छह लाख उधार लिए। मकान जून दो हज़ार चौबीस में पूरा। इकतीस मार्च दो हज़ार चौबीस तक का ब्याज पैंतालीस हज़ार, पूर्णता वर्ष से नौ हज़ार के पाँच समान भागों में।"
+   },
+   "items": [
+    {
+     "y": "1 Jul 2023",
+     "l": {
+      "en": "Loan ₹6,00,000 @ 10%",
+      "kn": "ಸಾಲ ₹6,00,000 @ 10%",
+      "hi": "ऋण ₹6,00,000 @ 10%"
+     }
+    },
+    {
+     "y": "31 Mar 2024",
+     "l": {
+      "en": "Pre-construction interest ends: ₹45,000",
+      "kn": "ನಿರ್ಮಾಣ-ಪೂರ್ವ ಬಡ್ಡಿ ಅಂತ್ಯ: ₹45,000",
+      "hi": "निर्माण-पूर्व ब्याज समाप्त: ₹45,000"
+     }
+    },
+    {
+     "y": "30 Jun 2024",
+     "l": {
+      "en": "Completed: claim ₹9,000 × 5 years + current interest",
+      "kn": "ಪೂರ್ಣ: ₹9,000 × 5 ವರ್ಷ + ಪ್ರಸ್ತುತ ಬಡ್ಡಿ",
+      "hi": "पूर्ण: ₹9,000 × 5 वर्ष + चालू ब्याज"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Full computation: Anirudh",
+    "kn": "ಪೂರ್ಣ ಲೆಕ್ಕ: ಅನಿರುದ್ಧ್",
+    "hi": "पूर्ण गणना: अनिरुद्ध"
+   },
+   "say": {
+    "en": "Anirudh's actual rent after unrealised rent is one lakh twenty-one thousand, just above expected rent. Less municipal tax of thirteen thousand gives one lakh eight thousand. Less thirty percent and forty thousand interest, his income is thirty-five thousand six hundred.",
+    "kn": "ಅನಿರುದ್ಧ್ ಅವರ ಅವಸೂಲು ಕಳೆದ ನಿಜವಾದ ಬಾಡಿಗೆ ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತೊಂದು ಸಾವಿರ, ನಿರೀಕ್ಷಿತ ಬಾಡಿಗೆಗಿಂತ ಸ್ವಲ್ಪ ಹೆಚ್ಚು. ಹದಿಮೂರು ಸಾವಿರ ಪುರಸಭೆ ತೆರಿಗೆ ಕಳೆದು ಒಂದು ಲಕ್ಷ ಎಂಟು ಸಾವಿರ. ಮೂವತ್ತು ಪ್ರತಿಶತ ಮತ್ತು ನಲವತ್ತು ಸಾವಿರ ಬಡ್ಡಿ ಕಳೆದು ಆದಾಯ ಮೂವತ್ತೈದು ಸಾವಿರದ ಆರು ನೂರು.",
+    "hi": "अनिरुद्ध का अवसूल घटाकर वास्तविक किराया एक लाख इक्कीस हज़ार, प्रत्याशित किराए से थोड़ा अधिक। तेरह हज़ार नगरपालिका कर घटाकर एक लाख आठ हज़ार। तीस प्रतिशत और चालीस हज़ार ब्याज घटाकर आय पैंतीस हज़ार छह सौ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "GAV (actual 1,32,000 − unrealised 11,000)",
+      "kn": "GAV (ನಿಜವಾದ 1,32,000 − ಅವಸೂಲು 11,000)",
+      "hi": "GAV (वास्तविक 1,32,000 − अवसूल 11,000)"
+     },
+     "v": {
+      "en": "₹1,21,000",
+      "kn": "₹1,21,000",
+      "hi": "₹1,21,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less municipal tax paid",
+      "kn": "ಕಳೆ ಪಾವತಿಸಿದ ಪುರಸಭೆ ತೆರಿಗೆ",
+      "hi": "घटाएँ चुकाया नगरपालिका कर"
+     },
+     "v": {
+      "en": "− ₹13,000",
+      "kn": "− ₹13,000",
+      "hi": "− ₹13,000"
+     }
+    },
+    {
+     "l": {
+      "en": "NAV",
+      "kn": "NAV",
+      "hi": "NAV"
+     },
+     "v": {
+      "en": "₹1,08,000",
+      "kn": "₹1,08,000",
+      "hi": "₹1,08,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less 30% (32,400) + interest (40,000)",
+      "kn": "ಕಳೆ 30% (32,400) + ಬಡ್ಡಿ (40,000)",
+      "hi": "घटाएँ 30% (32,400) + ब्याज (40,000)"
+     },
+     "v": {
+      "en": "− ₹72,400",
+      "kn": "− ₹72,400",
+      "hi": "− ₹72,400"
+     }
+    },
+    {
+     "l": {
+      "en": "Income from house property",
+      "kn": "ಮನೆ ಆಸ್ತಿ ಆದಾಯ",
+      "hi": "गृह संपत्ति से आय"
+     },
+     "v": {
+      "en": "₹35,600",
+      "kn": "₹35,600",
+      "hi": "₹35,600"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Arrears after sale: Mr. Anand",
+    "kn": "ಮಾರಾಟದ ನಂತರ ಹಿಂಬಾಕಿ: ಶ್ರೀ ಆನಂದ್",
+    "hi": "बिक्री के बाद बकाया: श्री आनंद"
+   },
+   "say": {
+    "en": "Mr. Anand sold his house, then recovered old rent of ten thousand and arrears of sixty-nine thousand. Both are taxed in the year of receipt even though he no longer owns the house. Only thirty percent is deducted, leaving fifty-five thousand three hundred.",
+    "kn": "ಶ್ರೀ ಆನಂದ್ ಮನೆ ಮಾರಿದ ನಂತರ ಹಳೆಯ ಹತ್ತು ಸಾವಿರ ಬಾಡಿಗೆ ಮತ್ತು ಅರವತ್ತೊಂಬತ್ತು ಸಾವಿರ ಹಿಂಬಾಕಿ ವಸೂಲು ಮಾಡಿದರು. ಮಾಲೀಕರಲ್ಲದಿದ್ದರೂ ಎರಡೂ ಸ್ವೀಕೃತಿ ವರ್ಷದಲ್ಲಿ ತೆರಿಗೆ. ಮೂವತ್ತು ಪ್ರತಿಶತ ಮಾತ್ರ ಕಡಿತ, ಉಳಿಯುವುದು ಐವತ್ತೈದು ಸಾವಿರದ ಮುನ್ನೂರು.",
+    "hi": "श्री आनंद ने मकान बेचा, फिर दस हज़ार पुराना किराया और उनहत्तर हज़ार बकाया वसूला। स्वामी न होते हुए भी दोनों प्राप्ति वर्ष में कर-योग्य। केवल तीस प्रतिशत घटता है, शेष पचपन हज़ार तीन सौ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Unrealised rent recovered",
+      "kn": "ವಸೂಲಾದ ಅವಸೂಲು ಬಾಡಿಗೆ",
+      "hi": "वसूल अवसूल किराया"
+     },
+     "v": {
+      "en": "₹10,000",
+      "kn": "₹10,000",
+      "hi": "₹10,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Arrears of rent",
+      "kn": "ಬಾಡಿಗೆ ಹಿಂಬಾಕಿ",
+      "hi": "किराया बकाया"
+     },
+     "v": {
+      "en": "₹69,000",
+      "kn": "₹69,000",
+      "hi": "₹69,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less 30% [s. 23(3)]",
+      "kn": "ಕಳೆ 30% [23(3)]",
+      "hi": "घटाएँ 30% [23(3)]"
+     },
+     "v": {
+      "en": "− ₹23,700",
+      "kn": "− ₹23,700",
+      "hi": "− ₹23,700"
+     }
+    },
+    {
+     "l": {
+      "en": "Taxable in year of receipt",
+      "kn": "ಸ್ವೀಕೃತಿ ವರ್ಷದಲ್ಲಿ ತೆರಿಗೆ",
+      "hi": "प्राप्ति वर्ष में कर-योग्य"
+     },
+     "v": {
+      "en": "₹55,300",
+      "kn": "₹55,300",
+      "hi": "₹55,300"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}

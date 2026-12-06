@@ -1,0 +1,442 @@
+{
+ "id": "p1-08",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Two EPS figures",
+    "kn": "ಎರಡು EPS ಅಂಕಿಗಳು",
+    "hi": "दो EPS आँकड़े"
+   },
+   "say": {
+    "en": "AS twenty asks for two numbers. Basic EPS uses shares actually outstanding. Diluted EPS also counts shares that may come later, from convertibles and options. Both go on the face of the profit and loss statement, with equal prominence.",
+    "kn": "AS ಇಪ್ಪತ್ತು ಎರಡು ಸಂಖ್ಯೆ ಕೇಳುತ್ತದೆ. ಮೂಲ EPS ನಿಜವಾಗಿ ಇರುವ ಷೇರು ಬಳಸುತ್ತದೆ. ದುರ್ಬಲ EPS ಮುಂದೆ ಬರಬಹುದಾದ ಷೇರುಗಳನ್ನೂ ಎಣಿಸುತ್ತದೆ, ಪರಿವರ್ತನೀಯ ಮತ್ತು ಆಯ್ಕೆಗಳಿಂದ. ಎರಡೂ ಲಾಭ-ನಷ್ಟ ಪತ್ರದ ಮೇಲೆ, ಸಮಾನ ಪ್ರಾಮುಖ್ಯತೆಯಲ್ಲಿ.",
+    "hi": "AS बीस दो संख्याएँ माँगता है। मूल EPS वास्तव में बकाया शेयर लेता है। तनुकृत EPS बाद में आ सकने वाले शेयर भी गिनता है, परिवर्तनीय और विकल्पों से। दोनों लाभ-हानि विवरण पर, समान प्रमुखता से।"
+   },
+   "items": [
+    {
+     "k": "Basic",
+     "l": {
+      "en": "Equity profit ÷ weighted average shares",
+      "kn": "ಈಕ್ವಿಟಿ ಲಾಭ ÷ ತೂಕದ ಸರಾಸರಿ ಷೇರು",
+      "hi": "इक्विटी लाभ ÷ भारित औसत शेयर"
+     }
+    },
+    {
+     "k": "Diluted",
+     "l": {
+      "en": "Adjusted profit ÷ shares incl. dilutive potential shares",
+      "kn": "ಹೊಂದಿಸಿದ ಲಾಭ ÷ ದುರ್ಬಲ ಸಂಭಾವ್ಯ ಷೇರು ಸಹಿತ",
+      "hi": "समायोजित लाभ ÷ तनुकारी संभावित शेयर सहित"
+     }
+    },
+    {
+     "k": "Both",
+     "l": {
+      "en": "On the face of P&L, even if negative",
+      "kn": "ಲಾಭ-ನಷ್ಟದ ಮೇಲೆ, ಋಣಾತ್ಮಕವಾದರೂ",
+      "hi": "लाभ-हानि पर, ऋणात्मक हो तब भी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "The numerator: profit for equity",
+    "kn": "ಅಂಶ: ಈಕ್ವಿಟಿಗೆ ಲಾಭ",
+    "hi": "अंश: इक्विटी हेतु लाभ"
+   },
+   "say": {
+    "en": "Start with profit after tax, twelve lakh. Preference shareholders come first. For cumulative preference shares, take off the full year's dividend, two lakh, even if not declared. Ten lakh is left for equity.",
+    "kn": "ತೆರಿಗೆ ನಂತರದ ಲಾಭ ಹನ್ನೆರಡು ಲಕ್ಷದಿಂದ ಆರಂಭಿಸಿ. ಆದ್ಯತಾ ಷೇರುದಾರರು ಮೊದಲು. ಸಂಚಿತ ಆದ್ಯತಾ ಷೇರಿಗೆ ಘೋಷಿಸದಿದ್ದರೂ ಪೂರ್ಣ ವರ್ಷದ ಲಾಭಾಂಶ ಎರಡು ಲಕ್ಷ ಕಳೆಯಿರಿ. ಈಕ್ವಿಟಿಗೆ ಹತ್ತು ಲಕ್ಷ ಉಳಿಯುತ್ತದೆ.",
+    "hi": "कर-पश्चात लाभ बारह लाख से शुरू करें। अधिमान अंशधारक पहले। संचयी अधिमान शेयरों पर घोषित न हो तब भी पूरे वर्ष का लाभांश दो लाख घटाएँ। इक्विटी हेतु दस लाख बचते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Profit after tax",
+      "kn": "ತೆರಿಗೆ ನಂತರದ ಲಾಭ",
+      "hi": "कर-पश्चात लाभ"
+     },
+     "v": {
+      "en": "₹12,00,000",
+      "kn": "₹12,00,000",
+      "hi": "₹12,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less cumulative preference dividend",
+      "kn": "ಕಳೆ: ಸಂಚಿತ ಆದ್ಯತಾ ಲಾಭಾಂಶ",
+      "hi": "घटा: संचयी अधिमान लाभांश"
+     },
+     "v": {
+      "en": "(₹2,00,000)",
+      "kn": "(₹2,00,000)",
+      "hi": "(₹2,00,000)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Profit for equity shareholders",
+      "kn": "ಈಕ್ವಿಟಿ ಷೇರುದಾರರ ಲಾಭ",
+      "hi": "इक्विटी अंशधारकों का लाभ"
+     },
+     "v": {
+      "en": "₹10,00,000",
+      "kn": "₹10,00,000",
+      "hi": "₹10,00,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Weighted average: AB Co",
+    "kn": "ತೂಕದ ಸರಾಸರಿ: AB Co",
+    "hi": "भारित औसत: AB Co"
+   },
+   "say": {
+    "en": "AB Company starts January with one lakh shares. Fifty thousand more come on first July, so they count for six months. Twenty-five thousand are bought back on first September, so they drop out for four months.",
+    "kn": "AB ಕಂಪನಿ ಜನವರಿಯಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಷೇರಿನಿಂದ ಆರಂಭ. ಜುಲೈ ಒಂದರಂದು ಐವತ್ತು ಸಾವಿರ ಬರುತ್ತವೆ, ಆರು ತಿಂಗಳು ಎಣಿಕೆ. ಸೆಪ್ಟೆಂಬರ್ ಒಂದರಂದು ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ಮರುಖರೀದಿ, ನಾಲ್ಕು ತಿಂಗಳು ಹೊರಗೆ.",
+    "hi": "AB कंपनी जनवरी में एक लाख शेयरों से शुरू। एक जुलाई को पचास हज़ार आते हैं, छह महीने गिने जाते हैं। एक सितंबर को पच्चीस हज़ार वापस खरीदे, चार महीने बाहर।"
+   },
+   "items": [
+    {
+     "y": "1 Jan",
+     "l": {
+      "en": "Opening 1,00,000 shares",
+      "kn": "ಆರಂಭ 1,00,000 ಷೇರು",
+      "hi": "आरंभिक 1,00,000 शेयर"
+     }
+    },
+    {
+     "y": "1 Jul",
+     "l": {
+      "en": "+50,000 issued (6 months)",
+      "kn": "+50,000 ನೀಡಿಕೆ (6 ತಿಂಗಳು)",
+      "hi": "+50,000 जारी (6 माह)"
+     }
+    },
+    {
+     "y": "1 Sep",
+     "l": {
+      "en": "−25,000 bought back (4 months)",
+      "kn": "−25,000 ಮರುಖರೀದಿ (4 ತಿಂಗಳು)",
+      "hi": "−25,000 पुनर्खरीद (4 माह)"
+     }
+    },
+    {
+     "y": "31 Dec",
+     "l": {
+      "en": "Year-end",
+      "kn": "ವರ್ಷಾಂತ್ಯ",
+      "hi": "वर्षांत"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Weighted average: the sum",
+    "kn": "ತೂಕದ ಸರಾಸರಿ: ಮೊತ್ತ",
+    "hi": "भारित औसत: योग"
+   },
+   "say": {
+    "en": "Multiply each change by the fraction of the year it existed. One lakh, plus twenty-five thousand, minus eight thousand three hundred and thirty-three. The answer is one lakh sixteen thousand six hundred and sixty-seven.",
+    "kn": "ಪ್ರತಿ ಬದಲಾವಣೆಯನ್ನು ಅದು ಇದ್ದ ವರ್ಷದ ಭಾಗದಿಂದ ಗುಣಿಸಿ. ಒಂದು ಲಕ್ಷ, ಜೊತೆಗೆ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ, ಕಳೆ ಎಂಟು ಸಾವಿರದ ಮುನ್ನೂರ ಮೂವತ್ತಮೂರು. ಉತ್ತರ ಒಂದು ಲಕ್ಷ ಹದಿನಾರು ಸಾವಿರದ ಆರುನೂರ ಅರವತ್ತೇಳು.",
+    "hi": "हर परिवर्तन को वर्ष के उस भाग से गुणा करें जितना वह रहा। एक लाख, जोड़ पच्चीस हज़ार, घटा आठ हज़ार तीन सौ तैंतीस। उत्तर एक लाख सोलह हज़ार छह सौ सड़सठ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "1,00,000 × 12/12",
+      "kn": "1,00,000 × 12/12",
+      "hi": "1,00,000 × 12/12"
+     },
+     "v": {
+      "en": "1,00,000",
+      "kn": "1,00,000",
+      "hi": "1,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "+ 50,000 × 6/12",
+      "kn": "+ 50,000 × 6/12",
+      "hi": "+ 50,000 × 6/12"
+     },
+     "v": {
+      "en": "25,000",
+      "kn": "25,000",
+      "hi": "25,000"
+     }
+    },
+    {
+     "l": {
+      "en": "− 25,000 × 4/12",
+      "kn": "− 25,000 × 4/12",
+      "hi": "− 25,000 × 4/12"
+     },
+     "v": {
+      "en": "(8,333)",
+      "kn": "(8,333)",
+      "hi": "(8,333)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Weighted average shares",
+      "kn": "ತೂಕದ ಸರಾಸರಿ ಷೇರು",
+      "hi": "भारित औसत शेयर"
+     },
+     "v": {
+      "en": "1,16,667",
+      "kn": "1,16,667",
+      "hi": "1,16,667"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Bonus issue or full-price issue?",
+    "kn": "ಬೋನಸ್ ಅಥವಾ ಪೂರ್ಣ ಬೆಲೆ ಇಶ್ಯೂ?",
+    "hi": "बोनस या पूर्ण मूल्य निर्गम?"
+   },
+   "say": {
+    "en": "A full-price issue brings fresh cash, so the new shares count only from the date of issue. A bonus issue brings no cash. So bonus shares count from the very start, and last year's EPS is restated too. Splits and consolidations work the same way as a bonus.",
+    "kn": "ಪೂರ್ಣ ಬೆಲೆ ಇಶ್ಯೂ ಹೊಸ ನಗದು ತರುತ್ತದೆ, ಆದ್ದರಿಂದ ಇಶ್ಯೂ ದಿನದಿಂದ ಮಾತ್ರ. ಬೋನಸ್ ನಗದು ತರುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಆರಂಭದಿಂದಲೇ ಎಣಿಕೆ, ಕಳೆದ ವರ್ಷದ EPS ಸಹ ಪುನರ್ ಲೆಕ್ಕ. ವಿಭಜನೆ ಮತ್ತು ಏಕೀಕರಣ ಬೋನಸ್‌ನಂತೆಯೇ.",
+    "hi": "पूर्ण मूल्य निर्गम नया नकद लाता है, अतः नए शेयर केवल निर्गम तिथि से। बोनस नकद नहीं लाता। अतः बोनस शेयर शुरू से गिने जाते हैं, और पिछले वर्ष का EPS भी पुनर्कथित। विभाजन और समेकन बोनस की तरह।"
+   },
+   "left": {
+    "h": {
+     "en": "Full-price issue",
+     "kn": "ಪೂರ್ಣ ಬೆಲೆ ಇಶ್ಯೂ",
+     "hi": "पूर्ण मूल्य निर्गम"
+    },
+    "p": {
+     "en": "Time-weighted from issue date · no restatement",
+     "kn": "ಇಶ್ಯೂ ದಿನದಿಂದ ತೂಕ · ಪುನರ್ ಲೆಕ್ಕ ಇಲ್ಲ",
+     "hi": "निर्गम तिथि से भारित · पुनर्कथन नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Bonus / split",
+     "kn": "ಬೋನಸ್ / ವಿಭಜನೆ",
+     "hi": "बोनस / विभाजन"
+    },
+    "p": {
+     "en": "From start of earliest period · prior EPS restated",
+     "kn": "ಮೊದಲ ಅವಧಿಯ ಆರಂಭದಿಂದ · ಹಿಂದಿನ EPS ಪುನರ್ ಲೆಕ್ಕ",
+     "hi": "प्रारंभिक अवधि के आरंभ से · पिछला EPS पुनर्कथित"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Rights issue: the bonus element",
+    "kn": "ಹಕ್ಕು ಇಶ್ಯೂ: ಬೋನಸ್ ಅಂಶ",
+    "hi": "अधिकार निर्गम: बोनस तत्व"
+   },
+   "say": {
+    "en": "A rights issue below market price hides a small bonus. Fair value is sixty, rights price forty, one for every four. The theoretical ex-rights price is fifty-six. The adjustment factor, sixty over fifty-six, is applied to all shares before the issue.",
+    "kn": "ಮಾರುಕಟ್ಟೆಗಿಂತ ಕಡಿಮೆ ಬೆಲೆಯ ಹಕ್ಕು ಇಶ್ಯೂನಲ್ಲಿ ಸಣ್ಣ ಬೋನಸ್ ಅಡಗಿದೆ. ನ್ಯಾಯಮೌಲ್ಯ ಅರವತ್ತು, ಹಕ್ಕು ಬೆಲೆ ನಲವತ್ತು, ನಾಲ್ಕಕ್ಕೆ ಒಂದು. ಸೈದ್ಧಾಂತಿಕ ಹಕ್ಕು-ನಂತರದ ಬೆಲೆ ಐವತ್ತಾರು. ಅರವತ್ತು ಭಾಗ ಐವತ್ತಾರು ಅಂಶವನ್ನು ಇಶ್ಯೂ ಮುಂಚಿನ ಎಲ್ಲ ಷೇರಿಗೆ ಅನ್ವಯಿಸಿ.",
+    "hi": "बाज़ार से कम मूल्य के अधिकार निर्गम में छोटा बोनस छिपा है। उचित मूल्य साठ, अधिकार मूल्य चालीस, हर चार पर एक। सैद्धांतिक अधिकार-पश्चात मूल्य छप्पन। साठ बटा छप्पन का कारक निर्गम से पहले के सभी शेयरों पर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "4 shares × ₹60",
+      "kn": "4 ಷೇರು × ₹60",
+      "hi": "4 शेयर × ₹60"
+     },
+     "v": {
+      "en": "₹240",
+      "kn": "₹240",
+      "hi": "₹240"
+     }
+    },
+    {
+     "l": {
+      "en": "+ 1 rights share × ₹40",
+      "kn": "+ 1 ಹಕ್ಕು ಷೇರು × ₹40",
+      "hi": "+ 1 अधिकार शेयर × ₹40"
+     },
+     "v": {
+      "en": "₹40",
+      "kn": "₹40",
+      "hi": "₹40"
+     }
+    },
+    {
+     "l": {
+      "en": "TERP = ₹280 ÷ 5",
+      "kn": "TERP = ₹280 ÷ 5",
+      "hi": "TERP = ₹280 ÷ 5"
+     },
+     "v": {
+      "en": "₹56",
+      "kn": "₹56",
+      "hi": "₹56"
+     }
+    },
+    {
+     "l": {
+      "en": "Adjustment factor = 60 ÷ 56",
+      "kn": "ಹೊಂದಾಣಿಕೆ ಅಂಶ = 60 ÷ 56",
+      "hi": "समायोजन कारक = 60 ÷ 56"
+     },
+     "v": {
+      "en": "1.071",
+      "kn": "1.071",
+      "hi": "1.071"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Options: the free shares",
+    "kn": "ಆಯ್ಕೆಗಳು: ಉಚಿತ ಷೇರು",
+    "hi": "विकल्प: निःशुल्क शेयर"
+   },
+   "say": {
+    "en": "Ten thousand options at fifteen rupees bring in one lakh fifty thousand. At the average fair value of twenty, that cash buys only seven thousand five hundred shares. The other two thousand five hundred are free shares, and only they are added for diluted EPS.",
+    "kn": "ಹದಿನೈದು ರೂಪಾಯಿಯ ಹತ್ತು ಸಾವಿರ ಆಯ್ಕೆ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ತರುತ್ತವೆ. ಸರಾಸರಿ ನ್ಯಾಯಮೌಲ್ಯ ಇಪ್ಪತ್ತರಲ್ಲಿ ಆ ನಗದು ಏಳು ಸಾವಿರದ ಐನೂರು ಷೇರು ಮಾತ್ರ ಖರೀದಿಸುತ್ತದೆ. ಉಳಿದ ಎರಡು ಸಾವಿರದ ಐನೂರು ಉಚಿತ ಷೇರು; ದುರ್ಬಲ EPS ಗೆ ಅವು ಮಾತ್ರ ಸೇರುತ್ತವೆ.",
+    "hi": "पंद्रह रुपये के दस हज़ार विकल्प एक लाख पचास हज़ार लाते हैं। औसत उचित मूल्य बीस पर वह नकद केवल सात हज़ार पाँच सौ शेयर खरीदता है। शेष दो हज़ार पाँच सौ निःशुल्क शेयर हैं, और तनुकृत EPS में केवल वही जुड़ते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Options outstanding",
+      "kn": "ಬಾಕಿ ಆಯ್ಕೆಗಳು",
+      "hi": "बकाया विकल्प"
+     },
+     "v": {
+      "en": "10,000",
+      "kn": "10,000",
+      "hi": "10,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Shares at fair value: 1,50,000 ÷ 20",
+      "kn": "ನ್ಯಾಯಮೌಲ್ಯದ ಷೇರು: 1,50,000 ÷ 20",
+      "hi": "उचित मूल्य पर शेयर: 1,50,000 ÷ 20"
+     },
+     "v": {
+      "en": "(7,500)",
+      "kn": "(7,500)",
+      "hi": "(7,500)"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Free shares added to denominator",
+      "kn": "ಛೇದಕ್ಕೆ ಸೇರುವ ಉಚಿತ ಷೇರು",
+      "hi": "हर में जुड़ने वाले निःशुल्क शेयर"
+     },
+     "v": {
+      "en": "2,500",
+      "kn": "2,500",
+      "hi": "2,500"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Diluted EPS step by step",
+    "kn": "ಹಂತ ಹಂತವಾಗಿ ದುರ್ಬಲ EPS",
+    "hi": "चरणबद्ध तनुकृत EPS"
+   },
+   "say": {
+    "en": "For diluted EPS, add back after-tax interest on convertibles, and add the shares they would become. Rank every instrument from most dilutive to least. Add them one by one, and stop when the next one would raise EPS. That one is anti-dilutive and is left out.",
+    "kn": "ದುರ್ಬಲ EPS ಗೆ ಪರಿವರ್ತನೀಯದ ತೆರಿಗೆ ನಂತರದ ಬಡ್ಡಿ ಮರುಸೇರಿಸಿ, ಅವು ಆಗುವ ಷೇರು ಸೇರಿಸಿ. ಪ್ರತಿ ಸಾಧನವನ್ನು ಅತಿ ದುರ್ಬಲದಿಂದ ಕಡಿಮೆಯವರೆಗೆ ಕ್ರಮಗೊಳಿಸಿ. ಒಂದೊಂದಾಗಿ ಸೇರಿಸಿ, ಮುಂದಿನದು EPS ಏರಿಸಿದರೆ ನಿಲ್ಲಿಸಿ. ಅದು ವಿರೋಧಿ-ದುರ್ಬಲ, ಹೊರಗಿಡಿ.",
+    "hi": "तनुकृत EPS हेतु परिवर्तनीय पर कर-पश्चात ब्याज वापस जोड़ें, और बनने वाले शेयर जोड़ें। हर साधन को सर्वाधिक तनुकारी से न्यूनतम तक क्रम दें। एक-एक कर जोड़ें, और अगला EPS बढ़ाए तो रुकें। वह प्रति-तनुकारी है, बाहर रखें।"
+   },
+   "items": [
+    {
+     "en": "Basic EPS",
+     "kn": "ಮೂಲ EPS",
+     "hi": "मूल EPS"
+    },
+    {
+     "en": "Earnings per incremental share for each instrument",
+     "kn": "ಪ್ರತಿ ಸಾಧನಕ್ಕೆ ಹೆಚ್ಚುವರಿ ಷೇರಿನ ಗಳಿಕೆ",
+     "hi": "हर साधन हेतु प्रति अतिरिक्त शेयर आय"
+    },
+    {
+     "en": "Rank: options first, then convertibles",
+     "kn": "ಕ್ರಮ: ಆಯ್ಕೆ ಮೊದಲು, ನಂತರ ಪರಿವರ್ತನೀಯ",
+     "hi": "क्रम: विकल्प पहले, फिर परिवर्तनीय"
+    },
+    {
+     "en": "Add one by one while EPS falls",
+     "kn": "EPS ಇಳಿಯುವವರೆಗೆ ಒಂದೊಂದಾಗಿ ಸೇರಿಸಿ",
+     "hi": "EPS घटने तक एक-एक कर जोड़ें"
+    },
+    {
+     "en": "Stop at the first anti-dilutive item",
+     "kn": "ಮೊದಲ ವಿರೋಧಿ-ದುರ್ಬಲದಲ್ಲಿ ನಿಲ್ಲಿಸಿ",
+     "hi": "पहले प्रति-तनुकारी पर रुकें"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Dilutive or anti-dilutive?",
+    "kn": "ದುರ್ಬಲಗೊಳಿಸುವ ಅಥವಾ ವಿರೋಧಿ?",
+    "hi": "तनुकारी या प्रति-तनुकारी?"
+   },
+   "say": {
+    "en": "The test is profit from continuing ordinary operations per share. If conversion lowers it, the shares are dilutive and go in. If conversion raises it, or reduces a loss per share, they are anti-dilutive and are ignored.",
+    "kn": "ಪರೀಕ್ಷೆ ಮುಂದುವರಿದ ಸಾಮಾನ್ಯ ಚಟುವಟಿಕೆಯ ಪ್ರತಿ ಷೇರು ಲಾಭ. ಪರಿವರ್ತನೆ ಅದನ್ನು ಇಳಿಸಿದರೆ ದುರ್ಬಲಗೊಳಿಸುವಂಥದ್ದು, ಸೇರಿಸಿ. ಏರಿಸಿದರೆ ಅಥವಾ ಪ್ರತಿ ಷೇರು ನಷ್ಟ ಕಡಿಮೆ ಮಾಡಿದರೆ ವಿರೋಧಿ-ದುರ್ಬಲ, ಕಡೆಗಣಿಸಿ.",
+    "hi": "कसौटी निरंतर सामान्य क्रियाकलापों से प्रति शेयर लाभ है। रूपांतरण उसे घटाए तो तनुकारी, शामिल करें। बढ़ाए, या प्रति शेयर हानि घटाए, तो प्रति-तनुकारी, उपेक्षा करें।"
+   },
+   "left": {
+    "h": {
+     "en": "Anti-dilutive",
+     "kn": "ವಿರೋಧಿ-ದುರ್ಬಲ",
+     "hi": "प्रति-तनुकारी"
+    },
+    "p": {
+     "en": "EPS goes up or loss per share falls → ignore",
+     "kn": "EPS ಏರಿಕೆ ಅಥವಾ ನಷ್ಟ ಇಳಿಕೆ → ಕಡೆಗಣಿಸಿ",
+     "hi": "EPS बढ़े या हानि घटे → उपेक्षा"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Dilutive",
+     "kn": "ದುರ್ಬಲಗೊಳಿಸುವ",
+     "hi": "तनुकारी"
+    },
+    "p": {
+     "en": "EPS goes down → include",
+     "kn": "EPS ಇಳಿಕೆ → ಸೇರಿಸಿ",
+     "hi": "EPS घटे → शामिल करें"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

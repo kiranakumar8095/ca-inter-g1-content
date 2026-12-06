@@ -69,7 +69,7 @@
   "title": "AS 20 Earnings Per Share",
   "pages": 34,
   "week": 3,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-09",
@@ -492,7 +492,7 @@
   "title": "House Property",
   "pages": 61,
   "week": 2,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-05",
