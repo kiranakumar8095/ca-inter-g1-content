@@ -1,0 +1,346 @@
+{
+ "id": "p1-09",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three tests, all needed",
+    "kn": "ಮೂರು ಪರೀಕ್ಷೆ, ಎಲ್ಲವೂ ಬೇಕು",
+    "hi": "तीन परीक्षण, सभी ज़रूरी"
+   },
+   "say": {
+    "en": "A discontinuing operation must pass three tests. It is being disposed of or abandoned under one single plan. It is a separate major line of business or geographical area. And it can be separated, both operationally and in the accounts.",
+    "kn": "ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆ ಮೂರು ಪರೀಕ್ಷೆ ಪೂರೈಸಬೇಕು. ಒಂದೇ ಯೋಜನೆಯಡಿ ವಿಲೇವಾರಿ ಅಥವಾ ತ್ಯಜಿಸುವಿಕೆ. ಪ್ರತ್ಯೇಕ ಪ್ರಮುಖ ವ್ಯವಹಾರ ಸಾಲು ಅಥವಾ ಭೌಗೋಳಿಕ ಪ್ರದೇಶ. ಮತ್ತು ಕಾರ್ಯಾಚರಣೆಯಲ್ಲೂ ಲೆಕ್ಕದಲ್ಲೂ ಪ್ರತ್ಯೇಕಿಸಬಹುದು.",
+    "hi": "बंद हो रहे परिचालन को तीन परीक्षण पास करने होते हैं। एक ही योजना के तहत निपटान या परित्याग। अलग प्रमुख व्यवसाय लाइन या भौगोलिक क्षेत्र। और परिचालन तथा खातों दोनों में अलग किया जा सके।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Single plan: sell whole, piecemeal, or abandon",
+      "kn": "ಒಂದೇ ಯೋಜನೆ: ಸಂಪೂರ್ಣ, ತುಂಡು, ಅಥವಾ ತ್ಯಜಿಸು",
+      "hi": "एक योजना: पूरा, टुकड़ों में, या परित्याग"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Separate MAJOR line or geographical area",
+      "kn": "ಪ್ರತ್ಯೇಕ ಪ್ರಮುಖ ಸಾಲು ಅಥವಾ ಪ್ರದೇಶ",
+      "hi": "अलग प्रमुख लाइन या क्षेत्र"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Distinguishable operationally and for reporting",
+      "kn": "ಕಾರ್ಯಾಚರಣೆ ಮತ್ತು ವರದಿಯಲ್ಲಿ ಪ್ರತ್ಯೇಕ",
+      "hi": "परिचालन और रिपोर्टिंग में अलग"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "One restaurant or the whole airline?",
+    "kn": "ಒಂದು ರೆಸ್ಟೋರೆಂಟ್ ಅಥವಾ ಇಡೀ ವಿಮಾನಯಾನ?",
+    "hi": "एक रेस्तराँ या पूरी एयरलाइन?"
+   },
+   "say": {
+    "en": "Selling one restaurant out of a chain, five percent of revenue, is not enough. It is not a major line and there is no plan to sell the rest. But a group selling its whole airline business, a quarter of revenue, aircraft by aircraft under one plan, is a discontinuing operation.",
+    "kn": "ಸರಣಿಯಿಂದ ಒಂದು ರೆಸ್ಟೋರೆಂಟ್, ಐದು ಶೇಕಡಾ ಆದಾಯ, ಮಾರುವುದು ಸಾಲದು. ಅದು ಪ್ರಮುಖ ಸಾಲಲ್ಲ, ಉಳಿದವನ್ನು ಮಾರುವ ಯೋಜನೆಯೂ ಇಲ್ಲ. ಆದರೆ ಗುಂಪು ತನ್ನ ಇಡೀ ವಿಮಾನಯಾನ ವ್ಯವಹಾರ, ಆದಾಯದ ಕಾಲು ಭಾಗ, ಒಂದೇ ಯೋಜನೆಯಡಿ ವಿಮಾನ ವಿಮಾನವಾಗಿ ಮಾರಿದರೆ ಅದು ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆ.",
+    "hi": "श्रृंखला से एक रेस्तराँ, पाँच प्रतिशत राजस्व, बेचना पर्याप्त नहीं। वह प्रमुख लाइन नहीं और बाकी बेचने की योजना नहीं। पर कोई समूह अपना पूरा एयरलाइन व्यवसाय, राजस्व का एक चौथाई, एक योजना के तहत विमान दर विमान बेचे, तो वह बंद हो रहा परिचालन है।"
+   },
+   "left": {
+    "h": {
+     "en": "One restaurant (5%)",
+     "kn": "ಒಂದು ರೆಸ್ಟೋರೆಂಟ್ (5%)",
+     "hi": "एक रेस्तराँ (5%)"
+    },
+    "p": {
+     "en": "Not major · no single plan → NOT discontinuing",
+     "kn": "ಪ್ರಮುಖವಲ್ಲ · ಯೋಜನೆ ಇಲ್ಲ → ಸ್ಥಗಿತ ಅಲ್ಲ",
+     "hi": "प्रमुख नहीं · योजना नहीं → बंद हो रहा नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Whole airline (25%)",
+     "kn": "ಇಡೀ ವಿಮಾನಯಾನ (25%)",
+     "hi": "पूरी एयरलाइन (25%)"
+    },
+    "p": {
+     "en": "Major line · single plan · piecemeal → discontinuing",
+     "kn": "ಪ್ರಮುಖ · ಒಂದೇ ಯೋಜನೆ · ತುಂಡು → ಸ್ಥಗಿತ",
+     "hi": "प्रमुख · एक योजना · टुकड़ों में → बंद हो रहा"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Is Product Y a major line?",
+    "kn": "ಉತ್ಪನ್ನ Y ಪ್ರಮುಖ ಸಾಲೇ?",
+    "hi": "क्या उत्पाद Y प्रमुख लाइन है?"
+   },
+   "say": {
+    "en": "Entity RT has one segment and three products. Product Y brings fourteen lakh out of thirty-five lakh sales, forty percent. So selling the Product Y business can be a discontinuing operation. Product X, at three percent, would not be.",
+    "kn": "RT ಗೆ ಒಂದೇ ವಿಭಾಗ, ಮೂರು ಉತ್ಪನ್ನ. ಉತ್ಪನ್ನ Y ಮೂವತ್ತೈದು ಲಕ್ಷ ಮಾರಾಟದಲ್ಲಿ ಹದಿನಾಲ್ಕು ಲಕ್ಷ, ನಲವತ್ತು ಶೇಕಡಾ. ಆದ್ದರಿಂದ Y ವ್ಯವಹಾರ ಮಾರಾಟ ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆ ಆಗಬಹುದು. ಮೂರು ಶೇಕಡಾದ X ಆಗುವುದಿಲ್ಲ.",
+    "hi": "RT का एक खंड और तीन उत्पाद। उत्पाद Y पैंतीस लाख बिक्री में चौदह लाख, चालीस प्रतिशत। अतः Y व्यवसाय की बिक्री बंद हो रहा परिचालन हो सकती है। तीन प्रतिशत वाला X नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Product X sales",
+      "kn": "ಉತ್ಪನ್ನ X ಮಾರಾಟ",
+      "hi": "उत्पाद X बिक्री"
+     },
+     "v": {
+      "en": "₹1,00,000 (3%)",
+      "kn": "₹1,00,000 (3%)",
+      "hi": "₹1,00,000 (3%)"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Product Y sales",
+      "kn": "ಉತ್ಪನ್ನ Y ಮಾರಾಟ",
+      "hi": "उत्पाद Y बिक्री"
+     },
+     "v": {
+      "en": "₹14,00,000 (40%)",
+      "kn": "₹14,00,000 (40%)",
+      "hi": "₹14,00,000 (40%)"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Product Z sales",
+      "kn": "ಉತ್ಪನ್ನ Z ಮಾರಾಟ",
+      "hi": "उत्पाद Z बिक्री"
+     },
+     "v": {
+      "en": "₹20,00,000 (57%)",
+      "kn": "₹20,00,000 (57%)",
+      "hi": "₹20,00,000 (57%)"
+     }
+    },
+    {
+     "l": {
+      "en": "Total sales",
+      "kn": "ಒಟ್ಟು ಮಾರಾಟ",
+      "hi": "कुल बिक्री"
+     },
+     "v": {
+      "en": "₹35,00,000",
+      "kn": "₹35,00,000",
+      "hi": "₹35,00,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Not discontinuing on their own",
+    "kn": "ಸ್ವತಃ ಸ್ಥಗಿತವಲ್ಲ",
+    "hi": "स्वयं बंद हो रहा नहीं"
+   },
+   "say": {
+    "en": "Four everyday changes do not count by themselves. Slowly phasing out a product. Dropping a few products within a continuing line. Moving production to another place. And closing a factory to cut costs. The business is still running.",
+    "kn": "ನಾಲ್ಕು ಸಾಮಾನ್ಯ ಬದಲಾವಣೆಗಳು ಸ್ವತಃ ಎಣಿಕೆಯಾಗುವುದಿಲ್ಲ. ಉತ್ಪನ್ನವನ್ನು ನಿಧಾನವಾಗಿ ನಿಲ್ಲಿಸುವುದು. ಮುಂದುವರಿಯುವ ಸಾಲಿನಲ್ಲಿ ಕೆಲವು ಉತ್ಪನ್ನ ಕೈಬಿಡುವುದು. ಉತ್ಪಾದನೆ ಬೇರೆ ಸ್ಥಳಕ್ಕೆ ಸ್ಥಳಾಂತರ. ಮತ್ತು ವೆಚ್ಚ ಕಡಿತಕ್ಕೆ ಘಟಕ ಮುಚ್ಚುವುದು. ವ್ಯವಹಾರ ಇನ್ನೂ ನಡೆಯುತ್ತಿದೆ.",
+    "hi": "चार सामान्य परिवर्तन स्वयं नहीं गिने जाते। उत्पाद को धीरे-धीरे बंद करना। जारी लाइन में कुछ उत्पाद छोड़ना। उत्पादन दूसरी जगह ले जाना। और लागत घटाने हेतु कारखाना बंद करना। व्यवसाय अभी चल रहा है।"
+   },
+   "items": [
+    {
+     "en": "Gradual phasing out of a product line",
+     "kn": "ಉತ್ಪನ್ನ ಸಾಲಿನ ಕ್ರಮೇಣ ನಿಲ್ಲಿಸುವಿಕೆ",
+     "hi": "उत्पाद लाइन की क्रमिक समाप्ति"
+    },
+    {
+     "en": "Dropping several products in an ongoing line",
+     "kn": "ಮುಂದುವರಿಯುವ ಸಾಲಿನಲ್ಲಿ ಹಲವು ಉತ್ಪನ್ನ ಕೈಬಿಡುವುದು",
+     "hi": "जारी लाइन में कई उत्पाद छोड़ना"
+    },
+    {
+     "en": "Shifting production or marketing to another location",
+     "kn": "ಉತ್ಪಾದನೆ/ಮಾರುಕಟ್ಟೆ ಬೇರೆ ಸ್ಥಳಕ್ಕೆ",
+     "hi": "उत्पादन/विपणन दूसरे स्थान पर"
+    },
+    {
+     "en": "Closing a facility to save costs",
+     "kn": "ವೆಚ್ಚ ಉಳಿಸಲು ಘಟಕ ಮುಚ್ಚುವುದು",
+     "hi": "लागत बचाने हेतु सुविधा बंद करना"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Can it be separated?",
+    "kn": "ಪ್ರತ್ಯೇಕಿಸಬಹುದೇ?",
+    "hi": "क्या अलग किया जा सकता है?"
+   },
+   "say": {
+    "en": "To be separable, three things must be directly traceable to the component: its operating assets and liabilities, its revenue, and at least a majority of its operating expenses. Directly traceable means they would vanish if the component were sold.",
+    "kn": "ಪ್ರತ್ಯೇಕಿಸಲು ಮೂರು ವಿಷಯ ನೇರವಾಗಿ ಘಟಕಕ್ಕೆ ಸೇರಬೇಕು: ಕಾರ್ಯಾಚರಣಾ ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆ, ಆದಾಯ, ಮತ್ತು ಕನಿಷ್ಠ ಬಹುಪಾಲು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ. ನೇರವಾಗಿ ಎಂದರೆ ಘಟಕ ಮಾರಿದರೆ ಅವು ಇಲ್ಲವಾಗುತ್ತವೆ.",
+    "hi": "अलग होने हेतु तीन चीज़ें सीधे घटक से जुड़ी हों: परिचालन संपत्तियाँ और दायित्व, राजस्व, और कम से कम अधिकांश परिचालन व्यय। सीधे का अर्थ है घटक बिकने पर वे समाप्त हो जाएँ।"
+   },
+   "items": [
+    {
+     "k": "A+L",
+     "l": {
+      "en": "Operating assets and liabilities",
+      "kn": "ಕಾರ್ಯಾಚರಣಾ ಆಸ್ತಿ ಮತ್ತು ಹೊಣೆ",
+      "hi": "परिचालन संपत्ति और दायित्व"
+     }
+    },
+    {
+     "k": "Rev",
+     "l": {
+      "en": "Revenue",
+      "kn": "ಆದಾಯ",
+      "hi": "राजस्व"
+     }
+    },
+    {
+     "k": ">50%",
+     "l": {
+      "en": "Majority of operating expenses",
+      "kn": "ಬಹುಪಾಲು ಕಾರ್ಯಾಚರಣಾ ವೆಚ್ಚ",
+      "hi": "अधिकांश परिचालन व्यय"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Initial disclosure event: AB's Clothing division",
+    "kn": "ಆರಂಭಿಕ ಪ್ರಕಟಣಾ ಘಟನೆ: AB ಉಡುಪು ವಿಭಾಗ",
+    "hi": "प्रारंभिक प्रकटन घटना: AB वस्त्र विभाग"
+   },
+   "say": {
+    "en": "The board approves the plan on first March. But approval alone is not enough. The plan is announced on fifteenth March, so both steps are done that day. That is earlier than the sale agreement in July. So the initial disclosure event is fifteenth March, and disclosure starts in this year's accounts.",
+    "kn": "ಮಂಡಳಿ ಮಾರ್ಚ್ ಒಂದರಂದು ಯೋಜನೆ ಅನುಮೋದಿಸುತ್ತದೆ. ಆದರೆ ಅನುಮೋದನೆ ಮಾತ್ರ ಸಾಲದು. ಮಾರ್ಚ್ ಹದಿನೈದರಂದು ಘೋಷಣೆ, ಆ ದಿನ ಎರಡೂ ಪೂರ್ಣ. ಜುಲೈ ಒಪ್ಪಂದಕ್ಕಿಂತ ಮೊದಲು. ಆದ್ದರಿಂದ ಆರಂಭಿಕ ಘಟನೆ ಮಾರ್ಚ್ ಹದಿನೈದು, ಈ ವರ್ಷದ ಖಾತೆಯಲ್ಲೇ ಪ್ರಕಟಣೆ.",
+    "hi": "बोर्ड एक मार्च को योजना अनुमोदित करता है। पर केवल अनुमोदन पर्याप्त नहीं। पंद्रह मार्च को घोषणा, उस दिन दोनों पूरे। यह जुलाई के समझौते से पहले है। अतः प्रारंभिक घटना पंद्रह मार्च, और प्रकटन इसी वर्ष के खातों से।"
+   },
+   "items": [
+    {
+     "y": "1 Mar",
+     "l": {
+      "en": "Board approves plan (not enough alone)",
+      "kn": "ಮಂಡಳಿ ಅನುಮೋದನೆ (ಮಾತ್ರ ಸಾಲದು)",
+      "hi": "बोर्ड अनुमोदन (अकेले पर्याप्त नहीं)"
+     }
+    },
+    {
+     "y": "15 Mar",
+     "l": {
+      "en": "Plan announced → initial disclosure event",
+      "kn": "ಘೋಷಣೆ → ಆರಂಭಿಕ ಪ್ರಕಟಣಾ ಘಟನೆ",
+      "hi": "घोषणा → प्रारंभिक प्रकटन घटना"
+     }
+    },
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Reporting date: disclose now",
+      "kn": "ವರದಿ ದಿನ: ಈಗಲೇ ಪ್ರಕಟಿಸಿ",
+      "hi": "रिपोर्टिंग तिथि: अभी प्रकट करें"
+     }
+    },
+    {
+     "y": "1 Jul",
+     "l": {
+      "en": "Binding sale agreement (later)",
+      "kn": "ಬದ್ಧ ಮಾರಾಟ ಒಪ್ಪಂದ (ನಂತರ)",
+      "hi": "बाध्यकारी बिक्री समझौता (बाद में)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Face of P&L or notes?",
+    "kn": "ಲಾಭ-ನಷ್ಟದ ಮುಖ ಅಥವಾ ಟಿಪ್ಪಣಿ?",
+    "hi": "लाभ-हानि का मुख या टिप्पणियाँ?"
+   },
+   "say": {
+    "en": "Only two things go on the face of the profit and loss statement: the pre-tax profit or loss of the discontinuing operation with its tax, and the pre-tax gain or loss on disposal. Everything else, the description, segment, dates, assets, cash flows, goes in the notes.",
+    "kn": "ಲಾಭ-ನಷ್ಟ ಪತ್ರದ ಮುಖದಲ್ಲಿ ಎರಡೇ: ಸ್ಥಗಿತ ಕಾರ್ಯಾಚರಣೆಯ ತೆರಿಗೆ ಮುಂಚಿನ ಲಾಭ/ನಷ್ಟ ಮತ್ತು ತೆರಿಗೆ, ಮತ್ತು ವಿಲೇವಾರಿಯ ತೆರಿಗೆ ಮುಂಚಿನ ಲಾಭ/ನಷ್ಟ. ಉಳಿದ ಎಲ್ಲವೂ, ವಿವರಣೆ, ವಿಭಾಗ, ದಿನ, ಆಸ್ತಿ, ನಗದು ಹರಿವು, ಟಿಪ್ಪಣಿಯಲ್ಲಿ.",
+    "hi": "लाभ-हानि विवरण के मुख पर केवल दो: बंद हो रहे परिचालन का कर पूर्व लाभ/हानि और उसका कर, और निपटान पर कर पूर्व लाभ/हानि। बाकी सब, विवरण, खंड, तिथियाँ, संपत्तियाँ, नकदी प्रवाह, टिप्पणियों में।"
+   },
+   "left": {
+    "h": {
+     "en": "Notes",
+     "kn": "ಟಿಪ್ಪಣಿ",
+     "hi": "टिप्पणियाँ"
+    },
+    "p": {
+     "en": "Description · segment · dates · assets/liabilities · revenue/expenses · cash flows",
+     "kn": "ವಿವರಣೆ · ವಿಭಾಗ · ದಿನ · ಆಸ್ತಿ/ಹೊಣೆ · ಆದಾಯ/ವೆಚ್ಚ · ನಗದು",
+     "hi": "विवरण · खंड · तिथियाँ · संपत्ति/दायित्व · राजस्व/व्यय · नकदी"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Face of P&L",
+     "kn": "ಲಾಭ-ನಷ್ಟದ ಮುಖ",
+     "hi": "लाभ-हानि का मुख"
+    },
+    "p": {
+     "en": "Pre-tax profit/loss + tax · gain/loss on disposal",
+     "kn": "ತೆರಿಗೆ ಮುಂಚಿನ ಲಾಭ/ನಷ್ಟ + ತೆರಿಗೆ · ವಿಲೇವಾರಿ ಲಾಭ/ನಷ್ಟ",
+     "hi": "कर पूर्व लाभ/हानि + कर · निपटान लाभ/हानि"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The disclosure life cycle",
+    "kn": "ಪ್ರಕಟಣೆಯ ಜೀವನ ಚಕ್ರ",
+    "hi": "प्रकटन का जीवन चक्र"
+   },
+   "say": {
+    "en": "Disclosure starts in the year of the initial disclosure event, with comparatives restated. Each later year, update any big changes in cash flows. It ends in the year the plan is substantially completed or abandoned, even if the buyer has not paid in full. AS twenty-four gives no measurement rules at all; use the other standards.",
+    "kn": "ಪ್ರಕಟಣೆ ಆರಂಭಿಕ ಘಟನೆಯ ವರ್ಷದಲ್ಲಿ ಆರಂಭ, ಹೋಲಿಕೆ ಅಂಕಿ ಪುನರ್ ನಿರೂಪಣೆ. ನಂತರದ ಪ್ರತಿ ವರ್ಷ ನಗದು ಹರಿವಿನ ದೊಡ್ಡ ಬದಲಾವಣೆ ನವೀಕರಿಸಿ. ಯೋಜನೆ ಬಹುತೇಕ ಪೂರ್ಣ ಅಥವಾ ಕೈಬಿಟ್ಟ ವರ್ಷದಲ್ಲಿ ಅಂತ್ಯ, ಖರೀದಿದಾರ ಪೂರ್ಣ ಪಾವತಿಸದಿದ್ದರೂ. AS ಇಪ್ಪತ್ನಾಲ್ಕು ಮಾಪನ ನಿಯಮ ನೀಡುವುದಿಲ್ಲ; ಇತರ ಮಾನದಂಡ ಬಳಸಿ.",
+    "hi": "प्रकटन प्रारंभिक घटना के वर्ष से शुरू, तुलनात्मक पुनर्कथित। बाद के हर वर्ष नकदी प्रवाह के बड़े परिवर्तन अद्यतन करें। योजना लगभग पूरी या परित्यक्त होने के वर्ष में समाप्त, भले क्रेता ने पूरा भुगतान न किया हो। AS चौबीस मापन नियम नहीं देता; अन्य मानक प्रयोग करें।"
+   },
+   "items": [
+    {
+     "en": "Initial disclosure event → start disclosing",
+     "kn": "ಆರಂಭಿಕ ಘಟನೆ → ಪ್ರಕಟಣೆ ಆರಂಭ",
+     "hi": "प्रारंभिक घटना → प्रकटन शुरू"
+    },
+    {
+     "en": "Restate comparatives: continuing vs discontinuing",
+     "kn": "ಹೋಲಿಕೆ ಪುನರ್ ನಿರೂಪಣೆ: ಮುಂದುವರಿಯುವ vs ಸ್ಥಗಿತ",
+     "hi": "तुलनात्मक पुनर्कथन: जारी बनाम बंद"
+    },
+    {
+     "en": "Later years: update significant changes",
+     "kn": "ನಂತರದ ವರ್ಷ: ಮಹತ್ವದ ಬದಲಾವಣೆ ನವೀಕರಣ",
+     "hi": "बाद के वर्ष: महत्वपूर्ण परिवर्तन अद्यतन"
+    },
+    {
+     "en": "Interim reports: follow AS 25",
+     "kn": "ಮಧ್ಯಂತರ ವರದಿ: AS 25",
+     "hi": "अंतरिम रिपोर्ट: AS 25"
+    },
+    {
+     "en": "Ends when plan substantially completed or abandoned",
+     "kn": "ಯೋಜನೆ ಬಹುತೇಕ ಪೂರ್ಣ/ಕೈಬಿಟ್ಟಾಗ ಅಂತ್ಯ",
+     "hi": "योजना लगभग पूर्ण/परित्यक्त होने पर समाप्त"
+    }
+   ]
+  }
+ ]
+}

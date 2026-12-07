@@ -1,0 +1,423 @@
+{
+ "id": "p1-10",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "What AS 25 does and does not decide",
+    "kn": "AS 25 ಏನು ನಿರ್ಧರಿಸುತ್ತದೆ, ಏನಿಲ್ಲ",
+    "hi": "AS 25 क्या तय करता है, क्या नहीं"
+   },
+   "say": {
+    "en": "AS twenty-five does not tell anyone to publish quarterly results, how often, or how quickly. Law and regulators decide that. What AS twenty-five decides is what an interim report must contain, and how to measure the numbers in it.",
+    "kn": "AS ಇಪ್ಪತ್ತೈದು ಯಾರಿಗೂ ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶ ಪ್ರಕಟಿಸಲು, ಎಷ್ಟು ಬಾರಿ, ಎಷ್ಟು ಬೇಗ ಎಂದು ಹೇಳುವುದಿಲ್ಲ. ಅದನ್ನು ಕಾನೂನು ಮತ್ತು ನಿಯಂತ್ರಕರು ನಿರ್ಧರಿಸುತ್ತಾರೆ. ಮಧ್ಯಂತರ ವರದಿಯಲ್ಲಿ ಏನಿರಬೇಕು ಮತ್ತು ಸಂಖ್ಯೆಗಳನ್ನು ಹೇಗೆ ಅಳೆಯಬೇಕು ಎಂಬುದನ್ನು AS ಇಪ್ಪತ್ತೈದು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+    "hi": "AS पच्चीस किसी को तिमाही परिणाम प्रकाशित करने, कितनी बार, या कितनी जल्दी, यह नहीं कहता। कानून और नियामक यह तय करते हैं। AS पच्चीस तय करता है कि अंतरिम रिपोर्ट में क्या हो, और उसकी संख्याएँ कैसे मापी जाएँ।"
+   },
+   "left": {
+    "h": {
+     "en": "Not decided by AS 25",
+     "kn": "AS 25 ನಿರ್ಧರಿಸದ್ದು",
+     "hi": "AS 25 तय नहीं करता"
+    },
+    "p": {
+     "en": "Who publishes · how often · how soon",
+     "kn": "ಯಾರು · ಎಷ್ಟು ಬಾರಿ · ಎಷ್ಟು ಬೇಗ",
+     "hi": "कौन · कितनी बार · कितनी जल्दी"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Decided by AS 25",
+     "kn": "AS 25 ನಿರ್ಧರಿಸುವುದು",
+     "hi": "AS 25 तय करता है"
+    },
+    "p": {
+     "en": "Minimum content · recognition and measurement",
+     "kn": "ಕನಿಷ್ಠ ವಿಷಯ · ಗುರುತಿಸುವಿಕೆ ಮತ್ತು ಮಾಪನ",
+     "hi": "न्यूनतम विषय · मान्यता और मापन"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "The minimum interim report",
+    "kn": "ಕನಿಷ್ಠ ಮಧ್ಯಂತರ ವರದಿ",
+    "hi": "न्यूनतम अंतरिम रिपोर्ट"
+   },
+   "say": {
+    "en": "At minimum, a condensed balance sheet, profit and loss and cash flow, using every heading from the last annual accounts, plus selected notes. If the company shows EPS each year, basic and diluted EPS go on the face of the interim profit and loss too.",
+    "kn": "ಕನಿಷ್ಠ, ಸಂಕ್ಷಿಪ್ತ ತಖ್ತೆ, ಲಾಭ-ನಷ್ಟ, ನಗದು ಹರಿವು, ಕೊನೆಯ ವಾರ್ಷಿಕ ಖಾತೆಯ ಪ್ರತಿ ಶೀರ್ಷಿಕೆಯೊಂದಿಗೆ, ಜೊತೆಗೆ ಆಯ್ದ ಟಿಪ್ಪಣಿ. ಕಂಪನಿ ಪ್ರತಿ ವರ್ಷ EPS ತೋರಿಸಿದರೆ, ಮಧ್ಯಂತರ ಲಾಭ-ನಷ್ಟದ ಮುಖದಲ್ಲೂ ಮೂಲ ಮತ್ತು ದುರ್ಬಲ EPS.",
+    "hi": "न्यूनतम, संक्षिप्त तुलन पत्र, लाभ-हानि और नकदी प्रवाह, पिछले वार्षिक खातों के हर शीर्षक सहित, और चयनित टिप्पणियाँ। यदि कंपनी हर वर्ष EPS दिखाती है, तो अंतरिम लाभ-हानि के मुख पर भी मूल और तनुकृत EPS।"
+   },
+   "items": [
+    {
+     "k": "BS",
+     "l": {
+      "en": "Condensed balance sheet",
+      "kn": "ಸಂಕ್ಷಿಪ್ತ ತಖ್ತೆ",
+      "hi": "संक्षिप्त तुलन पत्र"
+     }
+    },
+    {
+     "k": "P&L",
+     "l": {
+      "en": "Condensed P&L with EPS",
+      "kn": "EPS ಸಹಿತ ಸಂಕ್ಷಿಪ್ತ ಲಾಭ-ನಷ್ಟ",
+      "hi": "EPS सहित संक्षिप्त लाभ-हानि"
+     }
+    },
+    {
+     "k": "CF",
+     "l": {
+      "en": "Condensed cash flow",
+      "kn": "ಸಂಕ್ಷಿಪ್ತ ನಗದು ಹರಿವು",
+      "hi": "संक्षिप्त नकदी प्रवाह"
+     }
+    },
+    {
+     "k": "(a)-(i)",
+     "l": {
+      "en": "Selected explanatory notes",
+      "kn": "ಆಯ್ದ ವಿವರಣಾ ಟಿಪ್ಪಣಿ",
+      "hi": "चयनित व्याख्यात्मक टिप्पणियाँ"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Quarter ended 31 December 20X1: which periods?",
+    "kn": "31 ಡಿಸೆಂಬರ್ 20X1 ತ್ರೈಮಾಸಿಕ: ಯಾವ ಅವಧಿಗಳು?",
+    "hi": "31 दिसंबर 20X1 की तिमाही: कौन सी अवधियाँ?"
+   },
+   "say": {
+    "en": "For the December quarter, the balance sheet is compared with the last year-end, thirty-first March. The profit and loss shows three months and nine months, each with last year's same periods. The cash flow shows only the nine months year-to-date, with last year's nine months.",
+    "kn": "ಡಿಸೆಂಬರ್ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ತಖ್ತೆ ಕೊನೆಯ ವರ್ಷಾಂತ್ಯ, ಮಾರ್ಚ್ ಮೂವತ್ತೊಂದರೊಂದಿಗೆ ಹೋಲಿಕೆ. ಲಾಭ-ನಷ್ಟ ಮೂರು ಮತ್ತು ಒಂಬತ್ತು ತಿಂಗಳು, ಕಳೆದ ವರ್ಷದ ಅದೇ ಅವಧಿಯೊಂದಿಗೆ. ನಗದು ಹರಿವು ಒಂಬತ್ತು ತಿಂಗಳು ಮಾತ್ರ, ಕಳೆದ ವರ್ಷದ ಒಂಬತ್ತು ತಿಂಗಳೊಂದಿಗೆ.",
+    "hi": "दिसंबर तिमाही हेतु तुलन पत्र पिछले वर्षांत, इकतीस मार्च से तुलना। लाभ-हानि तीन और नौ महीने, पिछले वर्ष की समान अवधियों सहित। नकदी प्रवाह केवल नौ महीने वर्ष-आज-तक, पिछले वर्ष के नौ महीने सहित।"
+   },
+   "items": [
+    {
+     "y": "31 Mar 20X1",
+     "l": {
+      "en": "Comparative balance sheet (last year-end)",
+      "kn": "ಹೋಲಿಕೆ ತಖ್ತೆ (ಕೊನೆಯ ವರ್ಷಾಂತ್ಯ)",
+      "hi": "तुलनात्मक तुलन पत्र (पिछला वर्षांत)"
+     }
+    },
+    {
+     "y": "Apr-Dec 20X1",
+     "l": {
+      "en": "9-month P&L and cash flow (year-to-date)",
+      "kn": "9 ತಿಂಗಳ ಲಾಭ-ನಷ್ಟ, ನಗದು (ವರ್ಷ-ಇಲ್ಲಿಯವರೆಗೆ)",
+      "hi": "9 माह लाभ-हानि, नकदी (वर्ष-आज-तक)"
+     }
+    },
+    {
+     "y": "Oct-Dec 20X1",
+     "l": {
+      "en": "3-month P&L (current quarter)",
+      "kn": "3 ತಿಂಗಳ ಲಾಭ-ನಷ್ಟ (ಪ್ರಸ್ತುತ ತ್ರೈಮಾಸಿಕ)",
+      "hi": "3 माह लाभ-हानि (चालू तिमाही)"
+     }
+    },
+    {
+     "y": "31 Dec 20X1",
+     "l": {
+      "en": "Current balance sheet",
+      "kn": "ಪ್ರಸ್ತುತ ತಖ್ತೆ",
+      "hi": "चालू तुलन पत्र"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Interim tax: one annual rate",
+    "kn": "ಮಧ್ಯಂತರ ತೆರಿಗೆ: ಒಂದೇ ವಾರ್ಷಿಕ ದರ",
+    "hi": "अंतरिम कर: एक वार्षिक दर"
+   },
+   "say": {
+    "en": "Do not tax each quarter by its own slab. First estimate the whole year: ten lakh income, tax three lakh fifty thousand, an average of thirty-five percent. Then apply thirty-five percent to every quarter. The second quarter's two lakh fifty thousand gives eighty-seven thousand five hundred.",
+    "kn": "ಪ್ರತಿ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ತನ್ನದೇ ಹಂತದ ತೆರಿಗೆ ಬೇಡ. ಮೊದಲು ಇಡೀ ವರ್ಷ ಅಂದಾಜಿಸಿ: ಹತ್ತು ಲಕ್ಷ ಆದಾಯ, ತೆರಿಗೆ ಮೂರು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಸರಾಸರಿ ಮೂವತ್ತೈದು ಶೇಕಡಾ. ನಂತರ ಪ್ರತಿ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ಮೂವತ್ತೈದು ಶೇಕಡಾ. ಎರಡನೇ ತ್ರೈಮಾಸಿಕದ ಎರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರಕ್ಕೆ ಎಂಬತ್ತೇಳು ಸಾವಿರದ ಐನೂರು.",
+    "hi": "हर तिमाही पर उसकी अपनी स्लैब से कर न लगाएँ। पहले पूरा वर्ष अनुमानित करें: दस लाख आय, कर तीन लाख पचास हज़ार, औसत पैंतीस प्रतिशत। फिर हर तिमाही पर पैंतीस प्रतिशत। दूसरी तिमाही के दो लाख पचास हज़ार पर सत्तासी हज़ार पाँच सौ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "30% on first ₹5,00,000",
+      "kn": "ಮೊದಲ ₹5,00,000 ಕ್ಕೆ 30%",
+      "hi": "पहले ₹5,00,000 पर 30%"
+     },
+     "v": {
+      "en": "₹1,50,000",
+      "kn": "₹1,50,000",
+      "hi": "₹1,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "40% on next ₹5,00,000",
+      "kn": "ಮುಂದಿನ ₹5,00,000 ಕ್ಕೆ 40%",
+      "hi": "अगले ₹5,00,000 पर 40%"
+     },
+     "v": {
+      "en": "₹2,00,000",
+      "kn": "₹2,00,000",
+      "hi": "₹2,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Annual rate = 3,50,000 ÷ 10,00,000",
+      "kn": "ವಾರ್ಷಿಕ ದರ = 3,50,000 ÷ 10,00,000",
+      "hi": "वार्षिक दर = 3,50,000 ÷ 10,00,000"
+     },
+     "v": {
+      "en": "35%",
+      "kn": "35%",
+      "hi": "35%"
+     }
+    },
+    {
+     "l": {
+      "en": "Q2 tax = 2,50,000 × 35%",
+      "kn": "Q2 ತೆರಿಗೆ = 2,50,000 × 35%",
+      "hi": "Q2 कर = 2,50,000 × 35%"
+     },
+     "v": {
+      "en": "₹87,500",
+      "kn": "₹87,500",
+      "hi": "₹87,500"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Seasonal business: no smoothing",
+    "kn": "ಋತುಮಾನ ವ್ಯವಹಾರ: ಸಮಗೊಳಿಸುವಿಕೆ ಇಲ್ಲ",
+    "hi": "मौसमी व्यवसाय: समान करना नहीं"
+   },
+   "say": {
+    "en": "Sincere Corporation sells little in the first quarter and wants to push ten crore of expenses to its busy third quarter. Not allowed. The expenses happen evenly and would not be deferred at year-end. So the first quarter shows the real profit, eight crore.",
+    "kn": "Sincere ಕಾರ್ಪೊರೇಷನ್ ಮೊದಲ ತ್ರೈಮಾಸಿಕದಲ್ಲಿ ಕಡಿಮೆ ಮಾರಿ, ಹತ್ತು ಕೋಟಿ ವೆಚ್ಚವನ್ನು ಒತ್ತಡದ ಮೂರನೇ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ತಳ್ಳಲು ಬಯಸುತ್ತದೆ. ಅನುಮತಿ ಇಲ್ಲ. ವೆಚ್ಚ ಸಮವಾಗಿ ಉಂಟಾಗುತ್ತದೆ, ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ಮುಂದೂಡುವುದಿಲ್ಲ. ಆದ್ದರಿಂದ ಮೊದಲ ತ್ರೈಮಾಸಿಕ ನಿಜ ಲಾಭ ಎಂಟು ಕೋಟಿ.",
+    "hi": "Sincere कॉर्पोरेशन पहली तिमाही में कम बेचती है और दस करोड़ व्यय व्यस्त तीसरी तिमाही में डालना चाहती है। अनुमति नहीं। व्यय समान रूप से होते हैं और वर्षांत पर आस्थगित नहीं होते। अतः पहली तिमाही वास्तविक लाभ, आठ करोड़, दिखाती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Turnover",
+      "kn": "ವಹಿವಾಟು",
+      "hi": "कारोबार"
+     },
+     "v": {
+      "en": "₹80 cr",
+      "kn": "₹80 cr",
+      "hi": "₹80 cr"
+     }
+    },
+    {
+     "l": {
+      "en": "Salaries and other cost",
+      "kn": "ಸಂಬಳ ಮತ್ತು ಇತರ ವೆಚ್ಚ",
+      "hi": "वेतन और अन्य लागत"
+     },
+     "v": {
+      "en": "(₹60 cr)",
+      "kn": "(₹60 cr)",
+      "hi": "(₹60 cr)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Admin, selling, advertisement",
+      "kn": "ಆಡಳಿತ, ಮಾರಾಟ, ಜಾಹೀರಾತು",
+      "hi": "प्रशासन, विक्रय, विज्ञापन"
+     },
+     "v": {
+      "en": "(₹12 cr)",
+      "kn": "(₹12 cr)",
+      "hi": "(₹12 cr)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Defer ₹10 cr to Q3?",
+      "kn": "₹10 ಕೋಟಿ Q3 ಗೆ ಮುಂದೂಡಿಕೆ?",
+      "hi": "₹10 करोड़ Q3 में आस्थगित?"
+     },
+     "v": {
+      "en": "✗",
+      "kn": "✗",
+      "hi": "✗"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Q1 profit",
+      "kn": "Q1 ಲಾಭ",
+      "hi": "Q1 लाभ"
+     },
+     "v": {
+      "en": "₹8 cr",
+      "kn": "₹8 cr",
+      "hi": "₹8 cr"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Change in estimate or change in policy?",
+    "kn": "ಅಂದಾಜು ಬದಲಾವಣೆ ಅಥವಾ ನೀತಿ ಬದಲಾವಣೆ?",
+    "hi": "अनुमान परिवर्तन या नीति परिवर्तन?"
+   },
+   "say": {
+    "en": "If an estimate changes, like warranty claims rising, the whole catch-up goes into the current quarter, and earlier quarters stay as reported. If an accounting policy changes, it is applied back to the start of the year, so earlier quarters are restated.",
+    "kn": "ಅಂದಾಜು ಬದಲಾದರೆ, ವಾರಂಟಿ ಹಕ್ಕು ಏರಿಕೆಯಂತೆ, ಸಂಪೂರ್ಣ ಹೊಂದಾಣಿಕೆ ಪ್ರಸ್ತುತ ತ್ರೈಮಾಸಿಕಕ್ಕೆ, ಹಿಂದಿನವು ಹಾಗೆಯೇ. ಲೆಕ್ಕ ನೀತಿ ಬದಲಾದರೆ ವರ್ಷಾರಂಭದಿಂದ ಹಿಂದಕ್ಕೆ ಅನ್ವಯ, ಹಿಂದಿನ ತ್ರೈಮಾಸಿಕ ಪುನರ್ ನಿರೂಪಣೆ.",
+    "hi": "अनुमान बदले, जैसे वारंटी दावे बढ़ें, तो पूरा समायोजन चालू तिमाही में, पिछली तिमाहियाँ जैसी थीं। लेखा नीति बदले तो वर्ष के आरंभ से लागू, पिछली तिमाहियाँ पुनर्कथित।"
+   },
+   "left": {
+    "h": {
+     "en": "Change in estimate",
+     "kn": "ಅಂದಾಜು ಬದಲಾವಣೆ",
+     "hi": "अनुमान परिवर्तन"
+    },
+    "p": {
+     "en": "Current quarter · no restatement · disclose",
+     "kn": "ಪ್ರಸ್ತುತ ತ್ರೈಮಾಸಿಕ · ಪುನರ್ ನಿರೂಪಣೆ ಇಲ್ಲ · ಪ್ರಕಟಿಸಿ",
+     "hi": "चालू तिमाही · पुनर्कथन नहीं · प्रकट करें"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Change in policy",
+     "kn": "ನೀತಿ ಬದಲಾವಣೆ",
+     "hi": "नीति परिवर्तन"
+    },
+    "p": {
+     "en": "Back to start of the year · earlier quarters restated",
+     "kn": "ವರ್ಷಾರಂಭದಿಂದ · ಹಿಂದಿನ ತ್ರೈಮಾಸಿಕ ಪುನರ್ ನಿರೂಪಣೆ",
+     "hi": "वर्षारंभ से · पिछली तिमाहियाँ पुनर्कथित"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Warranty: year-to-date catch-up",
+    "kn": "ವಾರಂಟಿ: ವರ್ಷ-ಇಲ್ಲಿಯವರೆಗೆ ಹೊಂದಾಣಿಕೆ",
+    "hi": "वारंटी: वर्ष-आज-तक समायोजन"
+   },
+   "say": {
+    "en": "First quarter sales ten million at five percent gave half a million. In the second quarter claims rise to ten percent for the year, and sales are fifteen million. Ten percent of twenty-five million is two and a half million. Less the half million already charged, the second quarter takes two million.",
+    "kn": "ಮೊದಲ ತ್ರೈಮಾಸಿಕ ಮಾರಾಟ ಹತ್ತು ದಶಲಕ್ಷಕ್ಕೆ ಐದು ಶೇಕಡಾ, ಅರ್ಧ ದಶಲಕ್ಷ. ಎರಡನೇ ತ್ರೈಮಾಸಿಕದಲ್ಲಿ ವರ್ಷಕ್ಕೆ ಹತ್ತು ಶೇಕಡಾ, ಮಾರಾಟ ಹದಿನೈದು ದಶಲಕ್ಷ. ಇಪ್ಪತ್ತೈದು ದಶಲಕ್ಷದ ಹತ್ತು ಶೇಕಡಾ ಎರಡೂವರೆ ದಶಲಕ್ಷ. ಈಗಾಗಲೇ ಹಾಕಿದ ಅರ್ಧ ಕಳೆದು, ಎರಡನೇ ತ್ರೈಮಾಸಿಕಕ್ಕೆ ಎರಡು ದಶಲಕ್ಷ.",
+    "hi": "पहली तिमाही बिक्री दस मिलियन पर पाँच प्रतिशत, आधा मिलियन। दूसरी तिमाही में वर्ष हेतु दस प्रतिशत, बिक्री पंद्रह मिलियन। पच्चीस मिलियन का दस प्रतिशत ढाई मिलियन। पहले लगाया आधा घटाकर, दूसरी तिमाही में दो मिलियन।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sales to date: 10 + 15",
+      "kn": "ಇಲ್ಲಿಯವರೆಗೆ ಮಾರಾಟ: 10 + 15",
+      "hi": "अब तक बिक्री: 10 + 15"
+     },
+     "v": {
+      "en": "₹25 m",
+      "kn": "₹25 m",
+      "hi": "₹25 m"
+     }
+    },
+    {
+     "l": {
+      "en": "Provision needed: 10% × 25",
+      "kn": "ಬೇಕಾದ ಒದಗಣೆ: 10% × 25",
+      "hi": "आवश्यक प्रावधान: 10% × 25"
+     },
+     "v": {
+      "en": "₹2.5 m",
+      "kn": "₹2.5 m",
+      "hi": "₹2.5 m"
+     }
+    },
+    {
+     "l": {
+      "en": "Less charged in Q1 (5% × 10)",
+      "kn": "ಕಳೆ Q1 ನಲ್ಲಿ (5% × 10)",
+      "hi": "घटा Q1 में (5% × 10)"
+     },
+     "v": {
+      "en": "(₹0.5 m)",
+      "kn": "(₹0.5 m)",
+      "hi": "(₹0.5 m)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Charge in Q2",
+      "kn": "Q2 ವೆಚ್ಚ",
+      "hi": "Q2 प्रभार"
+     },
+     "v": {
+      "en": "₹2 m",
+      "kn": "₹2 m",
+      "hi": "₹2 m"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "The golden rules of interim measurement",
+    "kn": "ಮಧ್ಯಂತರ ಮಾಪನದ ಸುವರ್ಣ ನಿಯಮಗಳು",
+    "hi": "अंतरिम मापन के स्वर्णिम नियम"
+   },
+   "say": {
+    "en": "Use the same policies as the annual accounts. Measure year-to-date, so quarterly reporting never changes the annual result. Recognise income and costs when they happen. Defer a cost only if you would defer it at year-end. And remember: stock exchange quarterly results skip AS twenty-five's format, but must still follow its measurement rules.",
+    "kn": "ವಾರ್ಷಿಕ ಖಾತೆಯ ಅದೇ ನೀತಿ ಬಳಸಿ. ವರ್ಷ-ಇಲ್ಲಿಯವರೆಗೆ ಅಳೆಯಿರಿ, ತ್ರೈಮಾಸಿಕ ವರದಿ ವಾರ್ಷಿಕ ಫಲಿತಾಂಶ ಬದಲಿಸದಂತೆ. ಆದಾಯ-ವೆಚ್ಚ ಸಂಭವಿಸಿದಾಗ ಗುರುತಿಸಿ. ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ಮುಂದೂಡುವುದಾದರೆ ಮಾತ್ರ ವೆಚ್ಚ ಮುಂದೂಡಿ. ನೆನಪಿಡಿ: ಷೇರು ವಿನಿಮಯ ತ್ರೈಮಾಸಿಕ ಫಲಿತಾಂಶಗಳಿಗೆ AS ಇಪ್ಪತ್ತೈದರ ರೂಪ ಬೇಕಿಲ್ಲ, ಆದರೆ ಮಾಪನ ನಿಯಮ ಪಾಲಿಸಬೇಕು.",
+    "hi": "वार्षिक खातों जैसी नीतियाँ अपनाएँ। वर्ष-आज-तक मापें, ताकि तिमाही रिपोर्टिंग वार्षिक परिणाम न बदले। आय और लागत घटित होने पर मान्य करें। लागत तभी आस्थगित करें जब वर्षांत पर करते। याद रखें: स्टॉक एक्सचेंज तिमाही परिणामों पर AS पच्चीस का प्रारूप नहीं, पर मापन नियम लागू।"
+   },
+   "items": [
+    {
+     "en": "Same accounting policies as annual",
+     "kn": "ವಾರ್ಷಿಕದ ಅದೇ ಲೆಕ್ಕ ನೀತಿ",
+     "hi": "वार्षिक जैसी लेखा नीतियाँ"
+    },
+    {
+     "en": "Measure on a year-to-date basis",
+     "kn": "ವರ್ಷ-ಇಲ್ಲಿಯವರೆಗೆ ಮಾಪನ",
+     "hi": "वर्ष-आज-तक मापन"
+    },
+    {
+     "en": "Seasonal income: recognise when it occurs",
+     "kn": "ಋತುಮಾನ ಆದಾಯ: ಸಂಭವಿಸಿದಾಗ",
+     "hi": "मौसमी आय: घटित होने पर"
+    },
+    {
+     "en": "Uneven cost: defer only if OK at year-end",
+     "kn": "ಅಸಮ ವೆಚ್ಚ: ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ಸರಿಯಾದರೆ ಮಾತ್ರ",
+     "hi": "असमान लागत: वर्षांत पर उचित हो तभी"
+    },
+    {
+     "en": "Tax at the average annual effective rate",
+     "kn": "ಸರಾಸರಿ ವಾರ್ಷಿಕ ದರದಲ್ಲಿ ತೆರಿಗೆ",
+     "hi": "औसत वार्षिक दर से कर"
+    }
+   ]
+  }
+ ]
+}

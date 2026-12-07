@@ -78,7 +78,7 @@
   "title": "AS 24 Discontinuing Operations",
   "pages": 16,
   "week": 3,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-10",
@@ -87,7 +87,7 @@
   "title": "AS 25 Interim Financial Reporting",
   "pages": 20,
   "week": 3,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-11",
