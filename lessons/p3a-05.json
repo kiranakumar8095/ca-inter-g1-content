@@ -1,0 +1,453 @@
+{
+ "id": "p3a-05",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "From book profit to taxable business income",
+    "kn": "ಪುಸ್ತಕ ಲಾಭದಿಂದ ತೆರಿಗೆಯ ವ್ಯವಹಾರ ಆದಾಯಕ್ಕೆ",
+    "hi": "पुस्तक लाभ से कर-योग्य व्यवसाय आय तक"
+   },
+   "say": {
+    "en": "Every computation follows one path. Start with the net profit in the books. Add back what the Act does not allow. Subtract what the Act allows but the books missed. Remove income that belongs to other heads. What remains is business income.",
+    "kn": "ಪ್ರತಿ ಲೆಕ್ಕ ಒಂದೇ ದಾರಿ. ಪುಸ್ತಕದ ನಿವ್ವಳ ಲಾಭದಿಂದ ಆರಂಭಿಸಿ. ಕಾಯ್ದೆ ಅನುಮತಿಸದ್ದನ್ನು ಮರಳಿ ಸೇರಿಸಿ. ಕಾಯ್ದೆ ಅನುಮತಿಸಿ ಪುಸ್ತಕ ಬಿಟ್ಟದ್ದನ್ನು ಕಳೆಯಿರಿ. ಇತರ ಶೀರ್ಷಿಕೆಯ ಆದಾಯ ತೆಗೆಯಿರಿ. ಉಳಿದದ್ದು ವ್ಯವಹಾರ ಆದಾಯ.",
+    "hi": "हर गणना एक ही रास्ता। पुस्तकों के शुद्ध लाभ से शुरू करें। जो अधिनियम अनुमत नहीं करता उसे वापस जोड़ें। जो अधिनियम अनुमत करता पर पुस्तकें छोड़ गईं उसे घटाएँ। अन्य शीर्षों की आय हटाएँ। जो बचे वह व्यवसाय आय।"
+   },
+   "items": [
+    {
+     "en": "Net profit as per P&L",
+     "kn": "ಲಾಭ-ನಷ್ಟದ ನಿವ್ವಳ ಲಾಭ",
+     "hi": "लाभ-हानि का शुद्ध लाभ"
+    },
+    {
+     "en": "+ Disallowed items (book depreciation, income-tax, ss. 35, 36, 37)",
+     "kn": "+ ಅನುಮತಿಸದ ಅಂಶ (ಪುಸ್ತಕ ಸವಕಳಿ, ಆದಾಯ ತೆರಿಗೆ, ಸೆ. 35, 36, 37)",
+     "hi": "+ अस्वीकृत मदें (पुस्तक मूल्यह्रास, आयकर, धारा 35, 36, 37)"
+    },
+    {
+     "en": "− Allowed but not debited (s. 33 depreciation)",
+     "kn": "− ಅನುಮತಿಸಿದ ಆದರೆ ಖರ್ಚು ಹಾಕದ (ಸೆ. 33 ಸವಕಳಿ)",
+     "hi": "− अनुमत पर नामे नहीं (धारा 33 मूल्यह्रास)"
+    },
+    {
+     "en": "− Income of other heads (dividend, rent, capital gains)",
+     "kn": "− ಇತರ ಶೀರ್ಷಿಕೆ ಆದಾಯ (ಲಾಭಾಂಶ, ಬಾಡಿಗೆ, ಬಂಡವಾಳ ಲಾಭ)",
+     "hi": "− अन्य शीर्षों की आय (लाभांश, किराया, पूंजीगत लाभ)"
+    },
+    {
+     "en": "= Profits and gains of business or profession",
+     "kn": "= ವ್ಯವಹಾರ/ವೃತ್ತಿ ಲಾಭ",
+     "hi": "= व्यवसाय या पेशे के लाभ"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Speculative or not?",
+    "kn": "ಊಹಾತ್ಮಕವೇ ಅಲ್ಲವೇ?",
+    "hi": "सट्टा या नहीं?"
+   },
+   "say": {
+    "en": "A gold contract settled only by paying the price difference, with no delivery, is speculative. But a cotton mill that hedges raw cotton to protect itself from price changes is not speculating. Hedging is an exception.",
+    "kn": "ವಿತರಣೆ ಇಲ್ಲದೆ ಬೆಲೆ ವ್ಯತ್ಯಾಸ ಮಾತ್ರ ಪಾವತಿಸಿ ಇತ್ಯರ್ಥವಾದ ಚಿನ್ನದ ಒಪ್ಪಂದ ಊಹಾತ್ಮಕ. ಆದರೆ ಬೆಲೆ ಏರಿಳಿತದಿಂದ ರಕ್ಷಣೆಗೆ ಕಚ್ಚಾ ಹತ್ತಿ ಹೆಡ್ಜ್ ಮಾಡುವ ಹತ್ತಿ ಗಿರಣಿ ಊಹಾತ್ಮಕವಲ್ಲ. ಹೆಡ್ಜಿಂಗ್ ಅಪವಾದ.",
+    "hi": "बिना सुपुर्दगी केवल मूल्य अंतर चुकाकर निपटा सोने का अनुबंध सट्टा है। पर मूल्य बदलाव से बचने हेतु कच्ची कपास हेज करने वाली सूती मिल सट्टा नहीं करती। हेजिंग अपवाद है।"
+   },
+   "left": {
+    "h": {
+     "en": "Gold contract, price difference only",
+     "kn": "ಚಿನ್ನದ ಒಪ್ಪಂದ, ಬೆಲೆ ವ್ಯತ್ಯಾಸ ಮಾತ್ರ",
+     "hi": "सोने का अनुबंध, केवल मूल्य अंतर"
+    },
+    "p": {
+     "en": "Speculative · loss only vs speculation profit",
+     "kn": "ಊಹಾತ್ಮಕ · ನಷ್ಟ ಊಹಾತ್ಮಕ ಲಾಭದ ವಿರುದ್ಧ ಮಾತ್ರ",
+     "hi": "सट्टा · हानि केवल सट्टा लाभ से"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Cotton mill hedges raw cotton",
+     "kn": "ಹತ್ತಿ ಗಿರಣಿ ಕಚ್ಚಾ ಹತ್ತಿ ಹೆಡ್ಜ್",
+     "hi": "सूती मिल कच्ची कपास हेज"
+    },
+    "p": {
+     "en": "Not speculative · normal business",
+     "kn": "ಊಹಾತ್ಮಕವಲ್ಲ · ಸಾಮಾನ್ಯ ವ್ಯವಹಾರ",
+     "hi": "सट्टा नहीं · सामान्य व्यवसाय"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Depreciation rates to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಸವಕಳಿ ದರ",
+    "hi": "याद रखने वाली मूल्यह्रास दरें"
+   },
+   "say": {
+    "en": "Five numbers cover most questions. Residential buildings five percent. Other buildings and furniture ten. Plant, machinery and cars fifteen. Intangibles twenty-five. Computers and software forty. If an asset is used for less than one hundred and eighty days, take half.",
+    "kn": "ಐದು ಸಂಖ್ಯೆ ಹೆಚ್ಚಿನ ಪ್ರಶ್ನೆಗೆ ಸಾಕು. ವಸತಿ ಕಟ್ಟಡ ಐದು ಶೇಕಡಾ. ಇತರ ಕಟ್ಟಡ ಮತ್ತು ಪೀಠೋಪಕರಣ ಹತ್ತು. ಯಂತ್ರ ಮತ್ತು ಕಾರು ಹದಿನೈದು. ಅಸ್ಪರ್ಶ ಇಪ್ಪತ್ತೈದು. ಕಂಪ್ಯೂಟರ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ನಲವತ್ತು. ನೂರ ಎಂಬತ್ತು ದಿನಕ್ಕಿಂತ ಕಡಿಮೆ ಬಳಕೆಯಾದರೆ ಅರ್ಧ.",
+    "hi": "पाँच संख्याएँ अधिकांश प्रश्नों के लिए काफी। आवासीय भवन पाँच प्रतिशत। अन्य भवन और फर्नीचर दस। संयंत्र, मशीनरी और कार पंद्रह। अमूर्त पच्चीस। कंप्यूटर और सॉफ्टवेयर चालीस। एक सौ अस्सी दिन से कम प्रयोग हो तो आधा।"
+   },
+   "items": [
+    {
+     "k": "5%",
+     "l": {
+      "en": "Residential building",
+      "kn": "ವಸತಿ ಕಟ್ಟಡ",
+      "hi": "आवासीय भवन"
+     }
+    },
+    {
+     "k": "10%",
+     "l": {
+      "en": "Other buildings, furniture",
+      "kn": "ಇತರ ಕಟ್ಟಡ, ಪೀಠೋಪಕರಣ",
+      "hi": "अन्य भवन, फर्नीचर"
+     }
+    },
+    {
+     "k": "15%",
+     "l": {
+      "en": "Plant, machinery, cars",
+      "kn": "ಯಂತ್ರ, ಕಾರು",
+      "hi": "संयंत्र, मशीनरी, कार"
+     }
+    },
+    {
+     "k": "25%",
+     "l": {
+      "en": "Intangibles (not goodwill)",
+      "kn": "ಅಸ್ಪರ್ಶ (ಸದ್ಭಾವನೆ ಅಲ್ಲ)",
+      "hi": "अमूर्त (ख्याति नहीं)"
+     }
+    },
+    {
+     "k": "40%",
+     "l": {
+      "en": "Computers, software",
+      "kn": "ಕಂಪ್ಯೂಟರ್, ಸಾಫ್ಟ್‌ವೇರ್",
+      "hi": "कंप्यूटर, सॉफ्टवेयर"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Block of assets: 15% plant",
+    "kn": "ಆಸ್ತಿ ಗುಂಪು: 15% ಯಂತ್ರ",
+    "hi": "आस्ति ब्लॉक: 15% संयंत्र"
+   },
+   "say": {
+    "en": "Opening block four lakh twenty thousand. Add the new plant of seventy thousand. Subtract fifty thousand received for old plants. The block is four lakh forty thousand. Fifteen percent gives depreciation of sixty-six thousand.",
+    "kn": "ಆರಂಭಿಕ ಗುಂಪು ನಾಲ್ಕು ಲಕ್ಷ ಇಪ್ಪತ್ತು ಸಾವಿರ. ಎಪ್ಪತ್ತು ಸಾವಿರದ ಹೊಸ ಯಂತ್ರ ಸೇರಿಸಿ. ಹಳೆ ಯಂತ್ರಕ್ಕೆ ಬಂದ ಐವತ್ತು ಸಾವಿರ ಕಳೆಯಿರಿ. ಗುಂಪು ನಾಲ್ಕು ಲಕ್ಷ ನಲವತ್ತು ಸಾವಿರ. ಹದಿನೈದು ಶೇಕಡಾ ಸವಕಳಿ ಅರವತ್ತಾರು ಸಾವಿರ.",
+    "hi": "प्रारंभिक ब्लॉक चार लाख बीस हज़ार। सत्तर हज़ार का नया संयंत्र जोड़ें। पुराने संयंत्र के पचास हज़ार घटाएँ। ब्लॉक चार लाख चालीस हज़ार। पंद्रह प्रतिशत से मूल्यह्रास छियासठ हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Opening WDV",
+      "kn": "ಆರಂಭಿಕ WDV",
+      "hi": "प्रारंभिक WDV"
+     },
+     "v": {
+      "en": "₹4,20,000",
+      "kn": "₹4,20,000",
+      "hi": "₹4,20,000"
+     }
+    },
+    {
+     "l": {
+      "en": "+ New plant (1.7.2026, used over 180 days)",
+      "kn": "+ ಹೊಸ ಯಂತ್ರ (1.7.2026, 180 ದಿನ ಮೀರಿ)",
+      "hi": "+ नया संयंत्र (1.7.2026, 180 दिन से अधिक)"
+     },
+     "v": {
+      "en": "₹70,000",
+      "kn": "₹70,000",
+      "hi": "₹70,000"
+     }
+    },
+    {
+     "l": {
+      "en": "− Sale of old plants",
+      "kn": "− ಹಳೆ ಯಂತ್ರ ಮಾರಾಟ",
+      "hi": "− पुराने संयंत्र की बिक्री"
+     },
+     "v": {
+      "en": "₹50,000",
+      "kn": "₹50,000",
+      "hi": "₹50,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Block before depreciation",
+      "kn": "ಸವಕಳಿ ಮುಂಚಿನ ಗುಂಪು",
+      "hi": "मूल्यह्रास से पहले ब्लॉक"
+     },
+     "v": {
+      "en": "₹4,40,000",
+      "kn": "₹4,40,000",
+      "hi": "₹4,40,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Depreciation @ 15%",
+      "kn": "ಸವಕಳಿ @ 15%",
+      "hi": "मूल्यह्रास @ 15%"
+     },
+     "v": {
+      "en": "₹66,000",
+      "kn": "₹66,000",
+      "hi": "₹66,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "The big add-backs",
+    "kn": "ಮುಖ್ಯ ಮರಳಿ ಸೇರಿಸುವಿಕೆಗಳು",
+    "hi": "मुख्य वापस जोड़ी जाने वाली मदें"
+   },
+   "say": {
+    "en": "Watch for these in every profit and loss account. Income-tax paid. Thirty percent of a payment to a resident without TDS. Excess payment to a relative. Cash above ten thousand rupees a day. Statutory dues not paid by the return due date.",
+    "kn": "ಪ್ರತಿ ಲಾಭ-ನಷ್ಟ ಖಾತೆಯಲ್ಲಿ ಇವನ್ನು ಗಮನಿಸಿ. ಪಾವತಿಸಿದ ಆದಾಯ ತೆರಿಗೆ. TDS ಇಲ್ಲದ ನಿವಾಸಿ ಪಾವತಿಯ ಮೂವತ್ತು ಶೇಕಡಾ. ಸಂಬಂಧಿಗೆ ಹೆಚ್ಚುವರಿ ಪಾವತಿ. ದಿನಕ್ಕೆ ಹತ್ತು ಸಾವಿರ ಮೀರಿದ ನಗದು. ರಿಟರ್ನ್ ಗಡುವಿನೊಳಗೆ ಪಾವತಿಸದ ಶಾಸನಬದ್ಧ ಬಾಕಿ.",
+    "hi": "हर लाभ-हानि खाते में इन्हें देखें। चुकाया आयकर। बिना TDS निवासी को भुगतान का तीस प्रतिशत। संबंधी को अधिक भुगतान। दिन में दस हज़ार रुपये से अधिक नकद। रिटर्न नियत तिथि तक न चुकाए वैधानिक देय।"
+   },
+   "items": [
+    {
+     "k": "35(a)",
+     "l": {
+      "en": "Income-tax",
+      "kn": "ಆದಾಯ ತೆರಿಗೆ",
+      "hi": "आयकर"
+     }
+    },
+    {
+     "k": "35(b)",
+     "l": {
+      "en": "30% no TDS (resident) / 100% (non-resident)",
+      "kn": "30% TDS ಇಲ್ಲ (ನಿವಾಸಿ) / 100% (ಅನಿವಾಸಿ)",
+      "hi": "30% बिना TDS (निवासी) / 100% (अनिवासी)"
+     }
+    },
+    {
+     "k": "36(2)",
+     "l": {
+      "en": "Excess to relatives",
+      "kn": "ಸಂಬಂಧಿಗೆ ಹೆಚ್ಚುವರಿ",
+      "hi": "संबंधियों को अधिक"
+     }
+    },
+    {
+     "k": "36(4)",
+     "l": {
+      "en": "Cash > ₹10,000 a day (₹35,000 transporters)",
+      "kn": "ದಿನಕ್ಕೆ ₹10,000 ಮೀರಿದ ನಗದು (ಸಾರಿಗೆ ₹35,000)",
+      "hi": "दिन में ₹10,000 से अधिक नकद (परिवहन ₹35,000)"
+     }
+    },
+    {
+     "k": "37",
+     "l": {
+      "en": "Unpaid taxes, bonus, bank interest",
+      "kn": "ಪಾವತಿಸದ ತೆರಿಗೆ, ಬೋನಸ್, ಬ್ಯಾಂಕ್ ಬಡ್ಡಿ",
+      "hi": "अदत्त कर, बोनस, बैंक ब्याज"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Cash to a transporter vs a supplier",
+    "kn": "ಸಾರಿಗೆದಾರ vs ಪೂರೈಕೆದಾರನಿಗೆ ನಗದು",
+    "hi": "परिवहनकर्ता बनाम आपूर्तिकर्ता को नकद"
+   },
+   "say": {
+    "en": "Thirty-four thousand in cash to a transport operator in one day is within the thirty-five thousand limit, so nothing is disallowed. But thirty thousand in cash to a supplier in one day crosses ten thousand, so the whole thirty thousand is disallowed.",
+    "kn": "ಒಂದೇ ದಿನ ಸಾರಿಗೆದಾರರಿಗೆ ಮೂವತ್ತನಾಲ್ಕು ಸಾವಿರ ನಗದು ಮೂವತ್ತೈದು ಸಾವಿರ ಮಿತಿಯೊಳಗೆ, ನಿರಾಕರಣೆ ಇಲ್ಲ. ಆದರೆ ಪೂರೈಕೆದಾರನಿಗೆ ದಿನಕ್ಕೆ ಮೂವತ್ತು ಸಾವಿರ ನಗದು ಹತ್ತು ಸಾವಿರ ಮೀರಿದೆ, ಪೂರ್ಣ ಮೂವತ್ತು ಸಾವಿರ ನಿರಾಕರಣೆ.",
+    "hi": "एक दिन में परिवहनकर्ता को चौंतीस हज़ार नकद पैंतीस हज़ार सीमा के भीतर, कुछ अस्वीकृत नहीं। पर आपूर्तिकर्ता को एक दिन में तीस हज़ार नकद दस हज़ार से अधिक, पूरे तीस हज़ार अस्वीकृत।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Transporter, ₹34,000 cash in a day",
+      "kn": "ಸಾರಿಗೆದಾರ, ದಿನಕ್ಕೆ ₹34,000 ನಗದು",
+      "hi": "परिवहनकर्ता, एक दिन में ₹34,000 नकद"
+     },
+     "v": {
+      "en": "Allowed",
+      "kn": "ಅನುಮತಿ",
+      "hi": "अनुमत"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Supplier, ₹30,000 cash in a day",
+      "kn": "ಪೂರೈಕೆದಾರ, ದಿನಕ್ಕೆ ₹30,000 ನಗದು",
+      "hi": "आपूर्तिकर्ता, एक दिन में ₹30,000 नकद"
+     },
+     "v": {
+      "en": "₹30,000 disallowed",
+      "kn": "₹30,000 ನಿರಾಕರಣೆ",
+      "hi": "₹30,000 अस्वीकृत"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Supplier, ₹30,000 by account payee cheque",
+      "kn": "ಪೂರೈಕೆದಾರ, ₹30,000 ಖಾತೆ-ಚೆಕ್",
+      "hi": "आपूर्तिकर्ता, ₹30,000 अकाउंट पेयी चेक"
+     },
+     "v": {
+      "en": "Allowed",
+      "kn": "ಅನುಮತಿ",
+      "hi": "अनुमत"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Regular books or presumptive?",
+    "kn": "ಸಾಮಾನ್ಯ ಪುಸ್ತಕವೇ ಅಂದಾಜೇ?",
+    "hi": "नियमित पुस्तकें या अनुमानित?"
+   },
+   "say": {
+    "en": "A small trader with turnover up to two crore, or three crore if cash is within five percent, can simply declare six percent of digital receipts and eight percent of cash receipts. No books and no audit. Professionals use fifty percent of receipts.",
+    "kn": "₹2 ಕೋಟಿವರೆಗೆ, ನಗದು ಐದು ಶೇಕಡಾ ಒಳಗಿದ್ದರೆ ₹3 ಕೋಟಿವರೆಗೆ ವಹಿವಾಟಿನ ಸಣ್ಣ ವ್ಯಾಪಾರಿ ಡಿಜಿಟಲ್ ಸ್ವೀಕೃತಿಯ ಆರು ಶೇಕಡಾ ಮತ್ತು ನಗದಿನ ಎಂಟು ಶೇಕಡಾ ಘೋಷಿಸಬಹುದು. ಪುಸ್ತಕ ಬೇಡ, ಲೆಕ್ಕಪರಿಶೋಧನೆ ಬೇಡ. ವೃತ್ತಿಪರರು ಸ್ವೀಕೃತಿಯ ಐವತ್ತು ಶೇಕಡಾ.",
+    "hi": "दो करोड़ तक, या नकद पाँच प्रतिशत के भीतर हो तो तीन करोड़ तक टर्नओवर वाला छोटा व्यापारी डिजिटल प्राप्तियों का छह प्रतिशत और नकद का आठ प्रतिशत घोषित कर सकता है। न पुस्तकें, न लेखापरीक्षा। पेशेवर प्राप्तियों का पचास प्रतिशत।"
+   },
+   "left": {
+    "h": {
+     "en": "Regular provisions",
+     "kn": "ಸಾಮಾನ್ಯ ನಿಯಮ",
+     "hi": "नियमित प्रावधान"
+    },
+    "p": {
+     "en": "Books · all add-backs · audit above ₹1 crore / ₹10 crore",
+     "kn": "ಪುಸ್ತಕ · ಎಲ್ಲ ಮರಳಿ ಸೇರಿಕೆ · ₹1 / ₹10 ಕೋಟಿ ಮೀರಿ ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+     "hi": "पुस्तकें · सभी वापस जोड़ · ₹1 / ₹10 करोड़ से ऊपर लेखापरीक्षा"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Section 58",
+     "kn": "ಸೆಕ್ಷನ್ 58",
+     "hi": "धारा 58"
+    },
+    "p": {
+     "en": "6% / 8% of turnover · 50% for professions · no books",
+     "kn": "ವಹಿವಾಟಿನ 6% / 8% · ವೃತ್ತಿಗೆ 50% · ಪುಸ್ತಕ ಬೇಡ",
+     "hi": "टर्नओवर का 6% / 8% · पेशों हेतु 50% · पुस्तकें नहीं"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Presumptive income: Mr. Praveen",
+    "kn": "ಅಂದಾಜು ಆದಾಯ: ಶ್ರೀ ಪ್ರವೀಣ್",
+    "hi": "अनुमानित आय: श्री प्रवीण"
+   },
+   "say": {
+    "en": "Turnover is two crore ninety-eight lakh fifty thousand. Cash is fourteen lakh, under five percent, so the three crore limit applies. Eight percent of cash is one lakh twelve thousand. Six percent of the rest is seventeen lakh seven thousand. Total eighteen lakh nineteen thousand.",
+    "kn": "ವಹಿವಾಟು ಎರಡು ಕೋಟಿ ತೊಂಬತ್ತೆಂಟು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ನಗದು ಹದಿನಾಲ್ಕು ಲಕ್ಷ, ಐದು ಶೇಕಡಾಕ್ಕಿಂತ ಕಡಿಮೆ, ಮೂರು ಕೋಟಿ ಮಿತಿ. ನಗದಿನ ಎಂಟು ಶೇಕಡಾ ಒಂದು ಲಕ್ಷ ಹನ್ನೆರಡು ಸಾವಿರ. ಉಳಿದದ್ದರ ಆರು ಶೇಕಡಾ ಹದಿನೇಳು ಲಕ್ಷ ಏಳು ಸಾವಿರ. ಒಟ್ಟು ಹದಿನೆಂಟು ಲಕ್ಷ ಹತ್ತೊಂಬತ್ತು ಸಾವಿರ.",
+    "hi": "टर्नओवर दो करोड़ अट्ठानवे लाख पचास हज़ार। नकद चौदह लाख, पाँच प्रतिशत से कम, अतः तीन करोड़ सीमा। नकद का आठ प्रतिशत एक लाख बारह हज़ार। शेष का छह प्रतिशत सत्रह लाख सात हज़ार। कुल अठारह लाख उन्नीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cash receipts ₹14,00,000 × 8%",
+      "kn": "ನಗದು ಸ್ವೀಕೃತಿ ₹14,00,000 × 8%",
+      "hi": "नकद प्राप्तियाँ ₹14,00,000 × 8%"
+     },
+     "v": {
+      "en": "₹1,12,000",
+      "kn": "₹1,12,000",
+      "hi": "₹1,12,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Digital receipts ₹2,84,50,000 × 6%",
+      "kn": "ಡಿಜಿಟಲ್ ಸ್ವೀಕೃತಿ ₹2,84,50,000 × 6%",
+      "hi": "डिजिटल प्राप्तियाँ ₹2,84,50,000 × 6%"
+     },
+     "v": {
+      "en": "₹17,07,000",
+      "kn": "₹17,07,000",
+      "hi": "₹17,07,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Presumptive business income",
+      "kn": "ಅಂದಾಜು ವ್ಯವಹಾರ ಆದಾಯ",
+      "hi": "अनुमानित व्यवसाय आय"
+     },
+     "v": {
+      "en": "₹18,19,000",
+      "kn": "₹18,19,000",
+      "hi": "₹18,19,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "When is a payment allowed? (s. 37)",
+    "kn": "ಪಾವತಿ ಯಾವಾಗ ಅನುಮತಿ? (ಸೆ. 37)",
+    "hi": "भुगतान कब अनुमत? (धारा 37)"
+   },
+   "say": {
+    "en": "Bonus for the year ending thirty-first March is paid in September, before the return due date. It is allowed in the same year. If it is paid after the due date, it is allowed only in the year of payment.",
+    "kn": "ಮಾರ್ಚ್ ಮೂವತ್ತೊಂದರಂದು ಮುಗಿಯುವ ವರ್ಷದ ಬೋನಸ್ ರಿಟರ್ನ್ ಗಡುವಿನ ಮುಂಚೆ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಪಾವತಿ. ಅದೇ ವರ್ಷದಲ್ಲಿ ಅನುಮತಿ. ಗಡುವಿನ ನಂತರ ಪಾವತಿಸಿದರೆ ಪಾವತಿ ವರ್ಷದಲ್ಲಿ ಮಾತ್ರ.",
+    "hi": "इकतीस मार्च को समाप्त वर्ष का बोनस रिटर्न नियत तिथि से पहले सितंबर में चुकाया। उसी वर्ष अनुमत। नियत तिथि के बाद चुकाया तो केवल भुगतान वर्ष में।"
+   },
+   "items": [
+    {
+     "y": "31.3.2027",
+     "l": {
+      "en": "Bonus liability arises (T.Y. 2026-27)",
+      "kn": "ಬೋನಸ್ ಹೊಣೆ ಉದ್ಭವ (T.Y. 2026-27)",
+      "hi": "बोनस दायित्व उत्पन्न (T.Y. 2026-27)"
+     }
+    },
+    {
+     "y": "Sep 2027",
+     "l": {
+      "en": "Paid before return due date → allowed in 2026-27",
+      "kn": "ರಿಟರ್ನ್ ಗಡುವಿನ ಮುಂಚೆ ಪಾವತಿ → 2026-27 ರಲ್ಲಿ ಅನುಮತಿ",
+      "hi": "रिटर्न नियत तिथि से पहले भुगतान → 2026-27 में अनुमत"
+     }
+    },
+    {
+     "y": "Jan 2028",
+     "l": {
+      "en": "Paid after due date → allowed in 2027-28",
+      "kn": "ಗಡುವಿನ ನಂತರ ಪಾವತಿ → 2027-28 ರಲ್ಲಿ ಅನುಮತಿ",
+      "hi": "नियत तिथि के बाद भुगतान → 2027-28 में अनुमत"
+     }
+    }
+   ]
+  }
+ ]
+}

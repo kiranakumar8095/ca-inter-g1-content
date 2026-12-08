@@ -96,7 +96,7 @@
   "title": "AS 2 Valuation of Inventory",
   "pages": 27,
   "week": 3,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-12",
@@ -501,7 +501,7 @@
   "title": "Business or Profession",
   "pages": 186,
   "week": 3,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-06",

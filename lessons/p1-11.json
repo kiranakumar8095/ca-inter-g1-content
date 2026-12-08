@@ -1,0 +1,507 @@
+{
+ "id": "p1-11",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Cost or NRV: pick the lower",
+    "kn": "ವೆಚ್ಚ ಅಥವಾ NRV: ಕಡಿಮೆಯದು",
+    "hi": "लागत या NRV: कम वाली चुनें"
+   },
+   "say": {
+    "en": "Closing stock is valued at the lower of cost and net realisable value. If goods will sell for less than they cost, we take the loss now. If they will sell for more, we wait for the profit. This is prudence.",
+    "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು ವೆಚ್ಚ ಮತ್ತು ನಿವ್ವಳ ವಸೂಲಾತಿ ಮೌಲ್ಯದ ಕಡಿಮೆಯದರಲ್ಲಿ. ಸರಕು ವೆಚ್ಚಕ್ಕಿಂತ ಕಡಿಮೆಗೆ ಮಾರಾಟವಾದರೆ ನಷ್ಟ ಈಗಲೇ. ಹೆಚ್ಚಿಗೆ ಮಾರಾಟವಾದರೆ ಲಾಭಕ್ಕೆ ಕಾಯಿರಿ. ಇದು ವಿವೇಕ.",
+    "hi": "अंतिम स्टॉक लागत और शुद्ध वसूली योग्य मूल्य में से कम पर। माल लागत से कम पर बिकेगा तो हानि अभी लें। अधिक पर बिकेगा तो लाभ की प्रतीक्षा करें। यह विवेकशीलता है।"
+   },
+   "left": {
+    "h": {
+     "en": "NRV above cost",
+     "kn": "NRV ವೆಚ್ಚಕ್ಕಿಂತ ಹೆಚ್ಚು",
+     "hi": "NRV लागत से अधिक"
+    },
+    "p": {
+     "en": "Keep at cost · don't book profit early",
+     "kn": "ವೆಚ್ಚದಲ್ಲೇ · ಲಾಭ ಮುಂಚೆ ಬೇಡ",
+     "hi": "लागत पर · लाभ पहले नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "NRV below cost",
+     "kn": "NRV ವೆಚ್ಚಕ್ಕಿಂತ ಕಡಿಮೆ",
+     "hi": "NRV लागत से कम"
+    },
+    "p": {
+     "en": "Write down to NRV · book the loss now",
+     "kn": "NRV ಗೆ ಇಳಿಸಿ · ನಷ್ಟ ಈಗ",
+     "hi": "NRV तक घटाएँ · हानि अभी"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "NRV of a half-made unit",
+    "kn": "ಅರ್ಧ ಸಿದ್ಧ ಘಟಕದ NRV",
+    "hi": "आधी बनी इकाई का NRV"
+   },
+   "say": {
+    "en": "A half-made unit has cost one hundred fifty so far. Finished, it sells for two hundred fifty. But we still spend one hundred to finish it and ten as brokerage. So its NRV is one hundred forty, less than cost. Value it at one hundred forty.",
+    "kn": "ಅರ್ಧ ಸಿದ್ಧ ಘಟಕಕ್ಕೆ ಇಲ್ಲಿಯವರೆಗೆ ನೂರ ಐವತ್ತು ವೆಚ್ಚ. ಸಿದ್ಧವಾದರೆ ಇನ್ನೂರ ಐವತ್ತಕ್ಕೆ ಮಾರಾಟ. ಆದರೆ ಪೂರ್ಣಗೊಳಿಸಲು ನೂರು, ದಲ್ಲಾಳಿ ಹತ್ತು. NRV ನೂರ ನಲವತ್ತು, ವೆಚ್ಚಕ್ಕಿಂತ ಕಡಿಮೆ. ಮೌಲ್ಯ ನೂರ ನಲವತ್ತು.",
+    "hi": "आधी बनी इकाई पर अब तक एक सौ पचास लागत। तैयार होकर दो सौ पचास में बिकेगी। पर पूरा करने में सौ और दलाली दस। NRV एक सौ चालीस, लागत से कम। मूल्य एक सौ चालीस।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Selling price",
+      "kn": "ಮಾರಾಟ ಬೆಲೆ",
+      "hi": "विक्रय मूल्य"
+     },
+     "v": {
+      "en": "₹250",
+      "kn": "₹250",
+      "hi": "₹250"
+     }
+    },
+    {
+     "l": {
+      "en": "Less: cost to complete",
+      "kn": "ಕಳೆ: ಪೂರ್ಣಗೊಳಿಸುವ ವೆಚ್ಚ",
+      "hi": "घटा: पूर्ण करने की लागत"
+     },
+     "v": {
+      "en": "(₹100)",
+      "kn": "(₹100)",
+      "hi": "(₹100)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Less: brokerage 4%",
+      "kn": "ಕಳೆ: ದಲ್ಲಾಳಿ 4%",
+      "hi": "घटा: दलाली 4%"
+     },
+     "v": {
+      "en": "(₹10)",
+      "kn": "(₹10)",
+      "hi": "(₹10)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "NRV",
+      "kn": "NRV",
+      "hi": "NRV"
+     },
+     "v": {
+      "en": "₹140",
+      "kn": "₹140",
+      "hi": "₹140"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Cost so far",
+      "kn": "ಇಲ್ಲಿಯವರೆಗಿನ ವೆಚ್ಚ",
+      "hi": "अब तक की लागत"
+     },
+     "v": {
+      "en": "₹150",
+      "kn": "₹150",
+      "hi": "₹150"
+     },
+     "strike": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "What goes into cost",
+    "kn": "ವೆಚ್ಚದಲ್ಲಿ ಏನು ಸೇರುತ್ತದೆ",
+    "hi": "लागत में क्या जाता है"
+   },
+   "say": {
+    "en": "Cost has three parts. Purchase cost, after trade discounts and without taxes you get back. Conversion cost, which is labour plus production overheads. And other costs needed to bring goods to their present place and condition, like a special design.",
+    "kn": "ವೆಚ್ಚಕ್ಕೆ ಮೂರು ಭಾಗ. ವ್ಯಾಪಾರ ರಿಯಾಯಿತಿ ನಂತರದ, ವಾಪಸ್ ಬರುವ ತೆರಿಗೆ ಇಲ್ಲದ ಖರೀದಿ ವೆಚ್ಚ. ಶ್ರಮ ಮತ್ತು ಉತ್ಪಾದನಾ ಮೇಲ್ವೆಚ್ಚದ ಪರಿವರ್ತನಾ ವೆಚ್ಚ. ಮತ್ತು ಸರಕನ್ನು ಪ್ರಸ್ತುತ ಸ್ಥಳ-ಸ್ಥಿತಿಗೆ ತರುವ ಇತರ ವೆಚ್ಚ, ವಿಶೇಷ ವಿನ್ಯಾಸದಂತೆ.",
+    "hi": "लागत के तीन भाग। व्यापार छूट के बाद, वापस मिलने वाले कर के बिना क्रय लागत। श्रम और उत्पादन उपरिव्यय की रूपांतरण लागत। और माल को वर्तमान स्थान-स्थिति तक लाने की अन्य लागत, जैसे विशेष डिज़ाइन।"
+   },
+   "items": [
+    {
+     "en": "Purchase price + non-recoverable taxes + freight − trade discount",
+     "kn": "ಖರೀದಿ + ವಸೂಲಾಗದ ತೆರಿಗೆ + ಸಾಗಣೆ − ರಿಯಾಯಿತಿ",
+     "hi": "क्रय + अवसूली योग्य कर + भाड़ा − छूट"
+    },
+    {
+     "en": "+ Direct labour",
+     "kn": "+ ನೇರ ಶ್ರಮ",
+     "hi": "+ प्रत्यक्ष श्रम"
+    },
+    {
+     "en": "+ Variable overheads (actual) + fixed overheads (normal capacity)",
+     "kn": "+ ಚರ (ನಿಜ) + ಸ್ಥಿರ (ಸಾಮಾನ್ಯ ಸಾಮರ್ಥ್ಯ)",
+     "hi": "+ परिवर्तनीय (वास्तविक) + स्थिर (सामान्य क्षमता)"
+    },
+    {
+     "en": "+ Other costs to present location and condition",
+     "kn": "+ ಸ್ಥಳ-ಸ್ಥಿತಿ ಇತರ ವೆಚ್ಚ",
+     "hi": "+ स्थान-स्थिति की अन्य लागत"
+    },
+    {
+     "en": "= Cost of inventory",
+     "kn": "= ದಾಸ್ತಾನು ವೆಚ್ಚ",
+     "hi": "= मालसूची लागत"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Fixed overhead when output falls",
+    "kn": "ಉತ್ಪಾದನೆ ಇಳಿದಾಗ ಸ್ಥಿರ ಮೇಲ್ವೆಚ್ಚ",
+    "hi": "उत्पादन गिरने पर स्थिर उपरिव्यय"
+   },
+   "say": {
+    "en": "The plant is built for one lakh units and fixed overhead is eighteen lakh, so eighteen rupees a unit. This year only ninety thousand units are made. We still charge eighteen per unit, not twenty. The one lakh eighty thousand left over is a loss for the year, not stock.",
+    "kn": "ಘಟಕ ಒಂದು ಲಕ್ಷ ಘಟಕಕ್ಕೆ, ಸ್ಥಿರ ಮೇಲ್ವೆಚ್ಚ ಹದಿನೆಂಟು ಲಕ್ಷ, ಅಂದರೆ ಘಟಕಕ್ಕೆ ಹದಿನೆಂಟು. ಈ ವರ್ಷ ತೊಂಬತ್ತು ಸಾವಿರ ಮಾತ್ರ. ಆದರೂ ಹದಿನೆಂಟೇ, ಇಪ್ಪತ್ತಲ್ಲ. ಉಳಿದ ಒಂದು ಲಕ್ಷ ಎಂಬತ್ತು ಸಾವಿರ ವರ್ಷದ ನಷ್ಟ, ದಾಸ್ತಾನು ಅಲ್ಲ.",
+    "hi": "संयंत्र एक लाख इकाइयों हेतु, स्थिर उपरिव्यय अठारह लाख, अर्थात अठारह प्रति इकाई। इस वर्ष केवल नब्बे हज़ार बनीं। फिर भी अठारह ही, बीस नहीं। बचे एक लाख अस्सी हज़ार वर्ष की हानि, स्टॉक नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Normal rate: 18 lakh ÷ 1 lakh",
+      "kn": "ಸಾಮಾನ್ಯ ದರ: 18 ಲಕ್ಷ ÷ 1 ಲಕ್ಷ",
+      "hi": "सामान्य दर: 18 लाख ÷ 1 लाख"
+     },
+     "v": {
+      "en": "₹18",
+      "kn": "₹18",
+      "hi": "₹18"
+     }
+    },
+    {
+     "l": {
+      "en": "Actual-based rate: 18 lakh ÷ 90,000",
+      "kn": "ನಿಜ ಆಧಾರ: 18 ಲಕ್ಷ ÷ 90,000",
+      "hi": "वास्तविक आधार: 18 लाख ÷ 90,000"
+     },
+     "v": {
+      "en": "₹20",
+      "kn": "₹20",
+      "hi": "₹20"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Absorbed: 90,000 × ₹18",
+      "kn": "ಹೀರಿದ್ದು: 90,000 × ₹18",
+      "hi": "अवशोषित: 90,000 × ₹18"
+     },
+     "v": {
+      "en": "₹16.2 lakh",
+      "kn": "₹16.2 lakh",
+      "hi": "₹16.2 lakh"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Unabsorbed → P&L",
+      "kn": "ಹೀರದ್ದು → ಲಾಭ-ನಷ್ಟ",
+      "hi": "अवशोषित नहीं → लाभ-हानि"
+     },
+     "v": {
+      "en": "₹1.8 lakh",
+      "kn": "₹1.8 lakh",
+      "hi": "₹1.8 lakh"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Keep these OUT of cost",
+    "kn": "ಇವನ್ನು ವೆಚ್ಚದಿಂದ ಹೊರಗಿಡಿ",
+    "hi": "इन्हें लागत से बाहर रखें"
+   },
+   "say": {
+    "en": "Four costs never go into stock. Abnormal waste. Storage of finished goods, unless storage is part of production. Admin overheads. And selling and distribution costs. They are expenses of the year.",
+    "kn": "ನಾಲ್ಕು ವೆಚ್ಚ ದಾಸ್ತಾನಿಗೆ ಎಂದಿಗೂ ಸೇರುವುದಿಲ್ಲ. ಅಸಾಮಾನ್ಯ ವ್ಯರ್ಥ. ಸಿದ್ಧ ಸರಕಿನ ಸಂಗ್ರಹ, ಉತ್ಪಾದನೆಯ ಭಾಗವಲ್ಲದಿದ್ದರೆ. ಆಡಳಿತ ಮೇಲ್ವೆಚ್ಚ. ಮತ್ತು ಮಾರಾಟ-ವಿತರಣಾ ವೆಚ್ಚ. ಅವು ವರ್ಷದ ಖರ್ಚು.",
+    "hi": "चार लागतें कभी स्टॉक में नहीं जातीं। असामान्य अपव्यय। तैयार माल का भंडारण, जब तक उत्पादन का भाग न हो। प्रशासनिक उपरिव्यय। और विक्रय-वितरण लागत। ये वर्ष के व्यय हैं।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Abnormal waste",
+      "kn": "ಅಸಾಮಾನ್ಯ ವ್ಯರ್ಥ",
+      "hi": "असामान्य अपव्यय"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Unnecessary storage",
+      "kn": "ಅನಗತ್ಯ ಸಂಗ್ರಹ",
+      "hi": "अनावश्यक भंडारण"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Admin overheads",
+      "kn": "ಆಡಳಿತ ಮೇಲ್ವೆಚ್ಚ",
+      "hi": "प्रशासनिक उपरिव्यय"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "Selling & distribution",
+      "kn": "ಮಾರಾಟ ಮತ್ತು ವಿತರಣೆ",
+      "hi": "विक्रय और वितरण"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Normal vs abnormal waste",
+    "kn": "ಸಾಮಾನ್ಯ vs ಅಸಾಮಾನ್ಯ ವ್ಯರ್ಥ",
+    "hi": "सामान्य बनाम असामान्य अपव्यय"
+   },
+   "say": {
+    "en": "Five thousand tonnes go in at one thousand each. Normal loss is five percent, two hundred fifty tonnes, so good output should be four thousand seven hundred fifty, at about one thousand fifty-three each. Actual loss is three hundred. The extra fifty tonnes are abnormal, about fifty-two thousand six hundred, and go to profit and loss.",
+    "kn": "ಐದು ಸಾವಿರ ಟನ್ ತಲಾ ಸಾವಿರದಲ್ಲಿ. ಸಾಮಾನ್ಯ ನಷ್ಟ ಐದು ಶೇಕಡಾ, ಇನ್ನೂರ ಐವತ್ತು ಟನ್; ಉತ್ತಮ ಉತ್ಪಾದನೆ ನಾಲ್ಕು ಸಾವಿರದ ಏಳುನೂರ ಐವತ್ತು, ತಲಾ ಸುಮಾರು ಸಾವಿರದ ಐವತ್ಮೂರು. ನಿಜ ನಷ್ಟ ಮುನ್ನೂರು. ಹೆಚ್ಚುವರಿ ಐವತ್ತು ಟನ್ ಅಸಾಮಾನ್ಯ, ಸುಮಾರು ಐವತ್ತೆರಡು ಸಾವಿರದ ಆರುನೂರು, ಲಾಭ-ನಷ್ಟಕ್ಕೆ.",
+    "hi": "पाँच हज़ार टन एक हज़ार प्रति टन पर। सामान्य हानि पाँच प्रतिशत, दो सौ पचास टन; अच्छा उत्पादन चार हज़ार सात सौ पचास, लगभग एक हज़ार तिरपन प्रति टन। वास्तविक हानि तीन सौ। अतिरिक्त पचास टन असामान्य, लगभग बावन हज़ार छह सौ, लाभ-हानि में।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Input 5,000 MT × ₹1,000",
+      "kn": "ಒಳಹರಿವು 5,000 MT × ₹1,000",
+      "hi": "इनपुट 5,000 MT × ₹1,000"
+     },
+     "v": {
+      "en": "₹50,00,000",
+      "kn": "₹50,00,000",
+      "hi": "₹50,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Cost per good MT: ÷ 4,750",
+      "kn": "ಉತ್ತಮ MT ವೆಚ್ಚ: ÷ 4,750",
+      "hi": "अच्छी MT लागत: ÷ 4,750"
+     },
+     "v": {
+      "en": "₹1,052.63",
+      "kn": "₹1,052.63",
+      "hi": "₹1,052.63"
+     }
+    },
+    {
+     "l": {
+      "en": "Abnormal 50 MT → P&L",
+      "kn": "ಅಸಾಮಾನ್ಯ 50 MT → ಲಾಭ-ನಷ್ಟ",
+      "hi": "असामान्य 50 MT → लाभ-हानि"
+     },
+     "v": {
+      "en": "₹52,632",
+      "kn": "₹52,632",
+      "hi": "₹52,632"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Inventory 4,700 MT",
+      "kn": "ದಾಸ್ತಾನು 4,700 MT",
+      "hi": "मालसूची 4,700 MT"
+     },
+     "v": {
+      "en": "₹49,47,368",
+      "kn": "₹49,47,368",
+      "hi": "₹49,47,368"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Item by item, never in total",
+    "kn": "ಅಂಶ-ಅಂಶವಾಗಿ, ಒಟ್ಟಾರೆ ಅಲ್ಲ",
+    "hi": "मद-दर-मद, कुल में नहीं"
+   },
+   "say": {
+    "en": "Compare cost and NRV for each item separately. Item A falls to twenty-eight. Item B stays at thirty-two. Item C stays at its cost of sixteen, even though its NRV is higher. Closing stock is seventy-six lakh, not eighty-four.",
+    "kn": "ಪ್ರತಿ ಅಂಶಕ್ಕೆ ವೆಚ್ಚ-NRV ಪ್ರತ್ಯೇಕ ಹೋಲಿಕೆ. A ಇಪ್ಪತ್ತೆಂಟಕ್ಕೆ ಇಳಿಯುತ್ತದೆ. B ಮೂವತ್ತೆರಡು. C NRV ಹೆಚ್ಚಿದ್ದರೂ ವೆಚ್ಚ ಹದಿನಾರು. ಅಂತಿಮ ದಾಸ್ತಾನು ಎಪ್ಪತ್ತಾರು ಲಕ್ಷ, ಎಂಬತ್ತನಾಲ್ಕು ಅಲ್ಲ.",
+    "hi": "हर मद की लागत और NRV अलग तुलना करें। A अट्ठाईस तक गिरता है। B बत्तीस पर। C का NRV अधिक होने पर भी लागत सोलह। अंतिम स्टॉक छिहत्तर लाख, चौरासी नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "A: cost 40, NRV 28",
+      "kn": "A: ವೆಚ್ಚ 40, NRV 28",
+      "hi": "A: लागत 40, NRV 28"
+     },
+     "v": {
+      "en": "28",
+      "kn": "28",
+      "hi": "28"
+     }
+    },
+    {
+     "l": {
+      "en": "B: cost 32, NRV 32",
+      "kn": "B: ವೆಚ್ಚ 32, NRV 32",
+      "hi": "B: लागत 32, NRV 32"
+     },
+     "v": {
+      "en": "32",
+      "kn": "32",
+      "hi": "32"
+     }
+    },
+    {
+     "l": {
+      "en": "C: cost 16, NRV 24",
+      "kn": "C: ವೆಚ್ಚ 16, NRV 24",
+      "hi": "C: लागत 16, NRV 24"
+     },
+     "v": {
+      "en": "16",
+      "kn": "16",
+      "hi": "16"
+     }
+    },
+    {
+     "l": {
+      "en": "Closing stock (₹ lakh)",
+      "kn": "ಅಂತಿಮ ದಾಸ್ತಾನು (₹ ಲಕ್ಷ)",
+      "hi": "अंतिम स्टॉक (₹ लाख)"
+     },
+     "v": {
+      "en": "76",
+      "kn": "76",
+      "hi": "76"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Retail method",
+    "kn": "ಚಿಲ್ಲರೆ ವಿಧಾನ",
+    "hi": "खुदरा विधि"
+   },
+   "say": {
+    "en": "A shop with thousands of items can work backwards from selling prices. Opening stock and purchases cost one lakh; at twenty-five percent markup they would sell for one lakh twenty-five thousand. Sales were one lakh five thousand, so twenty thousand at selling price is left. Remove the markup: cost is sixteen thousand.",
+    "kn": "ಸಾವಿರಾರು ಅಂಶಗಳ ಅಂಗಡಿ ಮಾರಾಟ ಬೆಲೆಯಿಂದ ಹಿಂದಕ್ಕೆ ಲೆಕ್ಕಿಸಬಹುದು. ಆರಂಭಿಕ ಮತ್ತು ಖರೀದಿ ವೆಚ್ಚ ಒಂದು ಲಕ್ಷ; ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ ಮಾರ್ಕಪ್‌ನಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ. ಮಾರಾಟ ಒಂದು ಲಕ್ಷ ಐದು ಸಾವಿರ; ಮಾರಾಟ ಬೆಲೆಯಲ್ಲಿ ಇಪ್ಪತ್ತು ಸಾವಿರ ಉಳಿದಿದೆ. ಮಾರ್ಕಪ್ ತೆಗೆದರೆ ವೆಚ್ಚ ಹದಿನಾರು ಸಾವಿರ.",
+    "hi": "हज़ारों मदों वाली दुकान विक्रय मूल्य से पीछे की ओर गणना कर सकती है। आरंभिक और क्रय लागत एक लाख; पच्चीस प्रतिशत मार्कअप पर एक लाख पच्चीस हज़ार। बिक्री एक लाख पाँच हज़ार; विक्रय मूल्य पर बीस हज़ार बचा। मार्कअप हटाएँ: लागत सोलह हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "(15,000 + 85,000) × 1.25",
+      "kn": "(15,000 + 85,000) × 1.25",
+      "hi": "(15,000 + 85,000) × 1.25"
+     },
+     "v": {
+      "en": "₹1,25,000",
+      "kn": "₹1,25,000",
+      "hi": "₹1,25,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less: sales",
+      "kn": "ಕಳೆ: ಮಾರಾಟ",
+      "hi": "घटा: बिक्री"
+     },
+     "v": {
+      "en": "(₹1,05,000)",
+      "kn": "(₹1,05,000)",
+      "hi": "(₹1,05,000)"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Unsold at selling price",
+      "kn": "ಮಾರಾಟ ಬೆಲೆಯಲ್ಲಿ ಉಳಿದದ್ದು",
+      "hi": "विक्रय मूल्य पर बचा"
+     },
+     "v": {
+      "en": "₹20,000",
+      "kn": "₹20,000",
+      "hi": "₹20,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Cost = 20,000 ÷ 1.25",
+      "kn": "ವೆಚ್ಚ = 20,000 ÷ 1.25",
+      "hi": "लागत = 20,000 ÷ 1.25"
+     },
+     "v": {
+      "en": "₹16,000",
+      "kn": "₹16,000",
+      "hi": "₹16,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Write down raw material?",
+    "kn": "ಕಚ್ಚಾ ವಸ್ತು ಇಳಿಸಬೇಕೇ?",
+    "hi": "कच्चा माल घटाएँ?"
+   },
+   "say": {
+    "en": "If the price of a raw material falls, do not rush to write it down. Ask how the finished product will sell. If it still sells at or above its cost, keep the material at cost. Only if the finished product sells below cost, write the material down, usually to replacement cost.",
+    "kn": "ಕಚ್ಚಾ ವಸ್ತುವಿನ ಬೆಲೆ ಇಳಿದರೆ ತಕ್ಷಣ ಇಳಿಸಬೇಡಿ. ಸಿದ್ಧ ಸರಕು ಹೇಗೆ ಮಾರಾಟವಾಗುತ್ತದೆ ಕೇಳಿ. ವೆಚ್ಚ ಅಥವಾ ಹೆಚ್ಚಿಗೆ ಮಾರಾಟವಾದರೆ ಸಾಮಗ್ರಿ ವೆಚ್ಚದಲ್ಲೇ. ಸಿದ್ಧ ಸರಕು ವೆಚ್ಚಕ್ಕಿಂತ ಕಡಿಮೆಗೆ ಮಾರಾಟವಾದರೆ ಮಾತ್ರ ಇಳಿಸಿ, ಸಾಮಾನ್ಯವಾಗಿ ಬದಲಿ ವೆಚ್ಚಕ್ಕೆ.",
+    "hi": "कच्चे माल का मूल्य गिरे तो तुरंत न घटाएँ। पूछें तैयार उत्पाद कैसे बिकेगा। लागत या अधिक पर बिके तो सामग्री लागत पर। केवल तैयार उत्पाद लागत से कम पर बिके तो घटाएँ, प्रायः प्रतिस्थापन लागत तक।"
+   },
+   "left": {
+    "h": {
+     "en": "FG sells at or above cost",
+     "kn": "ಸಿದ್ಧ ಸರಕು ವೆಚ್ಚ ಅಥವಾ ಹೆಚ್ಚು",
+     "hi": "तैयार माल लागत या अधिक पर"
+    },
+    "p": {
+     "en": "Raw material stays at cost",
+     "kn": "ಕಚ್ಚಾ ವಸ್ತು ವೆಚ್ಚದಲ್ಲೇ",
+     "hi": "कच्चा माल लागत पर"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "FG sells below cost",
+     "kn": "ಸಿದ್ಧ ಸರಕು ವೆಚ್ಚಕ್ಕಿಂತ ಕಡಿಮೆ",
+     "hi": "तैयार माल लागत से कम पर"
+    },
+    "p": {
+     "en": "Write raw material down (replacement cost)",
+     "kn": "ಕಚ್ಚಾ ವಸ್ತು ಇಳಿಸಿ (ಬದಲಿ ವೆಚ್ಚ)",
+     "hi": "कच्चा माल घटाएँ (प्रतिस्थापन लागत)"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}
