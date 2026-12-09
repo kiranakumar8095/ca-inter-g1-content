@@ -105,7 +105,7 @@
   "title": "AS 10 Property, Plant & Equipment",
   "pages": 58,
   "week": 4,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-13",
@@ -114,7 +114,7 @@
   "title": "AS 13 Investments",
   "pages": 37,
   "week": 4,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-14",

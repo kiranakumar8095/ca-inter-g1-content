@@ -1,0 +1,420 @@
+{
+ "id": "p1-12",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "The life of a fixed asset under AS 10",
+    "kn": "AS 10 ಅಡಿ ಸ್ಥಿರ ಆಸ್ತಿಯ ಜೀವನ",
+    "hi": "AS 10 में स्थायी आस्ति का जीवन"
+   },
+   "say": {
+    "en": "Every AS 10 question sits somewhere on this line. First we decide whether to record the asset. Then we find its cost. Then we choose cost or revaluation model and charge depreciation. Finally we remove it when it is sold or no longer useful.",
+    "kn": "ಪ್ರತಿ AS 10 ಪ್ರಶ್ನೆ ಈ ಸಾಲಿನಲ್ಲಿ ಎಲ್ಲೋ ಇದೆ. ಮೊದಲು ಆಸ್ತಿ ದಾಖಲಿಸಬೇಕೇ ಎಂದು ನಿರ್ಧಾರ. ನಂತರ ವೆಚ್ಚ ಕಂಡುಹಿಡಿಯುವುದು. ನಂತರ ವೆಚ್ಚ ಅಥವಾ ಮರುಮೌಲ್ಯ ಮಾದರಿ ಆಯ್ದು ಸವಕಳಿ. ಕೊನೆಗೆ ಮಾರಾಟ ಅಥವಾ ಉಪಯೋಗವಿಲ್ಲದಾಗ ತೆಗೆಯುವುದು.",
+    "hi": "हर AS 10 प्रश्न इसी रेखा पर कहीं है। पहले तय करें कि आस्ति दर्ज करें या नहीं। फिर उसकी लागत निकालें। फिर लागत या पुनर्मूल्यांकन मॉडल चुनकर मूल्यह्रास लगाएँ। अंत में बिकने या अनुपयोगी होने पर हटाएँ।"
+   },
+   "items": [
+    {
+     "en": "Recognise: probable benefit + reliable cost",
+     "kn": "ಗುರುತಿಸಿ: ಸಂಭವನೀಯ ಲಾಭ + ವಿಶ್ವಾಸಾರ್ಹ ವೆಚ್ಚ",
+     "hi": "मान्यता: संभावित लाभ + विश्वसनीय लागत"
+    },
+    {
+     "en": "Measure cost: price + directly attributable + dismantling",
+     "kn": "ವೆಚ್ಚ: ಬೆಲೆ + ನೇರ ಸಂಬಂಧಿತ + ಕಳಚುವಿಕೆ",
+     "hi": "लागत: मूल्य + प्रत्यक्ष संबद्ध + विघटन"
+    },
+    {
+     "en": "Choose model: cost or revaluation (whole class)",
+     "kn": "ಮಾದರಿ: ವೆಚ್ಚ ಅಥವಾ ಮರುಮೌಲ್ಯ (ಪೂರ್ಣ ವರ್ಗ)",
+     "hi": "मॉडल: लागत या पुनर्मूल्यांकन (पूरा वर्ग)"
+    },
+    {
+     "en": "Depreciate each component from 'available for use'",
+     "kn": "'ಬಳಕೆಗೆ ಲಭ್ಯ'ದಿಂದ ಪ್ರತಿ ಘಟಕಕ್ಕೆ ಸವಕಳಿ",
+     "hi": "'प्रयोग हेतु उपलब्ध' से प्रत्येक घटक का मूल्यह्रास"
+    },
+    {
+     "en": "Derecognise: gain/loss to P&L, reserve to retained earnings",
+     "kn": "ತೆಗೆ: ಲಾಭ/ನಷ್ಟ P&L, ಮೀಸಲು ಉಳಿಕೆ ಗಳಿಕೆಗೆ",
+     "hi": "अमान्यता: लाभ/हानि P&L, संचय प्रतिधारित आय"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Capitalise or expense?",
+    "kn": "ಬಂಡವಾಳವೇ ವೆಚ್ಚವೇ?",
+    "hi": "पूंजीकृत या व्यय?"
+   },
+   "say": {
+    "en": "Ask one question: was this cost needed to bring the asset to its place and condition for use? Site preparation, delivery, installation and professional fees say yes. General overheads, relocation, training, advertising and start-up losses say no.",
+    "kn": "ಒಂದೇ ಪ್ರಶ್ನೆ: ಆಸ್ತಿಯನ್ನು ಬಳಕೆಯ ಸ್ಥಳ ಮತ್ತು ಸ್ಥಿತಿಗೆ ತರಲು ಈ ವೆಚ್ಚ ಬೇಕಾಗಿತ್ತೇ? ಸ್ಥಳ ಸಿದ್ಧತೆ, ವಿತರಣೆ, ಸ್ಥಾಪನೆ, ವೃತ್ತಿಪರ ಶುಲ್ಕ ಹೌದು. ಸಾಮಾನ್ಯ ಮೇಲ್ವೆಚ್ಚ, ಸ್ಥಳಾಂತರ, ತರಬೇತಿ, ಜಾಹೀರಾತು, ಆರಂಭಿಕ ನಷ್ಟ ಇಲ್ಲ.",
+    "hi": "एक ही प्रश्न: क्या यह लागत आस्ति को प्रयोग के स्थान और स्थिति तक लाने हेतु आवश्यक थी? स्थल तैयारी, सुपुर्दगी, स्थापना, पेशेवर शुल्क हाँ। सामान्य उपरिव्यय, स्थानांतरण, प्रशिक्षण, विज्ञापन, आरंभिक हानि नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Capitalise",
+     "kn": "ಬಂಡವಾಳ",
+     "hi": "पूंजीकृत"
+    },
+    "p": {
+     "en": "Site prep · delivery · installation · testing · fees · dismantling estimate",
+     "kn": "ಸ್ಥಳ ಸಿದ್ಧತೆ · ವಿತರಣೆ · ಸ್ಥಾಪನೆ · ಪರೀಕ್ಷೆ · ಶುಲ್ಕ · ಕಳಚುವ ಅಂದಾಜು",
+     "hi": "स्थल तैयारी · सुपुर्दगी · स्थापना · परीक्षण · शुल्क · विघटन अनुमान"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Expense",
+     "kn": "ವೆಚ್ಚ",
+     "hi": "व्यय"
+    },
+    "p": {
+     "en": "Overheads · relocation · training · advertising · start-up losses",
+     "kn": "ಮೇಲ್ವೆಚ್ಚ · ಸ್ಥಳಾಂತರ · ತರಬೇತಿ · ಜಾಹೀರಾತು · ಆರಂಭಿಕ ನಷ್ಟ",
+     "hi": "उपरिव्यय · स्थानांतरण · प्रशिक्षण · विज्ञापन · आरंभिक हानि"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Cost of plant: ABC Ltd.",
+    "kn": "ಸ್ಥಾವರ ವೆಚ್ಚ: ABC ಲಿ.",
+    "hi": "संयंत्र की लागत: ABC लि."
+   },
+   "say": {
+    "en": "Plant twenty-five lakh, delivery two, site preparation six, consultants seven and dismantling estimate three: forty-three lakh. Interest on deferred credit and operating losses before production are expensed.",
+    "kn": "ಸ್ಥಾವರ ಇಪ್ಪತ್ತೈದು ಲಕ್ಷ, ವಿತರಣೆ ಎರಡು, ಸ್ಥಳ ಸಿದ್ಧತೆ ಆರು, ಸಲಹೆಗಾರ ಏಳು, ಕಳಚುವ ಅಂದಾಜು ಮೂರು: ನಲವತ್ತಮೂರು ಲಕ್ಷ. ಮುಂದೂಡಿದ ಸಾಲದ ಬಡ್ಡಿ ಮತ್ತು ಉತ್ಪಾದನಾ-ಪೂರ್ವ ನಷ್ಟ ವೆಚ್ಚ.",
+    "hi": "संयंत्र पच्चीस लाख, सुपुर्दगी दो, स्थल तैयारी छह, सलाहकार सात और विघटन अनुमान तीन: तैंतालीस लाख। आस्थगित क्रेडिट ब्याज और उत्पादन-पूर्व हानि व्यय।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Plant (invoice + taxes)",
+      "kn": "ಸ್ಥಾವರ (ಇನ್‌ವಾಯ್ಸ್ + ತೆರಿಗೆ)",
+      "hi": "संयंत्र (बीजक + कर)"
+     },
+     "v": {
+      "en": "₹25,00,000",
+      "kn": "₹25,00,000",
+      "hi": "₹25,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Delivery + site preparation + consultants",
+      "kn": "ವಿತರಣೆ + ಸ್ಥಳ ಸಿದ್ಧತೆ + ಸಲಹೆಗಾರ",
+      "hi": "सुपुर्दगी + स्थल तैयारी + सलाहकार"
+     },
+     "v": {
+      "en": "₹15,00,000",
+      "kn": "₹15,00,000",
+      "hi": "₹15,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Dismantling estimate",
+      "kn": "ಕಳಚುವ ಅಂದಾಜು",
+      "hi": "विघटन अनुमान"
+     },
+     "v": {
+      "en": "₹3,00,000",
+      "kn": "₹3,00,000",
+      "hi": "₹3,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Deferred credit interest; pre-production losses",
+      "kn": "ಮುಂದೂಡಿದ ಸಾಲ ಬಡ್ಡಿ; ಉತ್ಪಾದನಾ-ಪೂರ್ವ ನಷ್ಟ",
+      "hi": "आस्थगित क्रेडिट ब्याज; उत्पादन-पूर्व हानि"
+     },
+     "v": {
+      "en": "₹6,00,000",
+      "kn": "₹6,00,000",
+      "hi": "₹6,00,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Cost capitalised",
+      "kn": "ಬಂಡವಾಳೀಕರಿಸಿದ ವೆಚ್ಚ",
+      "hi": "पूंजीकृत लागत"
+     },
+     "v": {
+      "en": "₹43,00,000",
+      "kn": "₹43,00,000",
+      "hi": "₹43,00,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Where does a revaluation go?",
+    "kn": "ಮರುಮೌಲ್ಯ ಎಲ್ಲಿಗೆ?",
+    "hi": "पुनर्मूल्यांकन कहाँ जाता है?"
+   },
+   "say": {
+    "en": "Gains go to the revaluation reserve, losses go to profit and loss. But first look backwards. A gain that reverses an old loss goes to profit and loss. A loss that reverses an old gain comes out of the reserve.",
+    "kn": "ಲಾಭ ಮರುಮೌಲ್ಯಮಾಪನ ಮೀಸಲಿಗೆ, ನಷ್ಟ ಲಾಭ-ನಷ್ಟಕ್ಕೆ. ಆದರೆ ಮೊದಲು ಹಿಂದೆ ನೋಡಿ. ಹಳೆ ನಷ್ಟ ಹಿಮ್ಮುಖಗೊಳಿಸುವ ಲಾಭ P&L ಗೆ. ಹಳೆ ಲಾಭ ಹಿಮ್ಮುಖಗೊಳಿಸುವ ನಷ್ಟ ಮೀಸಲಿನಿಂದ.",
+    "hi": "लाभ पुनर्मूल्यांकन संचय में, हानि लाभ-हानि में। पर पहले पीछे देखें। पुरानी हानि को उलटने वाला लाभ P&L में। पुराने लाभ को उलटने वाली हानि संचय से।"
+   },
+   "left": {
+    "h": {
+     "en": "Increase",
+     "kn": "ಏರಿಕೆ",
+     "hi": "वृद्धि"
+    },
+    "p": {
+     "en": "→ Revaluation Reserve (P&L only to reverse an old loss)",
+     "kn": "→ ಮೀಸಲು (ಹಳೆ ನಷ್ಟ ಹಿಮ್ಮುಖಕ್ಕೆ ಮಾತ್ರ P&L)",
+     "hi": "→ संचय (पुरानी हानि उलटने हेतु ही P&L)"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Decrease",
+     "kn": "ಇಳಿಕೆ",
+     "hi": "कमी"
+    },
+    "p": {
+     "en": "→ P&L (reserve first, if one exists)",
+     "kn": "→ P&L (ಮೀಸಲು ಇದ್ದರೆ ಮೊದಲು ಅದು)",
+     "hi": "→ P&L (संचय हो तो पहले वह)"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Land: down first, then up",
+    "kn": "ಭೂಮಿ: ಮೊದಲು ಇಳಿಕೆ, ನಂತರ ಏರಿಕೆ",
+    "hi": "भूमि: पहले कमी, फिर वृद्धि"
+   },
+   "say": {
+    "en": "Land at one lakh falls to ninety thousand: ten thousand goes to profit and loss. Later it rises to one lakh five thousand. The first ten thousand reverses the old loss through profit and loss. Only five thousand goes to the reserve.",
+    "kn": "ಒಂದು ಲಕ್ಷದ ಭೂಮಿ ತೊಂಬತ್ತು ಸಾವಿರಕ್ಕೆ ಇಳಿಕೆ: ಹತ್ತು ಸಾವಿರ P&L ಗೆ. ನಂತರ ಒಂದು ಲಕ್ಷ ಐದು ಸಾವಿರಕ್ಕೆ ಏರಿಕೆ. ಮೊದಲ ಹತ್ತು ಸಾವಿರ P&L ಮೂಲಕ ಹಳೆ ನಷ್ಟ ಹಿಮ್ಮುಖ. ಐದು ಸಾವಿರ ಮಾತ್ರ ಮೀಸಲಿಗೆ.",
+    "hi": "एक लाख की भूमि नब्बे हज़ार पर गिरी: दस हज़ार P&L में। बाद में एक लाख पाँच हज़ार पर बढ़ी। पहले दस हज़ार P&L से पुरानी हानि उलटते हैं। केवल पाँच हज़ार संचय में।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Year 2: ₹1,00,000 → ₹90,000",
+      "kn": "2ನೇ ವರ್ಷ: ₹1,00,000 → ₹90,000",
+      "hi": "वर्ष 2: ₹1,00,000 → ₹90,000"
+     },
+     "v": {
+      "en": "P&L −₹10,000",
+      "kn": "P&L −₹10,000",
+      "hi": "P&L −₹10,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Year 4: ₹90,000 → ₹1,05,000, first part",
+      "kn": "4ನೇ ವರ್ಷ: ₹90,000 → ₹1,05,000, ಮೊದಲ ಭಾಗ",
+      "hi": "वर्ष 4: ₹90,000 → ₹1,05,000, पहला भाग"
+     },
+     "v": {
+      "en": "P&L +₹10,000",
+      "kn": "P&L +₹10,000",
+      "hi": "P&L +₹10,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Balance of the increase",
+      "kn": "ಏರಿಕೆಯ ಉಳಿದ ಭಾಗ",
+      "hi": "वृद्धि का शेष"
+     },
+     "v": {
+      "en": "Reserve +₹5,000",
+      "kn": "ಮೀಸಲು +₹5,000",
+      "hi": "संचय +₹5,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Depreciation after revaluation: Arka Ltd.",
+    "kn": "ಮರುಮೌಲ್ಯದ ನಂತರ ಸವಕಳಿ: ಅರ್ಕಾ ಲಿ.",
+    "hi": "पुनर्मूल्यांकन के बाद मूल्यह्रास: अर्का लि."
+   },
+   "say": {
+    "en": "Three thousand lakh, ten years. After four years book value is eighteen hundred lakh. It is revalued to twenty-seven hundred: a surplus of nine hundred. Spread twenty-seven hundred over the six years left: four hundred fifty lakh a year.",
+    "kn": "ಮೂರು ಸಾವಿರ ಲಕ್ಷ, ಹತ್ತು ವರ್ಷ. ನಾಲ್ಕು ವರ್ಷದ ನಂತರ ಪುಸ್ತಕ ಮೌಲ್ಯ ಹದಿನೆಂಟು ನೂರು ಲಕ್ಷ. ಇಪ್ಪತ್ತೇಳು ನೂರಕ್ಕೆ ಮರುಮೌಲ್ಯ: ಒಂಬೈನೂರು ಹೆಚ್ಚುವರಿ. ಉಳಿದ ಆರು ವರ್ಷಕ್ಕೆ ಇಪ್ಪತ್ತೇಳು ನೂರು ಹಂಚಿ: ವರ್ಷಕ್ಕೆ ನಾನೂರ ಐವತ್ತು ಲಕ್ಷ.",
+    "hi": "तीन हज़ार लाख, दस वर्ष। चार वर्ष बाद पुस्तक मूल्य अठारह सौ लाख। सत्ताईस सौ पर पुनर्मूल्यित: नौ सौ का अधिशेष। शेष छह वर्षों में सत्ताईस सौ बाँटें: चार सौ पचास लाख प्रतिवर्ष।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost ₹3,000 − 4 years × ₹300",
+      "kn": "ವೆಚ್ಚ ₹3,000 − 4 ವರ್ಷ × ₹300",
+      "hi": "लागत ₹3,000 − 4 वर्ष × ₹300"
+     },
+     "v": {
+      "en": "₹1,800 lakh",
+      "kn": "₹1,800 lakh",
+      "hi": "₹1,800 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "Revaluation surplus → reserve",
+      "kn": "ಮರುಮೌಲ್ಯ ಹೆಚ್ಚುವರಿ → ಮೀಸಲು",
+      "hi": "पुनर्मूल्यांकन अधिशेष → संचय"
+     },
+     "v": {
+      "en": "₹900 lakh",
+      "kn": "₹900 lakh",
+      "hi": "₹900 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "Revalued amount",
+      "kn": "ಮರುಮೌಲ್ಯ ಮೊತ್ತ",
+      "hi": "पुनर्मूल्यित राशि"
+     },
+     "v": {
+      "en": "₹2,700 lakh",
+      "kn": "₹2,700 lakh",
+      "hi": "₹2,700 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "New yearly depreciation (÷ 6)",
+      "kn": "ಹೊಸ ವಾರ್ಷಿಕ ಸವಕಳಿ (÷ 6)",
+      "hi": "नया वार्षिक मूल्यह्रास (÷ 6)"
+     },
+     "v": {
+      "en": "₹450 lakh",
+      "kn": "₹450 lakh",
+      "hi": "₹450 lakh"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "When does depreciation start?",
+    "kn": "ಸವಕಳಿ ಯಾವಾಗ ಆರಂಭ?",
+    "hi": "मूल्यह्रास कब शुरू?"
+   },
+   "say": {
+    "en": "Construction ends in August. The plant is ready to produce in November. Production actually starts in March. Depreciation starts in November, when the plant is available for use.",
+    "kn": "ನಿರ್ಮಾಣ ಆಗಸ್ಟ್‌ನಲ್ಲಿ ಮುಗಿಯಿತು. ನವೆಂಬರ್‌ನಲ್ಲಿ ಉತ್ಪಾದನೆಗೆ ಸಿದ್ಧ. ನಿಜ ಉತ್ಪಾದನೆ ಮಾರ್ಚ್‌ನಲ್ಲಿ. ಬಳಕೆಗೆ ಲಭ್ಯವಾದ ನವೆಂಬರ್‌ನಿಂದ ಸವಕಳಿ.",
+    "hi": "निर्माण अगस्त में समाप्त। संयंत्र नवंबर में उत्पादन हेतु तैयार। उत्पादन वास्तव में मार्च में शुरू। मूल्यह्रास नवंबर से, जब संयंत्र प्रयोग हेतु उपलब्ध।"
+   },
+   "items": [
+    {
+     "y": "August",
+     "l": {
+      "en": "Construction completed",
+      "kn": "ನಿರ್ಮಾಣ ಪೂರ್ಣ",
+      "hi": "निर्माण पूर्ण"
+     }
+    },
+    {
+     "y": "November",
+     "l": {
+      "en": "Ready for use → depreciation starts",
+      "kn": "ಬಳಕೆಗೆ ಸಿದ್ಧ → ಸವಕಳಿ ಆರಂಭ",
+      "hi": "प्रयोग हेतु तैयार → मूल्यह्रास शुरू"
+     }
+    },
+    {
+     "y": "March",
+     "l": {
+      "en": "Commercial production starts (irrelevant)",
+      "kn": "ವಾಣಿಜ್ಯ ಉತ್ಪಾದನೆ ಆರಂಭ (ಅಪ್ರಸ್ತುತ)",
+      "hi": "वाणिज्यिक उत्पादन शुरू (अप्रासंगिक)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Sale of a revalued machine: Skanda Ltd.",
+    "kn": "ಮರುಮೌಲ್ಯದ ಯಂತ್ರ ಮಾರಾಟ: ಸ್ಕಂದ ಲಿ.",
+    "hi": "पुनर्मूल्यित मशीन की बिक्री: स्कंद लि."
+   },
+   "say": {
+    "en": "Carrying amount is one crore eighty-seven lakh fifty thousand. It is sold for one crore twelve lakh fifty thousand: a loss of seventy-five lakh in profit and loss. The one crore revaluation reserve moves straight to retained earnings.",
+    "kn": "ಪುಸ್ತಕ ಮೊತ್ತ ಒಂದು ಕೋಟಿ ಎಂಬತ್ತೇಳು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಒಂದು ಕೋಟಿ ಹನ್ನೆರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರಕ್ಕೆ ಮಾರಾಟ: P&L ನಲ್ಲಿ ಎಪ್ಪತ್ತೈದು ಲಕ್ಷ ನಷ್ಟ. ಒಂದು ಕೋಟಿ ಮೀಸಲು ನೇರವಾಗಿ ಉಳಿಕೆ ಗಳಿಕೆಗೆ.",
+    "hi": "अग्रणीत राशि एक करोड़ सत्तासी लाख पचास हज़ार। एक करोड़ बारह लाख पचास हज़ार में बिक्री: P&L में पचहत्तर लाख हानि। एक करोड़ का संचय सीधे प्रतिधारित आय में।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಪುಸ್ತಕ ಮೊತ್ತ",
+      "hi": "अग्रणीत राशि"
+     },
+     "v": {
+      "en": "₹1,87,50,000",
+      "kn": "₹1,87,50,000",
+      "hi": "₹1,87,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Sale proceeds",
+      "kn": "ಮಾರಾಟ ಆದಾಯ",
+      "hi": "बिक्री प्राप्ति"
+     },
+     "v": {
+      "en": "₹1,12,50,000",
+      "kn": "₹1,12,50,000",
+      "hi": "₹1,12,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Loss to P&L",
+      "kn": "P&L ಗೆ ನಷ್ಟ",
+      "hi": "P&L में हानि"
+     },
+     "v": {
+      "en": "₹75,00,000",
+      "kn": "₹75,00,000",
+      "hi": "₹75,00,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Reserve → retained earnings (not P&L)",
+      "kn": "ಮೀಸಲು → ಉಳಿಕೆ ಗಳಿಕೆ (P&L ಅಲ್ಲ)",
+      "hi": "संचय → प्रतिधारित आय (P&L नहीं)"
+     },
+     "v": {
+      "en": "₹1,00,00,000",
+      "kn": "₹1,00,00,000",
+      "hi": "₹1,00,00,000"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}

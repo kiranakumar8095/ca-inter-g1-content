@@ -1,0 +1,345 @@
+{
+ "id": "p1-13",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Current or long-term?",
+    "kn": "ಚಾಲ್ತಿಯೇ ದೀರ್ಘಾವಧಿಯೇ?",
+    "hi": "चालू या दीर्घकालिक?"
+   },
+   "say": {
+    "en": "Look at the intention on the day of purchase. If you plan to hold it for one year or less and it is easy to sell, it is current. Everything else is long-term, even listed shares.",
+    "kn": "ಖರೀದಿ ದಿನದ ಉದ್ದೇಶ ನೋಡಿ. ಒಂದು ವರ್ಷ ಅಥವಾ ಕಡಿಮೆ ಇಡುವ ಯೋಜನೆ ಮತ್ತು ಸುಲಭವಾಗಿ ಮಾರಬಹುದಾದರೆ ಚಾಲ್ತಿ. ಉಳಿದದ್ದೆಲ್ಲ ದೀರ್ಘಾವಧಿ, ಪಟ್ಟಿಯಾದ ಷೇರಾದರೂ.",
+    "hi": "क्रय के दिन का आशय देखें। एक वर्ष या कम रखने की योजना हो और बेचना आसान हो तो चालू। बाकी सब दीर्घकालिक, सूचीबद्ध अंश भी।"
+   },
+   "left": {
+    "h": {
+     "en": "Current",
+     "kn": "ಚಾಲ್ತಿ",
+     "hi": "चालू"
+    },
+    "p": {
+     "en": "≤ 1 year · readily realisable · lower of cost and FV",
+     "kn": "≤ 1 ವರ್ಷ · ಸುಲಭ ನಗದು · ವೆಚ್ಚ, FV ಯಲ್ಲಿ ಕಡಿಮೆ",
+     "hi": "≤ 1 वर्ष · सहज वसूली · लागत और FV में कम"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Long-term",
+     "kn": "ದೀರ್ಘಾವಧಿ",
+     "hi": "दीर्घकालिक"
+    },
+    "p": {
+     "en": "Everything else · cost less permanent decline",
+     "kn": "ಉಳಿದೆಲ್ಲ · ವೆಚ್ಚ − ಶಾಶ್ವತ ಇಳಿಕೆ",
+     "hi": "शेष सब · लागत − स्थायी गिरावट"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "What changes the cost?",
+    "kn": "ವೆಚ್ಚ ಯಾವುದರಿಂದ ಬದಲಾಗುತ್ತದೆ?",
+    "hi": "लागत किससे बदलती है?"
+   },
+   "say": {
+    "en": "Brokerage and duties add to cost. Rights you subscribe to add to cost. Bonus shares add only to the number. Interest or dividend for the period before you bought comes off cost.",
+    "kn": "ದಲ್ಲಾಳಿ ಮತ್ತು ಸುಂಕ ವೆಚ್ಚಕ್ಕೆ ಸೇರುತ್ತದೆ. ಪಡೆದ ಹಕ್ಕು ವೆಚ್ಚಕ್ಕೆ ಸೇರುತ್ತದೆ. ಬೋನಸ್ ಷೇರು ಸಂಖ್ಯೆಗೆ ಮಾತ್ರ. ಖರೀದಿಗೆ ಮುಂಚಿನ ಅವಧಿಯ ಬಡ್ಡಿ ಅಥವಾ ಲಾಭಾಂಶ ವೆಚ್ಚದಿಂದ ಕಳೆಯುತ್ತದೆ.",
+    "hi": "दलाली और शुल्क लागत में जुड़ते हैं। लिए गए अधिकार लागत में जुड़ते हैं। बोनस अंश केवल संख्या में। खरीद से पहले की अवधि का ब्याज या लाभांश लागत से घटता है।"
+   },
+   "items": [
+    {
+     "k": "+",
+     "l": {
+      "en": "Brokerage, fees, duties",
+      "kn": "ದಲ್ಲಾಳಿ, ಶುಲ್ಕ, ಸುಂಕ",
+      "hi": "दलाली, शुल्क, कर"
+     }
+    },
+    {
+     "k": "+",
+     "l": {
+      "en": "Rights subscribed",
+      "kn": "ಪಡೆದ ಹಕ್ಕು",
+      "hi": "लिए गए अधिकार"
+     }
+    },
+    {
+     "k": "0",
+     "l": {
+      "en": "Bonus shares (number only)",
+      "kn": "ಬೋನಸ್ ಷೇರು (ಸಂಖ್ಯೆ ಮಾತ್ರ)",
+      "hi": "बोनस अंश (केवल संख्या)"
+     }
+    },
+    {
+     "k": "−",
+     "l": {
+      "en": "Pre-acquisition interest or dividend",
+      "kn": "ಸ್ವಾಧೀನ-ಪೂರ್ವ ಬಡ್ಡಿ/ಲಾಭಾಂಶ",
+      "hi": "अधिग्रहण-पूर्व ब्याज/लाभांश"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Rights taken up: A Ltd.",
+    "kn": "ಪಡೆದ ಹಕ್ಕು: A ಲಿ.",
+    "hi": "लिए गए अधिकार: A लि."
+   },
+   "say": {
+    "en": "Two thousand shares at seventy-five rupees cost one lakh fifty thousand. A one for one rights issue at sixty adds one lakh twenty thousand. Four thousand shares now cost two lakh seventy thousand.",
+    "kn": "ಎರಡು ಸಾವಿರ ಷೇರು ಎಪ್ಪತ್ತೈದು ರೂಪಾಯಿಯಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಅರವತ್ತರಲ್ಲಿ ಒಂದಕ್ಕೆ ಒಂದು ಹಕ್ಕು ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತು ಸಾವಿರ ಸೇರಿಸುತ್ತದೆ. ನಾಲ್ಕು ಸಾವಿರ ಷೇರಿನ ವೆಚ್ಚ ಎರಡು ಲಕ್ಷ ಎಪ್ಪತ್ತು ಸಾವಿರ.",
+    "hi": "दो हज़ार अंश पचहत्तर रुपये पर एक लाख पचास हज़ार। साठ पर एक के बदले एक अधिकार एक लाख बीस हज़ार जोड़ता है। चार हज़ार अंशों की लागत अब दो लाख सत्तर हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "2,000 shares cum-right @ ₹75",
+      "kn": "2,000 ಷೇರು ಕಮ್-ರೈಟ್ @ ₹75",
+      "hi": "2,000 अंश सहित-अधिकार @ ₹75"
+     },
+     "v": {
+      "en": "₹1,50,000",
+      "kn": "₹1,50,000",
+      "hi": "₹1,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "2,000 rights shares @ ₹60",
+      "kn": "2,000 ಹಕ್ಕು ಷೇರು @ ₹60",
+      "hi": "2,000 अधिकार अंश @ ₹60"
+     },
+     "v": {
+      "en": "₹1,20,000",
+      "kn": "₹1,20,000",
+      "hi": "₹1,20,000"
+     }
+    },
+    {
+     "l": {
+      "en": "4,000 shares: total cost",
+      "kn": "4,000 ಷೇರು: ಒಟ್ಟು ವೆಚ್ಚ",
+      "hi": "4,000 अंश: कुल लागत"
+     },
+     "v": {
+      "en": "₹2,70,000",
+      "kn": "₹2,70,000",
+      "hi": "₹2,70,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Rights sold, value falls: Mr. X",
+    "kn": "ಹಕ್ಕು ಮಾರಾಟ, ಮೌಲ್ಯ ಇಳಿಕೆ: ಶ್ರೀ X",
+    "hi": "अधिकार बेचे, मूल्य गिरा: श्री X"
+   },
+   "say": {
+    "en": "Shares cost seventy thousand. After rights, they are worth only sixty thousand. Of the twelve thousand from selling rights, ten thousand brings the cost down to sixty thousand. Only two thousand is profit.",
+    "kn": "ಷೇರಿನ ವೆಚ್ಚ ಎಪ್ಪತ್ತು ಸಾವಿರ. ಹಕ್ಕಿನ ನಂತರ ಮೌಲ್ಯ ಅರವತ್ತು ಸಾವಿರ ಮಾತ್ರ. ಹಕ್ಕು ಮಾರಾಟದ ಹನ್ನೆರಡು ಸಾವಿರದಲ್ಲಿ ಹತ್ತು ಸಾವಿರ ವೆಚ್ಚವನ್ನು ಅರವತ್ತು ಸಾವಿರಕ್ಕೆ ಇಳಿಸುತ್ತದೆ. ಎರಡು ಸಾವಿರ ಮಾತ್ರ ಲಾಭ.",
+    "hi": "अंशों की लागत सत्तर हज़ार। अधिकार के बाद मूल्य केवल साठ हज़ार। अधिकार बिक्री के बारह हज़ार में से दस हज़ार लागत को साठ हज़ार तक लाते हैं। केवल दो हज़ार लाभ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost of 200 shares (cum-right)",
+      "kn": "200 ಷೇರಿನ ವೆಚ್ಚ (ಕಮ್-ರೈಟ್)",
+      "hi": "200 अंशों की लागत (सहित-अधिकार)"
+     },
+     "v": {
+      "en": "₹70,000",
+      "kn": "₹70,000",
+      "hi": "₹70,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Rights sold for",
+      "kn": "ಹಕ್ಕು ಮಾರಾಟ",
+      "hi": "अधिकार बिक्री"
+     },
+     "v": {
+      "en": "₹12,000",
+      "kn": "₹12,000",
+      "hi": "₹12,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Used to reduce cost to ex-right value",
+      "kn": "ಎಕ್ಸ್-ರೈಟ್ ಮೌಲ್ಯಕ್ಕೆ ವೆಚ್ಚ ಇಳಿಕೆಗೆ ಬಳಕೆ",
+      "hi": "अधिकार-रहित मूल्य तक लागत घटाने में"
+     },
+     "v": {
+      "en": "₹10,000",
+      "kn": "₹10,000",
+      "hi": "₹10,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Credited to P&L",
+      "kn": "P&L ಗೆ ಜಮೆ",
+      "hi": "P&L में जमा"
+     },
+     "v": {
+      "en": "₹2,000",
+      "kn": "₹2,000",
+      "hi": "₹2,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Current investments: item by item",
+    "kn": "ಚಾಲ್ತಿ ಹೂಡಿಕೆ: ವಸ್ತುವಾರು",
+    "hi": "चालू निवेश: मदवार"
+   },
+   "say": {
+    "en": "Investment A cost ten lakh, worth twelve: keep it at ten. Investment B cost eight lakh, worth five and a half: write it down. The total is fifteen lakh fifty thousand, not seventeen lakh fifty thousand. We never set a gain against a loss.",
+    "kn": "ಹೂಡಿಕೆ A ವೆಚ್ಚ ಹತ್ತು ಲಕ್ಷ, ಮೌಲ್ಯ ಹನ್ನೆರಡು: ಹತ್ತರಲ್ಲೇ. ಹೂಡಿಕೆ B ವೆಚ್ಚ ಎಂಟು ಲಕ್ಷ, ಮೌಲ್ಯ ಐದೂವರೆ: ಇಳಿಸಿ. ಒಟ್ಟು ಹದಿನೈದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಹದಿನೇಳು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ಅಲ್ಲ. ಲಾಭವನ್ನು ನಷ್ಟದ ವಿರುದ್ಧ ಎಂದಿಗೂ ಸರಿದೂಗಿಸುವುದಿಲ್ಲ.",
+    "hi": "निवेश A लागत दस लाख, मूल्य बारह: दस पर ही। निवेश B लागत आठ लाख, मूल्य साढ़े पाँच: घटाएँ। कुल पंद्रह लाख पचास हज़ार, सत्रह लाख पचास हज़ार नहीं। लाभ को हानि से कभी समायोजित नहीं करते।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "A: lower of ₹10,00,000 and ₹12,00,000",
+      "kn": "A: ₹10,00,000, ₹12,00,000 ರಲ್ಲಿ ಕಡಿಮೆ",
+      "hi": "A: ₹10,00,000 और ₹12,00,000 में कम"
+     },
+     "v": {
+      "en": "₹10,00,000",
+      "kn": "₹10,00,000",
+      "hi": "₹10,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "B: lower of ₹8,00,000 and ₹5,50,000",
+      "kn": "B: ₹8,00,000, ₹5,50,000 ರಲ್ಲಿ ಕಡಿಮೆ",
+      "hi": "B: ₹8,00,000 और ₹5,50,000 में कम"
+     },
+     "v": {
+      "en": "₹5,50,000",
+      "kn": "₹5,50,000",
+      "hi": "₹5,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Global basis (wrong)",
+      "kn": "ಒಟ್ಟಾರೆ ಆಧಾರ (ತಪ್ಪು)",
+      "hi": "समग्र आधार (गलत)"
+     },
+     "v": {
+      "en": "₹17,50,000",
+      "kn": "₹17,50,000",
+      "hi": "₹17,50,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಪುಸ್ತಕ ಮೊತ್ತ",
+      "hi": "अग्रणीत राशि"
+     },
+     "v": {
+      "en": "₹15,50,000",
+      "kn": "₹15,50,000",
+      "hi": "₹15,50,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Long-term investment fell in value",
+    "kn": "ದೀರ್ಘಾವಧಿ ಹೂಡಿಕೆ ಮೌಲ್ಯ ಇಳಿಕೆ",
+    "hi": "दीर्घकालिक निवेश का मूल्य गिरा"
+   },
+   "say": {
+    "en": "A small dip in a share price for a few days changes nothing. But if the company keeps making cash losses, or its price collapses, the fall is permanent. Then reduce the investment and charge the loss to profit and loss.",
+    "kn": "ಕೆಲವು ದಿನದ ಸಣ್ಣ ಬೆಲೆ ಇಳಿಕೆ ಏನನ್ನೂ ಬದಲಿಸದು. ಆದರೆ ಕಂಪನಿ ನಿರಂತರ ನಗದು ನಷ್ಟ ಮಾಡಿದರೆ ಅಥವಾ ಬೆಲೆ ಕುಸಿದರೆ ಇಳಿಕೆ ಶಾಶ್ವತ. ಆಗ ಹೂಡಿಕೆ ಕಡಿಮೆ ಮಾಡಿ ನಷ್ಟ P&L ಗೆ.",
+    "hi": "कुछ दिनों की छोटी मूल्य गिरावट कुछ नहीं बदलती। पर कंपनी लगातार नकद हानि करे या मूल्य ढह जाए तो गिरावट स्थायी है। तब निवेश घटाकर हानि P&L में।"
+   },
+   "left": {
+    "h": {
+     "en": "Temporary dip",
+     "kn": "ತಾತ್ಕಾಲಿಕ ಇಳಿಕೆ",
+     "hi": "अस्थायी गिरावट"
+    },
+    "p": {
+     "en": "Stay at cost",
+     "kn": "ವೆಚ್ಚದಲ್ಲೇ",
+     "hi": "लागत पर ही"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Other than temporary",
+     "kn": "ತಾತ್ಕಾಲಿಕವಲ್ಲದ",
+     "hi": "अस्थायी से भिन्न"
+    },
+    "p": {
+     "en": "₹40 lakh → ₹28 lakh · ₹12 lakh to P&L",
+     "kn": "₹40 ಲಕ್ಷ → ₹28 ಲಕ್ಷ · ₹12 ಲಕ್ಷ P&L",
+     "hi": "₹40 लाख → ₹28 लाख · ₹12 लाख P&L"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Reclassification: always the lower figure",
+    "kn": "ಮರುವರ್ಗೀಕರಣ: ಯಾವಾಗಲೂ ಕಡಿಮೆ ಮೊತ್ತ",
+    "hi": "पुनर्वर्गीकरण: सदैव कम राशि"
+   },
+   "say": {
+    "en": "Moving from long-term to current, take the lower of cost and carrying amount. Moving from current to long-term, take the lower of cost and fair value. Either way, never move an investment up in value.",
+    "kn": "ದೀರ್ಘಾವಧಿಯಿಂದ ಚಾಲ್ತಿಗೆ: ವೆಚ್ಚ ಮತ್ತು ಪುಸ್ತಕ ಮೊತ್ತದಲ್ಲಿ ಕಡಿಮೆ. ಚಾಲ್ತಿಯಿಂದ ದೀರ್ಘಾವಧಿಗೆ: ವೆಚ್ಚ ಮತ್ತು ನ್ಯಾಯಯುತ ಮೌಲ್ಯದಲ್ಲಿ ಕಡಿಮೆ. ಹೇಗಾದರೂ ಮೌಲ್ಯ ಏರಿಸುವುದಿಲ್ಲ.",
+    "hi": "दीर्घकालिक से चालू: लागत और अग्रणीत राशि में कम। चालू से दीर्घकालिक: लागत और उचित मूल्य में कम। किसी भी तरह मूल्य ऊपर नहीं ले जाते।"
+   },
+   "items": [
+    {
+     "en": "Long-term → Current: lower of cost and carrying amount",
+     "kn": "ದೀರ್ಘಾವಧಿ → ಚಾಲ್ತಿ: ವೆಚ್ಚ, ಪುಸ್ತಕದಲ್ಲಿ ಕಡಿಮೆ",
+     "hi": "दीर्घकालिक → चालू: लागत और अग्रणीत में कम"
+    },
+    {
+     "en": "e.g., cost ₹18 lakh, carried ₹12 lakh → ₹12 lakh",
+     "kn": "ಉದಾ., ವೆಚ್ಚ ₹18, ಪುಸ್ತಕ ₹12 → ₹12 ಲಕ್ಷ",
+     "hi": "जैसे, लागत ₹18, अग्रणीत ₹12 → ₹12 लाख"
+    },
+    {
+     "en": "Current → Long-term: lower of cost and fair value",
+     "kn": "ಚಾಲ್ತಿ → ದೀರ್ಘಾವಧಿ: ವೆಚ್ಚ, FV ಯಲ್ಲಿ ಕಡಿಮೆ",
+     "hi": "चालू → दीर्घकालिक: लागत और FV में कम"
+    },
+    {
+     "en": "e.g., cost ₹15 lakh, FV ₹6.5 lakh → ₹6.5 lakh, loss ₹8.5 lakh",
+     "kn": "ಉದಾ., ವೆಚ್ಚ ₹15, FV ₹6.5 → ₹6.5, ನಷ್ಟ ₹8.5 ಲಕ್ಷ",
+     "hi": "जैसे, लागत ₹15, FV ₹6.5 → ₹6.5, हानि ₹8.5 लाख"
+    }
+   ]
+  }
+ ]
+}
