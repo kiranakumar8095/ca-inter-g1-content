@@ -1,0 +1,375 @@
+{
+ "id": "p3a-06",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Five questions for every capital gain",
+    "kn": "ಪ್ರತಿ ಬಂಡವಾಳ ಲಾಭಕ್ಕೆ ಐದು ಪ್ರಶ್ನೆ",
+    "hi": "हर पूंजीगत लाभ के पाँच प्रश्न"
+   },
+   "say": {
+    "en": "Is it a capital asset? Was there a transfer, and in which year? Short-term or long-term? How much is the gain? Can a deduction reduce it, and what is the rate?",
+    "kn": "ಇದು ಬಂಡವಾಳ ಆಸ್ತಿಯೇ? ವರ್ಗಾವಣೆ ಆಯಿತೇ, ಯಾವ ವರ್ಷ? ಅಲ್ಪಾವಧಿಯೇ ದೀರ್ಘಾವಧಿಯೇ? ಲಾಭ ಎಷ್ಟು? ಕಡಿತ ಸಿಗುತ್ತದೆಯೇ, ದರ ಎಷ್ಟು?",
+    "hi": "क्या यह पूंजीगत आस्ति है? क्या अंतरण हुआ, किस वर्ष? अल्पकालिक या दीर्घकालिक? लाभ कितना? क्या कटौती मिलेगी, और दर क्या है?"
+   },
+   "items": [
+    {
+     "en": "Capital asset? (s. 2(22))",
+     "kn": "ಬಂಡವಾಳ ಆಸ್ತಿ? (ಸೆ. 2(22))",
+     "hi": "पूंजीगत आस्ति? (धारा 2(22))"
+    },
+    {
+     "en": "Transfer and year (ss. 2(109), 67, 70)",
+     "kn": "ವರ್ಗಾವಣೆ ಮತ್ತು ವರ್ಷ (ಸೆ. 2(109), 67, 70)",
+     "hi": "अंतरण और वर्ष (धारा 2(109), 67, 70)"
+    },
+    {
+     "en": "Short or long term (12 / 24 / 36 months)",
+     "kn": "ಅಲ್ಪ/ದೀರ್ಘ (12 / 24 / 36 ತಿಂಗಳು)",
+     "hi": "अल्प या दीर्घ (12 / 24 / 36 माह)"
+    },
+    {
+     "en": "Compute gain (s. 72)",
+     "kn": "ಲಾಭ ಲೆಕ್ಕ (ಸೆ. 72)",
+     "hi": "लाभ की गणना (धारा 72)"
+    },
+    {
+     "en": "Deductions ss. 82-86, then rate",
+     "kn": "ಸೆ. 82-86 ಕಡಿತ, ನಂತರ ದರ",
+     "hi": "धारा 82-86 कटौती, फिर दर"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Capital asset or not?",
+    "kn": "ಬಂಡವಾಳ ಆಸ್ತಿಯೇ ಅಲ್ಲವೇ?",
+    "hi": "पूंजीगत आस्ति या नहीं?"
+   },
+   "say": {
+    "en": "A personal car is a personal effect, so selling it gives no gain and no loss. But gold jewellery, even if worn every day, is a capital asset.",
+    "kn": "ವೈಯಕ್ತಿಕ ಕಾರು ವೈಯಕ್ತಿಕ ವಸ್ತು, ಮಾರಿದರೆ ಲಾಭ ನಷ್ಟ ಇಲ್ಲ. ಆದರೆ ಪ್ರತಿದಿನ ಧರಿಸುವ ಚಿನ್ನದ ಆಭರಣ ಬಂಡವಾಳ ಆಸ್ತಿ.",
+    "hi": "निजी कार व्यक्तिगत प्रभाव है, बेचने पर न लाभ न हानि। पर सोने के आभूषण, रोज़ पहने जाएँ तब भी, पूंजीगत आस्ति हैं।"
+   },
+   "left": {
+    "h": {
+     "en": "Personal car sold",
+     "kn": "ವೈಯಕ್ತಿಕ ಕಾರು ಮಾರಾಟ",
+     "hi": "निजी कार बिकी"
+    },
+    "p": {
+     "en": "Not a capital asset · no gain, no loss",
+     "kn": "ಬಂಡವಾಳ ಆಸ್ತಿ ಅಲ್ಲ · ಲಾಭ ನಷ್ಟ ಇಲ್ಲ",
+     "hi": "पूंजीगत आस्ति नहीं · न लाभ न हानि"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Gold jewellery sold",
+     "kn": "ಚಿನ್ನದ ಆಭರಣ ಮಾರಾಟ",
+     "hi": "सोने के आभूषण बिके"
+    },
+    "p": {
+     "en": "Capital asset · gain taxable",
+     "kn": "ಬಂಡವಾಳ ಆಸ್ತಿ · ಲಾಭಕ್ಕೆ ತೆರಿಗೆ",
+     "hi": "पूंजीगत आस्ति · लाभ कर-योग्य"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Holding periods and rates",
+    "kn": "ಹಿಡುವಳಿ ಅವಧಿ ಮತ್ತು ದರ",
+    "hi": "धारण अवधि और दरें"
+   },
+   "say": {
+    "en": "Listed shares and equity funds become long-term after twelve months. Everything else after twenty-four. Short-term gain on listed equity is taxed at twenty percent. Long-term gain at twelve and a half percent, and on listed equity only above one lakh twenty-five thousand.",
+    "kn": "ಪಟ್ಟಿ ಆದ ಷೇರು ಮತ್ತು ಈಕ್ವಿಟಿ ನಿಧಿ ಹನ್ನೆರಡು ತಿಂಗಳ ನಂತರ ದೀರ್ಘಾವಧಿ. ಉಳಿದೆಲ್ಲ ಇಪ್ಪತ್ನಾಲ್ಕು. ಪಟ್ಟಿ ಆದ ಈಕ್ವಿಟಿ ಅಲ್ಪಾವಧಿ ಲಾಭ ಇಪ್ಪತ್ತು ಶೇಕಡಾ. ದೀರ್ಘಾವಧಿ ಹನ್ನೆರಡೂವರೆ ಶೇಕಡಾ, ಪಟ್ಟಿ ಆದ ಈಕ್ವಿಟಿಗೆ ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ಮೀರಿದ್ದಕ್ಕೆ ಮಾತ್ರ.",
+    "hi": "सूचीबद्ध अंश और इक्विटी फंड बारह माह बाद दीर्घकालिक। बाकी सब चौबीस माह बाद। सूचीबद्ध इक्विटी पर अल्पकालिक लाभ बीस प्रतिशत। दीर्घकालिक साढ़े बारह प्रतिशत, और सूचीबद्ध इक्विटी पर केवल एक लाख पच्चीस हज़ार से ऊपर।"
+   },
+   "items": [
+    {
+     "k": "12 m",
+     "l": {
+      "en": "Listed shares, equity funds",
+      "kn": "ಪಟ್ಟಿ ಆದ ಷೇರು, ಈಕ್ವಿಟಿ ನಿಧಿ",
+      "hi": "सूचीबद्ध अंश, इक्विटी फंड"
+     }
+    },
+    {
+     "k": "24 m",
+     "l": {
+      "en": "Land, building, unlisted shares, gold",
+      "kn": "ಭೂಮಿ, ಕಟ್ಟಡ, ಪಟ್ಟಿ ಆಗದ ಷೇರು, ಚಿನ್ನ",
+      "hi": "भूमि, भवन, असूचीबद्ध अंश, सोना"
+     }
+    },
+    {
+     "k": "20%",
+     "l": {
+      "en": "STCG u/s 196",
+      "kn": "ಸೆ. 196 STCG",
+      "hi": "धारा 196 STCG"
+     }
+    },
+    {
+     "k": "12.5%",
+     "l": {
+      "en": "LTCG u/s 197 / 198 (above ₹1.25 lakh)",
+      "kn": "ಸೆ. 197 / 198 LTCG (₹1.25 ಲಕ್ಷ ಮೀರಿ)",
+      "hi": "धारा 197 / 198 LTCG (₹1.25 लाख से ऊपर)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Grandfathered listed shares",
+    "kn": "ಗ್ರ್ಯಾಂಡ್‌ಫಾದರ್ ಮಾಡಿದ ಪಟ್ಟಿ ಆದ ಷೇರು",
+    "hi": "ग्रैंडफादर्ड सूचीबद्ध अंश"
+   },
+   "say": {
+    "en": "Three hundred shares bought at four hundred, sold at twelve hundred. The highest price on thirty-first January twenty eighteen was seven hundred. Cost is the higher of four hundred and the lower of seven hundred and twelve hundred, so seven hundred. Gain one lakh fifty thousand. Tax only on twenty-five thousand above the limit.",
+    "kn": "ಮುನ್ನೂರು ಷೇರು ನಾನೂರಕ್ಕೆ ಖರೀದಿ, ಹನ್ನೆರಡು ನೂರಕ್ಕೆ ಮಾರಾಟ. ಮೂವತ್ತೊಂದು ಜನವರಿ ಇಪ್ಪತ್ತು ಹದಿನೆಂಟರ ಗರಿಷ್ಠ ಬೆಲೆ ಏಳು ನೂರು. ವೆಚ್ಚ ಏಳು ನೂರು. ಲಾಭ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಮಿತಿ ಮೀರಿದ ಇಪ್ಪತ್ತೈದು ಸಾವಿರಕ್ಕೆ ಮಾತ್ರ ತೆರಿಗೆ.",
+    "hi": "तीन सौ अंश चार सौ पर खरीदे, बारह सौ पर बेचे। इकतीस जनवरी दो हज़ार अठारह का उच्चतम मूल्य सात सौ। लागत चार सौ और (सात सौ, बारह सौ में कम) में अधिक, यानी सात सौ। लाभ एक लाख पचास हज़ार। सीमा से ऊपर केवल पच्चीस हज़ार पर कर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sale (300 × ₹1,200)",
+      "kn": "ಮಾರಾಟ (300 × ₹1,200)",
+      "hi": "बिक्री (300 × ₹1,200)"
+     },
+     "v": {
+      "en": "₹3,60,000",
+      "kn": "₹3,60,000",
+      "hi": "₹3,60,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Actual cost (300 × ₹400)",
+      "kn": "ನಿಜ ವೆಚ್ಚ (300 × ₹400)",
+      "hi": "वास्तविक लागत (300 × ₹400)"
+     },
+     "v": {
+      "en": "₹1,20,000",
+      "kn": "₹1,20,000",
+      "hi": "₹1,20,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "− Grandfathered cost (300 × ₹700)",
+      "kn": "− ಗ್ರ್ಯಾಂಡ್‌ಫಾದರ್ ವೆಚ್ಚ (300 × ₹700)",
+      "hi": "− ग्रैंडफादर्ड लागत (300 × ₹700)"
+     },
+     "v": {
+      "en": "₹2,10,000",
+      "kn": "₹2,10,000",
+      "hi": "₹2,10,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "LTCG",
+      "kn": "LTCG",
+      "hi": "LTCG"
+     },
+     "v": {
+      "en": "₹1,50,000",
+      "kn": "₹1,50,000",
+      "hi": "₹1,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "− Exempt limit u/s 198",
+      "kn": "− ಸೆ. 198 ಮಿತಿ",
+      "hi": "− धारा 198 छूट सीमा"
+     },
+     "v": {
+      "en": "₹1,25,000",
+      "kn": "₹1,25,000",
+      "hi": "₹1,25,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Tax @ 12.5% + 4% cess on ₹25,000",
+      "kn": "₹25,000 ಮೇಲೆ 12.5% + 4% ಸೆಸ್",
+      "hi": "₹25,000 पर 12.5% + 4% उपकर"
+     },
+     "v": {
+      "en": "₹3,250",
+      "kn": "₹3,250",
+      "hi": "₹3,250"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Converted land: two incomes, one year",
+    "kn": "ಪರಿವರ್ತಿತ ಭೂಮಿ: ಎರಡು ಆದಾಯ, ಒಂದು ವರ್ಷ",
+    "hi": "रूपांतरित भूमि: दो आय, एक वर्ष"
+   },
+   "say": {
+    "en": "Land bought for eighty thousand in two thousand four. Converted into stock on thirty-first March twenty twenty-six when worth three lakh. Sold in January twenty twenty-seven for three lakh twenty-five thousand. Both the capital gain and the business income are taxed in the year of sale.",
+    "kn": "ಎರಡು ಸಾವಿರದ ನಾಲ್ಕರಲ್ಲಿ ಎಂಬತ್ತು ಸಾವಿರಕ್ಕೆ ಭೂಮಿ. ಮೂವತ್ತೊಂದು ಮಾರ್ಚ್ ಇಪ್ಪತ್ತು ಇಪ್ಪತ್ತಾರರಂದು ಮೂರು ಲಕ್ಷ ಮೌಲ್ಯದಲ್ಲಿ ದಾಸ್ತಾನು. ಜನವರಿ ಇಪ್ಪತ್ತು ಇಪ್ಪತ್ತೇಳರಲ್ಲಿ ಮೂರು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರಕ್ಕೆ ಮಾರಾಟ. ಎರಡೂ ಆದಾಯ ಮಾರಾಟ ವರ್ಷದಲ್ಲಿ.",
+    "hi": "दो हज़ार चार में अस्सी हज़ार में भूमि। इकतीस मार्च दो हज़ार छब्बीस को तीन लाख मूल्य पर स्टॉक में रूपांतरण। जनवरी दो हज़ार सत्ताईस में तीन लाख पच्चीस हज़ार में बिक्री। पूंजीगत लाभ और व्यवसाय आय दोनों बिक्री वर्ष में।"
+   },
+   "items": [
+    {
+     "y": "Jul 2004",
+     "l": {
+      "en": "Bought for ₹80,000",
+      "kn": "₹80,000 ಕ್ಕೆ ಖರೀದಿ",
+      "hi": "₹80,000 में खरीदी"
+     }
+    },
+    {
+     "y": "31.3.2026",
+     "l": {
+      "en": "Converted to stock, FMV ₹3,00,000",
+      "kn": "ದಾಸ್ತಾನಾಗಿ ಬದಲು, FMV ₹3,00,000",
+      "hi": "स्टॉक में रूपांतरण, FMV ₹3,00,000"
+     }
+    },
+    {
+     "y": "Jan 2027",
+     "l": {
+      "en": "Sold ₹3,25,000 → LTCG ₹2,20,000 + business income ₹25,000 in T.Y. 2026-27",
+      "kn": "₹3,25,000 ಕ್ಕೆ ಮಾರಾಟ → T.Y. 2026-27 ರಲ್ಲಿ LTCG ₹2,20,000 + ವ್ಯವಹಾರ ₹25,000",
+      "hi": "₹3,25,000 में बिक्री → T.Y. 2026-27 में LTCG ₹2,20,000 + व्यवसाय आय ₹25,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Stamp duty value: within 110% or not?",
+    "kn": "ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯ: 110% ಒಳಗೇ?",
+    "hi": "स्टांप शुल्क मूल्य: 110% के भीतर या नहीं?"
+   },
+   "say": {
+    "en": "Sale price one crore. If the stamp value is one point zero eight crore, it is within one hundred and ten percent, so one crore is taken. If it is one point two crore, the stamp value replaces the price.",
+    "kn": "ಮಾರಾಟ ಬೆಲೆ ಒಂದು ಕೋಟಿ. ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯ ಒಂದು ಪಾಯಿಂಟ್ ಸೊನ್ನೆ ಎಂಟು ಕೋಟಿಯಾದರೆ ನೂರ ಹತ್ತು ಶೇಕಡಾ ಒಳಗೆ, ಒಂದು ಕೋಟಿ. ಒಂದು ಪಾಯಿಂಟ್ ಎರಡು ಕೋಟಿಯಾದರೆ ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯವೇ.",
+    "hi": "बिक्री मूल्य एक करोड़। स्टांप मूल्य एक दशमलव शून्य आठ करोड़ हो तो एक सौ दस प्रतिशत के भीतर, अतः एक करोड़। एक दशमलव दो करोड़ हो तो स्टांप मूल्य ही लिया जाएगा।"
+   },
+   "left": {
+    "h": {
+     "en": "SDV ₹1.08 crore vs price ₹1 crore",
+     "kn": "SDV ₹1.08 ಕೋಟಿ, ಬೆಲೆ ₹1 ಕೋಟಿ",
+     "hi": "SDV ₹1.08 करोड़, मूल्य ₹1 करोड़"
+    },
+    "p": {
+     "en": "Within 110% · take ₹1 crore",
+     "kn": "110% ಒಳಗೆ · ₹1 ಕೋಟಿ",
+     "hi": "110% के भीतर · ₹1 करोड़"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "SDV ₹1.20 crore vs price ₹1 crore",
+     "kn": "SDV ₹1.20 ಕೋಟಿ, ಬೆಲೆ ₹1 ಕೋಟಿ",
+     "hi": "SDV ₹1.20 करोड़, मूल्य ₹1 करोड़"
+    },
+    "p": {
+     "en": "Above 110% · take ₹1.20 crore",
+     "kn": "110% ಮೀರಿ · ₹1.20 ಕೋಟಿ",
+     "hi": "110% से अधिक · ₹1.20 करोड़"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Saving tax: section 86",
+    "kn": "ತೆರಿಗೆ ಉಳಿತಾಯ: ಸೆಕ್ಷನ್ 86",
+    "hi": "कर बचत: धारा 86"
+   },
+   "say": {
+    "en": "Land sold, long-term gain eighty lakh, net consideration one crore sixty lakh. A house costing one crore twenty lakh is bought. Deduction is eighty times one twenty over one sixty, sixty lakh. Only twenty lakh is taxed.",
+    "kn": "ಭೂಮಿ ಮಾರಾಟ, ದೀರ್ಘಾವಧಿ ಲಾಭ ಎಂಬತ್ತು ಲಕ್ಷ, ನಿವ್ವಳ ಪ್ರತಿಫಲ ಒಂದು ಕೋಟಿ ಅರವತ್ತು ಲಕ್ಷ. ಒಂದು ಕೋಟಿ ಇಪ್ಪತ್ತು ಲಕ್ಷದ ಮನೆ ಖರೀದಿ. ಕಡಿತ ಅರವತ್ತು ಲಕ್ಷ. ಇಪ್ಪತ್ತು ಲಕ್ಷಕ್ಕೆ ಮಾತ್ರ ತೆರಿಗೆ.",
+    "hi": "भूमि बिकी, दीर्घकालिक लाभ अस्सी लाख, शुद्ध प्रतिफल एक करोड़ साठ लाख। एक करोड़ बीस लाख का मकान खरीदा। कटौती अस्सी गुणा एक सौ बीस बटा एक सौ साठ, यानी साठ लाख। केवल बीस लाख कर-योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "LTCG on land",
+      "kn": "ಭೂಮಿ LTCG",
+      "hi": "भूमि पर LTCG"
+     },
+     "v": {
+      "en": "₹80,00,000",
+      "kn": "₹80,00,000",
+      "hi": "₹80,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Net consideration",
+      "kn": "ನಿವ್ವಳ ಪ್ರತಿಫಲ",
+      "hi": "शुद्ध प्रतिफल"
+     },
+     "v": {
+      "en": "₹1,60,00,000",
+      "kn": "₹1,60,00,000",
+      "hi": "₹1,60,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "New house cost",
+      "kn": "ಹೊಸ ಮನೆ ವೆಚ್ಚ",
+      "hi": "नए मकान की लागत"
+     },
+     "v": {
+      "en": "₹1,20,00,000",
+      "kn": "₹1,20,00,000",
+      "hi": "₹1,20,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "− Deduction 80 × 120 ÷ 160",
+      "kn": "− ಕಡಿತ 80 × 120 ÷ 160",
+      "hi": "− कटौती 80 × 120 ÷ 160"
+     },
+     "v": {
+      "en": "₹60,00,000",
+      "kn": "₹60,00,000",
+      "hi": "₹60,00,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Taxable LTCG",
+      "kn": "ತೆರಿಗೆಯ LTCG",
+      "hi": "कर-योग्य LTCG"
+     },
+     "v": {
+      "en": "₹20,00,000",
+      "kn": "₹20,00,000",
+      "hi": "₹20,00,000"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}

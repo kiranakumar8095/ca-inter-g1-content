@@ -1,0 +1,379 @@
+{
+ "id": "p2-04",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Capital in, capital out",
+    "kn": "ಬಂಡವಾಳ ಒಳಗೆ, ಬಂಡವಾಳ ಹೊರಗೆ",
+    "hi": "पूंजी अंदर, पूंजी बाहर"
+   },
+   "say": {
+    "en": "Money comes in through shares, at par or at a premium, through rights and bonus issues. Money goes back only through three fenced doors: redemption of preference shares, reduction with the Tribunal, and buy-back within strict limits.",
+    "kn": "ಷೇರು ಮೂಲಕ ಹಣ ಒಳಗೆ, ಸಮಮೌಲ್ಯ ಅಥವಾ ಪ್ರೀಮಿಯಂನಲ್ಲಿ, ಹಕ್ಕು ಮತ್ತು ಬೋನಸ್ ಮೂಲಕ. ಹಣ ಹಿಂತಿರುಗುವುದು ಮೂರು ಬಾಗಿಲಿನಿಂದ ಮಾತ್ರ: ಪ್ರಾಶಸ್ತ್ಯ ವಿಮೋಚನೆ, ನ್ಯಾಯಮಂಡಳಿ ಮೂಲಕ ಕಡಿತ, ಕಠಿಣ ಮಿತಿಯ ಮರುಖರೀದಿ.",
+    "hi": "धन अंशों से आता है, सममूल्य या प्रीमियम पर, राइट्स और बोनस से। धन वापस केवल तीन घिरे दरवाज़ों से जाता है: अधिमान अंशों का मोचन, अधिकरण से कटौती, और कड़ी सीमाओं में पुनर्खरीद।"
+   },
+   "items": [
+    {
+     "en": "Issue at par or premium (s. 52)",
+     "kn": "ಸಮಮೌಲ್ಯ/ಪ್ರೀಮಿಯಂ ವಿತರಣೆ (ಸೆ. 52)",
+     "hi": "सममूल्य या प्रीमियम पर निर्गम (धारा 52)"
+    },
+    {
+     "en": "Further issue: rights, ESOP, preferential (s. 62)",
+     "kn": "ಮುಂದಿನ ವಿತರಣೆ: ಹಕ್ಕು, ESOP, ಆದ್ಯತೆ (ಸೆ. 62)",
+     "hi": "आगे निर्गम: राइट्स, ESOP, अधिमानी (धारा 62)"
+    },
+    {
+     "en": "Bonus from reserves (s. 63)",
+     "kn": "ಮೀಸಲಿನಿಂದ ಬೋನಸ್ (ಸೆ. 63)",
+     "hi": "आरक्षितों से बोनस (धारा 63)"
+    },
+    {
+     "en": "Redeem preference shares (s. 55)",
+     "kn": "ಪ್ರಾಶಸ್ತ್ಯ ವಿಮೋಚನೆ (ಸೆ. 55)",
+     "hi": "अधिमान अंशों का मोचन (धारा 55)"
+    },
+    {
+     "en": "Reduction with Tribunal (s. 66)",
+     "kn": "ನ್ಯಾಯಮಂಡಳಿಯೊಂದಿಗೆ ಕಡಿತ (ಸೆ. 66)",
+     "hi": "अधिकरण से कटौती (धारा 66)"
+    },
+    {
+     "en": "Buy-back (s. 68)",
+     "kn": "ಮರುಖರೀದಿ (ಸೆ. 68)",
+     "hi": "पुनर्खरीद (धारा 68)"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Certificate clock (s. 56(4))",
+    "kn": "ಪ್ರಮಾಣಪತ್ರ ಗಡಿಯಾರ (ಸೆ. 56(4))",
+    "hi": "प्रमाणपत्र घड़ी (धारा 56(4))"
+   },
+   "say": {
+    "en": "Transfer: one month. Incorporation and allotment of shares: two months. Duplicate for a listed company: forty-five days, unlisted: three months. Debentures: six months.",
+    "kn": "ವರ್ಗಾವಣೆ: ಒಂದು ತಿಂಗಳು. ನೋಂದಣಿ ಮತ್ತು ಷೇರು ಹಂಚಿಕೆ: ಎರಡು ತಿಂಗಳು. ನಕಲು ಪಟ್ಟಿ ಆದ: ನಲವತ್ತೈದು ದಿನ, ಪಟ್ಟಿ ಆಗದ: ಮೂರು ತಿಂಗಳು. ಡಿಬೆಂಚರ್: ಆರು ತಿಂಗಳು.",
+    "hi": "अंतरण: एक माह। निगमन और अंशों का आबंटन: दो माह। दूसरा प्रमाणपत्र सूचीबद्ध: पैंतालीस दिन, असूचीबद्ध: तीन माह। डिबेंचर: छह माह।"
+   },
+   "items": [
+    {
+     "y": "1 month",
+     "l": {
+      "en": "Transfer / transmission",
+      "kn": "ವರ್ಗಾವಣೆ / ಪ್ರಸರಣ",
+      "hi": "अंतरण / पारेषण"
+     }
+    },
+    {
+     "y": "45 days",
+     "l": {
+      "en": "Duplicate, listed",
+      "kn": "ನಕಲು, ಪಟ್ಟಿ ಆದ",
+      "hi": "दूसरा, सूचीबद्ध"
+     }
+    },
+    {
+     "y": "2 months",
+     "l": {
+      "en": "Incorporation, share allotment",
+      "kn": "ನೋಂದಣಿ, ಷೇರು ಹಂಚಿಕೆ",
+      "hi": "निगमन, अंश आबंटन"
+     }
+    },
+    {
+     "y": "3 months",
+     "l": {
+      "en": "Duplicate, unlisted",
+      "kn": "ನಕಲು, ಪಟ್ಟಿ ಆಗದ",
+      "hi": "दूसरा, असूचीबद्ध"
+     }
+    },
+    {
+     "y": "6 months",
+     "l": {
+      "en": "Debenture allotment",
+      "kn": "ಡಿಬೆಂಚರ್ ಹಂಚಿಕೆ",
+      "hi": "डिबेंचर आबंटन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Premium or discount?",
+    "kn": "ಪ್ರೀಮಿಯಂ ಅಥವಾ ರಿಯಾಯಿತಿ?",
+    "hi": "प्रीमियम या बट्टा?"
+   },
+   "say": {
+    "en": "Issuing above face value is free, and the premium is kept safe in its own account. Issuing below face value is banned, except sweat equity and debt conversion for creditors.",
+    "kn": "ಮುಖಬೆಲೆಗಿಂತ ಹೆಚ್ಚಿಗೆ ವಿತರಣೆ ಸ್ವತಂತ್ರ, ಪ್ರೀಮಿಯಂ ಪ್ರತ್ಯೇಕ ಖಾತೆಯಲ್ಲಿ ಸುರಕ್ಷಿತ. ಮುಖಬೆಲೆಗಿಂತ ಕಡಿಮೆ ನಿಷೇಧ, ಸ್ವೆಟ್ ಈಕ್ವಿಟಿ ಮತ್ತು ಸಾಲದಾತರ ಸಾಲ ಪರಿವರ್ತನೆ ಹೊರತು.",
+    "hi": "अंकित मूल्य से ऊपर निर्गम स्वतंत्र है, और प्रीमियम अपने खाते में सुरक्षित रहता है। अंकित मूल्य से नीचे निर्गम निषिद्ध, स्वेट इक्विटी और लेनदारों के ऋण रूपांतरण को छोड़कर।"
+   },
+   "left": {
+    "h": {
+     "en": "₹10 share at ₹14",
+     "kn": "₹10 ಷೇರು ₹14 ಕ್ಕೆ",
+     "hi": "₹10 का अंश ₹14 पर"
+    },
+    "p": {
+     "en": "Allowed · ₹4 to securities premium",
+     "kn": "ಅನುಮತಿ · ₹4 ಸೆಕ್ಯುರಿಟೀಸ್ ಪ್ರೀಮಿಯಂಗೆ",
+     "hi": "अनुमत · ₹4 प्रतिभूति प्रीमियम में"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹100 share at ₹95",
+     "kn": "₹100 ಷೇರು ₹95 ಕ್ಕೆ",
+     "hi": "₹100 का अंश ₹95 पर"
+    },
+    "p": {
+     "en": "Void · except sweat equity",
+     "kn": "ಅನೂರ್ಜಿತ · ಸ್ವೆಟ್ ಈಕ್ವಿಟಿ ಹೊರತು",
+     "hi": "शून्य · स्वेट इक्विटी को छोड़कर"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Sweat equity numbers",
+    "kn": "ಸ್ವೆಟ್ ಈಕ್ವಿಟಿ ಸಂಖ್ಯೆಗಳು",
+    "hi": "स्वेट इक्विटी की संख्याएँ"
+   },
+   "say": {
+    "en": "Fifteen percent or five crore a year, whichever is higher. Twenty-five percent in total, fifty for startups. Locked in for three years. Special resolution valid for twelve months.",
+    "kn": "ವರ್ಷಕ್ಕೆ ಹದಿನೈದು ಶೇಕಡಾ ಅಥವಾ ಐದು ಕೋಟಿ, ಹೆಚ್ಚಿನದು. ಒಟ್ಟು ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ, ಸ್ಟಾರ್ಟ್‌ಅಪ್‌ಗೆ ಐವತ್ತು. ಮೂರು ವರ್ಷ ಲಾಕ್-ಇನ್. ವಿಶೇಷ ನಿರ್ಣಯ ಹನ್ನೆರಡು ತಿಂಗಳು ಮಾನ್ಯ.",
+    "hi": "वर्ष में पंद्रह प्रतिशत या पाँच करोड़, जो अधिक। कुल पच्चीस प्रतिशत, स्टार्टअप हेतु पचास। तीन वर्ष लॉक-इन। विशेष संकल्प बारह माह वैध।"
+   },
+   "items": [
+    {
+     "k": "15% / ₹5 cr",
+     "l": {
+      "en": "Yearly limit (higher)",
+      "kn": "ವಾರ್ಷಿಕ ಮಿತಿ (ಹೆಚ್ಚಿನದು)",
+      "hi": "वार्षिक सीमा (अधिक)"
+     }
+    },
+    {
+     "k": "25%",
+     "l": {
+      "en": "Total cap (startups 50%)",
+      "kn": "ಒಟ್ಟು ಮಿತಿ (ಸ್ಟಾರ್ಟ್‌ಅಪ್ 50%)",
+      "hi": "कुल सीमा (स्टार्टअप 50%)"
+     }
+    },
+    {
+     "k": "3 yrs",
+     "l": {
+      "en": "Lock-in",
+      "kn": "ಲಾಕ್-ಇನ್",
+      "hi": "लॉक-इन"
+     }
+    },
+    {
+     "k": "12 m",
+     "l": {
+      "en": "Resolution valid",
+      "kn": "ನಿರ್ಣಯ ಮಾನ್ಯ",
+      "hi": "संकल्प वैध"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Redeeming preference shares out of profits",
+    "kn": "ಲಾಭದಿಂದ ಪ್ರಾಶಸ್ತ್ಯ ವಿಮೋಚನೆ",
+    "hi": "लाभ से अधिमान अंशों का मोचन"
+   },
+   "say": {
+    "en": "Twenty thousand shares of one hundred rupees, redeemed at twenty rupees premium. Pay twenty-four lakh in total. Only the nominal twenty lakh goes to capital redemption reserve. The four lakh premium does not.",
+    "kn": "ನೂರು ರೂಪಾಯಿಯ ಇಪ್ಪತ್ತು ಸಾವಿರ ಷೇರು, ಇಪ್ಪತ್ತು ರೂಪಾಯಿ ಪ್ರೀಮಿಯಂನಲ್ಲಿ ವಿಮೋಚನೆ. ಒಟ್ಟು ಇಪ್ಪತ್ತನಾಲ್ಕು ಲಕ್ಷ ಪಾವತಿ. ಮುಖಬೆಲೆ ಇಪ್ಪತ್ತು ಲಕ್ಷ ಮಾತ್ರ CRR ಗೆ. ನಾಲ್ಕು ಲಕ್ಷ ಪ್ರೀಮಿಯಂ ಅಲ್ಲ.",
+    "hi": "सौ रुपये के बीस हज़ार अंश, बीस रुपये प्रीमियम पर मोचित। कुल चौबीस लाख भुगतान। केवल अंकित बीस लाख पूंजी मोचन आरक्षित में। चार लाख प्रीमियम नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Nominal value (20,000 × ₹100)",
+      "kn": "ಮುಖಬೆಲೆ (20,000 × ₹100)",
+      "hi": "अंकित मूल्य (20,000 × ₹100)"
+     },
+     "v": {
+      "en": "₹20,00,000",
+      "kn": "₹20,00,000",
+      "hi": "₹20,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Premium (20,000 × ₹20)",
+      "kn": "ಪ್ರೀಮಿಯಂ (20,000 × ₹20)",
+      "hi": "प्रीमियम (20,000 × ₹20)"
+     },
+     "v": {
+      "en": "₹4,00,000",
+      "kn": "₹4,00,000",
+      "hi": "₹4,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Total paid to holders",
+      "kn": "ಮಾಲೀಕರಿಗೆ ಒಟ್ಟು ಪಾವತಿ",
+      "hi": "धारकों को कुल भुगतान"
+     },
+     "v": {
+      "en": "₹24,00,000",
+      "kn": "₹24,00,000",
+      "hi": "₹24,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Premium in CRR?",
+      "kn": "CRR ನಲ್ಲಿ ಪ್ರೀಮಿಯಂ?",
+      "hi": "CRR में प्रीमियम?"
+     },
+     "v": {
+      "en": "No",
+      "kn": "ಇಲ್ಲ",
+      "hi": "नहीं"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Transfer to CRR",
+      "kn": "CRR ಗೆ ವರ್ಗಾವಣೆ",
+      "hi": "CRR में अंतरण"
+     },
+     "v": {
+      "en": "₹20,00,000",
+      "kn": "₹20,00,000",
+      "hi": "₹20,00,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "How big can a buy-back be?",
+    "kn": "ಮರುಖರೀದಿ ಎಷ್ಟು ದೊಡ್ಡದಾಗಬಹುದು?",
+    "hi": "पुनर्खरीद कितनी बड़ी हो सकती है?"
+   },
+   "say": {
+    "en": "Paid-up equity ten crore, free reserves six crore, total sixteen. Board resolution alone allows ten percent, one point six crore. A special resolution allows twenty-five percent, four crore. But equity bought back in a year cannot exceed twenty-five percent of paid-up equity, two point five crore.",
+    "kn": "ಪಾವತಿಸಿದ ಈಕ್ವಿಟಿ ಹತ್ತು ಕೋಟಿ, ಮುಕ್ತ ಮೀಸಲು ಆರು ಕೋಟಿ, ಒಟ್ಟು ಹದಿನಾರು. ಮಂಡಳಿ ನಿರ್ಣಯ ಹತ್ತು ಶೇಕಡಾ, ಒಂದು ಪಾಯಿಂಟ್ ಆರು ಕೋಟಿ. ವಿಶೇಷ ನಿರ್ಣಯ ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ, ನಾಲ್ಕು ಕೋಟಿ. ಆದರೆ ವರ್ಷದಲ್ಲಿ ಈಕ್ವಿಟಿ ಎರಡು ಪಾಯಿಂಟ್ ಐದು ಕೋಟಿ ಮೀರಬಾರದು.",
+    "hi": "प्रदत्त इक्विटी दस करोड़, मुक्त आरक्षित छह करोड़, कुल सोलह। केवल बोर्ड संकल्प दस प्रतिशत, एक दशमलव छह करोड़। विशेष संकल्प पच्चीस प्रतिशत, चार करोड़। पर वर्ष में इक्विटी पुनर्खरीद ढाई करोड़ से अधिक नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Paid-up equity + free reserves",
+      "kn": "ಪಾವತಿಸಿದ ಈಕ್ವಿಟಿ + ಮುಕ್ತ ಮೀಸಲು",
+      "hi": "प्रदत्त इक्विटी + मुक्त आरक्षित"
+     },
+     "v": {
+      "en": "₹16 crore",
+      "kn": "₹16 crore",
+      "hi": "₹16 crore"
+     }
+    },
+    {
+     "l": {
+      "en": "Board resolution only (10%)",
+      "kn": "ಮಂಡಳಿ ನಿರ್ಣಯ ಮಾತ್ರ (10%)",
+      "hi": "केवल बोर्ड संकल्प (10%)"
+     },
+     "v": {
+      "en": "₹1.6 crore",
+      "kn": "₹1.6 crore",
+      "hi": "₹1.6 crore"
+     }
+    },
+    {
+     "l": {
+      "en": "Special resolution (25%)",
+      "kn": "ವಿಶೇಷ ನಿರ್ಣಯ (25%)",
+      "hi": "विशेष संकल्प (25%)"
+     },
+     "v": {
+      "en": "₹4 crore",
+      "kn": "₹4 crore",
+      "hi": "₹4 crore"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Equity cap: 25% of paid-up equity",
+      "kn": "ಈಕ್ವಿಟಿ ಮಿತಿ: ಪಾವತಿಸಿದ ಈಕ್ವಿಟಿಯ 25%",
+      "hi": "इक्विटी सीमा: प्रदत्त इक्विटी का 25%"
+     },
+     "v": {
+      "en": "₹2.5 crore",
+      "kn": "₹2.5 crore",
+      "hi": "₹2.5 crore"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Debentures at a glance",
+    "kn": "ಡಿಬೆಂಚರ್ ಒಂದು ನೋಟ",
+    "hi": "डिबेंचर एक नज़र में"
+   },
+   "say": {
+    "en": "No voting rights, ever. A trustee is needed when more than five hundred people are offered. Secured debentures, ten years at most. Unlisted companies keep a ten percent redemption reserve.",
+    "kn": "ಯಾವತ್ತೂ ಮತ ಹಕ್ಕಿಲ್ಲ. ಐನೂರಕ್ಕಿಂತ ಹೆಚ್ಚು ಜನರಿಗೆ ಆಫರ್ ಆದರೆ ಟ್ರಸ್ಟಿ. ಸುರಕ್ಷಿತ ಡಿಬೆಂಚರ್ ಗರಿಷ್ಠ ಹತ್ತು ವರ್ಷ. ಪಟ್ಟಿ ಆಗದ ಕಂಪನಿಗೆ ಹತ್ತು ಶೇಕಡಾ ವಿಮೋಚನಾ ಮೀಸಲು.",
+    "hi": "कभी मताधिकार नहीं। पाँच सौ से अधिक लोगों को प्रस्ताव पर न्यासी। सुरक्षित डिबेंचर अधिकतम दस वर्ष। असूचीबद्ध कंपनियाँ दस प्रतिशत मोचन आरक्षित रखें।"
+   },
+   "items": [
+    {
+     "k": "0",
+     "l": {
+      "en": "Voting rights",
+      "kn": "ಮತ ಹಕ್ಕು",
+      "hi": "मताधिकार"
+     }
+    },
+    {
+     "k": "> 500",
+     "l": {
+      "en": "Trustee needed",
+      "kn": "ಟ್ರಸ್ಟಿ ಬೇಕು",
+      "hi": "न्यासी आवश्यक"
+     }
+    },
+    {
+     "k": "10 yrs",
+     "l": {
+      "en": "Secured debenture tenor",
+      "kn": "ಸುರಕ್ಷಿತ ಡಿಬೆಂಚರ್ ಅವಧಿ",
+      "hi": "सुरक्षित डिबेंचर अवधि"
+     }
+    },
+    {
+     "k": "10%",
+     "l": {
+      "en": "DRR, unlisted",
+      "kn": "DRR, ಪಟ್ಟಿ ಆಗದ",
+      "hi": "DRR, असूचीबद्ध"
+     }
+    }
+   ]
+  }
+ ]
+}

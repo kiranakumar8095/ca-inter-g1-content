@@ -357,7 +357,7 @@
   "title": "Share Capital & Debentures",
   "pages": 102,
   "week": 4,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-05",
@@ -510,7 +510,7 @@
   "title": "Capital Gains",
   "pages": 134,
   "week": 4,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-07",

@@ -1,6 +1,6 @@
 {
 "files": {
-"chapters.json": "571ba0b1f527cb62",
+"chapters.json": "cb262b4b195f4a12",
 "index.html": "47cb7d175da20972",
 "lessons/p1-01.json": "801efb33158e7139",
 "lessons/p1-02.json": "71ad9671f7b716e7",
@@ -18,11 +18,13 @@
 "lessons/p2-01.json": "7a63fb8278f3d95a",
 "lessons/p2-02.json": "be737ea86d53cb98",
 "lessons/p2-03.json": "33d638360b9971fe",
+"lessons/p2-04.json": "87605499d2754225",
 "lessons/p3a-01.json": "70f02de6d7cf77c8",
 "lessons/p3a-02.json": "ab85bfe2e4ed7514",
 "lessons/p3a-03.json": "fadc5105dbd6227e",
 "lessons/p3a-04.json": "42c0210eea480d7e",
 "lessons/p3a-05.json": "def70c547bb37bd7",
+"lessons/p3a-06.json": "1230537b7823653e",
 "notes/p1-01.hi.json": "b84d920f6bc78f7d",
 "notes/p1-01.json": "a271e7ffb0d43fe5",
 "notes/p1-01.kn.json": "8b856e7e9b8c3069",
@@ -71,6 +73,9 @@
 "notes/p2-03.hi.json": "6f57d1754ef47dc0",
 "notes/p2-03.json": "18c781cb8652b226",
 "notes/p2-03.kn.json": "a2105d3c030a0689",
+"notes/p2-04.hi.json": "b32d53f764cad78a",
+"notes/p2-04.json": "38c89181d5bfc967",
+"notes/p2-04.kn.json": "bba95b181166ef4a",
 "notes/p3a-01.hi.json": "a559d7574ec3767c",
 "notes/p3a-01.json": "be322712d03b13f0",
 "notes/p3a-01.kn.json": "fe0291b17f64df79",
@@ -86,6 +91,9 @@
 "notes/p3a-05.hi.json": "b97ce4dcbb666c47",
 "notes/p3a-05.json": "47bfe008b4e9bc2b",
 "notes/p3a-05.kn.json": "5b98d9b3f3f51144",
+"notes/p3a-06.hi.json": "1a7fdddadcff9181",
+"notes/p3a-06.json": "3d2ac938b5fe9bca",
+"notes/p3a-06.kn.json": "c8cbdf0b1085d181",
 "print/p1-01-en.pdf": "6c57296b563d885b",
 "print/p1-01-hi.pdf": "b91ec058529bd834",
 "print/p1-01-kn.pdf": "b7af7c536d5c9f3b",
@@ -134,6 +142,9 @@
 "print/p2-03-en.pdf": "cc0c4efbb280ff20",
 "print/p2-03-hi.pdf": "13a287ccdfabeed9",
 "print/p2-03-kn.pdf": "346f68194228282f",
+"print/p2-04-en.pdf": "23b6638c04bb4959",
+"print/p2-04-hi.pdf": "99d089a0ee25afc2",
+"print/p2-04-kn.pdf": "84eed44610404c5d",
 "print/p3a-01-en.pdf": "9170385b9b428f28",
 "print/p3a-01-hi.pdf": "cf3f268e0afd2bb7",
 "print/p3a-01-kn.pdf": "70f3891e1fd9f3fd",
@@ -148,7 +159,10 @@
 "print/p3a-04-kn.pdf": "c531b7941679fc24",
 "print/p3a-05-en.pdf": "981b98deeecb0ae5",
 "print/p3a-05-hi.pdf": "1d3379e0449c558b",
-"print/p3a-05-kn.pdf": "b140dcbd3a9f6814"
+"print/p3a-05-kn.pdf": "b140dcbd3a9f6814",
+"print/p3a-06-en.pdf": "252b7cd00620cbc4",
+"print/p3a-06-hi.pdf": "e9a09d046ea44c62",
+"print/p3a-06-kn.pdf": "0bf9f6b7f1e11793"
 },
-"v": 1796845984
+"v": 1796932718
 }
