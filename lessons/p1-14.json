@@ -1,0 +1,372 @@
+{
+ "id": "p1-14",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Four steps for every borrowing cost",
+    "kn": "ಪ್ರತಿ ಸಾಲದ ವೆಚ್ಚಕ್ಕೆ ನಾಲ್ಕು ಹಂತ",
+    "hi": "हर उधार लागत के चार चरण"
+   },
+   "say": {
+    "en": "First ask: is it a borrowing cost? Then: is the asset a qualifying asset? Then: how much is directly attributable? Finally: for which period, from commencement to cessation?",
+    "kn": "ಮೊದಲು: ಇದು ಸಾಲದ ವೆಚ್ಚವೇ? ನಂತರ: ಆಸ್ತಿ ಅರ್ಹ ಆಸ್ತಿಯೇ? ನಂತರ: ನೇರವಾಗಿ ಸಂಬಂಧಿಸಿದ ಮೊತ್ತ ಎಷ್ಟು? ಕೊನೆಗೆ: ಆರಂಭದಿಂದ ನಿಲುಗಡೆಯವರೆಗೆ ಯಾವ ಅವಧಿ?",
+    "hi": "पहले पूछें: क्या यह उधार लागत है? फिर: क्या आस्ति अर्हक आस्ति है? फिर: कितनी राशि सीधे संबंधित है? अंत में: किस अवधि की, आरंभ से समाप्ति तक?"
+   },
+   "items": [
+    {
+     "en": "Borrowing cost? (interest, charges, some exchange loss)",
+     "kn": "ಸಾಲದ ವೆಚ್ಚವೇ? (ಬಡ್ಡಿ, ಶುಲ್ಕ, ಕೆಲವು ವಿನಿಮಯ ನಷ್ಟ)",
+     "hi": "उधार लागत? (ब्याज, प्रभार, कुछ विनिमय हानि)"
+    },
+    {
+     "en": "Qualifying asset? (substantial time, usually 12 months+)",
+     "kn": "ಅರ್ಹ ಆಸ್ತಿಯೇ? (ಗಣನೀಯ ಸಮಯ, ಸಾಮಾನ್ಯವಾಗಿ 12 ತಿಂಗಳು+)",
+     "hi": "अर्हक आस्ति? (पर्याप्त समय, सामान्यतः 12 माह+)"
+    },
+    {
+     "en": "Amount: specific loans, then general rate",
+     "kn": "ಮೊತ್ತ: ನಿರ್ದಿಷ್ಟ ಸಾಲ, ನಂತರ ಸಾಮಾನ್ಯ ದರ",
+     "hi": "राशि: विशिष्ट ऋण, फिर सामान्य दर"
+    },
+    {
+     "en": "Period: commence, suspend, cease",
+     "kn": "ಅವಧಿ: ಆರಂಭ, ತಡೆ, ನಿಲುಗಡೆ",
+     "hi": "अवधि: आरंभ, निलंबन, समाप्ति"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Qualifying asset or not?",
+    "kn": "ಅರ್ಹ ಆಸ್ತಿಯೇ ಅಲ್ಲವೇ?",
+    "hi": "अर्हक आस्ति या नहीं?"
+   },
+   "say": {
+    "en": "A power plant built over two years takes substantial time, so it is a qualifying asset. Machinery ready for use as soon as it is bought is not.",
+    "kn": "ಎರಡು ವರ್ಷ ನಿರ್ಮಿಸುವ ವಿದ್ಯುತ್ ಘಟಕ ಗಣನೀಯ ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ, ಅರ್ಹ ಆಸ್ತಿ. ಖರೀದಿಸಿದ ಕೂಡಲೇ ಬಳಕೆಗೆ ಸಿದ್ಧವಾದ ಯಂತ್ರ ಅಲ್ಲ.",
+    "hi": "दो वर्ष में बना बिजली संयंत्र पर्याप्त समय लेता है, अतः अर्हक आस्ति है। खरीदते ही उपयोग योग्य मशीनरी नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Power plant, 2 years to build",
+     "kn": "ವಿದ್ಯುತ್ ಘಟಕ, 2 ವರ್ಷ ನಿರ್ಮಾಣ",
+     "hi": "बिजली संयंत्र, 2 वर्ष निर्माण"
+    },
+    "p": {
+     "en": "Qualifying · capitalise interest",
+     "kn": "ಅರ್ಹ · ಬಡ್ಡಿ ಬಂಡವಾಳೀಕರಿಸಿ",
+     "hi": "अर्हक · ब्याज पूंजीकृत करें"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Machine ready when bought",
+     "kn": "ಖರೀದಿಯಲ್ಲೇ ಸಿದ್ಧ ಯಂತ್ರ",
+     "hi": "खरीदते ही तैयार मशीन"
+    },
+    "p": {
+     "en": "Not qualifying · expense interest",
+     "kn": "ಅರ್ಹವಲ್ಲ · ಬಡ್ಡಿ ಖರ್ಚು",
+     "hi": "अर्हक नहीं · ब्याज व्यय"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Exchange loss as borrowing cost",
+    "kn": "ಸಾಲದ ವೆಚ್ಚವಾಗಿ ವಿನಿಮಯ ನಷ್ಟ",
+    "hi": "उधार लागत के रूप में विनिमय हानि"
+   },
+   "say": {
+    "en": "A ten thousand dollar loan at five percent. Interest is twenty-four thousand rupees and the exchange loss is thirty thousand. A local loan would have cost forty-nine thousand five hundred. So only twenty-five thousand five hundred of the exchange loss is a borrowing cost. The rest, four thousand five hundred, is an ordinary exchange loss.",
+    "kn": "ಐದು ಶೇಕಡಾದ ಹತ್ತು ಸಾವಿರ ಡಾಲರ್ ಸಾಲ. ಬಡ್ಡಿ ಇಪ್ಪತ್ನಾಲ್ಕು ಸಾವಿರ, ವಿನಿಮಯ ನಷ್ಟ ಮೂವತ್ತು ಸಾವಿರ. ಸ್ಥಳೀಯ ಸಾಲದ ಬಡ್ಡಿ ನಲವತ್ತೊಂಬತ್ತು ಸಾವಿರದ ಐನೂರು. ಆದ್ದರಿಂದ ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಐನೂರು ಮಾತ್ರ ಸಾಲದ ವೆಚ್ಚ. ಉಳಿದ ನಾಲ್ಕು ಸಾವಿರದ ಐನೂರು ಸಾಮಾನ್ಯ ವಿನಿಮಯ ನಷ್ಟ.",
+    "hi": "पाँच प्रतिशत पर दस हज़ार डॉलर का ऋण। ब्याज चौबीस हज़ार, विनिमय हानि तीस हज़ार। स्थानीय ऋण पर ब्याज उनचास हज़ार पाँच सौ होता। अतः केवल पच्चीस हज़ार पाँच सौ उधार लागत है। शेष चार हज़ार पाँच सौ सामान्य विनिमय हानि।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Local interest (10,000 × 45 × 11%)",
+      "kn": "ಸ್ಥಳೀಯ ಬಡ್ಡಿ (10,000 × 45 × 11%)",
+      "hi": "स्थानीय ब्याज (10,000 × 45 × 11%)"
+     },
+     "v": {
+      "en": "₹49,500",
+      "kn": "₹49,500",
+      "hi": "₹49,500"
+     }
+    },
+    {
+     "l": {
+      "en": "− Foreign interest paid",
+      "kn": "− ಪಾವತಿಸಿದ ವಿದೇಶಿ ಬಡ್ಡಿ",
+      "hi": "− चुकाया विदेशी ब्याज"
+     },
+     "v": {
+      "en": "₹24,000",
+      "kn": "₹24,000",
+      "hi": "₹24,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Exchange loss that is a borrowing cost",
+      "kn": "ಸಾಲದ ವೆಚ್ಚವಾದ ವಿನಿಮಯ ನಷ್ಟ",
+      "hi": "उधार लागत वाली विनिमय हानि"
+     },
+     "v": {
+      "en": "₹25,500",
+      "kn": "₹25,500",
+      "hi": "₹25,500"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Balance exchange loss (30,000 − 25,500)",
+      "kn": "ಉಳಿದ ವಿನಿಮಯ ನಷ್ಟ (30,000 − 25,500)",
+      "hi": "शेष विनिमय हानि (30,000 − 25,500)"
+     },
+     "v": {
+      "en": "₹4,500",
+      "kn": "₹4,500",
+      "hi": "₹4,500"
+     },
+     "strike": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Specific borrowing: less investment income",
+    "kn": "ನಿರ್ದಿಷ್ಟ ಸಾಲ: ಹೂಡಿಕೆ ಆದಾಯ ಕಳೆಯಿರಿ",
+    "hi": "विशिष्ट ऋण: निवेश आय घटाएँ"
+   },
+   "say": {
+    "en": "Rainbow borrows one hundred fifty crore at eleven percent. Actual interest is sixteen and a half crore. It earned three and a half crore by investing idle funds. Capitalise only thirteen crore, not a figure at some average rate.",
+    "kn": "ರೇನ್‌ಬೋ ಹನ್ನೊಂದು ಶೇಕಡಾದಲ್ಲಿ ನೂರೈವತ್ತು ಕೋಟಿ ಸಾಲ. ನಿಜ ಬಡ್ಡಿ ಹದಿನಾರೂವರೆ ಕೋಟಿ. ಬಳಸದ ಹಣ ಹೂಡಿ ಮೂರೂವರೆ ಕೋಟಿ ಗಳಿಕೆ. ಹದಿಮೂರು ಕೋಟಿ ಮಾತ್ರ ಬಂಡವಾಳೀಕರಿಸಿ.",
+    "hi": "रेनबो ग्यारह प्रतिशत पर एक सौ पचास करोड़ उधार लेता है। वास्तविक ब्याज साढ़े सोलह करोड़। खाली धन निवेश कर साढ़े तीन करोड़ कमाए। केवल तेरह करोड़ पूंजीकृत करें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Interest ₹150 crore × 11%",
+      "kn": "ಬಡ್ಡಿ ₹150 ಕೋಟಿ × 11%",
+      "hi": "ब्याज ₹150 करोड़ × 11%"
+     },
+     "v": {
+      "en": "₹16.50 crore",
+      "kn": "₹16.50 crore",
+      "hi": "₹16.50 crore"
+     }
+    },
+    {
+     "l": {
+      "en": "At 13% average rate (wrong)",
+      "kn": "13% ಸರಾಸರಿ ದರದಲ್ಲಿ (ತಪ್ಪು)",
+      "hi": "13% औसत दर पर (गलत)"
+     },
+     "v": {
+      "en": "₹19.50 crore",
+      "kn": "₹19.50 crore",
+      "hi": "₹19.50 crore"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "− Income on temporary investment",
+      "kn": "− ತಾತ್ಕಾಲಿಕ ಹೂಡಿಕೆ ಆದಾಯ",
+      "hi": "− अस्थायी निवेश की आय"
+     },
+     "v": {
+      "en": "₹3.50 crore",
+      "kn": "₹3.50 crore",
+      "hi": "₹3.50 crore"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Capitalise",
+      "kn": "ಬಂಡವಾಳೀಕರಿಸಿ",
+      "hi": "पूंजीकृत करें"
+     },
+     "v": {
+      "en": "₹13.00 crore",
+      "kn": "₹13.00 crore",
+      "hi": "₹13.00 crore"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "General borrowings: capitalisation rate",
+    "kn": "ಸಾಮಾನ್ಯ ಸಾಲ: ಬಂಡವಾಳೀಕರಣ ದರ",
+    "hi": "सामान्य ऋण: पूंजीकरण दर"
+   },
+   "say": {
+    "en": "X Limited spent six lakh twenty-two thousand five hundred, on average, on a building. One lakh came from a specific ten percent loan. The rest is charged at the weighted rate on general loans, twelve point two eight five percent. Total interest capitalised: seventy-four thousand one hundred eighty-nine.",
+    "kn": "X ಲಿ. ಕಟ್ಟಡದ ಮೇಲೆ ಸರಾಸರಿ ಆರು ಲಕ್ಷ ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರದ ಐನೂರು ವೆಚ್ಚ. ಒಂದು ಲಕ್ಷ ಹತ್ತು ಶೇಕಡಾ ನಿರ್ದಿಷ್ಟ ಸಾಲದಿಂದ. ಉಳಿದದ್ದಕ್ಕೆ ಸಾಮಾನ್ಯ ಸಾಲದ ತೂಕದ ದರ ಹನ್ನೆರಡು ಪಾಯಿಂಟ್ ಎರಡು ಎಂಟು ಐದು ಶೇಕಡಾ. ಒಟ್ಟು ಎಪ್ಪತ್ನಾಲ್ಕು ಸಾವಿರದ ನೂರ ಎಂಬತ್ತೊಂಬತ್ತು.",
+    "hi": "X लि. ने भवन पर औसतन छह लाख बाईस हज़ार पाँच सौ खर्च किए। एक लाख दस प्रतिशत विशिष्ट ऋण से। शेष पर सामान्य ऋणों की भारित दर बारह दशमलव दो आठ पाँच प्रतिशत। कुल पूंजीकृत ब्याज चौहत्तर हज़ार एक सौ नवासी।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Specific loan ₹1,00,000 × 10%",
+      "kn": "ನಿರ್ದಿಷ್ಟ ಸಾಲ ₹1,00,000 × 10%",
+      "hi": "विशिष्ट ऋण ₹1,00,000 × 10%"
+     },
+     "v": {
+      "en": "₹10,000",
+      "kn": "₹10,000",
+      "hi": "₹10,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Rate (55,000 + 1,17,000) ÷ 14,00,000",
+      "kn": "ದರ (55,000 + 1,17,000) ÷ 14,00,000",
+      "hi": "दर (55,000 + 1,17,000) ÷ 14,00,000"
+     },
+     "v": {
+      "en": "12.285%",
+      "kn": "12.285%",
+      "hi": "12.285%"
+     }
+    },
+    {
+     "l": {
+      "en": "General (6,22,500 − 1,00,000) × 12.285%",
+      "kn": "ಸಾಮಾನ್ಯ (6,22,500 − 1,00,000) × 12.285%",
+      "hi": "सामान्य (6,22,500 − 1,00,000) × 12.285%"
+     },
+     "v": {
+      "en": "₹64,189",
+      "kn": "₹64,189",
+      "hi": "₹64,189"
+     }
+    },
+    {
+     "l": {
+      "en": "Total capitalised",
+      "kn": "ಒಟ್ಟು ಬಂಡವಾಳೀಕರಣ",
+      "hi": "कुल पूंजीकृत"
+     },
+     "v": {
+      "en": "₹74,189",
+      "kn": "₹74,189",
+      "hi": "₹74,189"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Building = 10,20,000 + 74,189",
+      "kn": "ಕಟ್ಟಡ = 10,20,000 + 74,189",
+      "hi": "भवन = 10,20,000 + 74,189"
+     },
+     "v": {
+      "en": "₹10,94,189",
+      "kn": "₹10,94,189",
+      "hi": "₹10,94,189"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Start, pause, stop",
+    "kn": "ಆರಂಭ, ತಡೆ, ನಿಲುಗಡೆ",
+    "hi": "आरंभ, विराम, समाप्ति"
+   },
+   "say": {
+    "en": "Capitalisation starts when expenditure, borrowing costs and activities all have begun. It is suspended during a long pause in active work, but not for a normal technical delay. It stops when the asset is substantially ready.",
+    "kn": "ವೆಚ್ಚ, ಸಾಲದ ವೆಚ್ಚ ಮತ್ತು ಚಟುವಟಿಕೆ ಮೂರೂ ಆರಂಭವಾದಾಗ ಬಂಡವಾಳೀಕರಣ ಆರಂಭ. ಸಕ್ರಿಯ ಕೆಲಸ ದೀರ್ಘ ಕಾಲ ನಿಂತರೆ ತಡೆ, ಸಾಮಾನ್ಯ ತಾಂತ್ರಿಕ ವಿಳಂಬಕ್ಕೆ ಅಲ್ಲ. ಆಸ್ತಿ ಬಹುತೇಕ ಸಿದ್ಧವಾದಾಗ ನಿಲುಗಡೆ.",
+    "hi": "व्यय, उधार लागत और गतिविधियाँ तीनों शुरू होने पर पूंजीकरण आरंभ। सक्रिय कार्य के लंबे विराम में निलंबन, पर सामान्य तकनीकी देरी में नहीं। आस्ति के लगभग तैयार होने पर समाप्ति।"
+   },
+   "items": [
+    {
+     "y": "Commence",
+     "l": {
+      "en": "Expenditure + borrowing cost + activities all begun",
+      "kn": "ವೆಚ್ಚ + ಸಾಲದ ವೆಚ್ಚ + ಚಟುವಟಿಕೆ ಮೂರೂ ಆರಂಭ",
+      "hi": "व्यय + उधार लागत + गतिविधियाँ तीनों शुरू"
+     }
+    },
+    {
+     "y": "Suspend",
+     "l": {
+      "en": "Extended pause in active development (not routine technical delay)",
+      "kn": "ಸಕ್ರಿಯ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ದೀರ್ಘ ವಿರಾಮ (ಸಾಮಾನ್ಯ ವಿಳಂಬ ಅಲ್ಲ)",
+      "hi": "सक्रिय विकास में लंबा विराम (सामान्य देरी नहीं)"
+     }
+    },
+    {
+     "y": "Cease",
+     "l": {
+      "en": "Substantially all activities complete; decoration left does not matter",
+      "kn": "ಬಹುತೇಕ ಎಲ್ಲ ಚಟುವಟಿಕೆ ಪೂರ್ಣ; ಅಲಂಕಾರ ಬಾಕಿ ಇದ್ದರೂ ಸರಿ",
+      "hi": "लगभग सभी गतिविधियाँ पूर्ण; सजावट शेष हो तो भी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember for the exam",
+    "kn": "ಪರೀಕ್ಷೆಗೆ ನೆನಪಿಡಿ",
+    "hi": "परीक्षा के लिए याद रखें"
+   },
+   "say": {
+    "en": "Equity dividends are not borrowing costs. Capitalised interest cannot exceed actual interest. If the asset's carrying amount goes above its recoverable amount, write it down. Disclose the policy and the amount capitalised.",
+    "kn": "ಈಕ್ವಿಟಿ ಲಾಭಾಂಶ ಸಾಲದ ವೆಚ್ಚ ಅಲ್ಲ. ಬಂಡವಾಳೀಕರಿಸಿದ ಬಡ್ಡಿ ನಿಜ ಬಡ್ಡಿಗಿಂತ ಹೆಚ್ಚಿರಬಾರದು. ಆಸ್ತಿ ಮೊತ್ತ ವಸೂಲಿ ಮೊತ್ತ ಮೀರಿದರೆ ಇಳಿಸಿ. ನೀತಿ ಮತ್ತು ಬಂಡವಾಳೀಕರಿಸಿದ ಮೊತ್ತ ಪ್ರಕಟಿಸಿ.",
+    "hi": "इक्विटी लाभांश उधार लागत नहीं। पूंजीकृत ब्याज वास्तविक ब्याज से अधिक नहीं हो सकता। आस्ति की राशि वसूली योग्य राशि से अधिक हो तो घटाएँ। नीति और पूंजीकृत राशि प्रकट करें।"
+   },
+   "items": [
+    {
+     "k": "✗",
+     "l": {
+      "en": "Equity dividend is not a borrowing cost",
+      "kn": "ಈಕ್ವಿಟಿ ಲಾಭಾಂಶ ಸಾಲದ ವೆಚ್ಚ ಅಲ್ಲ",
+      "hi": "इक्विटी लाभांश उधार लागत नहीं"
+     }
+    },
+    {
+     "k": "≤",
+     "l": {
+      "en": "Capitalised ≤ actually incurred",
+      "kn": "ಬಂಡವಾಳೀಕರಣ ≤ ನಿಜ ವೆಚ್ಚ",
+      "hi": "पूंजीकृत ≤ वास्तविक व्यय"
+     }
+    },
+    {
+     "k": "↓",
+     "l": {
+      "en": "Write down if above recoverable amount",
+      "kn": "ವಸೂಲಿ ಮೊತ್ತ ಮೀರಿದರೆ ಇಳಿಸಿ",
+      "hi": "वसूली योग्य राशि से अधिक हो तो घटाएँ"
+     }
+    },
+    {
+     "k": "Disc.",
+     "l": {
+      "en": "Disclose policy and amount capitalised",
+      "kn": "ನೀತಿ ಮತ್ತು ಮೊತ್ತ ಪ್ರಕಟಿಸಿ",
+      "hi": "नीति और पूंजीकृत राशि प्रकट करें"
+     }
+    }
+   ]
+  }
+ ]
+}

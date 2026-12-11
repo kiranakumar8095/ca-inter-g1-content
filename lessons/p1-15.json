@@ -1,0 +1,349 @@
+{
+ "id": "p1-15",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Finance lease or operating lease?",
+    "kn": "ಹಣಕಾಸು ಗುತ್ತಿಗೆಯೇ ಕಾರ್ಯಾಚರಣೆಯೇ?",
+    "hi": "वित्त पट्टा या परिचालन पट्टा?"
+   },
+   "say": {
+    "en": "If almost all the risks and rewards of owning the asset pass to the lessee, it is a finance lease. If they stay with the lessor, it is an operating lease. Look at the substance, not the legal form.",
+    "kn": "ಆಸ್ತಿಯ ಬಹುತೇಕ ಎಲ್ಲ ಅಪಾಯ ಮತ್ತು ಪ್ರತಿಫಲ ಗುತ್ತಿಗೆದಾರನಿಗೆ ಹೋದರೆ ಹಣಕಾಸು ಗುತ್ತಿಗೆ. ನೀಡುವವನ ಬಳಿಯೇ ಇದ್ದರೆ ಕಾರ್ಯಾಚರಣೆ ಗುತ್ತಿಗೆ. ಕಾನೂನು ರೂಪವಲ್ಲ, ಸಾರ ನೋಡಿ.",
+    "hi": "यदि आस्ति के स्वामित्व के लगभग सभी जोखिम और प्रतिफल पट्टेदार को जाएँ तो वित्त पट्टा। पट्टाकर्ता के पास रहें तो परिचालन पट्टा। कानूनी रूप नहीं, सार देखें।"
+   },
+   "left": {
+    "h": {
+     "en": "Machine for 32 of its 40 years",
+     "kn": "40 ರಲ್ಲಿ 32 ವರ್ಷ ಯಂತ್ರ",
+     "hi": "40 में से 32 वर्ष मशीन"
+    },
+    "p": {
+     "en": "Finance lease · lessee shows asset",
+     "kn": "ಹಣಕಾಸು · ಗುತ್ತಿಗೆದಾರ ಆಸ್ತಿ ತೋರಿಸುತ್ತಾನೆ",
+     "hi": "वित्त पट्टा · पट्टेदार आस्ति दिखाए"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Car hired for 1 year of 8",
+     "kn": "8 ರಲ್ಲಿ 1 ವರ್ಷ ಕಾರು",
+     "hi": "8 में से 1 वर्ष कार"
+    },
+    "p": {
+     "en": "Operating lease · rent expense",
+     "kn": "ಕಾರ್ಯಾಚರಣೆ · ಬಾಡಿಗೆ ಖರ್ಚು",
+     "hi": "परिचालन पट्टा · किराया व्यय"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Five signs of a finance lease",
+    "kn": "ಹಣಕಾಸು ಗುತ್ತಿಗೆಯ ಐದು ಸೂಚನೆ",
+    "hi": "वित्त पट्टे के पाँच संकेत"
+   },
+   "say": {
+    "en": "Any one of these normally makes it a finance lease. Ownership passes. A bargain purchase option. The term covers most of the asset's life. The present value of payments is almost the whole fair value. Or the asset is so special only the lessee can use it.",
+    "kn": "ಇವುಗಳಲ್ಲಿ ಒಂದು ಇದ್ದರೂ ಸಾಮಾನ್ಯವಾಗಿ ಹಣಕಾಸು ಗುತ್ತಿಗೆ. ಮಾಲೀಕತ್ವ ವರ್ಗಾವಣೆ. ಅಗ್ಗದ ಖರೀದಿ ಆಯ್ಕೆ. ಅವಧಿ ಆಯುಷ್ಯದ ಬಹುಭಾಗ. ಪಾವತಿಯ ಪ್ರಸ್ತುತ ಮೌಲ್ಯ ಬಹುತೇಕ ನ್ಯಾಯ ಮೌಲ್ಯ. ಅಥವಾ ಗುತ್ತಿಗೆದಾರ ಮಾತ್ರ ಬಳಸುವ ವಿಶೇಷ ಆಸ್ತಿ.",
+    "hi": "इनमें से कोई एक भी हो तो सामान्यतः वित्त पट्टा। स्वामित्व अंतरण। सस्ता क्रय विकल्प। अवधि आस्ति के जीवन का अधिकांश भाग। भुगतानों का वर्तमान मूल्य लगभग पूरा उचित मूल्य। या आस्ति इतनी विशेष कि केवल पट्टेदार उपयोग कर सके।"
+   },
+   "items": [
+    {
+     "en": "Ownership transfers at the end",
+     "kn": "ಕೊನೆಗೆ ಮಾಲೀಕತ್ವ ವರ್ಗಾವಣೆ",
+     "hi": "अंत में स्वामित्व अंतरण"
+    },
+    {
+     "en": "Bargain purchase option",
+     "kn": "ಅಗ್ಗದ ಖರೀದಿ ಆಯ್ಕೆ",
+     "hi": "सस्ता क्रय विकल्प"
+    },
+    {
+     "en": "Term = major part of economic life",
+     "kn": "ಅವಧಿ = ಆರ್ಥಿಕ ಆಯುಷ್ಯದ ಬಹುಭಾಗ",
+     "hi": "अवधि = आर्थिक जीवन का बड़ा भाग"
+    },
+    {
+     "en": "PV of MLP ≈ fair value",
+     "kn": "MLP ಯ PV ≈ ನ್ಯಾಯ ಮೌಲ್ಯ",
+     "hi": "MLP का PV ≈ उचित मूल्य"
+    },
+    {
+     "en": "Specialised asset",
+     "kn": "ವಿಶೇಷ ಆಸ್ತಿ",
+     "hi": "विशिष्ट आस्ति"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Lessee: value of the machine",
+    "kn": "ಗುತ್ತಿಗೆದಾರ: ಯಂತ್ರದ ಮೌಲ್ಯ",
+    "hi": "पट्टेदार: मशीन का मूल्य"
+   },
+   "say": {
+    "en": "Three payments of three lakh and a guaranteed residual value of twenty-two thousand, discounted at fifteen percent, give six lakh ninety-nine thousand and fifty-four. Fair value is seven lakh. Take the lower figure.",
+    "kn": "ಮೂರು ಲಕ್ಷದ ಮೂರು ಪಾವತಿ ಮತ್ತು ಇಪ್ಪತ್ತೆರಡು ಸಾವಿರ ಖಾತರಿ ಉಳಿಕೆ, ಹದಿನೈದು ಶೇಕಡಾದಲ್ಲಿ ರಿಯಾಯಿತಿ: ಆರು ಲಕ್ಷ ತೊಂಬತ್ತೊಂಬತ್ತು ಸಾವಿರದ ಐವತ್ತನಾಲ್ಕು. ನ್ಯಾಯ ಮೌಲ್ಯ ಏಳು ಲಕ್ಷ. ಕಡಿಮೆಯದು ತೆಗೆದುಕೊಳ್ಳಿ.",
+    "hi": "तीन लाख के तीन भुगतान और बाईस हज़ार गारंटीकृत अवशिष्ट मूल्य, पंद्रह प्रतिशत पर बट्टाकृत: छह लाख निन्यानवे हज़ार चौवन। उचित मूल्य सात लाख। कम राशि लें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "3,00,000 × (0.869 + 0.756 + 0.657)",
+      "kn": "3,00,000 × (0.869 + 0.756 + 0.657)",
+      "hi": "3,00,000 × (0.869 + 0.756 + 0.657)"
+     },
+     "v": {
+      "en": "₹6,84,600",
+      "kn": "₹6,84,600",
+      "hi": "₹6,84,600"
+     }
+    },
+    {
+     "l": {
+      "en": "+ GRV 22,000 × 0.657",
+      "kn": "+ GRV 22,000 × 0.657",
+      "hi": "+ GRV 22,000 × 0.657"
+     },
+     "v": {
+      "en": "₹14,454",
+      "kn": "₹14,454",
+      "hi": "₹14,454"
+     }
+    },
+    {
+     "l": {
+      "en": "PV of MLP",
+      "kn": "MLP ಯ PV",
+      "hi": "MLP का PV"
+     },
+     "v": {
+      "en": "₹6,99,054",
+      "kn": "₹6,99,054",
+      "hi": "₹6,99,054"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Fair value",
+      "kn": "ನ್ಯಾಯ ಮೌಲ್ಯ",
+      "hi": "उचित मूल्य"
+     },
+     "v": {
+      "en": "₹7,00,000",
+      "kn": "₹7,00,000",
+      "hi": "₹7,00,000"
+     },
+     "strike": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Splitting each payment",
+    "kn": "ಪ್ರತಿ ಪಾವತಿಯ ವಿಭಜನೆ",
+    "hi": "हर भुगतान का विभाजन"
+   },
+   "say": {
+    "en": "Each year, fifteen percent of the opening liability is the finance charge. The rest of the three lakh payment reduces the liability. The charge falls every year as the balance falls.",
+    "kn": "ಪ್ರತಿ ವರ್ಷ ಆರಂಭಿಕ ಹೊಣೆಯ ಹದಿನೈದು ಶೇಕಡಾ ಹಣಕಾಸು ಶುಲ್ಕ. ಮೂರು ಲಕ್ಷದ ಉಳಿದ ಭಾಗ ಹೊಣೆ ಇಳಿಸುತ್ತದೆ. ಬಾಕಿ ಇಳಿದಂತೆ ಶುಲ್ಕವೂ ಇಳಿಯುತ್ತದೆ.",
+    "hi": "हर वर्ष प्रारंभिक देयता का पंद्रह प्रतिशत वित्त प्रभार है। तीन लाख के भुगतान का शेष भाग देयता घटाता है। शेष घटने के साथ प्रभार भी हर वर्ष घटता है।"
+   },
+   "items": [
+    {
+     "y": "Year 1",
+     "l": {
+      "en": "Charge ₹1,04,858 · liability ₹5,03,912",
+      "kn": "ಶುಲ್ಕ ₹1,04,858 · ಹೊಣೆ ₹5,03,912",
+      "hi": "प्रभार ₹1,04,858 · देयता ₹5,03,912"
+     }
+    },
+    {
+     "y": "Year 2",
+     "l": {
+      "en": "Charge ₹75,587 · liability ₹2,79,499",
+      "kn": "ಶುಲ್ಕ ₹75,587 · ಹೊಣೆ ₹2,79,499",
+      "hi": "प्रभार ₹75,587 · देयता ₹2,79,499"
+     }
+    },
+    {
+     "y": "Year 3",
+     "l": {
+      "en": "Charge ₹41,925 · left ≈ GRV ₹22,000",
+      "kn": "ಶುಲ್ಕ ₹41,925 · ಉಳಿಕೆ ≈ GRV ₹22,000",
+      "hi": "प्रभार ₹41,925 · शेष ≈ GRV ₹22,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Lessor: unearned finance income",
+    "kn": "ನೀಡುವವನು: ಗಳಿಸದ ಹಣಕಾಸು ಆದಾಯ",
+    "hi": "पट्टाकर्ता: अनर्जित वित्त आय"
+   },
+   "say": {
+    "en": "Equipment of ten lakh, unguaranteed residual value one lakh, ten percent. Annual rent comes to three lakh seventy-one thousand nine hundred twelve. Gross investment twelve lakh fifteen thousand seven hundred thirty-five, less net investment ten lakh, gives unearned finance income of two lakh fifteen thousand seven hundred thirty-five.",
+    "kn": "ಹತ್ತು ಲಕ್ಷದ ಉಪಕರಣ, ಖಾತರಿ ಇಲ್ಲದ ಉಳಿಕೆ ಒಂದು ಲಕ್ಷ, ಹತ್ತು ಶೇಕಡಾ. ವಾರ್ಷಿಕ ಬಾಡಿಗೆ ಮೂರು ಲಕ್ಷ ಎಪ್ಪತ್ತೊಂದು ಸಾವಿರದ ಒಂಬೈನೂರ ಹನ್ನೆರಡು. ಒಟ್ಟು ಹೂಡಿಕೆ ಹನ್ನೆರಡು ಲಕ್ಷ ಹದಿನೈದು ಸಾವಿರದ ಏಳುನೂರ ಮೂವತ್ತೈದು, ನಿವ್ವಳ ಹತ್ತು ಲಕ್ಷ ಕಳೆದರೆ ಗಳಿಸದ ಆದಾಯ ಎರಡು ಲಕ್ಷ ಹದಿನೈದು ಸಾವಿರದ ಏಳುನೂರ ಮೂವತ್ತೈದು.",
+    "hi": "दस लाख का उपकरण, अगारंटीकृत अवशिष्ट मूल्य एक लाख, दस प्रतिशत। वार्षिक किराया तीन लाख इकहत्तर हज़ार नौ सौ बारह। सकल निवेश बारह लाख पंद्रह हज़ार सात सौ पैंतीस, घटा शुद्ध निवेश दस लाख, अनर्जित वित्त आय दो लाख पंद्रह हज़ार सात सौ पैंतीस।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "PV of lease payments (10,00,000 − 75,130)",
+      "kn": "ಪಾವತಿಯ PV (10,00,000 − 75,130)",
+      "hi": "पट्टा भुगतानों का PV (10,00,000 − 75,130)"
+     },
+     "v": {
+      "en": "₹9,24,870",
+      "kn": "₹9,24,870",
+      "hi": "₹9,24,870"
+     }
+    },
+    {
+     "l": {
+      "en": "Annual rent ÷ 2.4868",
+      "kn": "ವಾರ್ಷಿಕ ಬಾಡಿಗೆ ÷ 2.4868",
+      "hi": "वार्षिक किराया ÷ 2.4868"
+     },
+     "v": {
+      "en": "₹3,71,912",
+      "kn": "₹3,71,912",
+      "hi": "₹3,71,912"
+     }
+    },
+    {
+     "l": {
+      "en": "Gross investment (× 3 + UGRV 1,00,000)",
+      "kn": "ಒಟ್ಟು ಹೂಡಿಕೆ (× 3 + UGRV 1,00,000)",
+      "hi": "सकल निवेश (× 3 + UGRV 1,00,000)"
+     },
+     "v": {
+      "en": "₹12,15,735",
+      "kn": "₹12,15,735",
+      "hi": "₹12,15,735"
+     }
+    },
+    {
+     "l": {
+      "en": "− Net investment",
+      "kn": "− ನಿವ್ವಳ ಹೂಡಿಕೆ",
+      "hi": "− शुद्ध निवेश"
+     },
+     "v": {
+      "en": "₹10,00,000",
+      "kn": "₹10,00,000",
+      "hi": "₹10,00,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Unearned finance income",
+      "kn": "ಗಳಿಸದ ಹಣಕಾಸು ಆದಾಯ",
+      "hi": "अनर्जित वित्त आय"
+     },
+     "v": {
+      "en": "₹2,15,735",
+      "kn": "₹2,15,735",
+      "hi": "₹2,15,735"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Operating lease: who does what",
+    "kn": "ಕಾರ್ಯಾಚರಣೆ ಗುತ್ತಿಗೆ: ಯಾರು ಏನು",
+    "hi": "परिचालन पट्टा: कौन क्या करे"
+   },
+   "say": {
+    "en": "In an operating lease the lessor keeps the asset and depreciates it. Both sides recognise rent on a straight-line basis. A dealer lessor books no selling profit.",
+    "kn": "ಕಾರ್ಯಾಚರಣೆ ಗುತ್ತಿಗೆಯಲ್ಲಿ ನೀಡುವವನು ಆಸ್ತಿ ಇಟ್ಟು ಸವಕಳಿ ಹಾಕುತ್ತಾನೆ. ಎರಡೂ ಕಡೆ ಬಾಡಿಗೆ ಸರಳರೇಖೆಯಲ್ಲಿ. ವ್ಯಾಪಾರಿ ಮಾರಾಟ ಲಾಭ ದಾಖಲಿಸುವುದಿಲ್ಲ.",
+    "hi": "परिचालन पट्टे में पट्टाकर्ता आस्ति रखता और ह्रास लगाता है। दोनों पक्ष किराया सीधी-रेखा पर मान्य करते हैं। डीलर पट्टाकर्ता बिक्री लाभ दर्ज नहीं करता।"
+   },
+   "items": [
+    {
+     "k": "Lessor",
+     "l": {
+      "en": "Keeps asset, depreciates, AS 28 impairment",
+      "kn": "ಆಸ್ತಿ ಇಟ್ಟು ಸವಕಳಿ, AS 28",
+      "hi": "आस्ति रखे, ह्रास, AS 28 क्षति"
+     }
+    },
+    {
+     "k": "Lessee",
+     "l": {
+      "en": "No asset; rent as expense",
+      "kn": "ಆಸ್ತಿ ಇಲ್ಲ; ಬಾಡಿಗೆ ಖರ್ಚು",
+      "hi": "आस्ति नहीं; किराया व्यय"
+     }
+    },
+    {
+     "k": "Both",
+     "l": {
+      "en": "Straight-line basis",
+      "kn": "ಸರಳರೇಖೆ ಆಧಾರ",
+      "hi": "सीधी-रेखा आधार"
+     }
+    },
+    {
+     "k": "Dealer",
+     "l": {
+      "en": "No selling profit",
+      "kn": "ಮಾರಾಟ ಲಾಭ ಇಲ್ಲ",
+      "hi": "बिक्री लाभ नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Sale and leaseback: book profit now?",
+    "kn": "ಮಾರಾಟ-ಮರುಗುತ್ತಿಗೆ: ಲಾಭ ಈಗಲೇ?",
+    "hi": "विक्रय-पुनः पट्टा: लाभ अभी?"
+   },
+   "say": {
+    "en": "Machine with book value three hundred sold for four hundred and leased back on an operating lease. If four hundred is the fair value, book the profit of one hundred now. If the leaseback is a finance lease, defer the profit and spread it with depreciation.",
+    "kn": "ಮುನ್ನೂರು ಪುಸ್ತಕ ಮೌಲ್ಯದ ಯಂತ್ರ ನಾನೂರಕ್ಕೆ ಮಾರಿ ಕಾರ್ಯಾಚರಣೆ ಗುತ್ತಿಗೆಗೆ ವಾಪಸ್. ನಾನೂರು ನ್ಯಾಯ ಮೌಲ್ಯವಾದರೆ ನೂರು ಲಾಭ ಈಗಲೇ. ಹಣಕಾಸು ಗುತ್ತಿಗೆಯಾದರೆ ಲಾಭ ಮುಂದೂಡಿ ಸವಕಳಿ ಜೊತೆ ಹಂಚಿ.",
+    "hi": "तीन सौ वहन राशि वाली मशीन चार सौ में बेची और परिचालन पट्टे पर वापस ली। चार सौ उचित मूल्य हो तो सौ का लाभ अभी। पुनः पट्टा वित्त पट्टा हो तो लाभ आस्थगित कर ह्रास के साथ बाँटें।"
+   },
+   "left": {
+    "h": {
+     "en": "Operating leaseback, SP = FV",
+     "kn": "ಕಾರ್ಯಾಚರಣೆ, SP = FV",
+     "hi": "परिचालन, SP = FV"
+    },
+    "p": {
+     "en": "Profit ₹100 lakh now",
+     "kn": "₹100 ಲಕ್ಷ ಲಾಭ ಈಗ",
+     "hi": "₹100 लाख लाभ अभी"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Finance leaseback",
+     "kn": "ಹಣಕಾಸು ಮರುಗುತ್ತಿಗೆ",
+     "hi": "वित्त पुनः पट्टा"
+    },
+    "p": {
+     "en": "Defer, amortise with depreciation",
+     "kn": "ಮುಂದೂಡಿ, ಸವಕಳಿ ಜೊತೆ",
+     "hi": "आस्थगित, ह्रास के साथ परिशोधन"
+    }
+   },
+   "pick": "left"
+  }
+ ]
+}

@@ -123,7 +123,7 @@
   "title": "AS 16 Borrowing Costs",
   "pages": 27,
   "week": 5,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-15",
@@ -132,7 +132,7 @@
   "title": "AS 19 Leases",
   "pages": 46,
   "week": 5,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-16",
