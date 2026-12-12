@@ -1,0 +1,341 @@
+{
+ "id": "p2-05",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Deposit or not?",
+    "kn": "ಠೇವಣಿಯೇ ಅಲ್ಲವೇ?",
+    "hi": "जमा या नहीं?"
+   },
+   "say": {
+    "en": "A loan from a bank is never a deposit. But a security deposit from an employee that is more than his yearly salary is a deposit.",
+    "kn": "ಬ್ಯಾಂಕ್ ಸಾಲ ಎಂದಿಗೂ ಠೇವಣಿ ಅಲ್ಲ. ಆದರೆ ಉದ್ಯೋಗಿಯ ವಾರ್ಷಿಕ ವೇತನಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ಭದ್ರತಾ ಠೇವಣಿ ಠೇವಣಿಯೇ.",
+    "hi": "बैंक से ऋण कभी जमा नहीं। पर कर्मचारी से उसके वार्षिक वेतन से अधिक प्रतिभूति जमा, जमा है।"
+   },
+   "left": {
+    "h": {
+     "en": "₹10 lakh term loan from Beta Bank",
+     "kn": "ಬೀಟಾ ಬ್ಯಾಂಕ್‌ನ ₹10 ಲಕ್ಷ ಸಾಲ",
+     "hi": "बीटा बैंक से ₹10 लाख ऋण"
+    },
+    "p": {
+     "en": "Not a deposit",
+     "kn": "ಠೇವಣಿ ಅಲ್ಲ",
+     "hi": "जमा नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹6.5 lakh security from ₹6 lakh-salary employee",
+     "kn": "₹6 ಲಕ್ಷ ವೇತನದವನಿಂದ ₹6.5 ಲಕ್ಷ ಭದ್ರತೆ",
+     "hi": "₹6 लाख वेतन वाले से ₹6.5 लाख प्रतिभूति"
+    },
+    "p": {
+     "en": "Deposit",
+     "kn": "ಠೇವಣಿ",
+     "hi": "जमा"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Taking deposits from members",
+    "kn": "ಸದಸ್ಯರಿಂದ ಠೇವಣಿ",
+    "hi": "सदस्यों से जमा"
+   },
+   "say": {
+    "en": "Pass a resolution. File the circular with the Registrar thirty days before. Send the circular. Keep twenty percent of next year's maturities in a reserve account by thirtieth April. Certify there is no default.",
+    "kn": "ನಿರ್ಣಯ ಅಂಗೀಕರಿಸಿ. ಮೂವತ್ತು ದಿನ ಮೊದಲು ಸುತ್ತೋಲೆ ರಿಜಿಸ್ಟ್ರಾರ್‌ಗೆ. ಸುತ್ತೋಲೆ ಕಳುಹಿಸಿ. ಮೂವತ್ತು ಏಪ್ರಿಲ್ ಒಳಗೆ ಮುಂದಿನ ವರ್ಷದ ಪಕ್ವತೆಯ ಇಪ್ಪತ್ತು ಶೇಕಡಾ ಮೀಸಲು ಖಾತೆಗೆ. ಸುಸ್ತಿ ಇಲ್ಲ ಎಂದು ಪ್ರಮಾಣೀಕರಿಸಿ.",
+    "hi": "संकल्प पारित करें। तीस दिन पहले परिपत्र रजिस्ट्रार के पास दाखिल करें। परिपत्र भेजें। तीस अप्रैल तक अगले वर्ष की परिपक्वताओं का बीस प्रतिशत संचय खाते में रखें। चूक न होने का प्रमाण दें।"
+   },
+   "items": [
+    {
+     "en": "Resolution in general meeting",
+     "kn": "ಸಾಮಾನ್ಯ ಸಭೆ ನಿರ್ಣಯ",
+     "hi": "आम सभा में संकल्प"
+    },
+    {
+     "en": "File DPT-1 with ROC 30 days before",
+     "kn": "30 ದಿನ ಮೊದಲು DPT-1 ROC ಗೆ",
+     "hi": "30 दिन पहले DPT-1 ROC में"
+    },
+    {
+     "en": "Issue circular to members",
+     "kn": "ಸದಸ್ಯರಿಗೆ ಸುತ್ತೋಲೆ",
+     "hi": "सदस्यों को परिपत्र"
+    },
+    {
+     "en": "20% in DRRA by 30 April",
+     "kn": "30 ಏಪ್ರಿಲ್ ಒಳಗೆ DRRA ಯಲ್ಲಿ 20%",
+     "hi": "30 अप्रैल तक DRRA में 20%"
+    },
+    {
+     "en": "Certify no default",
+     "kn": "ಸುಸ್ತಿ ಇಲ್ಲ ಪ್ರಮಾಣ",
+     "hi": "चूक न होने का प्रमाण"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "How long can a deposit run?",
+    "kn": "ಠೇವಣಿ ಎಷ್ಟು ಕಾಲ?",
+    "hi": "जमा कितने समय की?"
+   },
+   "say": {
+    "en": "Normal deposits run from six months to thirty-six months. A small short-term part, up to ten percent, can be repaid earlier, but never before three months.",
+    "kn": "ಸಾಮಾನ್ಯ ಠೇವಣಿ ಆರು ತಿಂಗಳಿಂದ ಮೂವತ್ತಾರು ತಿಂಗಳು. ಹತ್ತು ಶೇಕಡಾವರೆಗಿನ ಅಲ್ಪಾವಧಿ ಭಾಗ ಮೊದಲೇ, ಆದರೆ ಮೂರು ತಿಂಗಳ ಮೊದಲು ಎಂದಿಗೂ ಇಲ್ಲ.",
+    "hi": "सामान्य जमा छह माह से छत्तीस माह तक। दस प्रतिशत तक का छोटा अल्पकालिक भाग पहले लौटाया जा सकता है, पर तीन माह से पहले कभी नहीं।"
+   },
+   "items": [
+    {
+     "y": "3 months",
+     "l": {
+      "en": "Earliest repayment for short-term deposits (≤ 10%)",
+      "kn": "ಅಲ್ಪಾವಧಿ ಠೇವಣಿಯ ಮೊದಲ ಮರುಪಾವತಿ (≤ 10%)",
+      "hi": "अल्पकालिक जमा की सबसे पहली वापसी (≤ 10%)"
+     }
+    },
+    {
+     "y": "6 months",
+     "l": {
+      "en": "Minimum tenure for normal deposits",
+      "kn": "ಸಾಮಾನ್ಯ ಠೇವಣಿಯ ಕನಿಷ್ಠ ಅವಧಿ",
+      "hi": "सामान्य जमा की न्यूनतम अवधि"
+     }
+    },
+    {
+     "y": "36 months",
+     "l": {
+      "en": "Maximum tenure",
+      "kn": "ಗರಿಷ್ಠ ಅವಧಿ",
+      "hi": "अधिकतम अवधि"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "How much can be taken?",
+    "kn": "ಎಷ್ಟು ಪಡೆಯಬಹುದು?",
+    "hi": "कितनी जमा ली जा सकती है?"
+   },
+   "say": {
+    "en": "Every limit is a percentage of paid-up capital plus free reserves plus securities premium. A normal company may take thirty-five percent from members. A private company up to one hundred percent. An eligible company ten percent from members and twenty-five percent from the public.",
+    "kn": "ಎಲ್ಲ ಮಿತಿಯೂ ಪಾವತಿ ಬಂಡವಾಳ ಮತ್ತು ಮುಕ್ತ ಮೀಸಲು ಮತ್ತು ಪ್ರೀಮಿಯಂನ ಶೇಕಡಾ. ಸಾಮಾನ್ಯ ಕಂಪನಿ ಸದಸ್ಯರಿಂದ ಮೂವತ್ತೈದು ಶೇಕಡಾ. ಖಾಸಗಿ ನೂರು ಶೇಕಡಾವರೆಗೆ. ಅರ್ಹ ಕಂಪನಿ ಸದಸ್ಯರಿಂದ ಹತ್ತು, ಸಾರ್ವಜನಿಕರಿಂದ ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ.",
+    "hi": "हर सीमा प्रदत्त पूंजी, मुक्त संचय और प्रतिभूति प्रीमियम के योग का प्रतिशत है। सामान्य कंपनी सदस्यों से पैंतीस प्रतिशत। प्राइवेट कंपनी सौ प्रतिशत तक। पात्र कंपनी सदस्यों से दस और जनता से पच्चीस प्रतिशत।"
+   },
+   "items": [
+    {
+     "k": "35%",
+     "l": {
+      "en": "Any company, from members",
+      "kn": "ಯಾವುದೇ ಕಂಪನಿ, ಸದಸ್ಯರಿಂದ",
+      "hi": "कोई कंपनी, सदस्यों से"
+     }
+    },
+    {
+     "k": "100%",
+     "l": {
+      "en": "Private company, from members",
+      "kn": "ಖಾಸಗಿ ಕಂಪನಿ, ಸದಸ್ಯರಿಂದ",
+      "hi": "प्राइवेट कंपनी, सदस्यों से"
+     }
+    },
+    {
+     "k": "10% + 25%",
+     "l": {
+      "en": "Eligible company: members + public",
+      "kn": "ಅರ್ಹ ಕಂಪನಿ: ಸದಸ್ಯ + ಸಾರ್ವಜನಿಕ",
+      "hi": "पात्र कंपनी: सदस्य + जनता"
+     }
+    },
+    {
+     "k": "35%",
+     "l": {
+      "en": "Eligible Government company",
+      "kn": "ಅರ್ಹ ಸರ್ಕಾರಿ ಕಂಪನಿ",
+      "hi": "पात्र सरकारी कंपनी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Who may invite the public?",
+    "kn": "ಸಾರ್ವಜನಿಕರನ್ನು ಯಾರು ಆಹ್ವಾನಿಸಬಹುದು?",
+    "hi": "जनता को कौन आमंत्रित कर सकता है?"
+   },
+   "say": {
+    "en": "Only an eligible company, a public company with net worth of at least one hundred crore or turnover of at least five hundred crore, can take deposits from the public. A private company can take only from its members.",
+    "kn": "ನೂರು ಕೋಟಿ ನಿವ್ವಳ ಮೌಲ್ಯ ಅಥವಾ ಐನೂರು ಕೋಟಿ ವಹಿವಾಟಿನ ಅರ್ಹ ಸಾರ್ವಜನಿಕ ಕಂಪನಿ ಮಾತ್ರ ಸಾರ್ವಜನಿಕರಿಂದ ಠೇವಣಿ ಪಡೆಯಬಹುದು. ಖಾಸಗಿ ಕಂಪನಿ ಸದಸ್ಯರಿಂದ ಮಾತ್ರ.",
+    "hi": "केवल पात्र कंपनी, यानी कम से कम सौ करोड़ शुद्ध मूल्य या पाँच सौ करोड़ टर्नओवर वाली पब्लिक कंपनी, जनता से जमा ले सकती है। प्राइवेट कंपनी केवल सदस्यों से।"
+   },
+   "left": {
+    "h": {
+     "en": "Public company, net worth ₹120 crore, special resolution filed",
+     "kn": "ಸಾರ್ವಜನಿಕ, ನಿವ್ವಳ ₹120 ಕೋಟಿ, ವಿಶೇಷ ನಿರ್ಣಯ",
+     "hi": "पब्लिक कंपनी, शुद्ध मूल्य ₹120 करोड़, विशेष संकल्प दाखिल"
+    },
+    "p": {
+     "en": "Can invite the public",
+     "kn": "ಸಾರ್ವಜನಿಕರನ್ನು ಆಹ್ವಾನಿಸಬಹುದು",
+     "hi": "जनता को आमंत्रित कर सकती है"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Private company, any size",
+     "kn": "ಯಾವುದೇ ಗಾತ್ರದ ಖಾಸಗಿ ಕಂಪನಿ",
+     "hi": "किसी भी आकार की प्राइवेट कंपनी"
+    },
+    "p": {
+     "en": "Members only",
+     "kn": "ಸದಸ್ಯರಿಂದ ಮಾತ್ರ",
+     "hi": "केवल सदस्य"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Numbers to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಸಂಖ್ಯೆಗಳು",
+    "hi": "याद रखने वाली संख्याएँ"
+   },
+   "say": {
+    "en": "Three joint names. Receipt in twenty-one days. Register entry in seven days, kept eight years. Return by thirtieth June. Penal interest eighteen percent.",
+    "kn": "ಮೂರು ಜಂಟಿ ಹೆಸರು. ಇಪ್ಪತ್ತೊಂದು ದಿನದಲ್ಲಿ ರಸೀದಿ. ಏಳು ದಿನದಲ್ಲಿ ರಿಜಿಸ್ಟರ್ ನಮೂದು, ಎಂಟು ವರ್ಷ ಇಡಿ. ಮೂವತ್ತು ಜೂನ್ ಒಳಗೆ ರಿಟರ್ನ್. ದಂಡ ಬಡ್ಡಿ ಹದಿನೆಂಟು ಶೇಕಡಾ.",
+    "hi": "तीन संयुक्त नाम। इक्कीस दिन में रसीद। सात दिन में रजिस्टर प्रविष्टि, आठ वर्ष तक रखें। तीस जून तक विवरणी। दंड ब्याज अठारह प्रतिशत।"
+   },
+   "items": [
+    {
+     "k": "3",
+     "l": {
+      "en": "Joint names at most",
+      "kn": "ಗರಿಷ್ಠ ಜಂಟಿ ಹೆಸರು",
+      "hi": "अधिकतम संयुक्त नाम"
+     }
+    },
+    {
+     "k": "21 d",
+     "l": {
+      "en": "Deposit receipt",
+      "kn": "ಠೇವಣಿ ರಸೀದಿ",
+      "hi": "जमा रसीद"
+     }
+    },
+    {
+     "k": "8 yrs",
+     "l": {
+      "en": "Keep register",
+      "kn": "ರಿಜಿಸ್ಟರ್ ಇಡಿ",
+      "hi": "रजिस्टर रखें"
+     }
+    },
+    {
+     "k": "30 Jun",
+     "l": {
+      "en": "File DPT-3",
+      "kn": "DPT-3 ಸಲ್ಲಿಕೆ",
+      "hi": "DPT-3 दाखिल"
+     }
+    },
+    {
+     "k": "18%",
+     "l": {
+      "en": "Penal interest",
+      "kn": "ದಂಡ ಬಡ್ಡಿ",
+      "hi": "दंड ब्याज"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Punishment under section 76A",
+    "kn": "ಸೆಕ್ಷನ್ 76A ಶಿಕ್ಷೆ",
+    "hi": "धारा 76A में दंड"
+   },
+   "say": {
+    "en": "City Bakers fails to repay fifty crore. Twice the deposit is one hundred crore, so the lower figure, one crore, is the minimum fine. The maximum is ten crore. The officer faces up to seven years and a fine of twenty-five lakh to two crore.",
+    "kn": "ಸಿಟಿ ಬೇಕರ್ಸ್ ಐವತ್ತು ಕೋಟಿ ಮರುಪಾವತಿಸಿಲ್ಲ. ಎರಡು ಪಟ್ಟು ನೂರು ಕೋಟಿ, ಆದ್ದರಿಂದ ಕಡಿಮೆಯಾದ ಒಂದು ಕೋಟಿ ಕನಿಷ್ಠ ದಂಡ. ಗರಿಷ್ಠ ಹತ್ತು ಕೋಟಿ. ಅಧಿಕಾರಿಗೆ ಏಳು ವರ್ಷದವರೆಗೆ ಸೆರೆ ಮತ್ತು ಇಪ್ಪತ್ತೈದು ಲಕ್ಷದಿಂದ ಎರಡು ಕೋಟಿ ದಂಡ.",
+    "hi": "सिटी बेकर्स पचास करोड़ नहीं लौटा पाती। दोगुना सौ करोड़ है, अतः कम राशि एक करोड़ न्यूनतम जुर्माना। अधिकतम दस करोड़। अधिकारी को सात वर्ष तक कारावास और पच्चीस लाख से दो करोड़ जुर्माना।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Deposit not repaid",
+      "kn": "ಮರುಪಾವತಿಯಾಗದ ಠೇವಣಿ",
+      "hi": "न लौटाई गई जमा"
+     },
+     "v": {
+      "en": "₹50 crore",
+      "kn": "₹50 crore",
+      "hi": "₹50 crore"
+     }
+    },
+    {
+     "l": {
+      "en": "Twice the deposit",
+      "kn": "ಎರಡು ಪಟ್ಟು",
+      "hi": "जमा का दोगुना"
+     },
+     "v": {
+      "en": "₹100 crore",
+      "kn": "₹100 crore",
+      "hi": "₹100 crore"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Company: minimum fine (lower of ₹1 crore and 2×)",
+      "kn": "ಕಂಪನಿ: ಕನಿಷ್ಠ ದಂಡ",
+      "hi": "कंपनी: न्यूनतम जुर्माना (₹1 करोड़ और 2× में कम)"
+     },
+     "v": {
+      "en": "₹1 crore",
+      "kn": "₹1 crore",
+      "hi": "₹1 crore"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Company: maximum fine",
+      "kn": "ಕಂಪನಿ: ಗರಿಷ್ಠ ದಂಡ",
+      "hi": "कंपनी: अधिकतम जुर्माना"
+     },
+     "v": {
+      "en": "₹10 crore",
+      "kn": "₹10 crore",
+      "hi": "₹10 crore"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Officer: prison up to 7 years + fine",
+      "kn": "ಅಧಿಕಾರಿ: 7 ವರ್ಷ + ದಂಡ",
+      "hi": "अधिकारी: 7 वर्ष तक + जुर्माना"
+     },
+     "v": {
+      "en": "₹25 lakh - ₹2 crore",
+      "kn": "₹25 lakh - ₹2 crore",
+      "hi": "₹25 lakh - ₹2 crore"
+     },
+     "bad": true
+    }
+   ]
+  }
+ ]
+}

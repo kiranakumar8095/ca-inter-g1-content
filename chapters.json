@@ -366,7 +366,7 @@
   "title": "Acceptance of Deposits",
   "pages": 52,
   "week": 5,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-06",
@@ -519,7 +519,7 @@
   "title": "Other Sources",
   "pages": 63,
   "week": 5,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-08",

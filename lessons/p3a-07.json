@@ -1,0 +1,373 @@
+{
+ "id": "p3a-07",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "The leftover head",
+    "kn": "ಉಳಿಕೆ ಶೀರ್ಷಿಕೆ",
+    "hi": "बचा हुआ शीर्ष"
+   },
+   "say": {
+    "en": "First check the four main heads: salary, house property, business, capital gains. If a taxable income fits none of them, it goes to Income from other sources.",
+    "kn": "ಮೊದಲು ನಾಲ್ಕು ಮುಖ್ಯ ಶೀರ್ಷಿಕೆ ನೋಡಿ: ವೇತನ, ಮನೆ ಆಸ್ತಿ, ವ್ಯವಹಾರ, ಬಂಡವಾಳ ಲಾಭ. ಯಾವುದಕ್ಕೂ ಸೇರದ ತೆರಿಗೆಯ ಆದಾಯ ಇತರ ಮೂಲಗಳಿಗೆ.",
+    "hi": "पहले चार मुख्य शीर्ष देखें: वेतन, गृह संपत्ति, व्यवसाय, पूंजीगत लाभ। जो कर-योग्य आय इनमें न आए, वह अन्य स्रोतों से आय में जाती है।"
+   },
+   "items": [
+    {
+     "en": "Salaries?",
+     "kn": "ವೇತನವೇ?",
+     "hi": "वेतन?"
+    },
+    {
+     "en": "House property?",
+     "kn": "ಮನೆ ಆಸ್ತಿಯೇ?",
+     "hi": "गृह संपत्ति?"
+    },
+    {
+     "en": "Business or profession?",
+     "kn": "ವ್ಯವಹಾರ/ವೃತ್ತಿಯೇ?",
+     "hi": "व्यवसाय या पेशा?"
+    },
+    {
+     "en": "Capital gains?",
+     "kn": "ಬಂಡವಾಳ ಲಾಭವೇ?",
+     "hi": "पूंजीगत लाभ?"
+    },
+    {
+     "en": "None: Other sources",
+     "kn": "ಯಾವುದೂ ಅಲ್ಲ: ಇತರ ಮೂಲ",
+     "hi": "कोई नहीं: अन्य स्रोत"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Always taxed here",
+    "kn": "ಯಾವಾಗಲೂ ಇಲ್ಲಿ",
+    "hi": "सदा यहीं कर-योग्य"
+   },
+   "say": {
+    "en": "Dividends, lottery and betting winnings, forfeited advances for a capital asset, interest on enhanced compensation, and gifts above fifty thousand are always taxed under this head.",
+    "kn": "ಲಾಭಾಂಶ, ಲಾಟರಿ ಮತ್ತು ಬೆಟ್ಟಿಂಗ್ ಗೆಲುವು, ಬಂಡವಾಳ ಆಸ್ತಿಯ ಮುಟ್ಟುಗೋಲು ಮುಂಗಡ, ಹೆಚ್ಚಿಸಿದ ಪರಿಹಾರದ ಬಡ್ಡಿ, ಐವತ್ತು ಸಾವಿರ ಮೀರಿದ ಉಡುಗೊರೆ ಯಾವಾಗಲೂ ಇಲ್ಲಿ.",
+    "hi": "लाभांश, लॉटरी और सट्टे की जीत, पूंजीगत आस्ति का ज़ब्त अग्रिम, बढ़ाए गए प्रतिकर पर ब्याज, और पचास हज़ार से अधिक उपहार सदा इसी शीर्ष में।"
+   },
+   "items": [
+    {
+     "k": "(a)",
+     "l": {
+      "en": "Dividend",
+      "kn": "ಲಾಭಾಂಶ",
+      "hi": "लाभांश"
+     }
+    },
+    {
+     "k": "(b)",
+     "l": {
+      "en": "Lottery, races, betting",
+      "kn": "ಲಾಟರಿ, ರೇಸ್, ಬೆಟ್ಟಿಂಗ್",
+      "hi": "लॉटरी, दौड़, सट्टा"
+     }
+    },
+    {
+     "k": "(h)",
+     "l": {
+      "en": "Forfeited advance",
+      "kn": "ಮುಟ್ಟುಗೋಲು ಮುಂಗಡ",
+      "hi": "ज़ब्त अग्रिम"
+     }
+    },
+    {
+     "k": "(i)",
+     "l": {
+      "en": "Interest on enhanced compensation",
+      "kn": "ಹೆಚ್ಚಿಸಿದ ಪರಿಹಾರ ಬಡ್ಡಿ",
+      "hi": "बढ़ाए गए प्रतिकर पर ब्याज"
+     }
+    },
+    {
+     "k": "(m)",
+     "l": {
+      "en": "Gifts above ₹50,000",
+      "kn": "₹50,000 ಮೀರಿದ ಉಡುಗೊರೆ",
+      "hi": "₹50,000 से अधिक उपहार"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Deemed dividend: capped at accumulated profits",
+    "kn": "ಪರಿಗಣಿತ ಲಾಭಾಂಶ: ಸಂಚಿತ ಲಾಭದ ಮಿತಿ",
+    "hi": "मानित लाभांश: संचित लाभ तक सीमित"
+   },
+   "say": {
+    "en": "A private company lends fifteen lakh to a shareholder with fourteen percent of the votes. It has only ten lakh of accumulated profits. So only ten lakh is deemed dividend.",
+    "kn": "ಖಾಸಗಿ ಕಂಪನಿ ಹದಿನಾಲ್ಕು ಶೇಕಡಾ ಮತದ ಷೇರುದಾರನಿಗೆ ಹದಿನೈದು ಲಕ್ಷ ಸಾಲ. ಸಂಚಿತ ಲಾಭ ಹತ್ತು ಲಕ್ಷ ಮಾತ್ರ. ಹತ್ತು ಲಕ್ಷ ಮಾತ್ರ ಪರಿಗಣಿತ ಲಾಭಾಂಶ.",
+    "hi": "प्राइवेट कंपनी चौदह प्रतिशत मताधिकार वाले अंशधारक को पंद्रह लाख उधार देती है। संचित लाभ केवल दस लाख। अतः केवल दस लाख मानित लाभांश।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Loan to Mr. Raj (14% voting power)",
+      "kn": "ರಾಜ್‌ಗೆ ಸಾಲ (14% ಮತ)",
+      "hi": "श्री राज को ऋण (14% मताधिकार)"
+     },
+     "v": {
+      "en": "₹15 lakh",
+      "kn": "₹15 lakh",
+      "hi": "₹15 lakh"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Accumulated profits of the company",
+      "kn": "ಕಂಪನಿಯ ಸಂಚಿತ ಲಾಭ",
+      "hi": "कंपनी का संचित लाभ"
+     },
+     "v": {
+      "en": "₹10 lakh",
+      "kn": "₹10 lakh",
+      "hi": "₹10 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "Deemed dividend u/s 2(40)(e)",
+      "kn": "ಸೆ. 2(40)(e) ಪರಿಗಣಿತ ಲಾಭಾಂಶ",
+      "hi": "धारा 2(40)(e) में मानित लाभांश"
+     },
+     "v": {
+      "en": "₹10 lakh",
+      "kn": "₹10 lakh",
+      "hi": "₹10 lakh"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Gift from whom?",
+    "kn": "ಯಾರಿಂದ ಉಡುಗೊರೆ?",
+    "hi": "उपहार किससे?"
+   },
+   "say": {
+    "en": "A diamond necklace worth two lakh from a sister is not taxed, because a sister is a relative. Fifty-one thousand rupees from a friend is taxed, because it is above fifty thousand and a friend is not a relative.",
+    "kn": "ಸಹೋದರಿಯಿಂದ ಎರಡು ಲಕ್ಷದ ವಜ್ರದ ಹಾರಕ್ಕೆ ತೆರಿಗೆ ಇಲ್ಲ, ಸಹೋದರಿ ಸಂಬಂಧಿ. ಸ್ನೇಹಿತೆಯಿಂದ ಐವತ್ತೊಂದು ಸಾವಿರಕ್ಕೆ ತೆರಿಗೆ, ಐವತ್ತು ಸಾವಿರ ಮೀರಿದೆ ಮತ್ತು ಸ್ನೇಹಿತೆ ಸಂಬಂಧಿಯಲ್ಲ.",
+    "hi": "बहन से दो लाख का हीरे का हार कर-मुक्त, क्योंकि बहन रिश्तेदार है। मित्र से इक्यावन हज़ार कर-योग्य, क्योंकि यह पचास हज़ार से अधिक है और मित्र रिश्तेदार नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "₹2 lakh necklace from sister",
+     "kn": "ಸಹೋದರಿಯಿಂದ ₹2 ಲಕ್ಷ ಹಾರ",
+     "hi": "बहन से ₹2 लाख का हार"
+    },
+    "p": {
+     "en": "Relative · not taxable",
+     "kn": "ಸಂಬಂಧಿ · ತೆರಿಗೆ ಇಲ್ಲ",
+     "hi": "रिश्तेदार · कर-मुक्त"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹51,000 cash from a friend",
+     "kn": "ಸ್ನೇಹಿತೆಯಿಂದ ₹51,000",
+     "hi": "मित्र से ₹51,000 नकद"
+    },
+    "p": {
+     "en": "Above ₹50,000 · taxable",
+     "kn": "₹50,000 ಮೀರಿದೆ · ತೆರಿಗೆ",
+     "hi": "₹50,000 से अधिक · कर-योग्य"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Property bought below stamp value",
+    "kn": "ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯಕ್ಕಿಂತ ಕಡಿಮೆಗೆ ಆಸ್ತಿ",
+    "hi": "स्टांप मूल्य से कम में संपत्ति"
+   },
+   "say": {
+    "en": "Rajesh buys a building for ninety lakh when stamp value is one hundred fifty lakh. The gap of sixty lakh is more than the higher of fifty thousand and nine lakh. So sixty lakh is taxed in his hands.",
+    "kn": "ರಾಜೇಶ್ ನೂರೈವತ್ತು ಲಕ್ಷ ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯದ ಕಟ್ಟಡ ತೊಂಬತ್ತು ಲಕ್ಷಕ್ಕೆ. ಅರವತ್ತು ಲಕ್ಷ ವ್ಯತ್ಯಾಸ ಐವತ್ತು ಸಾವಿರ ಮತ್ತು ಒಂಬತ್ತು ಲಕ್ಷದಲ್ಲಿ ಹೆಚ್ಚಿನದನ್ನು ಮೀರಿದೆ. ಅರವತ್ತು ಲಕ್ಷ ತೆರಿಗೆ.",
+    "hi": "राजेश स्टांप मूल्य एक सौ पचास लाख वाला भवन नब्बे लाख में खरीदता है। साठ लाख का अंतर पचास हज़ार और नौ लाख में अधिक से ज़्यादा है। अतः साठ लाख उसके हाथ में कर-योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Stamp duty value on registration",
+      "kn": "ನೋಂದಣಿ ದಿನದ ಸ್ಟ್ಯಾಂಪ್ ಮೌಲ್ಯ",
+      "hi": "पंजीकरण पर स्टांप शुल्क मूल्य"
+     },
+     "v": {
+      "en": "₹150 lakh",
+      "kn": "₹150 lakh",
+      "hi": "₹150 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "− Price paid",
+      "kn": "− ಪಾವತಿಸಿದ ಬೆಲೆ",
+      "hi": "− चुकाया मूल्य"
+     },
+     "v": {
+      "en": "₹90 lakh",
+      "kn": "₹90 lakh",
+      "hi": "₹90 lakh"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Difference",
+      "kn": "ವ್ಯತ್ಯಾಸ",
+      "hi": "अंतर"
+     },
+     "v": {
+      "en": "₹60 lakh",
+      "kn": "₹60 lakh",
+      "hi": "₹60 lakh"
+     }
+    },
+    {
+     "l": {
+      "en": "Threshold: higher of ₹50,000 and 10% of ₹90 lakh",
+      "kn": "ಮಿತಿ: ₹50,000 ಮತ್ತು 10% ರಲ್ಲಿ ಹೆಚ್ಚು",
+      "hi": "सीमा: ₹50,000 और ₹90 लाख के 10% में अधिक"
+     },
+     "v": {
+      "en": "₹9 lakh",
+      "kn": "₹9 lakh",
+      "hi": "₹9 lakh"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Taxable as other sources",
+      "kn": "ಇತರ ಮೂಲವಾಗಿ ತೆರಿಗೆ",
+      "hi": "अन्य स्रोत के रूप में कर-योग्य"
+     },
+     "v": {
+      "en": "₹60 lakh",
+      "kn": "₹60 lakh",
+      "hi": "₹60 lakh"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Interest on enhanced compensation",
+    "kn": "ಹೆಚ್ಚಿಸಿದ ಪರಿಹಾರದ ಬಡ್ಡಿ",
+    "hi": "बढ़ाए गए प्रतिकर पर ब्याज"
+   },
+   "say": {
+    "en": "Five lakh of interest relating to three old years is received now. All of it is taxed this year. Half is deducted. Legal fees are not allowed. Two lakh fifty thousand is taxable.",
+    "kn": "ಹಳೆಯ ಮೂರು ವರ್ಷಗಳ ಐದು ಲಕ್ಷ ಬಡ್ಡಿ ಈಗ ಬಂದಿದೆ. ಎಲ್ಲವೂ ಈ ವರ್ಷ. ಅರ್ಧ ಕಡಿತ. ಕಾನೂನು ಶುಲ್ಕ ಇಲ್ಲ. ಎರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ತೆರಿಗೆ.",
+    "hi": "तीन पुराने वर्षों से संबंधित पाँच लाख ब्याज अब मिला। सारा इसी वर्ष कर-योग्य। आधा घटाया जाता है। कानूनी शुल्क नहीं घटता। दो लाख पचास हज़ार कर-योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Interest received in T.Y. 2026-27",
+      "kn": "T.Y. 2026-27 ರಲ್ಲಿ ಪಡೆದ ಬಡ್ಡಿ",
+      "hi": "T.Y. 2026-27 में प्राप्त ब्याज"
+     },
+     "v": {
+      "en": "₹5,00,000",
+      "kn": "₹5,00,000",
+      "hi": "₹5,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "− 50% deduction u/s 93",
+      "kn": "− ಸೆ. 93 ರಡಿ 50%",
+      "hi": "− धारा 93 में 50% कटौती"
+     },
+     "v": {
+      "en": "₹2,50,000",
+      "kn": "₹2,50,000",
+      "hi": "₹2,50,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Legal expenses",
+      "kn": "ಕಾನೂನು ವೆಚ್ಚ",
+      "hi": "कानूनी व्यय"
+     },
+     "v": {
+      "en": "₹50,000",
+      "kn": "₹50,000",
+      "hi": "₹50,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Taxable",
+      "kn": "ತೆರಿಗೆಯ",
+      "hi": "कर-योग्य"
+     },
+     "v": {
+      "en": "₹2,50,000",
+      "kn": "₹2,50,000",
+      "hi": "₹2,50,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Lottery or salary: same ₹2 lakh, different tax",
+    "kn": "ಲಾಟರಿ ಅಥವಾ ವೇತನ: ಅದೇ ₹2 ಲಕ್ಷ",
+    "hi": "लॉटरी या वेतन: वही ₹2 लाख, अलग कर"
+   },
+   "say": {
+    "en": "Two lakh of salary may be fully covered by the basic exemption. Two lakh of lottery winnings is taxed at thirty percent from the first rupee, with no deductions at all.",
+    "kn": "ಎರಡು ಲಕ್ಷ ವೇತನ ಮೂಲ ವಿನಾಯಿತಿಯೊಳಗೆ ಇರಬಹುದು. ಎರಡು ಲಕ್ಷ ಲಾಟರಿಗೆ ಮೊದಲ ರೂಪಾಯಿಯಿಂದಲೇ ಮೂವತ್ತು ಶೇಕಡಾ, ಯಾವ ಕಡಿತವೂ ಇಲ್ಲ.",
+    "hi": "दो लाख का वेतन मूल छूट में पूरा आ सकता है। दो लाख की लॉटरी जीत पर पहले रुपये से तीस प्रतिशत कर, कोई कटौती नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "₹2 lakh lottery",
+     "kn": "₹2 ಲಕ್ಷ ಲಾಟರಿ",
+     "hi": "₹2 लाख लॉटरी"
+    },
+    "p": {
+     "en": "30% + cess · no basic exemption",
+     "kn": "30% + ಸೆಸ್ · ಮೂಲ ವಿನಾಯಿತಿ ಇಲ್ಲ",
+     "hi": "30% + उपकर · मूल छूट नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹2 lakh other income",
+     "kn": "₹2 ಲಕ್ಷ ಇತರ ಆದಾಯ",
+     "hi": "₹2 लाख अन्य आय"
+    },
+    "p": {
+     "en": "Slab rates · basic exemption applies",
+     "kn": "ಸ್ಲ್ಯಾಬ್ · ಮೂಲ ವಿನಾಯಿತಿ ಇದೆ",
+     "hi": "स्लैब दरें · मूल छूट लागू"
+    }
+   },
+   "pick": "left"
+  }
+ ]
+}
