@@ -1,0 +1,366 @@
+{
+ "id": "p3a-08",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Whose income is it?",
+    "kn": "ಇದು ಯಾರ ಆದಾಯ?",
+    "hi": "यह किसकी आय है?"
+   },
+   "say": {
+    "en": "Ask in order. Was income given away without the asset? Is the transfer revocable? Is it the spouse's pay from your concern? An asset given to spouse or son's wife without consideration? Or a minor child's income? If yes, it comes back to you.",
+    "kn": "ಕ್ರಮವಾಗಿ ಕೇಳಿ. ಆಸ್ತಿ ಇಲ್ಲದೆ ಆದಾಯ ಕೊಟ್ಟಿದ್ದೀರಾ? ವರ್ಗಾವಣೆ ಹಿಂಪಡೆಯಬಹುದಾದ್ದೇ? ನಿಮ್ಮ ಸಂಸ್ಥೆಯಿಂದ ಸಂಗಾತಿಯ ವೇತನವೇ? ಪ್ರತಿಫಲವಿಲ್ಲದೆ ಸಂಗಾತಿ/ಸೊಸೆಗೆ ಆಸ್ತಿಯೇ? ಅಥವಾ ಅಪ್ರಾಪ್ತ ಮಗುವಿನ ಆದಾಯವೇ? ಹೌದಾದರೆ ನಿಮಗೇ ಮರಳುತ್ತದೆ.",
+    "hi": "क्रम से पूछें। क्या आस्ति के बिना आय दी? क्या अंतरण प्रतिसंहरणीय है? क्या यह आपके प्रतिष्ठान से जीवनसाथी का वेतन है? बिना प्रतिफल जीवनसाथी या पुत्रवधू को आस्ति? या अवयस्क संतान की आय? हाँ तो आय आपके पास लौटती है।"
+   },
+   "items": [
+    {
+     "en": "s. 96 income without asset",
+     "kn": "ಸೆ. 96 ಆಸ್ತಿ ಇಲ್ಲದ ಆದಾಯ",
+     "hi": "धारा 96 आस्ति बिना आय"
+    },
+    {
+     "en": "s. 97 revocable transfer",
+     "kn": "ಸೆ. 97 ಹಿಂಪಡೆಯಬಹುದಾದ",
+     "hi": "धारा 97 प्रतिसंहरणीय"
+    },
+    {
+     "en": "s. 99(1)(a) spouse",
+     "kn": "ಸೆ. 99(1)(a) ಸಂಗಾತಿ",
+     "hi": "धारा 99(1)(a) जीवनसाथी"
+    },
+    {
+     "en": "s. 99(1)(b),(d) son's wife",
+     "kn": "ಸೆ. 99(1)(b),(d) ಸೊಸೆ",
+     "hi": "धारा 99(1)(b),(d) पुत्रवधू"
+    },
+    {
+     "en": "s. 99(1)(c) minor child",
+     "kn": "ಸೆ. 99(1)(c) ಅಪ್ರಾಪ್ತ ಮಗು",
+     "hi": "धारा 99(1)(c) अवयस्क संतान"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Spouse's salary: qualified or not?",
+    "kn": "ಸಂಗಾತಿ ವೇತನ: ಅರ್ಹತೆ ಇದೆಯೇ?",
+    "hi": "जीवनसाथी का वेतन: योग्य या नहीं?"
+   },
+   "say": {
+    "en": "Mr. A holds twenty-five percent of a company where Mrs. A earns two lakh eighty-five thousand. If she has no qualification for the job, her salary is added to Mr. A. If she is qualified and earns because of it, she keeps it.",
+    "kn": "ಶ್ರೀ A ಗೆ ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ ಷೇರಿರುವ ಕಂಪನಿಯಲ್ಲಿ ಶ್ರೀಮತಿ A ಎರಡು ಲಕ್ಷ ಎಂಬತ್ತೈದು ಸಾವಿರ ಗಳಿಸುತ್ತಾರೆ. ಅರ್ಹತೆ ಇಲ್ಲದಿದ್ದರೆ ವೇತನ ಶ್ರೀ A ಗೆ. ಅರ್ಹತೆಯಿಂದ ಗಳಿಸಿದರೆ ಅವರದ್ದೇ.",
+    "hi": "श्री A की पच्चीस प्रतिशत हिस्सेदारी वाली कंपनी में श्रीमती A दो लाख पचासी हज़ार कमाती हैं। योग्यता न हो तो वेतन श्री A में जुड़ता है। योग्य हों और उसी से कमाएँ तो उन्हीं का।"
+   },
+   "left": {
+    "h": {
+     "en": "Not qualified",
+     "kn": "ಅರ್ಹತೆ ಇಲ್ಲ",
+     "hi": "योग्य नहीं"
+    },
+    "p": {
+     "en": "Clubbed: Mr. A ₹9,85,000",
+     "kn": "ಸೇರ್ಪಡೆ: ಶ್ರೀ A ₹9,85,000",
+     "hi": "समाविष्ट: श्री A ₹9,85,000"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Qualified",
+     "kn": "ಅರ್ಹತೆ ಇದೆ",
+     "hi": "योग्य"
+    },
+    "p": {
+     "en": "Not clubbed: Mrs. A ₹6,85,000",
+     "kn": "ಸೇರ್ಪಡೆಯಿಲ್ಲ: ಶ್ರೀಮತಿ A ₹6,85,000",
+     "hi": "समाविष्ट नहीं: श्रीमती A ₹6,85,000"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Gift invested in business: A = B × C ÷ D",
+    "kn": "ವ್ಯವಹಾರದಲ್ಲಿ ಉಡುಗೊರೆ: A = B × C ÷ D",
+    "hi": "व्यवसाय में उपहार: A = B × C ÷ D"
+   },
+   "say": {
+    "en": "Rani's husband gave her two lakh, which she put in her business. On the first day of the tax year her capital is six lakh fifty thousand. Profit is three lakh ninety thousand. Only the gifted share, one lakh twenty thousand, goes to her husband.",
+    "kn": "ರಾಣಿಯ ಪತಿ ಎರಡು ಲಕ್ಷ ಕೊಟ್ಟರು, ಅವಳು ವ್ಯವಹಾರದಲ್ಲಿ ಹೂಡಿದಳು. ತೆರಿಗೆ ವರ್ಷದ ಮೊದಲ ದಿನ ಬಂಡವಾಳ ಆರು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಲಾಭ ಮೂರು ಲಕ್ಷ ತೊಂಬತ್ತು ಸಾವಿರ. ಉಡುಗೊರೆ ಪಾಲು, ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತು ಸಾವಿರ ಮಾತ್ರ ಪತಿಗೆ.",
+    "hi": "रानी के पति ने उसे दो लाख दिए, जो उसने व्यवसाय में लगाए। कर वर्ष के पहले दिन पूंजी छह लाख पचास हज़ार। लाभ तीन लाख नब्बे हज़ार। केवल उपहार का हिस्सा, एक लाख बीस हज़ार, पति के पास।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "B = profit",
+      "kn": "B = ಲಾಭ",
+      "hi": "B = लाभ"
+     },
+     "v": {
+      "en": "₹3,90,000",
+      "kn": "₹3,90,000",
+      "hi": "₹3,90,000"
+     }
+    },
+    {
+     "l": {
+      "en": "C = gift invested (on 1 April)",
+      "kn": "C = ಹೂಡಿದ ಉಡುಗೊರೆ (1 ಏಪ್ರಿಲ್)",
+      "hi": "C = निवेशित उपहार (1 अप्रैल)"
+     },
+     "v": {
+      "en": "₹2,00,000",
+      "kn": "₹2,00,000",
+      "hi": "₹2,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "D = total capital (on 1 April)",
+      "kn": "D = ಒಟ್ಟು ಬಂಡವಾಳ (1 ಏಪ್ರಿಲ್)",
+      "hi": "D = कुल पूंजी (1 अप्रैल)"
+     },
+     "v": {
+      "en": "₹6,50,000",
+      "kn": "₹6,50,000",
+      "hi": "₹6,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Whole profit to husband (wrong)",
+      "kn": "ಪೂರ್ತಿ ಲಾಭ ಪತಿಗೆ (ತಪ್ಪು)",
+      "hi": "पूरा लाभ पति को (गलत)"
+     },
+     "v": {
+      "en": "₹3,90,000",
+      "kn": "₹3,90,000",
+      "hi": "₹3,90,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Clubbed with husband",
+      "kn": "ಪತಿಗೆ ಸೇರ್ಪಡೆ",
+      "hi": "पति के साथ समाविष्ट"
+     },
+     "v": {
+      "en": "₹1,20,000",
+      "kn": "₹1,20,000",
+      "hi": "₹1,20,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Minor child: clubbed or not?",
+    "kn": "ಅಪ್ರಾಪ್ತ ಮಗು: ಸೇರ್ಪಡೆಯೇ?",
+    "hi": "अवयस्क संतान: समाविष्ट या नहीं?"
+   },
+   "say": {
+    "en": "Dance, sports or a singing prize uses the child's skill, so the child pays. A child with a disability pays on all income. But interest, lottery and gifts from strangers go to the parent with the higher income, less one thousand five hundred rupees per child outside the default regime.",
+    "kn": "ನೃತ್ಯ, ಕ್ರೀಡೆ, ಗಾಯನ ಬಹುಮಾನ ಕೌಶಲ್ಯದ್ದು, ಮಗುವೇ ತೆರಿಗೆ ಕೊಡುತ್ತದೆ. ಅಂಗವಿಕಲ ಮಗುವಿನ ಎಲ್ಲಾ ಆದಾಯ ಅದರದ್ದೇ. ಆದರೆ ಬಡ್ಡಿ, ಲಾಟರಿ, ಅಪರಿಚಿತರ ಉಡುಗೊರೆ ಹೆಚ್ಚು ಆದಾಯದ ಪೋಷಕರಿಗೆ, ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿ ಹೊರಗೆ ಪ್ರತಿ ಮಗುವಿಗೆ ಒಂದು ಸಾವಿರದ ಐನೂರು ಕಳೆದು.",
+    "hi": "नृत्य, खेल या गायन पुरस्कार में संतान का कौशल है, अतः संतान कर देती है। निःशक्त संतान अपनी सारी आय पर कर देती है। पर ब्याज, लॉटरी और अजनबियों के उपहार अधिक आय वाले माता-पिता को, डिफ़ॉल्ट व्यवस्था के बाहर प्रति संतान पंद्रह सौ रुपये घटाकर।"
+   },
+   "items": [
+    {
+     "k": "✓",
+     "l": {
+      "en": "Skill or manual work: child pays",
+      "kn": "ಕೌಶಲ್ಯ/ದೈಹಿಕ ಕೆಲಸ: ಮಗು",
+      "hi": "कौशल या शारीरिक कार्य: संतान"
+     }
+    },
+    {
+     "k": "♿",
+     "l": {
+      "en": "s. 154 disability: child pays",
+      "kn": "ಸೆ. 154 ಅಂಗವೈಕಲ್ಯ: ಮಗು",
+      "hi": "धारा 154 निःशक्तता: संतान"
+     }
+    },
+    {
+     "k": "↗",
+     "l": {
+      "en": "Interest, lottery, gifts: higher-income parent",
+      "kn": "ಬಡ್ಡಿ, ಲಾಟರಿ, ಉಡುಗೊರೆ: ಹೆಚ್ಚು ಆದಾಯದ ಪೋಷಕ",
+      "hi": "ब्याज, लॉटरी, उपहार: अधिक आय वाले माता/पिता"
+     }
+    },
+    {
+     "k": "₹",
+     "l": {
+      "en": "₹1,500 per child (outside default regime)",
+      "kn": "ಪ್ರತಿ ಮಗುವಿಗೆ ₹1,500 (ಡೀಫಾಲ್ಟ್ ಹೊರಗೆ)",
+      "hi": "प्रति संतान ₹1,500 (डिफ़ॉल्ट के बाहर)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Sharma's four children",
+    "kn": "ಶ್ರೀ ಶರ್ಮಾ ಅವರ ನಾಲ್ಕು ಮಕ್ಕಳು",
+    "hi": "श्री शर्मा की चार संतानें"
+   },
+   "say": {
+    "en": "One daughter has a disability, so her four thousand five hundred stays with her. The other daughter's nine thousand and the sons' ten thousand five hundred are clubbed, less one thousand five hundred for each of the three children. Total clubbed: fifteen thousand.",
+    "kn": "ಒಬ್ಬ ಮಗಳು ಅಂಗವಿಕಲೆ, ಅವಳ ನಾಲ್ಕು ಸಾವಿರದ ಐನೂರು ಅವಳದ್ದೇ. ಇನ್ನೊಬ್ಬ ಮಗಳ ಒಂಬತ್ತು ಸಾವಿರ ಮತ್ತು ಗಂಡುಮಕ್ಕಳ ಹತ್ತು ಸಾವಿರದ ಐನೂರು ಸೇರ್ಪಡೆ, ಮೂವರಿಗೆ ತಲಾ ಒಂದು ಸಾವಿರದ ಐನೂರು ಕಳೆದು. ಒಟ್ಟು ಹದಿನೈದು ಸಾವಿರ.",
+    "hi": "एक पुत्री निःशक्त है, अतः उसके चार हज़ार पाँच सौ उसी के। दूसरी पुत्री के नौ हज़ार और पुत्रों के दस हज़ार पाँच सौ समाविष्ट, तीनों हेतु पंद्रह सौ प्रत्येक घटाकर। कुल समाविष्ट: पंद्रह हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Daughter 9,000 − 1,500",
+      "kn": "ಮಗಳು 9,000 − 1,500",
+      "hi": "पुत्री 9,000 − 1,500"
+     },
+     "v": {
+      "en": "₹7,500",
+      "kn": "₹7,500",
+      "hi": "₹7,500"
+     }
+    },
+    {
+     "l": {
+      "en": "Disabled daughter 4,500",
+      "kn": "ಅಂಗವಿಕಲ ಮಗಳು 4,500",
+      "hi": "निःशक्त पुत्री 4,500"
+     },
+     "v": {
+      "en": "₹4,500",
+      "kn": "₹4,500",
+      "hi": "₹4,500"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Sons (6,200 + 4,300) − 3,000",
+      "kn": "ಗಂಡುಮಕ್ಕಳು (6,200 + 4,300) − 3,000",
+      "hi": "पुत्र (6,200 + 4,300) − 3,000"
+     },
+     "v": {
+      "en": "₹7,500",
+      "kn": "₹7,500",
+      "hi": "₹7,500"
+     }
+    },
+    {
+     "l": {
+      "en": "Clubbed with Mr. Sharma",
+      "kn": "ಶ್ರೀ ಶರ್ಮಾಗೆ ಸೇರ್ಪಡೆ",
+      "hi": "श्री शर्मा के साथ समाविष्ट"
+     },
+     "v": {
+      "en": "₹15,000",
+      "kn": "₹15,000",
+      "hi": "₹15,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Nishant's gift: follow the money",
+    "kn": "ನಿಶಾಂತ್ ಉಡುಗೊರೆ: ಹಣದ ದಾರಿ",
+    "hi": "निशांत का उपहार: धन का मार्ग"
+   },
+   "say": {
+    "en": "Nishant gives Nisha ten lakh. Interest from lending it is clubbed with Nishant. The business loss is clubbed too, because income includes loss. But the gain from shares bought with that interest is accretion, so Nisha pays tax on it.",
+    "kn": "ನಿಶಾಂತ್ ನಿಶಾಗೆ ಹತ್ತು ಲಕ್ಷ ಕೊಡುತ್ತಾರೆ. ಅದನ್ನು ಸಾಲ ಕೊಟ್ಟ ಬಡ್ಡಿ ನಿಶಾಂತ್‌ಗೆ. ವ್ಯವಹಾರ ನಷ್ಟವೂ ಅವರಿಗೆ, ಏಕೆಂದರೆ ಆದಾಯದಲ್ಲಿ ನಷ್ಟ ಸೇರಿದೆ. ಆದರೆ ಆ ಬಡ್ಡಿಯಿಂದ ಕೊಂಡ ಷೇರಿನ ಲಾಭ ವೃದ್ಧಿ, ನಿಶಾ ತೆರಿಗೆ ಕೊಡುತ್ತಾಳೆ.",
+    "hi": "निशांत निशा को दस लाख देते हैं। उसे उधार देने का ब्याज निशांत के साथ समाविष्ट। व्यवसाय हानि भी, क्योंकि आय में हानि शामिल है। पर उस ब्याज से खरीदे अंशों का लाभ अभिवृद्धि है, अतः निशा उस पर कर देती है।"
+   },
+   "items": [
+    {
+     "y": "Gift",
+     "l": {
+      "en": "₹10 lakh to wife",
+      "kn": "ಪತ್ನಿಗೆ ₹10 ಲಕ್ಷ",
+      "hi": "पत्नी को ₹10 लाख"
+     }
+    },
+    {
+     "y": "Interest",
+     "l": {
+      "en": "₹50,000: clubbed with Nishant",
+      "kn": "₹50,000: ನಿಶಾಂತ್‌ಗೆ",
+      "hi": "₹50,000: निशांत के साथ"
+     }
+    },
+    {
+     "y": "Loss",
+     "l": {
+      "en": "₹15,000 business loss: clubbed",
+      "kn": "₹15,000 ವ್ಯವಹಾರ ನಷ್ಟ: ಸೇರ್ಪಡೆ",
+      "hi": "₹15,000 व्यवसाय हानि: समाविष्ट"
+     }
+    },
+    {
+     "y": "Accretion",
+     "l": {
+      "en": "₹25,000 STCG: Nisha's own",
+      "kn": "₹25,000 STCG: ನಿಶಾದ್ದೇ",
+      "hi": "₹25,000 STCG: निशा की अपनी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Traps to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಬಲೆಗಳು",
+    "hi": "याद रखने के जाल"
+   },
+   "say": {
+    "en": "A house gifted to your spouse is taxed in your hands as deemed owner. A gift before marriage is never clubbed. A gift to an adult son is not clubbed. A genuine loan is not clubbed. Cross gifts between brothers are looked through.",
+    "kn": "ಸಂಗಾತಿಗೆ ಕೊಟ್ಟ ಮನೆ ಮಾನ್ಯ ಮಾಲೀಕರಾಗಿ ನಿಮ್ಮ ಕೈಯಲ್ಲಿ. ಮದುವೆಗೆ ಮೊದಲಿನ ಉಡುಗೊರೆ ಎಂದಿಗೂ ಸೇರ್ಪಡೆಯಾಗದು. ವಯಸ್ಕ ಮಗನಿಗೆ ಉಡುಗೊರೆ ಸೇರ್ಪಡೆಯಿಲ್ಲ. ನೈಜ ಸಾಲ ಸೇರ್ಪಡೆಯಿಲ್ಲ. ಸೋದರರ ಪರಸ್ಪರ ಉಡುಗೊರೆಯ ಒಳನೋಟ ನೋಡಲಾಗುತ್ತದೆ.",
+    "hi": "जीवनसाथी को उपहार में मकान आपके हाथों माने हुए स्वामी के रूप में कर योग्य। विवाह से पहले का उपहार कभी समाविष्ट नहीं। वयस्क पुत्र को उपहार समाविष्ट नहीं। वास्तविक ऋण समाविष्ट नहीं। भाइयों के बीच प्रति-उपहार के पार देखा जाता है।"
+   },
+   "items": [
+    {
+     "k": "🏠",
+     "l": {
+      "en": "House to spouse: s. 25(a) deemed owner",
+      "kn": "ಸಂಗಾತಿಗೆ ಮನೆ: ಸೆ. 25(a) ಮಾನ್ಯ ಮಾಲೀಕ",
+      "hi": "जीवनसाथी को मकान: धारा 25(a) माने हुए स्वामी"
+     }
+    },
+    {
+     "k": "💍",
+     "l": {
+      "en": "Gift before marriage: never clubbed",
+      "kn": "ಮದುವೆ ಮೊದಲ ಉಡುಗೊರೆ: ಸೇರ್ಪಡೆಯಿಲ್ಲ",
+      "hi": "विवाह से पहले उपहार: कभी नहीं"
+     }
+    },
+    {
+     "k": "⇄",
+     "l": {
+      "en": "Cross transfers: looked through",
+      "kn": "ಪರಸ್ಪರ ವರ್ಗಾವಣೆ: ಒಳನೋಟ",
+      "hi": "प्रति-अंतरण: पार देखा जाता है"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Adult son or genuine loan: no clubbing",
+      "kn": "ವಯಸ್ಕ ಮಗ ಅಥವಾ ನೈಜ ಸಾಲ: ಸೇರ್ಪಡೆಯಿಲ್ಲ",
+      "hi": "वयस्क पुत्र या वास्तविक ऋण: समावेशन नहीं"
+     }
+    }
+   ]
+  }
+ ]
+}

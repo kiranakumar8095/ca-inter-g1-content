@@ -1,6 +1,6 @@
 {
 "files": {
-"chapters.json": "3909b458ba43d30d",
+"chapters.json": "d4afd03e206dcaf0",
 "index.html": "47cb7d175da20972",
 "lessons/p1-01.json": "801efb33158e7139",
 "lessons/p1-02.json": "71ad9671f7b716e7",
@@ -17,6 +17,7 @@
 "lessons/p1-13.json": "edf4f7e8bdac2250",
 "lessons/p1-14.json": "c02923bb2c4c58e9",
 "lessons/p1-15.json": "32c48edf1a94f0a6",
+"lessons/p1-16.json": "d4be4762f0316d57",
 "lessons/p2-01.json": "7a63fb8278f3d95a",
 "lessons/p2-02.json": "be737ea86d53cb98",
 "lessons/p2-03.json": "33d638360b9971fe",
@@ -29,6 +30,7 @@
 "lessons/p3a-05.json": "def70c547bb37bd7",
 "lessons/p3a-06.json": "1230537b7823653e",
 "lessons/p3a-07.json": "b3be4dc11d140e8f",
+"lessons/p3a-08.json": "1e7ea58e4341733c",
 "notes/p1-01.hi.json": "b84d920f6bc78f7d",
 "notes/p1-01.json": "a271e7ffb0d43fe5",
 "notes/p1-01.kn.json": "8b856e7e9b8c3069",
@@ -74,6 +76,9 @@
 "notes/p1-15.hi.json": "e1f320e0246b64df",
 "notes/p1-15.json": "3b861ee76750ca85",
 "notes/p1-15.kn.json": "4c152d670baabde7",
+"notes/p1-16.hi.json": "b054a0d20dad06f6",
+"notes/p1-16.json": "9bf867f48389a63b",
+"notes/p1-16.kn.json": "7aa0dd29388f8523",
 "notes/p2-01.hi.json": "f12a637826c65113",
 "notes/p2-01.json": "3cf22babef55dbae",
 "notes/p2-01.kn.json": "26200e928ae9b68d",
@@ -110,6 +115,9 @@
 "notes/p3a-07.hi.json": "4850bacf99ab823d",
 "notes/p3a-07.json": "91a1339008cc6363",
 "notes/p3a-07.kn.json": "d62d091a175b99f4",
+"notes/p3a-08.hi.json": "e01be61b95e0414b",
+"notes/p3a-08.json": "62762c214422bf79",
+"notes/p3a-08.kn.json": "31200a36fd67725c",
 "print/p1-01-en.pdf": "6c57296b563d885b",
 "print/p1-01-hi.pdf": "b91ec058529bd834",
 "print/p1-01-kn.pdf": "b7af7c536d5c9f3b",
@@ -155,6 +163,9 @@
 "print/p1-15-en.pdf": "9890dcc2b6f4570c",
 "print/p1-15-hi.pdf": "57eccb82df8646cd",
 "print/p1-15-kn.pdf": "eab8aaac2e0d5d68",
+"print/p1-16-en.pdf": "9016142c6e3d9368",
+"print/p1-16-hi.pdf": "3eebeeb9f5c9c353",
+"print/p1-16-kn.pdf": "ad84c8b89210ffce",
 "print/p2-01-en.pdf": "9d9d35ff96297408",
 "print/p2-01-hi.pdf": "992029869f44e09a",
 "print/p2-01-kn.pdf": "8de25fe426cd083d",
@@ -190,7 +201,10 @@
 "print/p3a-06-kn.pdf": "0bf9f6b7f1e11793",
 "print/p3a-07-en.pdf": "3e5489c4d3a84679",
 "print/p3a-07-hi.pdf": "75f685a790dc65fa",
-"print/p3a-07-kn.pdf": "c1258515edac7265"
+"print/p3a-07-kn.pdf": "c1258515edac7265",
+"print/p3a-08-en.pdf": "225555cadd9fe6ad",
+"print/p3a-08-hi.pdf": "3b9a1847d32c5448",
+"print/p3a-08-kn.pdf": "79e64407625e01c7"
 },
-"v": 1797105171
+"v": 1797191846
 }

@@ -1,0 +1,369 @@
+{
+ "id": "p1-16",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Is it an intangible asset?",
+    "kn": "ಇದು ಅಸ್ಪರ್ಶ ಆಸ್ತಿಯೇ?",
+    "hi": "क्या यह अमूर्त आस्ति है?"
+   },
+   "say": {
+    "en": "Check three things in the definition: can you identify it, do you control it, will it bring future benefits? Then two recognition tests: are the benefits probable, and can the cost be measured reliably? Pass all, and record it at cost.",
+    "kn": "ವ್ಯಾಖ್ಯೆಯಲ್ಲಿ ಮೂರು ಪರಿಶೀಲಿಸಿ: ಗುರುತಿಸಬಹುದೇ, ನಿಯಂತ್ರಣ ಇದೆಯೇ, ಭವಿಷ್ಯದ ಲಾಭ ತರುತ್ತದೆಯೇ? ನಂತರ ಎರಡು ಪರೀಕ್ಷೆ: ಲಾಭ ಸಂಭವನೀಯವೇ, ವೆಚ್ಚ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಅಳೆಯಬಹುದೇ? ಎಲ್ಲಾ ಪಾಸಾದರೆ ವೆಚ್ಚದಲ್ಲಿ ದಾಖಲಿಸಿ.",
+    "hi": "परिभाषा में तीन बातें जाँचें: क्या पहचान सकते हैं, क्या नियंत्रण है, क्या भावी लाभ देगी? फिर दो मान्यता परीक्षण: क्या लाभ संभावित हैं, क्या लागत विश्वसनीय रूप से मापी जा सकती है? सब पास हों तो लागत पर दर्ज करें।"
+   },
+   "items": [
+    {
+     "en": "Identifiable",
+     "kn": "ಗುರುತಿಸಬಹುದಾದ",
+     "hi": "पहचान योग्य"
+    },
+    {
+     "en": "Controlled",
+     "kn": "ನಿಯಂತ್ರಿತ",
+     "hi": "नियंत्रित"
+    },
+    {
+     "en": "Future benefits",
+     "kn": "ಭವಿಷ್ಯದ ಲಾಭ",
+     "hi": "भावी लाभ"
+    },
+    {
+     "en": "Probable + reliable cost",
+     "kn": "ಸಂಭವನೀಯ + ವಿಶ್ವಾಸಾರ್ಹ ವೆಚ್ಚ",
+     "hi": "संभावित + विश्वसनीय लागत"
+    },
+    {
+     "en": "Record at cost",
+     "kn": "ವೆಚ್ಚದಲ್ಲಿ ದಾಖಲಿಸಿ",
+     "hi": "लागत पर दर्ज"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Research or development?",
+    "kn": "ಸಂಶೋಧನೆಯೇ ಅಭಿವೃದ್ಧಿಯೇ?",
+    "hi": "अनुसंधान या विकास?"
+   },
+   "say": {
+    "en": "Innovatech spends two crore searching for new knowledge. That is research, so it is an expense. It then spends five crore building and testing a prototype after proving all six conditions. That development cost is capitalised.",
+    "kn": "Innovatech ಹೊಸ ಜ್ಞಾನ ಹುಡುಕಲು ಎರಡು ಕೋಟಿ ಖರ್ಚು ಮಾಡುತ್ತದೆ. ಅದು ಸಂಶೋಧನೆ, ಖರ್ಚು. ನಂತರ ಆರೂ ಷರತ್ತು ಸಾಬೀತುಪಡಿಸಿ ಮಾದರಿ ನಿರ್ಮಿಸಿ ಪರೀಕ್ಷಿಸಲು ಐದು ಕೋಟಿ. ಆ ಅಭಿವೃದ್ಧಿ ವೆಚ್ಚ ಬಂಡವಾಳೀಕರಣ.",
+    "hi": "Innovatech नया ज्ञान खोजने में दो करोड़ खर्च करती है। यह अनुसंधान है, अतः व्यय। फिर छह शर्तें सिद्ध कर प्रोटोटाइप बनाने और परखने में पाँच करोड़। वह विकास लागत पूंजीकृत होती है।"
+   },
+   "left": {
+    "h": {
+     "en": "Research ₹2 crore",
+     "kn": "ಸಂಶೋಧನೆ ₹2 ಕೋಟಿ",
+     "hi": "अनुसंधान ₹2 करोड़"
+    },
+    "p": {
+     "en": "Always expense",
+     "kn": "ಯಾವಾಗಲೂ ಖರ್ಚು",
+     "hi": "सदा व्यय"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Development ₹5 crore",
+     "kn": "ಅಭಿವೃದ್ಧಿ ₹5 ಕೋಟಿ",
+     "hi": "विकास ₹5 करोड़"
+    },
+    "p": {
+     "en": "Capitalise if all 6 conditions met",
+     "kn": "ಆರೂ ಷರತ್ತು ಪೂರೈಸಿದರೆ ಬಂಡವಾಳೀಕರಣ",
+     "hi": "सभी 6 शर्तें पूरी हों तो पूंजीकृत"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Never an asset, always an expense",
+    "kn": "ಎಂದಿಗೂ ಆಸ್ತಿಯಲ್ಲ, ಯಾವಾಗಲೂ ಖರ್ಚು",
+    "hi": "कभी आस्ति नहीं, सदा व्यय"
+   },
+   "say": {
+    "en": "Internally generated goodwill, brands and customer lists are never assets. Start-up costs, training, advertising and relocation are always expenses. And once something is expensed, it can never be capitalised later.",
+    "kn": "ಆಂತರಿಕ ಗುಡ್‌ವಿಲ್, ಬ್ರ್ಯಾಂಡ್, ಗ್ರಾಹಕ ಪಟ್ಟಿ ಎಂದಿಗೂ ಆಸ್ತಿಯಲ್ಲ. ಆರಂಭಿಕ ವೆಚ್ಚ, ತರಬೇತಿ, ಜಾಹೀರಾತು, ಸ್ಥಳಾಂತರ ಯಾವಾಗಲೂ ಖರ್ಚು. ಒಮ್ಮೆ ಖರ್ಚು ಮಾಡಿದ್ದನ್ನು ನಂತರ ಬಂಡವಾಳೀಕರಿಸಲಾಗದು.",
+    "hi": "आंतरिक ख्याति, ब्रांड और ग्राहक सूचियाँ कभी आस्ति नहीं। स्टार्ट-अप लागत, प्रशिक्षण, विज्ञापन और स्थानांतरण सदा व्यय। और एक बार व्यय हुआ तो बाद में कभी पूंजीकृत नहीं।"
+   },
+   "items": [
+    {
+     "k": "✗",
+     "l": {
+      "en": "Internal goodwill, brands, customer lists",
+      "kn": "ಆಂತರಿಕ ಗುಡ್‌ವಿಲ್, ಬ್ರ್ಯಾಂಡ್, ಗ್ರಾಹಕ ಪಟ್ಟಿ",
+      "hi": "आंतरिक ख्याति, ब्रांड, ग्राहक सूचियाँ"
+     }
+    },
+    {
+     "k": "₹",
+     "l": {
+      "en": "Start-up, training, advertising, relocation",
+      "kn": "ಆರಂಭಿಕ, ತರಬೇತಿ, ಜಾಹೀರಾತು, ಸ್ಥಳಾಂತರ",
+      "hi": "स्टार्ट-अप, प्रशिक्षण, विज्ञापन, स्थानांतरण"
+     }
+    },
+    {
+     "k": "⟲",
+     "l": {
+      "en": "Past expenses never reinstated",
+      "kn": "ಹಿಂದಿನ ಖರ್ಚು ಮರುಸ್ಥಾಪನೆ ಇಲ್ಲ",
+      "hi": "पिछला व्यय पुनः स्थापित नहीं"
+     }
+    },
+    {
+     "k": "⚖",
+     "l": {
+      "en": "Patent defence fees: expense",
+      "kn": "ಪೇಟೆಂಟ್ ರಕ್ಷಣೆ ಶುಲ್ಕ: ಖರ್ಚು",
+      "hi": "पेटेंट रक्षा शुल्क: व्यय"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Software product: expense or capitalise?",
+    "kn": "ಸಾಫ್ಟ್‌ವೇರ್ ಉತ್ಪನ್ನ: ಖರ್ಚೇ ಬಂಡವಾಳೀಕರಣವೇ?",
+    "hi": "सॉफ़्टवेयर उत्पाद: व्यय या पूंजीकरण?"
+   },
+   "say": {
+    "en": "Design and first coding, ninety thousand, came before technical feasibility, so they are expensed. Later coding, testing and product masters, one lakh five hundred, are capitalised. Packing, sixteen thousand five hundred, is a product cost and is expensed.",
+    "kn": "ವಿನ್ಯಾಸ ಮತ್ತು ಮೊದಲ ಕೋಡಿಂಗ್, ತೊಂಬತ್ತು ಸಾವಿರ, ತಾಂತ್ರಿಕ ಸಾಧ್ಯತೆಗೆ ಮೊದಲು, ಖರ್ಚು. ನಂತರದ ಕೋಡಿಂಗ್, ಪರೀಕ್ಷೆ, ಮಾಸ್ಟರ್, ಒಂದು ಲಕ್ಷ ಐನೂರು, ಬಂಡವಾಳೀಕರಣ. ಪ್ಯಾಕಿಂಗ್, ಹದಿನಾರು ಸಾವಿರದ ಐನೂರು, ಖರ್ಚು.",
+    "hi": "डिज़ाइन और पहली कोडिंग, नब्बे हज़ार, तकनीकी व्यवहार्यता से पहले, अतः व्यय। बाद की कोडिंग, परीक्षण और उत्पाद मास्टर, एक लाख पाँच सौ, पूंजीकृत। पैकिंग, सोलह हज़ार पाँच सौ, उत्पाद लागत, व्यय।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Design 50,000 + coding/testing 40,000",
+      "kn": "ವಿನ್ಯಾಸ 50,000 + ಕೋಡಿಂಗ್/ಪರೀಕ್ಷೆ 40,000",
+      "hi": "डिज़ाइन 50,000 + कोडिंग/परीक्षण 40,000"
+     },
+     "v": {
+      "en": "₹90,000",
+      "kn": "₹90,000",
+      "hi": "₹90,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Coding 63,000 + testing 18,000 + masters 19,500",
+      "kn": "ಕೋಡಿಂಗ್ 63,000 + ಪರೀಕ್ಷೆ 18,000 + ಮಾಸ್ಟರ್ 19,500",
+      "hi": "कोडिंग 63,000 + परीक्षण 18,000 + मास्टर 19,500"
+     },
+     "v": {
+      "en": "₹1,00,500",
+      "kn": "₹1,00,500",
+      "hi": "₹1,00,500"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Packing 1,500 units",
+      "kn": "1,500 ಘಟಕ ಪ್ಯಾಕಿಂಗ್",
+      "hi": "1,500 इकाइयों की पैकिंग"
+     },
+     "v": {
+      "en": "₹16,500",
+      "kn": "₹16,500",
+      "hi": "₹16,500"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Amortise in the pattern of benefits",
+    "kn": "ಲಾಭದ ಮಾದರಿಯಲ್ಲಿ ಭೋಗ್ಯ",
+    "hi": "लाभ पैटर्न में परिशोधन"
+   },
+   "say": {
+    "en": "Hexa capitalised five lakh. Sales are expected fifty, thirty-five and fifteen percent over three years, so amortisation follows that pattern: two lakh fifty thousand, one lakh seventy-five thousand, and seventy-five thousand.",
+    "kn": "Hexa ಐದು ಲಕ್ಷ ಬಂಡವಾಳೀಕರಿಸಿದೆ. ಮೂರು ವರ್ಷದಲ್ಲಿ ಮಾರಾಟ ಐವತ್ತು, ಮೂವತ್ತೈದು, ಹದಿನೈದು ಶೇಕಡಾ; ಭೋಗ್ಯ ಅದೇ ಮಾದರಿ: ಎರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಒಂದು ಲಕ್ಷ ಎಪ್ಪತ್ತೈದು ಸಾವಿರ, ಎಪ್ಪತ್ತೈದು ಸಾವಿರ.",
+    "hi": "Hexa ने पाँच लाख पूंजीकृत किए। तीन वर्षों में बिक्री पचास, पैंतीस और पंद्रह प्रतिशत अपेक्षित, अतः परिशोधन उसी पैटर्न में: दो लाख पचास हज़ार, एक लाख पचहत्तर हज़ार, और पचहत्तर हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Year 1: 5,00,000 × 50%",
+      "kn": "ವರ್ಷ 1: 5,00,000 × 50%",
+      "hi": "वर्ष 1: 5,00,000 × 50%"
+     },
+     "v": {
+      "en": "₹2,50,000",
+      "kn": "₹2,50,000",
+      "hi": "₹2,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Year 2: 5,00,000 × 35%",
+      "kn": "ವರ್ಷ 2: 5,00,000 × 35%",
+      "hi": "वर्ष 2: 5,00,000 × 35%"
+     },
+     "v": {
+      "en": "₹1,75,000",
+      "kn": "₹1,75,000",
+      "hi": "₹1,75,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Equal 1/3 (wrong here)",
+      "kn": "ಸಮಾನ 1/3 (ಇಲ್ಲಿ ತಪ್ಪು)",
+      "hi": "समान 1/3 (यहाँ गलत)"
+     },
+     "v": {
+      "en": "₹1,66,667",
+      "kn": "₹1,66,667",
+      "hi": "₹1,66,667"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Year 3: 5,00,000 × 15%",
+      "kn": "ವರ್ಷ 3: 5,00,000 × 15%",
+      "hi": "वर्ष 3: 5,00,000 × 15%"
+     },
+     "v": {
+      "en": "₹75,000",
+      "kn": "₹75,000",
+      "hi": "₹75,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Life of an intangible asset",
+    "kn": "ಅಸ್ಪರ್ಶ ಆಸ್ತಿಯ ಜೀವನ",
+    "hi": "अमूर्त आस्ति का जीवन"
+   },
+   "say": {
+    "en": "Recognise at cost. Start amortising when it is available for use. Presume a life of up to ten years unless there is strong evidence. Review the period and method every year end. Remove it on disposal, and take the gain or loss to profit and loss.",
+    "kn": "ವೆಚ್ಚದಲ್ಲಿ ಗುರುತಿಸಿ. ಬಳಕೆಗೆ ಲಭ್ಯವಾದಾಗ ಭೋಗ್ಯ ಆರಂಭ. ದೃಢ ಸಾಕ್ಷ್ಯವಿಲ್ಲದಿದ್ದರೆ ಹತ್ತು ವರ್ಷದವರೆಗೆ ಜೀವಿತಾವಧಿ ಊಹೆ. ಪ್ರತಿ ವರ್ಷಾಂತ್ಯ ಅವಧಿ ಮತ್ತು ವಿಧಾನ ಪರಿಶೀಲನೆ. ವಿಲೇವಾರಿಯಲ್ಲಿ ತೆಗೆದುಹಾಕಿ, ಲಾಭ/ನಷ್ಟ ಲಾಭ-ನಷ್ಟಕ್ಕೆ.",
+    "hi": "लागत पर मान्यता दें। उपयोग हेतु उपलब्ध होने पर परिशोधन आरंभ। ठोस प्रमाण न हो तो दस वर्ष तक का जीवन मानें। हर वर्ष अंत अवधि और विधि की समीक्षा। निपटान पर हटाएँ, लाभ या हानि लाभ-हानि में।"
+   },
+   "items": [
+    {
+     "y": "Day 1",
+     "l": {
+      "en": "Recognise at cost",
+      "kn": "ವೆಚ್ಚದಲ್ಲಿ ಗುರುತಿಸಿ",
+      "hi": "लागत पर मान्यता"
+     }
+    },
+    {
+     "y": "Use",
+     "l": {
+      "en": "Amortisation starts",
+      "kn": "ಭೋಗ್ಯ ಆರಂಭ",
+      "hi": "परिशोधन आरंभ"
+     }
+    },
+    {
+     "y": "≤10 yrs",
+     "l": {
+      "en": "Rebuttable presumption",
+      "kn": "ಖಂಡಿಸಬಹುದಾದ ಊಹೆ",
+      "hi": "खंडनीय उपधारणा"
+     }
+    },
+    {
+     "y": "Year end",
+     "l": {
+      "en": "Review period and method",
+      "kn": "ಅವಧಿ, ವಿಧಾನ ಪರಿಶೀಲನೆ",
+      "hi": "अवधि और विधि की समीक्षा"
+     }
+    },
+    {
+     "y": "Exit",
+     "l": {
+      "en": "Derecognise: proceeds − carrying amount",
+      "kn": "ತೆಗೆದುಹಾಕಿ: ಆದಾಯ − ಪುಸ್ತಕ ಮೊತ್ತ",
+      "hi": "अमान्य करें: प्राप्ति − अग्रणीत राशि"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Missed amortisation: the know-how entry",
+    "kn": "ಬಿಟ್ಟ ಭೋಗ್ಯ: know-how ನಮೂದು",
+    "hi": "छूटा परिशोधन: know-how प्रविष्टि"
+   },
+   "say": {
+    "en": "Know-how cost twenty lakh with a ten-year life from 20X1, but nothing was amortised until 20X8. Seven years are due: twelve lakh for six past years as a prior period item, and two lakh for the current year.",
+    "kn": "Know-how ಇಪ್ಪತ್ತು ಲಕ್ಷ, 20X1 ರಿಂದ ಹತ್ತು ವರ್ಷ; ಆದರೆ 20X8 ರವರೆಗೆ ಭೋಗ್ಯವಿಲ್ಲ. ಏಳು ವರ್ಷ ಬಾಕಿ: ಹಿಂದಿನ ಆರು ವರ್ಷಕ್ಕೆ ಹನ್ನೆರಡು ಲಕ್ಷ ಹಿಂದಿನ ಅವಧಿ ಅಂಶ, ಈ ವರ್ಷಕ್ಕೆ ಎರಡು ಲಕ್ಷ.",
+    "hi": "Know-how की लागत बीस लाख, 20X1 से दस वर्ष का जीवन, पर 20X8 तक परिशोधन नहीं। सात वर्ष बकाया: पिछले छह वर्षों के बारह लाख पूर्व अवधि मद, और चालू वर्ष के दो लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Annual amortisation 20,00,000 ÷ 10",
+      "kn": "ವಾರ್ಷಿಕ ಭೋಗ್ಯ 20,00,000 ÷ 10",
+      "hi": "वार्षिक परिशोधन 20,00,000 ÷ 10"
+     },
+     "v": {
+      "en": "₹2,00,000",
+      "kn": "₹2,00,000",
+      "hi": "₹2,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Prior period (6 years) to P&L",
+      "kn": "ಹಿಂದಿನ ಅವಧಿ (6 ವರ್ಷ) ಲಾಭ-ನಷ್ಟಕ್ಕೆ",
+      "hi": "पूर्व अवधि (6 वर्ष) लाभ-हानि में"
+     },
+     "v": {
+      "en": "₹12,00,000",
+      "kn": "₹12,00,000",
+      "hi": "₹12,00,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Current year amortisation",
+      "kn": "ಈ ವರ್ಷದ ಭೋಗ್ಯ",
+      "hi": "चालू वर्ष परिशोधन"
+     },
+     "v": {
+      "en": "₹2,00,000",
+      "kn": "₹2,00,000",
+      "hi": "₹2,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Credit Know-how A/c",
+      "kn": "Know-how ಖಾತೆಗೆ ಜಮಾ",
+      "hi": "Know-how खाते में जमा"
+     },
+     "v": {
+      "en": "₹14,00,000",
+      "kn": "₹14,00,000",
+      "hi": "₹14,00,000"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}
