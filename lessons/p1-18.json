@@ -1,0 +1,366 @@
+{
+ "id": "p1-18",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Four types of employee benefits",
+    "kn": "ನೌಕರ ಸೌಲಭ್ಯದ ನಾಲ್ಕು ವಿಧ",
+    "hi": "कर्मचारी लाभों के चार प्रकार"
+   },
+   "say": {
+    "en": "Every benefit fits one box. Short-term: salary, leave and bonus within twelve months. Post-employment: gratuity and pension. Other long-term: sabbatical and long-service leave. Termination: VRS and retrenchment pay.",
+    "kn": "ಪ್ರತಿ ಸೌಲಭ್ಯ ಒಂದು ಪೆಟ್ಟಿಗೆಗೆ. ಅಲ್ಪಾವಧಿ: ಹನ್ನೆರಡು ತಿಂಗಳೊಳಗಿನ ಸಂಬಳ, ರಜೆ, ಬೋನಸ್. ಸೇವಾ ನಂತರ: ಗ್ರಾಚ್ಯುಯಿಟಿ, ಪಿಂಚಣಿ. ಇತರ ದೀರ್ಘಾವಧಿ: ಸಬ್ಬಾಟಿಕಲ್, ದೀರ್ಘ ಸೇವಾ ರಜೆ. ಸೇವಾ ಮುಕ್ತಾಯ: VRS, ಕಡಿತ ಪರಿಹಾರ.",
+    "hi": "हर लाभ एक डिब्बे में आता है। अल्पकालिक: बारह माह में वेतन, अवकाश और बोनस। सेवा-पश्चात: ग्रेच्युटी और पेंशन। अन्य दीर्घकालिक: सबैटिकल और दीर्घ सेवा अवकाश। सेवा समाप्ति: VRS और छंटनी मुआवज़ा।"
+   },
+   "items": [
+    {
+     "k": "₹",
+     "l": {
+      "en": "Short-term: salary, leave, bonus",
+      "kn": "ಅಲ್ಪಾವಧಿ: ಸಂಬಳ, ರಜೆ, ಬೋನಸ್",
+      "hi": "अल्पकालिक: वेतन, अवकाश, बोनस"
+     }
+    },
+    {
+     "k": "⌛",
+     "l": {
+      "en": "Post-employment: gratuity, pension",
+      "kn": "ಸೇವಾ ನಂತರ: ಗ್ರಾಚ್ಯುಯಿಟಿ, ಪಿಂಚಣಿ",
+      "hi": "सेवा-पश्चात: ग्रेच्युटी, पेंशन"
+     }
+    },
+    {
+     "k": "✈",
+     "l": {
+      "en": "Other long-term: sabbatical",
+      "kn": "ಇತರ ದೀರ್ಘಾವಧಿ: ಸಬ್ಬಾಟಿಕಲ್",
+      "hi": "अन्य दीर्घकालिक: सबैटिकल"
+     }
+    },
+    {
+     "k": "✂",
+     "l": {
+      "en": "Termination: VRS, retrenchment",
+      "kn": "ಸೇವಾ ಮುಕ್ತಾಯ: VRS, ಕಡಿತ",
+      "hi": "सेवा समाप्ति: VRS, छंटनी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Leave carried forward: how many days to provide?",
+    "kn": "ಮುಂದಕ್ಕೆ ಒಯ್ದ ರಜೆ: ಎಷ್ಟು ದಿನಕ್ಕೆ ಅವಕಾಶ?",
+    "hi": "आगे ले जाया अवकाश: कितने दिनों का प्रावधान?"
+   },
+   "say": {
+    "en": "A hundred employees each get five days of paid leave, which they can carry for one year. Ninety-two will not use more than five days next year, so nothing extra. Eight will take six and a half days, so one and a half extra days each. Provide for twelve days' pay.",
+    "kn": "ನೂರು ನೌಕರರಿಗೆ ತಲಾ ಐದು ದಿನ ವೇತನಸಹಿತ ರಜೆ, ಒಂದು ವರ್ಷ ಮುಂದಕ್ಕೆ. ತೊಂಬತ್ತೆರಡು ಜನ ಮುಂದಿನ ವರ್ಷ ಐದಕ್ಕಿಂತ ಹೆಚ್ಚು ಬಳಸುವುದಿಲ್ಲ, ಹೆಚ್ಚುವರಿ ಇಲ್ಲ. ಎಂಟು ಜನ ಆರೂವರೆ ದಿನ, ತಲಾ ಒಂದೂವರೆ ದಿನ ಹೆಚ್ಚುವರಿ. ಹನ್ನೆರಡು ದಿನದ ವೇತನಕ್ಕೆ ಅವಕಾಶ.",
+    "hi": "सौ कर्मचारियों को पाँच-पाँच दिन सवेतन अवकाश, एक वर्ष आगे ले जा सकते हैं। बानवे अगले वर्ष पाँच से अधिक नहीं लेंगे, अतः कुछ अतिरिक्त नहीं। आठ साढ़े छह दिन लेंगे, अतः प्रत्येक डेढ़ दिन अतिरिक्त। बारह दिनों के वेतन का प्रावधान।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "92 employees: within 5 days",
+      "kn": "92 ನೌಕರರು: 5 ದಿನದೊಳಗೆ",
+      "hi": "92 कर्मचारी: 5 दिन के भीतर"
+     },
+     "v": {
+      "en": "0",
+      "kn": "0",
+      "hi": "0"
+     }
+    },
+    {
+     "l": {
+      "en": "8 employees × 1.5 extra days",
+      "kn": "8 ನೌಕರರು × 1.5 ಹೆಚ್ಚುವರಿ ದಿನ",
+      "hi": "8 कर्मचारी × 1.5 अतिरिक्त दिन"
+     },
+     "v": {
+      "en": "12",
+      "kn": "12",
+      "hi": "12"
+     }
+    },
+    {
+     "l": {
+      "en": "All 500 days (wrong)",
+      "kn": "ಎಲ್ಲಾ 500 ದಿನ (ತಪ್ಪು)",
+      "hi": "सभी 500 दिन (गलत)"
+     },
+     "v": {
+      "en": "500",
+      "kn": "500",
+      "hi": "500"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Liability: days' pay",
+      "kn": "ಹೊಣೆ: ದಿನಗಳ ವೇತನ",
+      "hi": "दायित्व: दिनों का वेतन"
+     },
+     "v": {
+      "en": "12",
+      "kn": "12",
+      "hi": "12"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Who carries the risk?",
+    "kn": "ಅಪಾಯ ಯಾರದು?",
+    "hi": "जोखिम किसका?"
+   },
+   "say": {
+    "en": "In a defined contribution plan like PF, the employer pays its share and is done; if the fund earns less, the employee bears it. In a defined benefit plan like gratuity, the employer has promised the benefit, so any shortfall is the employer's. That is why only the defined benefit plan needs an actuary.",
+    "kn": "PF ನಂತಹ ನಿಗದಿತ ಕೊಡುಗೆ ಯೋಜನೆಯಲ್ಲಿ ಉದ್ಯೋಗದಾತ ತನ್ನ ಪಾಲು ನೀಡಿದರೆ ಮುಗಿಯಿತು; ನಿಧಿ ಕಡಿಮೆ ಗಳಿಸಿದರೆ ನೌಕರ ಭರಿಸುತ್ತಾನೆ. ಗ್ರಾಚ್ಯುಯಿಟಿಯಂತಹ ನಿಗದಿತ ಸೌಲಭ್ಯ ಯೋಜನೆಯಲ್ಲಿ ಉದ್ಯೋಗದಾತ ಭರವಸೆ ನೀಡಿದ್ದಾನೆ, ಕೊರತೆ ಉದ್ಯೋಗದಾತನದು. ಆದ್ದರಿಂದ ನಿಗದಿತ ಸೌಲಭ್ಯ ಯೋಜನೆಗೆ ಮಾತ್ರ ವಿಮಾಗಣಿತಜ್ಞ ಬೇಕು.",
+    "hi": "PF जैसी परिभाषित अंशदान योजना में नियोक्ता अपना हिस्सा देकर मुक्त; कोष कम कमाए तो कर्मचारी वहन करता है। ग्रेच्युटी जैसी परिभाषित लाभ योजना में नियोक्ता ने लाभ का वादा किया है, अतः कोई कमी नियोक्ता की। इसीलिए केवल परिभाषित लाभ योजना को बीमांकक चाहिए।"
+   },
+   "left": {
+    "h": {
+     "en": "DCP (PF)",
+     "kn": "DCP (PF)",
+     "hi": "DCP (PF)"
+    },
+    "p": {
+     "en": "Risk on employee; expense the contribution",
+     "kn": "ಅಪಾಯ ನೌಕರನದು; ಕೊಡುಗೆ ಖರ್ಚು",
+     "hi": "जोखिम कर्मचारी पर; अंशदान व्यय"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "DBP (gratuity, pension)",
+     "kn": "DBP (ಗ್ರಾಚ್ಯುಯಿಟಿ, ಪಿಂಚಣಿ)",
+     "hi": "DBP (ग्रेच्युटी, पेंशन)"
+    },
+    "p": {
+     "en": "Risk on employer; actuarial valuation",
+     "kn": "ಅಪಾಯ ಉದ್ಯೋಗದಾತನದು; ವಿಮಾಗಣಿತ ಮೌಲ್ಯಮಾಪನ",
+     "hi": "जोखिम नियोक्ता पर; बीमांकिक मूल्यांकन"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Defined benefit liability in the balance sheet",
+    "kn": "ಆಸ್ತಿ-ಹೊಣೆ ಪಟ್ಟಿಯಲ್ಲಿ DBP ಹೊಣೆ",
+    "hi": "तुलन-पत्र में परिभाषित लाभ दायित्व"
+   },
+   "say": {
+    "en": "Start with the present value of the obligation, six thousand. Take away past service cost not yet recognised, one hundred eighty, and plan assets at fair value, five thousand one hundred. The liability shown is seven hundred twenty.",
+    "kn": "ಬಾಧ್ಯತೆಯ ಪ್ರಸ್ತುತ ಮೌಲ್ಯ ಆರು ಸಾವಿರದಿಂದ ಆರಂಭಿಸಿ. ಗುರುತಿಸದ ಹಿಂದಿನ ಸೇವಾ ವೆಚ್ಚ ನೂರ ಎಂಬತ್ತು, ಯೋಜನೆ ಆಸ್ತಿ ಐದು ಸಾವಿರದ ನೂರು ಕಳೆಯಿರಿ. ತೋರಿಸುವ ಹೊಣೆ ಏಳು ನೂರ ಇಪ್ಪತ್ತು.",
+    "hi": "दायित्व के वर्तमान मूल्य छह हज़ार से शुरू करें। अमान्य पूर्व सेवा लागत एक सौ अस्सी, और योजना आस्तियाँ पाँच हज़ार एक सौ घटाएँ। दिखाया गया दायित्व सात सौ बीस।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "PV of defined benefit obligation",
+      "kn": "DBO ಪ್ರಸ್ತುತ ಮೌಲ್ಯ",
+      "hi": "DBO का वर्तमान मूल्य"
+     },
+     "v": {
+      "en": "6,000",
+      "kn": "6,000",
+      "hi": "6,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less: unrecognised past service cost",
+      "kn": "ಕಳೆ: ಗುರುತಿಸದ ಹಿಂದಿನ ಸೇವಾ ವೆಚ್ಚ",
+      "hi": "घटा: अमान्य पूर्व सेवा लागत"
+     },
+     "v": {
+      "en": "(180)",
+      "kn": "(180)",
+      "hi": "(180)"
+     }
+    },
+    {
+     "l": {
+      "en": "Less: fair value of plan assets",
+      "kn": "ಕಳೆ: ಯೋಜನೆ ಆಸ್ತಿ ನ್ಯಾಯ ಮೌಲ್ಯ",
+      "hi": "घटा: योजना आस्तियों का उचित मूल्य"
+     },
+     "v": {
+      "en": "(5,100)",
+      "kn": "(5,100)",
+      "hi": "(5,100)"
+     }
+    },
+    {
+     "l": {
+      "en": "Net liability",
+      "kn": "ನಿವ್ವಳ ಹೊಣೆ",
+      "hi": "शुद्ध दायित्व"
+     },
+     "v": {
+      "en": "720",
+      "kn": "720",
+      "hi": "720"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Zeleous: expected vs actual return",
+    "kn": "Zeleous: ನಿರೀಕ್ಷಿತ vs ವಾಸ್ತವ ಆದಾಯ",
+    "hi": "Zeleous: अपेक्षित बनाम वास्तविक प्रतिफल"
+   },
+   "say": {
+    "en": "Expected return is eleven thousand seven hundred fifty. Actual return is closing one lakh fifty thousand, less opening one lakh, less contributions forty-nine thousand, plus benefits paid nineteen thousand: twenty thousand. The extra eight thousand two hundred fifty is an actuarial gain, credited to profit and loss at once.",
+    "kn": "ನಿರೀಕ್ಷಿತ ಆದಾಯ ಹನ್ನೊಂದು ಸಾವಿರದ ಏಳು ನೂರ ಐವತ್ತು. ವಾಸ್ತವ: ಅಂತಿಮ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಕಳೆ ಆರಂಭಿಕ ಒಂದು ಲಕ್ಷ, ಕಳೆ ಕೊಡುಗೆ ನಲವತ್ತೊಂಬತ್ತು ಸಾವಿರ, ಸೇರಿಸಿ ಪಾವತಿ ಹತ್ತೊಂಬತ್ತು ಸಾವಿರ: ಇಪ್ಪತ್ತು ಸಾವಿರ. ಹೆಚ್ಚುವರಿ ಎಂಟು ಸಾವಿರದ ಇನ್ನೂರ ಐವತ್ತು ವಿಮಾಗಣಿತ ಲಾಭ, ತಕ್ಷಣ ಲಾಭ-ನಷ್ಟಕ್ಕೆ.",
+    "hi": "अपेक्षित प्रतिफल ग्यारह हज़ार सात सौ पचास। वास्तविक: अंतिम एक लाख पचास हज़ार, घटा प्रारंभिक एक लाख, घटा अंशदान उनचास हज़ार, जोड़ दिए लाभ उन्नीस हज़ार: बीस हज़ार। अतिरिक्त आठ हज़ार दो सौ पचास बीमांकिक लाभ है, तुरंत लाभ-हानि में जमा।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Expected: 10,250 + 1,500",
+      "kn": "ನಿರೀಕ್ಷಿತ: 10,250 + 1,500",
+      "hi": "अपेक्षित: 10,250 + 1,500"
+     },
+     "v": {
+      "en": "11,750",
+      "kn": "11,750",
+      "hi": "11,750"
+     }
+    },
+    {
+     "l": {
+      "en": "Actual: 1,50,000 − 1,00,000 − 49,000 + 19,000",
+      "kn": "ವಾಸ್ತವ: 1,50,000 − 1,00,000 − 49,000 + 19,000",
+      "hi": "वास्तविक: 1,50,000 − 1,00,000 − 49,000 + 19,000"
+     },
+     "v": {
+      "en": "20,000",
+      "kn": "20,000",
+      "hi": "20,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Actuarial gain to P&L now",
+      "kn": "ವಿಮಾಗಣಿತ ಲಾಭ ಈಗ ಲಾಭ-ನಷ್ಟಕ್ಕೆ",
+      "hi": "बीमांकिक लाभ अभी लाभ-हानि में"
+     },
+     "v": {
+      "en": "8,250",
+      "kn": "8,250",
+      "hi": "8,250"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Roshan: the obligation grows year by year",
+    "kn": "Roshan: ಬಾಧ್ಯತೆ ವರ್ಷದಿಂದ ವರ್ಷಕ್ಕೆ ಬೆಳೆಯುತ್ತದೆ",
+    "hi": "Roshan: दायित्व हर वर्ष बढ़ता है"
+   },
+   "say": {
+    "en": "Final salary is twenty-four lakh, and each year of service earns six lakh of benefit. Under the projected unit credit method, each year's six lakh is discounted at eight percent. Add interest on the opening balance, and the obligation reaches thirty lakh at the end of year five.",
+    "kn": "ಕೊನೆಯ ಸಂಬಳ ಇಪ್ಪತ್ನಾಲ್ಕು ಲಕ್ಷ, ಪ್ರತಿ ಸೇವಾ ವರ್ಷ ಆರು ಲಕ್ಷ ಸೌಲಭ್ಯ. ಯೋಜಿತ ಘಟಕ ಕ್ರೆಡಿಟ್ ವಿಧಾನದಲ್ಲಿ ಪ್ರತಿ ವರ್ಷದ ಆರು ಲಕ್ಷ ಎಂಟು ಶೇಕಡಾದಲ್ಲಿ ರಿಯಾಯಿತಿ. ಆರಂಭಿಕ ಬಾಕಿಯ ಬಡ್ಡಿ ಸೇರಿಸಿ, ಐದನೇ ವರ್ಷಾಂತ್ಯ ಬಾಧ್ಯತೆ ಮೂವತ್ತು ಲಕ್ಷ.",
+    "hi": "अंतिम वेतन चौबीस लाख, और सेवा का हर वर्ष छह लाख का लाभ अर्जित करता है। प्रक्षेपित इकाई क्रेडिट पद्धति में हर वर्ष के छह लाख आठ प्रतिशत पर बट्टाकृत होते हैं। प्रारंभिक शेष पर ब्याज जोड़ें, और पाँचवें वर्ष के अंत में दायित्व तीस लाख हो जाता है।"
+   },
+   "items": [
+    {
+     "y": "Year 1",
+     "l": {
+      "en": "Service cost 4,41,000",
+      "kn": "ಸೇವಾ ವೆಚ್ಚ 4,41,000",
+      "hi": "सेवा लागत 4,41,000"
+     }
+    },
+    {
+     "y": "Year 2",
+     "l": {
+      "en": "4,76,400 + interest 35,280",
+      "kn": "4,76,400 + ಬಡ್ಡಿ 35,280",
+      "hi": "4,76,400 + ब्याज 35,280"
+     }
+    },
+    {
+     "y": "Year 3",
+     "l": {
+      "en": "5,14,200 + interest 76,214",
+      "kn": "5,14,200 + ಬಡ್ಡಿ 76,214",
+      "hi": "5,14,200 + ब्याज 76,214"
+     }
+    },
+    {
+     "y": "Year 4",
+     "l": {
+      "en": "5,55,600 + interest 1,23,447",
+      "kn": "5,55,600 + ಬಡ್ಡಿ 1,23,447",
+      "hi": "5,55,600 + ब्याज 1,23,447"
+     }
+    },
+    {
+     "y": "Year 5",
+     "l": {
+      "en": "6,00,000 + interest 1,77,859 = ₹30 lakh",
+      "kn": "6,00,000 + ಬಡ್ಡಿ 1,77,859 = ₹30 ಲಕ್ಷ",
+      "hi": "6,00,000 + ब्याज 1,77,859 = ₹30 लाख"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "VRS: when and how much to provide",
+    "kn": "VRS: ಯಾವಾಗ, ಎಷ್ಟು ಅವಕಾಶ",
+    "hi": "VRS: कब और कितना प्रावधान"
+   },
+   "say": {
+    "en": "A termination benefit comes from the decision to end employment. Provide when there is a present obligation, an outflow is probable and the amount can be estimated reliably. Measure it on the employees expected to accept, discount it if paid after twelve months, and disclose any uncertainty as a contingent liability.",
+    "kn": "ಸೇವಾ ಮುಕ್ತಾಯ ಸೌಲಭ್ಯ ಉದ್ಯೋಗ ಕೊನೆಗೊಳಿಸುವ ನಿರ್ಧಾರದಿಂದ ಬರುತ್ತದೆ. ಪ್ರಸ್ತುತ ಬಾಧ್ಯತೆ, ಸಂಭವನೀಯ ಹೊರಹರಿವು, ವಿಶ್ವಾಸಾರ್ಹ ಅಂದಾಜು ಇದ್ದಾಗ ಅವಕಾಶ. ಸ್ವೀಕರಿಸುವ ನಿರೀಕ್ಷಿತ ನೌಕರರ ಮೇಲೆ ಅಳೆಯಿರಿ, ಹನ್ನೆರಡು ತಿಂಗಳ ನಂತರ ಪಾವತಿಯಾದರೆ ರಿಯಾಯಿತಿ, ಅನಿಶ್ಚಿತತೆಯನ್ನು ಸಂಭಾವ್ಯ ಹೊಣೆಯಾಗಿ ಪ್ರಕಟಿಸಿ.",
+    "hi": "सेवा समाप्ति लाभ रोज़गार समाप्त करने के निर्णय से आता है। वर्तमान दायित्व, संभावित बहिर्प्रवाह और विश्वसनीय अनुमान हो तब प्रावधान करें। स्वीकार करने वाले अपेक्षित कर्मचारियों पर मापें, बारह माह बाद भुगतान हो तो बट्टाकृत करें, और अनिश्चितता को आकस्मिक दायित्व के रूप में प्रकट करें।"
+   },
+   "items": [
+    {
+     "en": "Present obligation",
+     "kn": "ಪ್ರಸ್ತುತ ಬಾಧ್ಯತೆ",
+     "hi": "वर्तमान दायित्व"
+    },
+    {
+     "en": "Probable outflow",
+     "kn": "ಸಂಭವನೀಯ ಹೊರಹರಿವು",
+     "hi": "संभावित बहिर्प्रवाह"
+    },
+    {
+     "en": "Reliable estimate",
+     "kn": "ವಿಶ್ವಾಸಾರ್ಹ ಅಂದಾಜು",
+     "hi": "विश्वसनीय अनुमान"
+    },
+    {
+     "en": "Expected acceptances × amount",
+     "kn": "ನಿರೀಕ್ಷಿತ ಸ್ವೀಕಾರ × ಮೊತ್ತ",
+     "hi": "अपेक्षित स्वीकृतियाँ × राशि"
+    },
+    {
+     "en": "Uncertainty: AS 29 disclosure",
+     "kn": "ಅನಿಶ್ಚಿತತೆ: AS 29 ಪ್ರಕಟಣೆ",
+     "hi": "अनिश्चितता: AS 29 प्रकटीकरण"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,377 @@
+{
+ "id": "p1-17",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Four steps of impairment",
+    "kn": "ಹಾನಿಯ ನಾಲ್ಕು ಹಂತಗಳು",
+    "hi": "क्षति के चार चरण"
+   },
+   "say": {
+    "en": "At every balance sheet date, look for signs of impairment. If there is a sign, find the recoverable amount, which is the higher of net selling price and value in use. Compare it with the carrying amount. If the carrying amount is more, the difference is the impairment loss.",
+    "kn": "ಪ್ರತಿ ಆಸ್ತಿ-ಹೊಣೆ ಪಟ್ಟಿ ದಿನಾಂಕದಂದು ಹಾನಿಯ ಸೂಚನೆ ನೋಡಿ. ಸೂಚನೆ ಇದ್ದರೆ ವಸೂಲಿ ಮೊತ್ತ ಕಂಡುಹಿಡಿಯಿರಿ: ನಿವ್ವಳ ಮಾರಾಟ ಬೆಲೆ ಮತ್ತು ಬಳಕೆ ಮೌಲ್ಯದಲ್ಲಿ ಹೆಚ್ಚು. ಅದನ್ನು ಪುಸ್ತಕ ಮೊತ್ತದೊಂದಿಗೆ ಹೋಲಿಸಿ. ಪುಸ್ತಕ ಮೊತ್ತ ಹೆಚ್ಚಿದ್ದರೆ ವ್ಯತ್ಯಾಸವೇ ಹಾನಿ ನಷ್ಟ.",
+    "hi": "हर तुलन-पत्र तिथि पर क्षति के संकेत देखें। संकेत हो तो वसूली योग्य राशि निकालें: शुद्ध विक्रय मूल्य और उपयोग मूल्य में जो अधिक हो। इसकी तुलना अग्रणीत राशि से करें। अग्रणीत राशि अधिक हो तो अंतर ही क्षति हानि है।"
+   },
+   "items": [
+    {
+     "en": "Signs of impairment?",
+     "kn": "ಹಾನಿಯ ಸೂಚನೆ?",
+     "hi": "क्षति के संकेत?"
+    },
+    {
+     "en": "Recoverable = higher of NSP, VIU",
+     "kn": "ವಸೂಲಿ = NSP, VIU ಯಲ್ಲಿ ಹೆಚ್ಚು",
+     "hi": "वसूली योग्य = NSP, VIU में अधिक"
+    },
+    {
+     "en": "Compare with carrying amount",
+     "kn": "ಪುಸ್ತಕ ಮೊತ್ತದೊಂದಿಗೆ ಹೋಲಿಕೆ",
+     "hi": "अग्रणीत राशि से तुलना"
+    },
+    {
+     "en": "Excess = impairment loss",
+     "kn": "ಹೆಚ್ಚುವರಿ = ಹಾನಿ ನಷ್ಟ",
+     "hi": "आधिक्य = क्षति हानि"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Venus Ltd.: which value counts?",
+    "kn": "Venus ಲಿ.: ಯಾವ ಮೌಲ್ಯ ಎಣಿಕೆ?",
+    "hi": "Venus लि.: कौन सा मूल्य गिना जाए?"
+   },
+   "say": {
+    "en": "Venus can sell the asset for three hundred seventy-five lakh, or use it and earn four hundred lakh. Recoverable amount is the higher one, four hundred lakh. Carrying amount is five hundred lakh, so the impairment loss is one hundred lakh.",
+    "kn": "Venus ಆಸ್ತಿಯನ್ನು ಮುನ್ನೂರ ಎಪ್ಪತ್ತೈದು ಲಕ್ಷಕ್ಕೆ ಮಾರಬಹುದು, ಅಥವಾ ಬಳಸಿ ನಾನೂರು ಲಕ್ಷ ಗಳಿಸಬಹುದು. ವಸೂಲಿ ಮೊತ್ತ ಹೆಚ್ಚಿನದು, ನಾನೂರು ಲಕ್ಷ. ಪುಸ್ತಕ ಮೊತ್ತ ಐನೂರು ಲಕ್ಷ, ಆದ್ದರಿಂದ ಹಾನಿ ನಷ್ಟ ನೂರು ಲಕ್ಷ.",
+    "hi": "Venus आस्ति को तीन सौ पचहत्तर लाख में बेच सकती है, या उपयोग कर चार सौ लाख कमा सकती है। वसूली योग्य राशि अधिक वाली, चार सौ लाख। अग्रणीत राशि पाँच सौ लाख, अतः क्षति हानि सौ लाख।"
+   },
+   "left": {
+    "h": {
+     "en": "Net selling price ₹375 lakh",
+     "kn": "ನಿವ್ವಳ ಮಾರಾಟ ಬೆಲೆ ₹375 ಲಕ್ಷ",
+     "hi": "शुद्ध विक्रय मूल्य ₹375 लाख"
+    },
+    "p": {
+     "en": "Lower: ignore",
+     "kn": "ಕಡಿಮೆ: ಬಿಡಿ",
+     "hi": "कम: छोड़ें"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Value in use ₹400 lakh",
+     "kn": "ಬಳಕೆ ಮೌಲ್ಯ ₹400 ಲಕ್ಷ",
+     "hi": "उपयोग मूल्य ₹400 लाख"
+    },
+    "p": {
+     "en": "Higher: recoverable amount; loss ₹100 lakh",
+     "kn": "ಹೆಚ್ಚು: ವಸೂಲಿ ಮೊತ್ತ; ನಷ್ಟ ₹100 ಲಕ್ಷ",
+     "hi": "अधिक: वसूली योग्य राशि; हानि ₹100 लाख"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Ergo Industries: loss and new depreciation",
+    "kn": "Ergo Industries: ನಷ್ಟ ಮತ್ತು ಹೊಸ ಸವಕಳಿ",
+    "hi": "Ergo Industries: हानि और नया मूल्यह्रास"
+   },
+   "say": {
+    "en": "Carrying amount is twenty-five thousand three hundred seventy-five. Value in use is nineteen thousand and twenty-five, net selling price twenty thousand, so recoverable amount is twenty thousand. Loss is five thousand three hundred seventy-five. Next year, depreciate twenty thousand less residual one thousand over five years: three thousand eight hundred.",
+    "kn": "ಪುಸ್ತಕ ಮೊತ್ತ ಇಪ್ಪತ್ತೈದು ಸಾವಿರದ ಮುನ್ನೂರ ಎಪ್ಪತ್ತೈದು. ಬಳಕೆ ಮೌಲ್ಯ ಹತ್ತೊಂಬತ್ತು ಸಾವಿರದ ಇಪ್ಪತ್ತೈದು, ನಿವ್ವಳ ಮಾರಾಟ ಬೆಲೆ ಇಪ್ಪತ್ತು ಸಾವಿರ; ವಸೂಲಿ ಮೊತ್ತ ಇಪ್ಪತ್ತು ಸಾವಿರ. ನಷ್ಟ ಐದು ಸಾವಿರದ ಮುನ್ನೂರ ಎಪ್ಪತ್ತೈದು. ಮುಂದಿನ ವರ್ಷ ಇಪ್ಪತ್ತು ಸಾವಿರ ಕಳೆದು ಉಳಿಕೆ ಒಂದು ಸಾವಿರ, ಐದು ವರ್ಷಕ್ಕೆ: ಮೂರು ಸಾವಿರದ ಎಂಟು ನೂರು.",
+    "hi": "अग्रणीत राशि पच्चीस हज़ार तीन सौ पचहत्तर। उपयोग मूल्य उन्नीस हज़ार पच्चीस, शुद्ध विक्रय मूल्य बीस हज़ार, अतः वसूली योग्य राशि बीस हज़ार। हानि पाँच हज़ार तीन सौ पचहत्तर। अगले वर्ष बीस हज़ार घटा अवशिष्ट एक हज़ार, पाँच वर्ष में: तीन हज़ार आठ सौ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಪುಸ್ತಕ ಮೊತ್ತ",
+      "hi": "अग्रणीत राशि"
+     },
+     "v": {
+      "en": "25,375",
+      "kn": "25,375",
+      "hi": "25,375"
+     }
+    },
+    {
+     "l": {
+      "en": "Value in use at 15%",
+      "kn": "15% ನಲ್ಲಿ ಬಳಕೆ ಮೌಲ್ಯ",
+      "hi": "15% पर उपयोग मूल्य"
+     },
+     "v": {
+      "en": "19,025",
+      "kn": "19,025",
+      "hi": "19,025"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Recoverable (NSP)",
+      "kn": "ವಸೂಲಿ (NSP)",
+      "hi": "वसूली योग्य (NSP)"
+     },
+     "v": {
+      "en": "20,000",
+      "kn": "20,000",
+      "hi": "20,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Impairment loss to P&L",
+      "kn": "ಲಾಭ-ನಷ್ಟಕ್ಕೆ ಹಾನಿ ನಷ್ಟ",
+      "hi": "लाभ-हानि में क्षति हानि"
+     },
+     "v": {
+      "en": "5,375",
+      "kn": "5,375",
+      "hi": "5,375"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Next depreciation (20,000 − 1,000) ÷ 5",
+      "kn": "ಮುಂದಿನ ಸವಕಳಿ (20,000 − 1,000) ÷ 5",
+      "hi": "अगला मूल्यह्रास (20,000 − 1,000) ÷ 5"
+     },
+     "v": {
+      "en": "3,800",
+      "kn": "3,800",
+      "hi": "3,800"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Revalued asset: reserve first",
+    "kn": "ಮರುಮೌಲ್ಯಮಾಪಿತ ಆಸ್ತಿ: ಮೊದಲು ಮೀಸಲು",
+    "hi": "पुनर्मूल्यांकित आस्ति: पहले आरक्षित"
+   },
+   "say": {
+    "en": "The asset is carried at twenty-seven lakh thirty thousand, including fourteen lakh of revaluation. Recoverable amount is twelve lakh, so the loss is fifteen lakh thirty thousand. Fourteen lakh goes against the revaluation reserve, and only one lakh thirty thousand goes to profit and loss.",
+    "kn": "ಆಸ್ತಿ ಇಪ್ಪತ್ತೇಳು ಲಕ್ಷ ಮೂವತ್ತು ಸಾವಿರದಲ್ಲಿದೆ, ಹದಿನಾಲ್ಕು ಲಕ್ಷ ಮರುಮೌಲ್ಯ ಸೇರಿ. ವಸೂಲಿ ಮೊತ್ತ ಹನ್ನೆರಡು ಲಕ್ಷ, ನಷ್ಟ ಹದಿನೈದು ಲಕ್ಷ ಮೂವತ್ತು ಸಾವಿರ. ಹದಿನಾಲ್ಕು ಲಕ್ಷ ಮರುಮೌಲ್ಯ ಮೀಸಲಿಗೆ, ಕೇವಲ ಒಂದು ಲಕ್ಷ ಮೂವತ್ತು ಸಾವಿರ ಲಾಭ-ನಷ್ಟಕ್ಕೆ.",
+    "hi": "आस्ति सत्ताईस लाख तीस हज़ार पर है, जिसमें चौदह लाख पुनर्मूल्यांकन है। वसूली योग्य राशि बारह लाख, अतः हानि पंद्रह लाख तीस हज़ार। चौदह लाख पुनर्मूल्यांकन आरक्षित के विरुद्ध, और केवल एक लाख तीस हज़ार लाभ-हानि में।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Carrying 27.30 − recoverable 12",
+      "kn": "ಪುಸ್ತಕ 27.30 − ವಸೂಲಿ 12",
+      "hi": "अग्रणीत 27.30 − वसूली योग्य 12"
+     },
+     "v": {
+      "en": "₹15.30 lakh",
+      "kn": "₹15.30 ಲಕ್ಷ",
+      "hi": "₹15.30 लाख"
+     }
+    },
+    {
+     "l": {
+      "en": "Against revaluation reserve",
+      "kn": "ಮರುಮೌಲ್ಯ ಮೀಸಲಿಗೆ ವಿರುದ್ಧ",
+      "hi": "पुनर्मूल्यांकन आरक्षित के विरुद्ध"
+     },
+     "v": {
+      "en": "₹14 lakh",
+      "kn": "₹14 ಲಕ್ಷ",
+      "hi": "₹14 लाख"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Balance to P&L",
+      "kn": "ಬಾಕಿ ಲಾಭ-ನಷ್ಟಕ್ಕೆ",
+      "hi": "शेष लाभ-हानि में"
+     },
+     "v": {
+      "en": "₹1.30 lakh",
+      "kn": "₹1.30 ಲಕ್ಷ",
+      "hi": "₹1.30 लाख"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Signs that an asset may be impaired",
+    "kn": "ಆಸ್ತಿ ಹಾನಿಯ ಸೂಚನೆಗಳು",
+    "hi": "आस्ति क्षति के संकेत"
+   },
+   "say": {
+    "en": "External signs: market value falls sharply, adverse changes in technology, market or law, interest rates rise, or net assets exceed market capitalisation. Internal signs: obsolescence or physical damage, plans to discontinue or restructure, and worse performance than expected.",
+    "kn": "ಬಾಹ್ಯ ಸೂಚನೆ: ಮಾರುಕಟ್ಟೆ ಮೌಲ್ಯ ತೀವ್ರ ಕುಸಿತ, ತಂತ್ರಜ್ಞಾನ, ಮಾರುಕಟ್ಟೆ ಅಥವಾ ಕಾನೂನಿನಲ್ಲಿ ಪ್ರತಿಕೂಲ ಬದಲಾವಣೆ, ಬಡ್ಡಿ ದರ ಏರಿಕೆ, ನಿವ್ವಳ ಆಸ್ತಿ ಮಾರುಕಟ್ಟೆ ಬಂಡವಾಳೀಕರಣಕ್ಕಿಂತ ಹೆಚ್ಚು. ಆಂತರಿಕ ಸೂಚನೆ: ಹಳತಾಗುವಿಕೆ ಅಥವಾ ಭೌತಿಕ ಹಾನಿ, ನಿಲ್ಲಿಸುವ ಅಥವಾ ಪುನರ್ರಚನೆ ಯೋಜನೆ, ನಿರೀಕ್ಷೆಗಿಂತ ಕೆಟ್ಟ ಸಾಧನೆ.",
+    "hi": "बाहरी संकेत: बाज़ार मूल्य में तीव्र गिरावट, तकनीक, बाज़ार या कानून में प्रतिकूल परिवर्तन, ब्याज दरों में वृद्धि, या शुद्ध आस्तियाँ बाज़ार पूंजीकरण से अधिक। आंतरिक संकेत: अप्रचलन या भौतिक क्षति, बंद या पुनर्गठन की योजना, और अपेक्षा से खराब प्रदर्शन।"
+   },
+   "items": [
+    {
+     "k": "↓",
+     "l": {
+      "en": "Market value falls sharply",
+      "kn": "ಮಾರುಕಟ್ಟೆ ಮೌಲ್ಯ ತೀವ್ರ ಕುಸಿತ",
+      "hi": "बाज़ार मूल्य में तीव्र गिरावट"
+     }
+    },
+    {
+     "k": "%",
+     "l": {
+      "en": "Interest rates rise",
+      "kn": "ಬಡ್ಡಿ ದರ ಏರಿಕೆ",
+      "hi": "ब्याज दरें बढ़ीं"
+     }
+    },
+    {
+     "k": "⚙",
+     "l": {
+      "en": "Obsolescence or damage",
+      "kn": "ಹಳತಾಗುವಿಕೆ ಅಥವಾ ಹಾನಿ",
+      "hi": "अप्रचलन या क्षति"
+     }
+    },
+    {
+     "k": "✂",
+     "l": {
+      "en": "Plans to discontinue or restructure",
+      "kn": "ನಿಲ್ಲಿಸುವ/ಪುನರ್ರಚನೆ ಯೋಜನೆ",
+      "hi": "बंद/पुनर्गठन की योजना"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Grace Ltd.: goodwill takes the first hit",
+    "kn": "Grace ಲಿ.: ಮೊದಲ ಹೊಡೆತ ಗುಡ್‌ವಿಲ್‌ಗೆ",
+    "hi": "Grace लि.: पहली चोट ख्याति पर"
+   },
+   "say": {
+    "en": "The cash-generating unit is carried at five thousand seven hundred lakh, of which goodwill is twelve hundred. Recoverable amount is three thousand two hundred ninety-seven, so the loss is two thousand four hundred three. Goodwill of twelve hundred is wiped out first, and the remaining twelve hundred three reduces the other assets.",
+    "kn": "ನಗದು ಉತ್ಪಾದಕ ಘಟಕ ಐದು ಸಾವಿರದ ಏಳು ನೂರು ಲಕ್ಷ, ಅದರಲ್ಲಿ ಗುಡ್‌ವಿಲ್ ಹನ್ನೆರಡು ನೂರು. ವಸೂಲಿ ಮೊತ್ತ ಮೂರು ಸಾವಿರದ ಇನ್ನೂರ ತೊಂಬತ್ತೇಳು, ನಷ್ಟ ಎರಡು ಸಾವಿರದ ನಾನೂರ ಮೂರು. ಮೊದಲು ಹನ್ನೆರಡು ನೂರು ಗುಡ್‌ವಿಲ್ ಶೂನ್ಯ, ಉಳಿದ ಹನ್ನೆರಡು ನೂರ ಮೂರು ಇತರ ಆಸ್ತಿಗಳಿಂದ.",
+    "hi": "नकद-उत्पादक इकाई पाँच हज़ार सात सौ लाख पर है, जिसमें ख्याति बारह सौ। वसूली योग्य राशि तीन हज़ार दो सौ सत्तानवे, अतः हानि दो हज़ार चार सौ तीन। पहले बारह सौ की ख्याति समाप्त, शेष बारह सौ तीन अन्य आस्तियों से घटें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Carrying 5,700 − recoverable 3,297",
+      "kn": "ಪುಸ್ತಕ 5,700 − ವಸೂಲಿ 3,297",
+      "hi": "अग्रणीत 5,700 − वसूली योग्य 3,297"
+     },
+     "v": {
+      "en": "2,403",
+      "kn": "2,403",
+      "hi": "2,403"
+     }
+    },
+    {
+     "l": {
+      "en": "First: write off goodwill",
+      "kn": "ಮೊದಲು: ಗುಡ್‌ವಿಲ್ ಅಳಿಸಿ",
+      "hi": "पहले: ख्याति अपलिखित"
+     },
+     "v": {
+      "en": "1,200",
+      "kn": "1,200",
+      "hi": "1,200"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Then: other assets pro rata",
+      "kn": "ನಂತರ: ಇತರ ಆಸ್ತಿ ಅನುಪಾತದಲ್ಲಿ",
+      "hi": "फिर: अन्य आस्तियाँ आनुपातिक"
+     },
+     "v": {
+      "en": "1,203",
+      "kn": "1,203",
+      "hi": "1,203"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Assets after impairment 4,500 − 1,203",
+      "kn": "ಹಾನಿ ನಂತರ ಆಸ್ತಿ 4,500 − 1,203",
+      "hi": "क्षति के बाद आस्तियाँ 4,500 − 1,203"
+     },
+     "v": {
+      "en": "3,297",
+      "kn": "3,297",
+      "hi": "3,297"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Life after an impairment loss",
+    "kn": "ಹಾನಿ ನಷ್ಟದ ನಂತರದ ಜೀವನ",
+    "hi": "क्षति हानि के बाद का जीवन"
+   },
+   "say": {
+    "en": "Record the loss. Charge future depreciation on the new carrying amount. Every year, check whether the loss may have reduced. Reverse it only if the estimates changed, and never above the carrying amount the asset would have had without the loss. A reversal is income, unless the loss went to revaluation reserve. Goodwill losses are reversed only in rare external events.",
+    "kn": "ನಷ್ಟ ದಾಖಲಿಸಿ. ಮುಂದಿನ ಸವಕಳಿ ಹೊಸ ಪುಸ್ತಕ ಮೊತ್ತದ ಮೇಲೆ. ಪ್ರತಿ ವರ್ಷ ನಷ್ಟ ಕಡಿಮೆಯಾಗಿದೆಯೇ ನೋಡಿ. ಅಂದಾಜು ಬದಲಾದರೆ ಮಾತ್ರ ಹಿಂತಿರುಗಿಸಿ, ನಷ್ಟವಿಲ್ಲದಿದ್ದರೆ ಇರುತ್ತಿದ್ದ ಪುಸ್ತಕ ಮೊತ್ತಕ್ಕಿಂತ ಹೆಚ್ಚಿಲ್ಲ. ಹಿಂತಿರುಗಿಸುವಿಕೆ ಆದಾಯ, ನಷ್ಟ ಮರುಮೌಲ್ಯ ಮೀಸಲಿಗೆ ಹೋಗಿದ್ದರೆ ಹೊರತು. ಗುಡ್‌ವಿಲ್ ನಷ್ಟ ಅಪರೂಪದ ಬಾಹ್ಯ ಘಟನೆಯಲ್ಲಿ ಮಾತ್ರ ಹಿಂತಿರುಗುತ್ತದೆ.",
+    "hi": "हानि दर्ज करें। भावी मूल्यह्रास नई अग्रणीत राशि पर। हर वर्ष देखें कि हानि घटी है या नहीं। अनुमान बदले हों तभी उलटें, और हानि न होने पर जो अग्रणीत राशि होती उससे अधिक नहीं। उलटाव आय है, जब तक हानि पुनर्मूल्यांकन आरक्षित में न गई हो। ख्याति की हानि केवल दुर्लभ बाहरी घटना में उलटती है।"
+   },
+   "items": [
+    {
+     "y": "Year 1",
+     "l": {
+      "en": "Recognise loss",
+      "kn": "ನಷ್ಟ ಗುರುತಿಸಿ",
+      "hi": "हानि मान्य करें"
+     }
+    },
+    {
+     "y": "Next",
+     "l": {
+      "en": "Depreciate new carrying amount",
+      "kn": "ಹೊಸ ಪುಸ್ತಕ ಮೊತ್ತದ ಮೇಲೆ ಸವಕಳಿ",
+      "hi": "नई अग्रणीत राशि पर मूल्यह्रास"
+     }
+    },
+    {
+     "y": "Each BS date",
+     "l": {
+      "en": "Any sign the loss fell?",
+      "kn": "ನಷ್ಟ ಕಡಿಮೆಯ ಸೂಚನೆ?",
+      "hi": "हानि घटने का संकेत?"
+     }
+    },
+    {
+     "y": "Reverse",
+     "l": {
+      "en": "Cap: carrying amount without loss",
+      "kn": "ಮಿತಿ: ನಷ್ಟವಿಲ್ಲದ ಪುಸ್ತಕ ಮೊತ್ತ",
+      "hi": "सीमा: बिना हानि की अग्रणीत राशि"
+     }
+    },
+    {
+     "y": "Goodwill",
+     "l": {
+      "en": "Reverse only for rare external event",
+      "kn": "ಅಪರೂಪದ ಬಾಹ್ಯ ಘಟನೆಗೆ ಮಾತ್ರ",
+      "hi": "केवल दुर्लभ बाहरी घटना पर"
+     }
+    }
+   ]
+  }
+ ]
+}
