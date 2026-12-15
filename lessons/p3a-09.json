@@ -1,0 +1,354 @@
+{
+ "id": "p3a-09",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Three steps to use a loss",
+    "kn": "ನಷ್ಟ ಬಳಸಲು ಮೂರು ಹಂತ",
+    "hi": "हानि उपयोग के तीन चरण"
+   },
+   "say": {
+    "en": "First, set off inside the same head, source against source. Second, set off across heads, within the limits. Third, use losses brought forward from earlier years. Whatever is still left is carried forward, if a return of loss was filed in time.",
+    "kn": "ಮೊದಲು ಅದೇ ಶೀರ್ಷಿಕೆಯೊಳಗೆ, ಮೂಲದಿಂದ ಮೂಲಕ್ಕೆ. ಎರಡನೆಯದಾಗಿ ಮಿತಿಗಳೊಳಗೆ ಶೀರ್ಷಿಕೆಗಳ ನಡುವೆ. ಮೂರನೆಯದಾಗಿ ಹಿಂದಿನ ವರ್ಷಗಳ ನಷ್ಟ. ಇನ್ನೂ ಉಳಿದದ್ದು, ನಷ್ಟ ರಿಟರ್ನ್ ಸಮಯಕ್ಕೆ ಸಲ್ಲಿಸಿದ್ದರೆ, ಮುಂದಕ್ಕೆ.",
+    "hi": "पहले उसी शीर्ष के भीतर, स्रोत से स्रोत। दूसरा, सीमाओं में शीर्षों के बीच। तीसरा, पिछले वर्षों की अग्रानीत हानियाँ। जो फिर भी बचे, वह आगे जाता है, यदि हानि रिटर्न समय पर भरा हो।"
+   },
+   "items": [
+    {
+     "en": "Inter-source (s. 108)",
+     "kn": "ಮೂಲಗಳ ನಡುವೆ (ಸೆ. 108)",
+     "hi": "अंतर-स्रोत (धारा 108)"
+    },
+    {
+     "en": "Inter-head (s. 109)",
+     "kn": "ಶೀರ್ಷಿಕೆಗಳ ನಡುವೆ (ಸೆ. 109)",
+     "hi": "अंतर-शीर्ष (धारा 109)"
+    },
+    {
+     "en": "Brought forward losses",
+     "kn": "ಹಿಂದಿನ ನಷ್ಟ",
+     "hi": "अग्रानीत हानियाँ"
+    },
+    {
+     "en": "Carry forward the rest",
+     "kn": "ಉಳಿದದ್ದು ಮುಂದಕ್ಕೆ",
+     "hi": "शेष आगे"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Losses that stay in their own box",
+    "kn": "ತಮ್ಮದೇ ಪೆಟ್ಟಿಗೆಯಲ್ಲಿ ಉಳಿಯುವ ನಷ್ಟ",
+    "hi": "अपने डिब्बे में रहने वाली हानियाँ"
+   },
+   "say": {
+    "en": "Long-term capital loss only meets long-term capital gain. Speculation loss only meets speculation profit. Race-horse loss only meets race-horse income. And no loss ever touches lottery or betting income.",
+    "kn": "ದೀರ್ಘಾವಧಿ ಬಂಡವಾಳ ನಷ್ಟ ದೀರ್ಘಾವಧಿ ಲಾಭಕ್ಕೆ ಮಾತ್ರ. ಊಹಾಪೋಹ ನಷ್ಟ ಊಹಾಪೋಹ ಲಾಭಕ್ಕೆ ಮಾತ್ರ. ಕುದುರೆ ನಷ್ಟ ಕುದುರೆ ಆದಾಯಕ್ಕೆ ಮಾತ್ರ. ಲಾಟರಿ ಅಥವಾ ಬೆಟ್ಟಿಂಗ್ ಆದಾಯವನ್ನು ಯಾವ ನಷ್ಟವೂ ಮುಟ್ಟದು.",
+    "hi": "दीर्घकालिक पूंजी हानि केवल दीर्घकालिक पूंजी लाभ से मिलती है। सट्टा हानि केवल सट्टा लाभ से। घुड़दौड़ हानि केवल घुड़दौड़ आय से। और कोई हानि लॉटरी या सट्टेबाज़ी की आय को कभी नहीं छूती।"
+   },
+   "items": [
+    {
+     "k": "LT",
+     "l": {
+      "en": "LTCL → LTCG only",
+      "kn": "LTCL → LTCG ಮಾತ್ರ",
+      "hi": "LTCL → केवल LTCG"
+     }
+    },
+    {
+     "k": "S",
+     "l": {
+      "en": "Speculation → speculation only",
+      "kn": "ಊಹಾಪೋಹ → ಊಹಾಪೋಹ ಮಾತ್ರ",
+      "hi": "सट्टा → केवल सट्टा"
+     }
+    },
+    {
+     "k": "🐎",
+     "l": {
+      "en": "Race horses → race horses only",
+      "kn": "ಕುದುರೆ → ಕುದುರೆ ಮಾತ್ರ",
+      "hi": "घुड़दौड़ → केवल घुड़दौड़"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Lottery / betting: no loss at all",
+      "kn": "ಲಾಟರಿ / ಬೆಟ್ಟಿಂಗ್: ನಷ್ಟ ಇಲ್ಲವೇ ಇಲ್ಲ",
+      "hi": "लॉटरी / सट्टेबाज़ी: कोई हानि नहीं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "House property loss: which regime?",
+    "kn": "ಮನೆ ಆಸ್ತಿ ನಷ್ಟ: ಯಾವ ಪದ್ಧತಿ?",
+    "hi": "गृह संपत्ति हानि: कौन सी व्यवस्था?"
+   },
+   "say": {
+    "en": "Under the default regime, a house property loss simply disappears: no set-off and no carry forward. If the assessee opts out, up to two lakh can reduce other income, and the rest is carried forward for eight years against house property income.",
+    "kn": "ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿಯಲ್ಲಿ ಮನೆ ಆಸ್ತಿ ನಷ್ಟ ಸುಮ್ಮನೆ ಮಾಯ: ಹೊಂದಾಣಿಕೆ ಇಲ್ಲ, ಮುಂದಕ್ಕೂ ಇಲ್ಲ. ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ ಎರಡು ಲಕ್ಷದವರೆಗೆ ಇತರ ಆದಾಯ ಕಡಿಮೆ ಮಾಡಬಹುದು, ಉಳಿದದ್ದು ಎಂಟು ವರ್ಷ ಮನೆ ಆಸ್ತಿ ಆದಾಯಕ್ಕೆ ಮುಂದಕ್ಕೆ.",
+    "hi": "डिफ़ॉल्ट व्यवस्था में गृह संपत्ति हानि बस गायब हो जाती है: न मुजरा, न अग्रनयन। यदि करदाता बाहर हो, तो दो लाख तक अन्य आय घटा सकती है, और शेष आठ वर्ष तक गृह संपत्ति आय हेतु आगे जाती है।"
+   },
+   "left": {
+    "h": {
+     "en": "Default regime",
+     "kn": "ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿ",
+     "hi": "डिफ़ॉल्ट व्यवस्था"
+    },
+    "p": {
+     "en": "No set-off, no carry forward",
+     "kn": "ಹೊಂದಾಣಿಕೆ ಇಲ್ಲ, ಮುಂದಕ್ಕೆ ಇಲ್ಲ",
+     "hi": "न मुजरा, न अग्रनयन"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Opted out",
+     "kn": "ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ",
+     "hi": "बाहर होने पर"
+    },
+    "p": {
+     "en": "₹2 lakh vs other heads; rest 8 years",
+     "kn": "ಇತರ ಶೀರ್ಷಿಕೆಗೆ ₹2 ಲಕ್ಷ; ಉಳಿದದ್ದು 8 ವರ್ಷ",
+     "hi": "अन्य शीर्षों से ₹2 लाख; शेष 8 वर्ष"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. A: two regimes, two answers",
+    "kn": "Mr. A: ಎರಡು ಪದ್ಧತಿ, ಎರಡು ಉತ್ತರ",
+    "hi": "Mr. A: दो व्यवस्थाएँ, दो उत्तर"
+   },
+   "say": {
+    "en": "Salary four lakh. Opting out, the house property loss cuts it by two lakh. The business loss can't touch salary, so it eats only the eighty thousand bank interest. Total income two lakh. Under the default regime, the house property loss is ignored, so total income is four lakh.",
+    "kn": "ಸಂಬಳ ನಾಲ್ಕು ಲಕ್ಷ. ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ ಮನೆ ಆಸ್ತಿ ನಷ್ಟ ಎರಡು ಲಕ್ಷ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ವ್ಯವಹಾರ ನಷ್ಟ ಸಂಬಳ ಮುಟ್ಟದು, ಎಂಬತ್ತು ಸಾವಿರ ಬ್ಯಾಂಕ್ ಬಡ್ಡಿ ಮಾತ್ರ ತಿನ್ನುತ್ತದೆ. ಒಟ್ಟು ಆದಾಯ ಎರಡು ಲಕ್ಷ. ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿಯಲ್ಲಿ ಮನೆ ನಷ್ಟ ಬಿಡಲಾಗುತ್ತದೆ, ಒಟ್ಟು ಆದಾಯ ನಾಲ್ಕು ಲಕ್ಷ.",
+    "hi": "वेतन चार लाख। बाहर होने पर गृह संपत्ति हानि इसे दो लाख घटाती है। व्यवसाय हानि वेतन को नहीं छू सकती, अतः केवल अस्सी हज़ार बैंक ब्याज खाती है। कुल आय दो लाख। डिफ़ॉल्ट व्यवस्था में गृह संपत्ति हानि छोड़ी जाती है, अतः कुल आय चार लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Salary",
+      "kn": "ಸಂಬಳ",
+      "hi": "वेतन"
+     },
+     "v": {
+      "en": "4,00,000",
+      "kn": "4,00,000",
+      "hi": "4,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Less HP loss (opted out, max 2 lakh)",
+      "kn": "ಕಳೆ HP ನಷ್ಟ (ಗರಿಷ್ಠ 2 ಲಕ್ಷ)",
+      "hi": "घटा HP हानि (अधिकतम 2 लाख)"
+     },
+     "v": {
+      "en": "(2,00,000)",
+      "kn": "(2,00,000)",
+      "hi": "(2,00,000)"
+     }
+    },
+    {
+     "l": {
+      "en": "FD interest 80,000 − business loss",
+      "kn": "FD ಬಡ್ಡಿ 80,000 − ವ್ಯವಹಾರ ನಷ್ಟ",
+      "hi": "FD ब्याज 80,000 − व्यवसाय हानि"
+     },
+     "v": {
+      "en": "Nil",
+      "kn": "Nil",
+      "hi": "Nil"
+     }
+    },
+    {
+     "l": {
+      "en": "Total income, opted out",
+      "kn": "ಒಟ್ಟು ಆದಾಯ, ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ",
+      "hi": "कुल आय, बाहर होने पर"
+     },
+     "v": {
+      "en": "2,00,000",
+      "kn": "2,00,000",
+      "hi": "2,00,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Total income, default regime",
+      "kn": "ಒಟ್ಟು ಆದಾಯ, ಡೀಫಾಲ್ಟ್",
+      "hi": "कुल आय, डिफ़ॉल्ट"
+     },
+     "v": {
+      "en": "4,00,000",
+      "kn": "4,00,000",
+      "hi": "4,00,000"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. C: capital losses",
+    "kn": "Mr. C: ಬಂಡವಾಳ ನಷ್ಟ",
+    "hi": "Mr. C: पूंजी हानियाँ"
+   },
+   "say": {
+    "en": "Short-term gain one lakh fifty thousand, less brought forward short-term loss thirty-seven thousand. Long-term gain seventy-five thousand is wiped out by the long-term loss. The long-term loss cannot reduce short-term gain, so twenty-one thousand is carried forward. Taxable gain: one lakh thirteen thousand.",
+    "kn": "ಅಲ್ಪಾವಧಿ ಲಾಭ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಕಳೆ ಹಿಂದಿನ ಅಲ್ಪಾವಧಿ ನಷ್ಟ ಮೂವತ್ತೇಳು ಸಾವಿರ. ದೀರ್ಘಾವಧಿ ಲಾಭ ಎಪ್ಪತ್ತೈದು ಸಾವಿರ ದೀರ್ಘಾವಧಿ ನಷ್ಟದಿಂದ ಶೂನ್ಯ. ದೀರ್ಘಾವಧಿ ನಷ್ಟ ಅಲ್ಪಾವಧಿ ಲಾಭ ಕಡಿಮೆ ಮಾಡದು, ಇಪ್ಪತ್ತೊಂದು ಸಾವಿರ ಮುಂದಕ್ಕೆ. ತೆರಿಗೆ ಲಾಭ: ಒಂದು ಲಕ್ಷ ಹದಿಮೂರು ಸಾವಿರ.",
+    "hi": "अल्पकालिक लाभ एक लाख पचास हज़ार, घटा अग्रानीत अल्पकालिक हानि सैंतीस हज़ार। दीर्घकालिक लाभ पचहत्तर हज़ार दीर्घकालिक हानि से समाप्त। दीर्घकालिक हानि अल्पकालिक लाभ नहीं घटा सकती, अतः इक्कीस हज़ार आगे। करयोग्य लाभ: एक लाख तेरह हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "STCG 1,50,000 − b/f STCL 37,000",
+      "kn": "STCG 1,50,000 − ಹಿಂದಿನ STCL 37,000",
+      "hi": "STCG 1,50,000 − अग्रानीत STCL 37,000"
+     },
+     "v": {
+      "en": "1,13,000",
+      "kn": "1,13,000",
+      "hi": "1,13,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "LTCG 75,000 − b/f LTCL 75,000",
+      "kn": "LTCG 75,000 − ಹಿಂದಿನ LTCL 75,000",
+      "hi": "LTCG 75,000 − अग्रानीत LTCL 75,000"
+     },
+     "v": {
+      "en": "Nil",
+      "kn": "Nil",
+      "hi": "Nil"
+     }
+    },
+    {
+     "l": {
+      "en": "LTCL against STCG (not allowed)",
+      "kn": "STCG ಗೆ LTCL (ಅನುಮತಿ ಇಲ್ಲ)",
+      "hi": "STCG से LTCL (अनुमत नहीं)"
+     },
+     "v": {
+      "en": "21,000",
+      "kn": "21,000",
+      "hi": "21,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "LTCL carried forward",
+      "kn": "ಮುಂದಕ್ಕೆ LTCL",
+      "hi": "आगे LTCL"
+     },
+     "v": {
+      "en": "21,000",
+      "kn": "21,000",
+      "hi": "21,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "How long can each loss wait?",
+    "kn": "ಪ್ರತಿ ನಷ್ಟ ಎಷ್ಟು ಕಾಲ ಕಾಯಬಹುದು?",
+    "hi": "हर हानि कितनी प्रतीक्षा कर सकती है?"
+   },
+   "say": {
+    "en": "Speculation and race-horse losses wait four years. House property, capital and business losses wait eight years. Unabsorbed depreciation and the section forty-six business loss can wait forever.",
+    "kn": "ಊಹಾಪೋಹ ಮತ್ತು ಕುದುರೆ ನಷ್ಟ ನಾಲ್ಕು ವರ್ಷ. ಮನೆ ಆಸ್ತಿ, ಬಂಡವಾಳ, ವ್ಯವಹಾರ ನಷ್ಟ ಎಂಟು ವರ್ಷ. ಹೀರಿಕೊಳ್ಳದ ಸವಕಳಿ ಮತ್ತು ಸೆಕ್ಷನ್ ನಲವತ್ತಾರು ವ್ಯವಹಾರ ನಷ್ಟ ಎಂದೆಂದಿಗೂ.",
+    "hi": "सट्टा और घुड़दौड़ की हानि चार वर्ष। गृह संपत्ति, पूंजी और व्यवसाय हानि आठ वर्ष। अनवशोषित मूल्यह्रास और धारा छियालीस व्यवसाय हानि हमेशा।"
+   },
+   "items": [
+    {
+     "y": "4 yrs",
+     "l": {
+      "en": "Speculation, race horses",
+      "kn": "ಊಹಾಪೋಹ, ಕುದುರೆ",
+      "hi": "सट्टा, घुड़दौड़"
+     }
+    },
+    {
+     "y": "8 yrs",
+     "l": {
+      "en": "House property, capital, business",
+      "kn": "ಮನೆ ಆಸ್ತಿ, ಬಂಡವಾಳ, ವ್ಯವಹಾರ",
+      "hi": "गृह संपत्ति, पूंजी, व्यवसाय"
+     }
+    },
+    {
+     "y": "∞",
+     "l": {
+      "en": "Unabsorbed depreciation, s. 46 business",
+      "kn": "ಹೀರಿಕೊಳ್ಳದ ಸವಕಳಿ, ಸೆ. 46 ವ್ಯವಹಾರ",
+      "hi": "अनवशोषित मूल्यह्रास, धारा 46 व्यवसाय"
+     }
+    },
+    {
+     "y": "Late return",
+     "l": {
+      "en": "Most losses lapse (not HP, depreciation)",
+      "kn": "ಹೆಚ್ಚಿನ ನಷ್ಟ ರದ್ದು (HP, ಸವಕಳಿ ಹೊರತು)",
+      "hi": "अधिकतर हानियाँ समाप्त (HP, मूल्यह्रास नहीं)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Order of set-off in business income",
+    "kn": "ವ್ಯವಹಾರ ಆದಾಯದಲ್ಲಿ ಹೊಂದಾಣಿಕೆ ಕ್ರಮ",
+    "hi": "व्यवसाय आय में मुजरे का क्रम"
+   },
+   "say": {
+    "en": "First current year depreciation and current scientific research. Then brought forward business loss, because it has a time limit. Only then unabsorbed depreciation, which never expires, followed by unabsorbed research and family planning expenditure.",
+    "kn": "ಮೊದಲು ಪ್ರಸ್ತುತ ವರ್ಷದ ಸವಕಳಿ ಮತ್ತು ಪ್ರಸ್ತುತ ಸಂಶೋಧನೆ. ನಂತರ ಹಿಂದಿನ ವ್ಯವಹಾರ ನಷ್ಟ, ಅದಕ್ಕೆ ಸಮಯ ಮಿತಿ ಇದೆ. ಆಮೇಲೆ ಎಂದಿಗೂ ರದ್ದಾಗದ ಹೀರಿಕೊಳ್ಳದ ಸವಕಳಿ, ನಂತರ ಹೀರಿಕೊಳ್ಳದ ಸಂಶೋಧನೆ ಮತ್ತು ಕುಟುಂಬ ಯೋಜನೆ ವೆಚ್ಚ.",
+    "hi": "पहले चालू वर्ष का मूल्यह्रास और चालू वैज्ञानिक अनुसंधान। फिर अग्रानीत व्यवसाय हानि, क्योंकि उसकी समय सीमा है। उसके बाद ही अनवशोषित मूल्यह्रास, जो कभी समाप्त नहीं होता, फिर अनवशोषित अनुसंधान और परिवार नियोजन व्यय।"
+   },
+   "items": [
+    {
+     "en": "Current depreciation",
+     "kn": "ಪ್ರಸ್ತುತ ಸವಕಳಿ",
+     "hi": "चालू मूल्यह्रास"
+    },
+    {
+     "en": "Current research / family planning",
+     "kn": "ಪ್ರಸ್ತುತ ಸಂಶೋಧನೆ / ಕುಟುಂಬ ಯೋಜನೆ",
+     "hi": "चालू अनुसंधान / परिवार नियोजन"
+    },
+    {
+     "en": "B/f business loss",
+     "kn": "ಹಿಂದಿನ ವ್ಯವಹಾರ ನಷ್ಟ",
+     "hi": "अग्रानीत व्यवसाय हानि"
+    },
+    {
+     "en": "Unabsorbed depreciation",
+     "kn": "ಹೀರಿಕೊಳ್ಳದ ಸವಕಳಿ",
+     "hi": "अनवशोषित मूल्यह्रास"
+    },
+    {
+     "en": "Unabsorbed research, family planning",
+     "kn": "ಹೀರಿಕೊಳ್ಳದ ಸಂಶೋಧನೆ, ಕುಟುಂಬ ಯೋಜನೆ",
+     "hi": "अनवशोषित अनुसंधान, परिवार नियोजन"
+    }
+   ]
+  }
+ ]
+}

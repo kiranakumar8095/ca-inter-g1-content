@@ -375,7 +375,7 @@
   "title": "Registration of Charges",
   "pages": 34,
   "week": 6,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-07",
@@ -537,7 +537,7 @@
   "title": "Set off & Carry Forward of Losses",
   "pages": 50,
   "week": 6,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-10",

@@ -1,0 +1,355 @@
+{
+ "id": "p2-06",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Fixed or floating?",
+    "kn": "ಸ್ಥಿರವೇ ತೇಲುವುದೇ?",
+    "hi": "स्थिर या चल?"
+   },
+   "say": {
+    "en": "A loan against the office building is a fixed charge: the company cannot sell the building without the bank's consent. A loan against leather stock is a floating charge: the company keeps using and selling the stock until the charge crystallises.",
+    "kn": "ಕಚೇರಿ ಕಟ್ಟಡದ ಮೇಲಿನ ಸಾಲ ಸ್ಥಿರ ಚಾರ್ಜ್: ಬ್ಯಾಂಕ್ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಕಟ್ಟಡ ಮಾರಲಾಗದು. ಚರ್ಮದ ದಾಸ್ತಾನಿನ ಮೇಲಿನ ಸಾಲ ತೇಲುವ ಚಾರ್ಜ್: ಚಾರ್ಜ್ ಸ್ಥಿರವಾಗುವವರೆಗೆ ಕಂಪನಿ ದಾಸ್ತಾನು ಬಳಸುತ್ತಾ ಮಾರುತ್ತಾ ಇರುತ್ತದೆ.",
+    "hi": "कार्यालय भवन पर ऋण स्थिर प्रभार है: बैंक की सहमति के बिना भवन नहीं बेच सकते। चमड़े के स्टॉक पर ऋण चल प्रभार है: प्रभार के क्रिस्टलीकृत होने तक कंपनी स्टॉक उपयोग करती और बेचती रहती है।"
+   },
+   "left": {
+    "h": {
+     "en": "Fixed: office building",
+     "kn": "ಸ್ಥಿರ: ಕಚೇರಿ ಕಟ್ಟಡ",
+     "hi": "स्थिर: कार्यालय भवन"
+    },
+    "p": {
+     "en": "Sell only with lender's consent",
+     "kn": "ಸಾಲದಾತ ಒಪ್ಪಿಗೆಯಿಂದ ಮಾತ್ರ ಮಾರಾಟ",
+     "hi": "केवल ऋणदाता की सहमति से बिक्री"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Floating: leather stock",
+     "kn": "ತೇಲುವ: ಚರ್ಮದ ದಾಸ್ತಾನು",
+     "hi": "चल: चमड़े का स्टॉक"
+    },
+    "p": {
+     "en": "Use and sell freely until it crystallises",
+     "kn": "ಸ್ಥಿರವಾಗುವವರೆಗೆ ಮುಕ್ತ ಬಳಕೆ, ಮಾರಾಟ",
+     "hi": "क्रिस्टलीकरण तक स्वतंत्र उपयोग और बिक्री"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "The registration clock",
+    "kn": "ನೋಂದಣಿ ಗಡಿಯಾರ",
+    "hi": "पंजीकरण की घड़ी"
+   },
+   "say": {
+    "en": "Day zero, the charge is created. File CHG-1 within thirty days with the normal fee. Days thirty-one to sixty need the Registrar's permission and an additional fee. After that, a further sixty days with ad valorem fee. Miss that, and the security is lost.",
+    "kn": "ಶೂನ್ಯ ದಿನ ಚಾರ್ಜ್ ಸೃಷ್ಟಿ. ಮೂವತ್ತು ದಿನದೊಳಗೆ ಸಾಮಾನ್ಯ ಶುಲ್ಕದೊಂದಿಗೆ CHG-1. ಮೂವತ್ತೊಂದರಿಂದ ಅರವತ್ತನೇ ದಿನ ರಿಜಿಸ್ಟ್ರಾರ್ ಅನುಮತಿ ಮತ್ತು ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ. ನಂತರ ad valorem ಶುಲ್ಕದೊಂದಿಗೆ ಇನ್ನೂ ಅರವತ್ತು ದಿನ. ಅದನ್ನೂ ತಪ್ಪಿಸಿದರೆ ಭದ್ರತೆ ನಷ್ಟ.",
+    "hi": "शून्य दिन, प्रभार सृजित। तीस दिनों में सामान्य शुल्क के साथ CHG-1 दाखिल करें। इकतीसवें से साठवें दिन रजिस्ट्रार की अनुमति और अतिरिक्त शुल्क। उसके बाद यथामूल्य शुल्क के साथ और साठ दिन। वह भी चूके तो प्रतिभूति खो जाती है।"
+   },
+   "items": [
+    {
+     "y": "Day 0",
+     "l": {
+      "en": "Charge created",
+      "kn": "ಚಾರ್ಜ್ ಸೃಷ್ಟಿ",
+      "hi": "प्रभार सृजित"
+     }
+    },
+    {
+     "y": "≤ 30",
+     "l": {
+      "en": "CHG-1, normal fee",
+      "kn": "CHG-1, ಸಾಮಾನ್ಯ ಶುಲ್ಕ",
+      "hi": "CHG-1, सामान्य शुल्क"
+     }
+    },
+    {
+     "y": "31-60",
+     "l": {
+      "en": "Additional fee",
+      "kn": "ಹೆಚ್ಚುವರಿ ಶುಲ್ಕ",
+      "hi": "अतिरिक्त शुल्क"
+     }
+    },
+    {
+     "y": "+60",
+     "l": {
+      "en": "Ad valorem fee",
+      "kn": "Ad valorem ಶುಲ್ಕ",
+      "hi": "यथामूल्य शुल्क"
+     }
+    },
+    {
+     "y": "Later",
+     "l": {
+      "en": "Security lost",
+      "kn": "ಭದ್ರತೆ ನಷ್ಟ",
+      "hi": "प्रतिभूति खोई"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Cygnus: count the days",
+    "kn": "Cygnus: ದಿನ ಎಣಿಸಿ",
+    "hi": "Cygnus: दिन गिनें"
+   },
+   "say": {
+    "en": "The charge was created on sixteenth February 2026. February has twelve days left, March thirty-one, so April seventeenth is day sixty. That is the last date to register without ad valorem fees.",
+    "kn": "ಚಾರ್ಜ್ 16 ಫೆಬ್ರವರಿ 2026 ರಂದು. ಫೆಬ್ರವರಿಯಲ್ಲಿ ಹನ್ನೆರಡು ದಿನ ಉಳಿದಿವೆ, ಮಾರ್ಚ್ ಮೂವತ್ತೊಂದು, ಆದ್ದರಿಂದ ಏಪ್ರಿಲ್ ಹದಿನೇಳು ಅರವತ್ತನೇ ದಿನ. ad valorem ಶುಲ್ಕವಿಲ್ಲದೆ ನೋಂದಣಿಯ ಕೊನೆಯ ದಿನ.",
+    "hi": "प्रभार 16 फरवरी 2026 को सृजित। फरवरी के बारह दिन शेष, मार्च के इकतीस, अतः सत्रह अप्रैल साठवाँ दिन है। यथामूल्य शुल्क के बिना पंजीकरण की यही अंतिम तिथि है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "17-28 February",
+      "kn": "17-28 ಫೆಬ್ರವರಿ",
+      "hi": "17-28 फरवरी"
+     },
+     "v": {
+      "en": "12 days",
+      "kn": "12 ದಿನ",
+      "hi": "12 दिन"
+     }
+    },
+    {
+     "l": {
+      "en": "March",
+      "kn": "ಮಾರ್ಚ್",
+      "hi": "मार्च"
+     },
+     "v": {
+      "en": "31 days",
+      "kn": "31 ದಿನ",
+      "hi": "31 दिन"
+     }
+    },
+    {
+     "l": {
+      "en": "1-17 April",
+      "kn": "1-17 ಏಪ್ರಿಲ್",
+      "hi": "1-17 अप्रैल"
+     },
+     "v": {
+      "en": "17 days",
+      "kn": "17 ದಿನ",
+      "hi": "17 दिन"
+     }
+    },
+    {
+     "l": {
+      "en": "Last date (day 60)",
+      "kn": "ಕೊನೆಯ ದಿನ (60ನೇ ದಿನ)",
+      "hi": "अंतिम तिथि (60वाँ दिन)"
+     },
+     "v": {
+      "en": "17 April 2026",
+      "kn": "17 ಏಪ್ರಿಲ್ 2026",
+      "hi": "17 अप्रैल 2026"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Vasudha Medicos: who gets paid?",
+    "kn": "Vasudha Medicos: ಯಾರಿಗೆ ಹಣ?",
+    "hi": "Vasudha Medicos: भुगतान किसे?"
+   },
+   "say": {
+    "en": "Bank A lent first, but registered late on twelfth August. Bank B lent later, on eighteenth June, and registered on twenty-sixth June. The property sells for two crore in liquidation. Bank B, registered first, takes all two crore. Bank A gets nothing from the property.",
+    "kn": "Bank A ಮೊದಲು ಸಾಲ ನೀಡಿತು, ಆದರೆ 12 ಆಗಸ್ಟ್ ತಡವಾಗಿ ನೋಂದಣಿ. Bank B ನಂತರ, 18 ಜೂನ್ ಸಾಲ, 26 ಜೂನ್ ನೋಂದಣಿ. ಲಿಕ್ವಿಡೇಶನ್‌ನಲ್ಲಿ ಆಸ್ತಿ ಎರಡು ಕೋಟಿ. ಮೊದಲು ನೋಂದಾಯಿಸಿದ Bank B ಎರಡು ಕೋಟಿ ಪೂರ್ತಿ ಪಡೆಯುತ್ತದೆ. Bank A ಗೆ ಆಸ್ತಿಯಿಂದ ಏನೂ ಇಲ್ಲ.",
+    "hi": "Bank A ने पहले ऋण दिया, पर 12 अगस्त को देर से पंजीकृत किया। Bank B ने बाद में, 18 जून को ऋण दिया और 26 जून को पंजीकृत किया। परिसमापन में संपत्ति दो करोड़ में बिकी। पहले पंजीकृत Bank B पूरे दो करोड़ लेता है। Bank A को संपत्ति से कुछ नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sale proceeds of property",
+      "kn": "ಆಸ್ತಿ ಮಾರಾಟ ಮೊತ್ತ",
+      "hi": "संपत्ति की बिक्री राशि"
+     },
+     "v": {
+      "en": "₹2 crore",
+      "kn": "₹2 ಕೋಟಿ",
+      "hi": "₹2 करोड़"
+     }
+    },
+    {
+     "l": {
+      "en": "Bank B (registered 26 June)",
+      "kn": "Bank B (26 ಜೂನ್ ನೋಂದಣಿ)",
+      "hi": "Bank B (26 जून पंजीकृत)"
+     },
+     "v": {
+      "en": "₹2 crore",
+      "kn": "₹2 ಕೋಟಿ",
+      "hi": "₹2 करोड़"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Bank A (registered 12 August)",
+      "kn": "Bank A (12 ಆಗಸ್ಟ್ ನೋಂದಣಿ)",
+      "hi": "Bank A (12 अगस्त पंजीकृत)"
+     },
+     "v": {
+      "en": "₹0",
+      "kn": "₹0",
+      "hi": "₹0"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When the company does not register (section 78)",
+    "kn": "ಕಂಪನಿ ನೋಂದಾಯಿಸದಿದ್ದಾಗ (ಸೆಕ್ಷನ್ 78)",
+    "hi": "जब कंपनी पंजीकरण न करे (धारा 78)"
+   },
+   "say": {
+    "en": "If the company sits on it for thirty days, the lender can apply. The Registrar sends notice to the company. If there is no objection, the charge is registered within fourteen days, and the lender recovers the fees from the company.",
+    "kn": "ಕಂಪನಿ ಮೂವತ್ತು ದಿನ ಸುಮ್ಮನಿದ್ದರೆ ಸಾಲದಾತ ಅರ್ಜಿ ಹಾಕಬಹುದು. ರಿಜಿಸ್ಟ್ರಾರ್ ಕಂಪನಿಗೆ ನೋಟಿಸ್ ಕಳುಹಿಸುತ್ತಾರೆ. ಆಕ್ಷೇಪಣೆ ಇಲ್ಲದಿದ್ದರೆ ಹದಿನಾಲ್ಕು ದಿನದೊಳಗೆ ನೋಂದಣಿ, ಸಾಲದಾತ ಶುಲ್ಕವನ್ನು ಕಂಪನಿಯಿಂದ ವಸೂಲಿ ಮಾಡುತ್ತಾನೆ.",
+    "hi": "यदि कंपनी तीस दिन तक कुछ न करे, तो ऋणदाता आवेदन कर सकता है। रजिस्ट्रार कंपनी को नोटिस भेजता है। आपत्ति न हो तो चौदह दिनों में प्रभार पंजीकृत होता है, और ऋणदाता शुल्क कंपनी से वसूलता है।"
+   },
+   "items": [
+    {
+     "en": "30 days pass",
+     "kn": "30 ದಿನ ಕಳೆದವು",
+     "hi": "30 दिन बीते"
+    },
+    {
+     "en": "Charge-holder applies",
+     "kn": "ಚಾರ್ಜ್-ಹೋಲ್ಡರ್ ಅರ್ಜಿ",
+     "hi": "प्रभार-धारक आवेदन"
+    },
+    {
+     "en": "Notice to company",
+     "kn": "ಕಂಪನಿಗೆ ನೋಟಿಸ್",
+     "hi": "कंपनी को नोटिस"
+    },
+    {
+     "en": "Registered within 14 days",
+     "kn": "14 ದಿನದಲ್ಲಿ ನೋಂದಣಿ",
+     "hi": "14 दिनों में पंजीकरण"
+    },
+    {
+     "en": "Fees recovered from company",
+     "kn": "ಶುಲ್ಕ ಕಂಪನಿಯಿಂದ ವಸೂಲಿ",
+     "hi": "शुल्क कंपनी से वसूली"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "The CHG forms at a glance",
+    "kn": "CHG ಫಾರ್ಮ್‌ಗಳು ಒಂದೇ ನೋಟದಲ್ಲಿ",
+    "hi": "CHG फॉर्म एक नज़र में"
+   },
+   "say": {
+    "en": "CHG-1 to create or modify a charge, CHG-9 for debentures. CHG-4 to report satisfaction, and CHG-5 is its certificate. CHG-7 is the company's own register. CHG-8 goes to the Central Government for rectification.",
+    "kn": "ಚಾರ್ಜ್ ಸೃಷ್ಟಿ ಅಥವಾ ಮಾರ್ಪಾಡಿಗೆ CHG-1, ಡಿಬೆಂಚರ್‌ಗೆ CHG-9. ತೀರುವಳಿ ತಿಳಿಸಲು CHG-4, ಅದರ ಪ್ರಮಾಣಪತ್ರ CHG-5. CHG-7 ಕಂಪನಿಯ ಸ್ವಂತ ರಿಜಿಸ್ಟರ್. ತಿದ್ದುಪಡಿಗೆ ಕೇಂದ್ರ ಸರ್ಕಾರಕ್ಕೆ CHG-8.",
+    "hi": "प्रभार सृजन या संशोधन हेतु CHG-1, डिबेंचर हेतु CHG-9। संतुष्टि की सूचना हेतु CHG-4, और उसका प्रमाणपत्र CHG-5। CHG-7 कंपनी का अपना रजिस्टर। सुधार हेतु केंद्र सरकार को CHG-8।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "CHG-1 / 9: create or modify",
+      "kn": "CHG-1 / 9: ಸೃಷ್ಟಿ/ಮಾರ್ಪಾಡು",
+      "hi": "CHG-1 / 9: सृजन/संशोधन"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "CHG-4 → CHG-5: satisfaction",
+      "kn": "CHG-4 → CHG-5: ತೀರುವಳಿ",
+      "hi": "CHG-4 → CHG-5: संतुष्टि"
+     }
+    },
+    {
+     "k": "7",
+     "l": {
+      "en": "CHG-7: company's register",
+      "kn": "CHG-7: ಕಂಪನಿ ರಿಜಿಸ್ಟರ್",
+      "hi": "CHG-7: कंपनी रजिस्टर"
+     }
+    },
+    {
+     "k": "8",
+     "l": {
+      "en": "CHG-8: rectification",
+      "kn": "CHG-8: ತಿದ್ದುಪಡಿ",
+      "hi": "CHG-8: सुधार"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Penalty for default (section 86)",
+    "kn": "ಡೀಫಾಲ್ಟ್‌ಗೆ ದಂಡ (ಸೆಕ್ಷನ್ 86)",
+    "hi": "चूक का दंड (धारा 86)"
+   },
+   "say": {
+    "en": "If a company defaults under this chapter, the company pays five lakh rupees and each officer in default pays fifty thousand. Anyone who wilfully gives false information or hides material facts faces action for fraud under section 447.",
+    "kn": "ಈ ಅಧ್ಯಾಯದಡಿ ಕಂಪನಿ ಡೀಫಾಲ್ಟ್ ಆದರೆ ಕಂಪನಿ ಐದು ಲಕ್ಷ, ಡೀಫಾಲ್ಟ್‌ನ ಪ್ರತಿ ಅಧಿಕಾರಿ ಐವತ್ತು ಸಾವಿರ. ಉದ್ದೇಶಪೂರ್ವಕವಾಗಿ ಸುಳ್ಳು ಮಾಹಿತಿ ನೀಡಿದರೆ ಅಥವಾ ಮಹತ್ವದ ಸಂಗತಿ ಮರೆಮಾಡಿದರೆ ಸೆಕ್ಷನ್ 447 ಅಡಿ ವಂಚನೆ ಕ್ರಮ.",
+    "hi": "इस अध्याय में चूक पर कंपनी पाँच लाख रुपये और प्रत्येक चूककर्ता अधिकारी पचास हज़ार देता है। जानबूझकर झूठी जानकारी देने या महत्वपूर्ण तथ्य छिपाने वाले पर धारा 447 के तहत कपट की कार्रवाई।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Company",
+      "kn": "ಕಂಪನಿ",
+      "hi": "कंपनी"
+     },
+     "v": {
+      "en": "₹5,00,000",
+      "kn": "₹5,00,000",
+      "hi": "₹5,00,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Each officer in default",
+      "kn": "ಡೀಫಾಲ್ಟ್‌ನ ಪ್ರತಿ ಅಧಿಕಾರಿ",
+      "hi": "प्रत्येक चूककर्ता अधिकारी"
+     },
+     "v": {
+      "en": "₹50,000",
+      "kn": "₹50,000",
+      "hi": "₹50,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Wilful false information",
+      "kn": "ಉದ್ದೇಶಪೂರ್ವಕ ಸುಳ್ಳು ಮಾಹಿತಿ",
+      "hi": "जानबूझकर झूठी जानकारी"
+     },
+     "v": {
+      "en": "Section 447",
+      "kn": "ಸೆಕ್ಷನ್ 447",
+      "hi": "धारा 447"
+     }
+    }
+   ]
+  }
+ ]
+}
