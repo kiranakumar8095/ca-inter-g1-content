@@ -1,0 +1,398 @@
+{
+ "id": "p3a-10",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "From income to taxable income",
+    "kn": "ಆದಾಯದಿಂದ ತೆರಿಗೆಯ ಆದಾಯಕ್ಕೆ",
+    "hi": "आय से कर योग्य आय तक"
+   },
+   "say": {
+    "en": "Add income under the five heads, after setting off losses. That is gross total income. Subtract Chapter Eight deductions, never more than gross total income. What remains is total income, and tax is computed on it.",
+    "kn": "ನಷ್ಟ ಹೊಂದಿಸಿದ ನಂತರ ಐದು ಶೀರ್ಷಿಕೆಗಳ ಆದಾಯ ಕೂಡಿಸಿ. ಅದು ಒಟ್ಟು ಆದಾಯ GTI. ಅಧ್ಯಾಯ ಎಂಟರ ಕಡಿತ ಕಳೆಯಿರಿ, GTI ಗಿಂತ ಹೆಚ್ಚು ಎಂದಿಗೂ ಇಲ್ಲ. ಉಳಿದದ್ದು ಒಟ್ಟು ಆದಾಯ, ಅದರ ಮೇಲೆ ತೆರಿಗೆ.",
+    "hi": "हानियों के मुजरे के बाद पाँचों शीर्षों की आय जोड़ें। यही सकल कुल आय है। अध्याय आठ की कटौतियाँ घटाएँ, सकल कुल आय से अधिक कभी नहीं। जो बचे वह कुल आय है, और उस पर कर निकलता है।"
+   },
+   "items": [
+    {
+     "en": "Five heads of income",
+     "kn": "ಐದು ಆದಾಯ ಶೀರ್ಷಿಕೆ",
+     "hi": "आय के पाँच शीर्ष"
+    },
+    {
+     "en": "Set off losses",
+     "kn": "ನಷ್ಟ ಹೊಂದಾಣಿಕೆ",
+     "hi": "हानियों का मुजरा"
+    },
+    {
+     "en": "Gross Total Income",
+     "kn": "ಒಟ್ಟು ಆದಾಯ GTI",
+     "hi": "सकल कुल आय"
+    },
+    {
+     "en": "Less Chapter VIII (≤ GTI)",
+     "kn": "ಕಳೆ ಅಧ್ಯಾಯ VIII (≤ GTI)",
+     "hi": "घटा अध्याय VIII (≤ GTI)"
+    },
+    {
+     "en": "Total Income",
+     "kn": "ಒಟ್ಟು ಆದಾಯ",
+     "hi": "कुल आय"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Which regime keeps deductions?",
+    "kn": "ಯಾವ ಪದ್ಧತಿಯಲ್ಲಿ ಕಡಿತ?",
+    "hi": "किस व्यवस्था में कटौतियाँ?"
+   },
+   "say": {
+    "en": "Under the default regime almost every deduction goes away. Only the employer's NPS contribution, the Government's Agnipath contribution and additional employee cost survive. Opt out, and the whole chapter opens up.",
+    "kn": "ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿಯಲ್ಲಿ ಬಹುತೇಕ ಎಲ್ಲ ಕಡಿತ ಹೋಗುತ್ತವೆ. ಉದ್ಯೋಗದಾತ NPS, ಸರ್ಕಾರದ ಅಗ್ನಿಪಥ ಕೊಡುಗೆ, ಹೆಚ್ಚುವರಿ ಉದ್ಯೋಗಿ ವೆಚ್ಚ ಮಾತ್ರ ಉಳಿಯುತ್ತವೆ. ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ ಇಡೀ ಅಧ್ಯಾಯ ತೆರೆಯುತ್ತದೆ.",
+    "hi": "डिफ़ॉल्ट व्यवस्था में लगभग हर कटौती चली जाती है। केवल नियोक्ता का NPS अंशदान, सरकार का अग्निपथ अंशदान और अतिरिक्त कर्मचारी लागत बचती है। बाहर निकलें, तो पूरा अध्याय खुल जाता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Default regime",
+     "kn": "ಡೀಫಾಲ್ಟ್ ಪದ್ಧತಿ",
+     "hi": "डिफ़ॉल्ट व्यवस्था"
+    },
+    "p": {
+     "en": "Only 124(1)/(2), 125(2), 146",
+     "kn": "124(1)/(2), 125(2), 146 ಮಾತ್ರ",
+     "hi": "केवल 124(1)/(2), 125(2), 146"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Opted out",
+     "kn": "ಡೀಫಾಲ್ಟ್ ಬಿಟ್ಟರೆ",
+     "hi": "बाहर होने पर"
+    },
+    "p": {
+     "en": "All of sections 123 to 154",
+     "kn": "ಸೆ. 123 ರಿಂದ 154 ಎಲ್ಲವೂ",
+     "hi": "धारा 123 से 154 सभी"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Ms. Kavya: the ₹1.5 lakh cap",
+    "kn": "Ms. Kavya: ₹1.5 ಲಕ್ಷ ಮಿತಿ",
+    "hi": "Ms. Kavya: ₹1.5 लाख सीमा"
+   },
+   "say": {
+    "en": "PPF one lakh fifty thousand. Insurance premium thirty thousand, but the policy is from twenty twenty, so only ten percent of the two lakh fifty thousand sum assured counts: twenty-five thousand. Total one lakh seventy-five thousand, capped at one lakh fifty thousand.",
+    "kn": "PPF ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ವಿಮೆ ಪ್ರೀಮಿಯಂ ಮೂವತ್ತು ಸಾವಿರ, ಆದರೆ ಪಾಲಿಸಿ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತರದು, ಆದ್ದರಿಂದ ಎರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ವಿಮಾ ಮೊತ್ತದ ಹತ್ತು ಶೇಕಡಾ: ಇಪ್ಪತ್ತೈದು ಸಾವಿರ. ಒಟ್ಟು ಒಂದು ಲಕ್ಷ ಎಪ್ಪತ್ತೈದು ಸಾವಿರ, ಮಿತಿ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ.",
+    "hi": "PPF एक लाख पचास हज़ार। बीमा प्रीमियम तीस हज़ार, पर पॉलिसी दो हज़ार बीस की है, अतः दो लाख पचास हज़ार बीमित राशि का दस प्रतिशत ही: पच्चीस हज़ार। कुल एक लाख पचहत्तर हज़ार, सीमा एक लाख पचास हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "PPF",
+      "kn": "PPF",
+      "hi": "PPF"
+     },
+     "v": {
+      "en": "1,50,000",
+      "kn": "1,50,000",
+      "hi": "1,50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "LIP paid",
+      "kn": "ಪಾವತಿಸಿದ LIP",
+      "hi": "दिया गया LIP"
+     },
+     "v": {
+      "en": "30,000",
+      "kn": "30,000",
+      "hi": "30,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "LIP allowed (10% of 2,50,000)",
+      "kn": "ಅನುಮತಿ LIP (2,50,000 ರ 10%)",
+      "hi": "अनुमत LIP (2,50,000 का 10%)"
+     },
+     "v": {
+      "en": "25,000",
+      "kn": "25,000",
+      "hi": "25,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Total",
+      "kn": "ಒಟ್ಟು",
+      "hi": "कुल"
+     },
+     "v": {
+      "en": "1,75,000",
+      "kn": "1,75,000",
+      "hi": "1,75,000"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Deduction u/s 123",
+      "kn": "ಸೆ. 123 ಕಡಿತ",
+      "hi": "धारा 123 कटौती"
+     },
+     "v": {
+      "en": "1,50,000",
+      "kn": "1,50,000",
+      "hi": "1,50,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Health and disability limits",
+    "kn": "ಆರೋಗ್ಯ ಮತ್ತು ಅಂಗವೈಕಲ್ಯ ಮಿತಿ",
+    "hi": "स्वास्थ्य और विकलांगता सीमाएँ"
+   },
+   "say": {
+    "en": "Health insurance: twenty-five thousand for your family and twenty-five thousand for parents, fifty thousand where a senior citizen is involved. Check-up five thousand within that. Disabled dependant or your own disability: seventy-five thousand, or one lakh twenty-five thousand if severe. Specified disease: forty thousand, one lakh for a senior.",
+    "kn": "ಆರೋಗ್ಯ ವಿಮೆ: ಕುಟುಂಬಕ್ಕೆ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ, ಪೋಷಕರಿಗೆ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ, ಹಿರಿಯ ನಾಗರಿಕರಿದ್ದರೆ ಐವತ್ತು ಸಾವಿರ. ತಪಾಸಣೆ ಅದರೊಳಗೆ ಐದು ಸಾವಿರ. ಅಂಗವಿಕಲ ಅವಲಂಬಿತ ಅಥವಾ ಸ್ವಂತ ಅಂಗವೈಕಲ್ಯ: ಎಪ್ಪತ್ತೈದು ಸಾವಿರ, ತೀವ್ರವಾದರೆ ಒಂದು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ. ನಿರ್ದಿಷ್ಟ ರೋಗ: ನಲವತ್ತು ಸಾವಿರ, ಹಿರಿಯರಿಗೆ ಒಂದು ಲಕ್ಷ.",
+    "hi": "स्वास्थ्य बीमा: परिवार हेतु पच्चीस हज़ार और माता-पिता हेतु पच्चीस हज़ार, वरिष्ठ नागरिक हो तो पचास हज़ार। जाँच उसी के भीतर पाँच हज़ार। विकलांग आश्रित या स्वयं की विकलांगता: पचहत्तर हज़ार, गंभीर हो तो एक लाख पच्चीस हज़ार। निर्दिष्ट रोग: चालीस हज़ार, वरिष्ठ हेतु एक लाख।"
+   },
+   "items": [
+    {
+     "k": "126",
+     "l": {
+      "en": "₹25,000 + ₹25,000 (senior ₹50,000)",
+      "kn": "₹25,000 + ₹25,000 (ಹಿರಿಯ ₹50,000)",
+      "hi": "₹25,000 + ₹25,000 (वरिष्ठ ₹50,000)"
+     }
+    },
+    {
+     "k": "127",
+     "l": {
+      "en": "Disabled dependant ₹75,000 / ₹1,25,000",
+      "kn": "ಅಂಗವಿಕಲ ಅವಲಂಬಿತ ₹75,000 / ₹1,25,000",
+      "hi": "विकलांग आश्रित ₹75,000 / ₹1,25,000"
+     }
+    },
+    {
+     "k": "128",
+     "l": {
+      "en": "Specified disease ₹40,000 / ₹1,00,000",
+      "kn": "ನಿರ್ದಿಷ್ಟ ರೋಗ ₹40,000 / ₹1,00,000",
+      "hi": "निर्दिष्ट रोग ₹40,000 / ₹1,00,000"
+     }
+    },
+    {
+     "k": "154",
+     "l": {
+      "en": "Own disability ₹75,000 / ₹1,25,000",
+      "kn": "ಸ್ವಂತ ಅಂಗವೈಕಲ್ಯ ₹75,000 / ₹1,25,000",
+      "hi": "स्वयं की विकलांगता ₹75,000 / ₹1,25,000"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Loan interest: when was it sanctioned?",
+    "kn": "ಸಾಲ ಬಡ್ಡಿ: ಯಾವಾಗ ಮಂಜೂರು?",
+    "hi": "ऋण ब्याज: कब स्वीकृत हुआ?"
+   },
+   "say": {
+    "en": "Education loan interest has no limit and runs for eight years. A home loan sanctioned in twenty sixteen seventeen gets fifty thousand under section one thirty. A home loan sanctioned between April twenty nineteen and March twenty twenty-two gets one lakh fifty thousand under section one thirty-one. An electric vehicle loan from April twenty nineteen to March twenty twenty-three gets one lakh fifty thousand under section one thirty-two.",
+    "kn": "ಶಿಕ್ಷಣ ಸಾಲ ಬಡ್ಡಿಗೆ ಮಿತಿ ಇಲ್ಲ, ಎಂಟು ವರ್ಷ. ಎರಡು ಸಾವಿರದ ಹದಿನಾರು-ಹದಿನೇಳರಲ್ಲಿ ಮಂಜೂರಾದ ಗೃಹ ಸಾಲಕ್ಕೆ ಸೆಕ್ಷನ್ ನೂರ ಮೂವತ್ತರಲ್ಲಿ ಐವತ್ತು ಸಾವಿರ. ಏಪ್ರಿಲ್ ಎರಡು ಸಾವಿರದ ಹತ್ತೊಂಬತ್ತರಿಂದ ಮಾರ್ಚ್ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತೆರಡರ ಗೃಹ ಸಾಲಕ್ಕೆ ಸೆಕ್ಷನ್ ನೂರ ಮೂವತ್ತೊಂದರಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಏಪ್ರಿಲ್ ಎರಡು ಸಾವಿರದ ಹತ್ತೊಂಬತ್ತರಿಂದ ಮಾರ್ಚ್ ಎರಡು ಸಾವಿರದ ಇಪ್ಪತ್ತಮೂರರ ವಿದ್ಯುತ್ ವಾಹನ ಸಾಲಕ್ಕೆ ನೂರ ಮೂವತ್ತೆರಡರಲ್ಲಿ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ.",
+    "hi": "शिक्षा ऋण ब्याज की कोई सीमा नहीं, आठ वर्ष तक। दो हज़ार सोलह-सत्रह में स्वीकृत गृह ऋण पर धारा एक सौ तीस में पचास हज़ार। अप्रैल दो हज़ार उन्नीस से मार्च दो हज़ार बाईस के बीच स्वीकृत गृह ऋण पर धारा एक सौ इकतीस में एक लाख पचास हज़ार। अप्रैल दो हज़ार उन्नीस से मार्च दो हज़ार तेईस का इलेक्ट्रिक वाहन ऋण धारा एक सौ बत्तीस में एक लाख पचास हज़ार।"
+   },
+   "items": [
+    {
+     "y": "2016-17",
+     "l": {
+      "en": "s. 130 home loan: ₹50,000",
+      "kn": "ಸೆ. 130 ಗೃಹ ಸಾಲ: ₹50,000",
+      "hi": "धारा 130 गृह ऋण: ₹50,000"
+     }
+    },
+    {
+     "y": "2019-22",
+     "l": {
+      "en": "s. 131 home loan: ₹1,50,000",
+      "kn": "ಸೆ. 131 ಗೃಹ ಸಾಲ: ₹1,50,000",
+      "hi": "धारा 131 गृह ऋण: ₹1,50,000"
+     }
+    },
+    {
+     "y": "2019-23",
+     "l": {
+      "en": "s. 132 electric vehicle: ₹1,50,000",
+      "kn": "ಸೆ. 132 ವಿದ್ಯುತ್ ವಾಹನ: ₹1,50,000",
+      "hi": "धारा 132 इलेक्ट्रिक वाहन: ₹1,50,000"
+     }
+    },
+    {
+     "y": "Any",
+     "l": {
+      "en": "s. 129 education: no limit, 8 years",
+      "kn": "ಸೆ. 129 ಶಿಕ್ಷಣ: ಮಿತಿ ಇಲ್ಲ, 8 ವರ್ಷ",
+      "hi": "धारा 129 शिक्षा: कोई सीमा नहीं, 8 वर्ष"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Shiva: donations u/s 133",
+    "kn": "Mr. Shiva: ಸೆ. 133 ದೇಣಿಗೆ",
+    "hi": "Mr. Shiva: धारा 133 दान"
+   },
+   "say": {
+    "en": "Adjusted total income is six lakh, so the limit is sixty thousand. National Children's Fund and PM CARES get one hundred percent with no limit. Family planning takes forty thousand of the limit first. Only twenty thousand is left for the charitable trust, and half of it, ten thousand, is allowed. Total one lakh.",
+    "kn": "ಹೊಂದಿಸಿದ ಒಟ್ಟು ಆದಾಯ ಆರು ಲಕ್ಷ, ಮಿತಿ ಅರವತ್ತು ಸಾವಿರ. ರಾಷ್ಟ್ರೀಯ ಮಕ್ಕಳ ನಿಧಿ, PM CARES ಮಿತಿ ಇಲ್ಲದೆ ನೂರು ಶೇಕಡಾ. ಕುಟುಂಬ ಯೋಜನೆ ಮೊದಲು ನಲವತ್ತು ಸಾವಿರ. ದತ್ತಿ ಟ್ರಸ್ಟ್‌ಗೆ ಇಪ್ಪತ್ತು ಸಾವಿರ ಮಾತ್ರ ಉಳಿದು, ಅದರ ಅರ್ಧ ಹತ್ತು ಸಾವಿರ. ಒಟ್ಟು ಒಂದು ಲಕ್ಷ.",
+    "hi": "समायोजित कुल आय छह लाख, अतः सीमा साठ हज़ार। राष्ट्रीय बाल कोष और PM CARES बिना सीमा सौ प्रतिशत। परिवार नियोजन पहले सीमा से चालीस हज़ार लेता है। धर्मार्थ ट्रस्ट हेतु केवल बीस हज़ार बचते हैं, जिसका आधा, दस हज़ार, अनुमत। कुल एक लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "NCF + PM CARES (100%, no limit)",
+      "kn": "NCF + PM CARES (100%, ಮಿತಿ ಇಲ್ಲ)",
+      "hi": "NCF + PM CARES (100%, बिना सीमा)"
+     },
+     "v": {
+      "en": "50,000",
+      "kn": "50,000",
+      "hi": "50,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Family planning (100%, within ₹60,000)",
+      "kn": "ಕುಟುಂಬ ಯೋಜನೆ (100%, ₹60,000 ಒಳಗೆ)",
+      "hi": "परिवार नियोजन (100%, ₹60,000 में)"
+     },
+     "v": {
+      "en": "40,000",
+      "kn": "40,000",
+      "hi": "40,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Charitable trust ₹50,000",
+      "kn": "ದತ್ತಿ ಟ್ರಸ್ಟ್ ₹50,000",
+      "hi": "धर्मार्थ ट्रस्ट ₹50,000"
+     },
+     "v": {
+      "en": "50,000",
+      "kn": "50,000",
+      "hi": "50,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "50% of (60,000 − 40,000)",
+      "kn": "(60,000 − 40,000) ರ 50%",
+      "hi": "(60,000 − 40,000) का 50%"
+     },
+     "v": {
+      "en": "10,000",
+      "kn": "10,000",
+      "hi": "10,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Deduction u/s 133",
+      "kn": "ಸೆ. 133 ಕಡಿತ",
+      "hi": "धारा 133 कटौती"
+     },
+     "v": {
+      "en": "1,00,000",
+      "kn": "1,00,000",
+      "hi": "1,00,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Ganesh: rent u/s 134",
+    "kn": "Mr. Ganesh: ಸೆ. 134 ಬಾಡಿಗೆ",
+    "hi": "Mr. Ganesh: धारा 134 किराया"
+   },
+   "say": {
+    "en": "Rent paid one lakh forty-four thousand, minus ten percent of total income, gives ninety-eight thousand. Twenty-five percent of total income is one lakh fifteen thousand. Five thousand a month is sixty thousand. The least, sixty thousand, is the deduction.",
+    "kn": "ಬಾಡಿಗೆ ಒಂದು ಲಕ್ಷ ನಲವತ್ತನಾಲ್ಕು ಸಾವಿರ, ಒಟ್ಟು ಆದಾಯದ ಹತ್ತು ಶೇಕಡಾ ಕಳೆದರೆ ತೊಂಬತ್ತೆಂಟು ಸಾವಿರ. ಒಟ್ಟು ಆದಾಯದ ಇಪ್ಪತ್ತೈದು ಶೇಕಡಾ ಒಂದು ಲಕ್ಷ ಹದಿನೈದು ಸಾವಿರ. ತಿಂಗಳಿಗೆ ಐದು ಸಾವಿರ ಎಂದರೆ ಅರವತ್ತು ಸಾವಿರ. ಕನಿಷ್ಠ ಅರವತ್ತು ಸಾವಿರ ಕಡಿತ.",
+    "hi": "दिया गया किराया एक लाख चौवालीस हज़ार, घटा कुल आय का दस प्रतिशत, अट्ठानवे हज़ार। कुल आय का पच्चीस प्रतिशत एक लाख पंद्रह हज़ार। पाँच हज़ार प्रति माह यानी साठ हज़ार। न्यूनतम, साठ हज़ार, कटौती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Rent − 10% of income",
+      "kn": "ಬಾಡಿಗೆ − ಆದಾಯದ 10%",
+      "hi": "किराया − आय का 10%"
+     },
+     "v": {
+      "en": "98,000",
+      "kn": "98,000",
+      "hi": "98,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "25% of income",
+      "kn": "ಆದಾಯದ 25%",
+      "hi": "आय का 25%"
+     },
+     "v": {
+      "en": "1,15,000",
+      "kn": "1,15,000",
+      "hi": "1,15,000"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "₹5,000 × 12",
+      "kn": "₹5,000 × 12",
+      "hi": "₹5,000 × 12"
+     },
+     "v": {
+      "en": "60,000",
+      "kn": "60,000",
+      "hi": "60,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Deduction u/s 134",
+      "kn": "ಸೆ. 134 ಕಡಿತ",
+      "hi": "धारा 134 कटौती"
+     },
+     "v": {
+      "en": "60,000",
+      "kn": "60,000",
+      "hi": "60,000"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "id": "p1-19",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "The decision tree",
+    "kn": "ತೀರ್ಮಾನ ವೃಕ್ಷ",
+    "hi": "निर्णय वृक्ष"
+   },
+   "say": {
+    "en": "Is there a present obligation from a past event? Is an outflow probable? Can the amount be reliably estimated? Three yeses mean a provision. Otherwise disclose a contingent liability, unless the outflow is remote, then do nothing.",
+    "kn": "ಹಿಂದಿನ ಘಟನೆಯಿಂದ ಪ್ರಸ್ತುತ ಬಾಧ್ಯತೆ ಇದೆಯೇ? ಹೊರಹರಿವು ಸಂಭವನೀಯವೇ? ಮೊತ್ತ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಅಂದಾಜಿಸಬಹುದೇ? ಮೂರು ಹೌದು ಎಂದರೆ ಪ್ರಾವಿಷನ್. ಇಲ್ಲದಿದ್ದರೆ ಸಂಭಾವ್ಯ ಹೊಣೆಗಾರಿಕೆ ಬಹಿರಂಗ, ಹೊರಹರಿವು ದೂರದ್ದಾದರೆ ಏನೂ ಇಲ್ಲ.",
+    "hi": "क्या पिछली घटना से वर्तमान दायित्व है? क्या बहिर्वाह संभावित है? क्या राशि का विश्वसनीय अनुमान संभव है? तीन बार हाँ का अर्थ प्रावधान। अन्यथा आकस्मिक देयता प्रकट करें, जब तक बहिर्वाह दूरस्थ न हो, तब कुछ न करें।"
+   },
+   "items": [
+    {
+     "en": "Present obligation?",
+     "kn": "ಪ್ರಸ್ತುತ ಬಾಧ್ಯತೆ?",
+     "hi": "वर्तमान दायित्व?"
+    },
+    {
+     "en": "Probable outflow?",
+     "kn": "ಸಂಭವನೀಯ ಹೊರಹರಿವು?",
+     "hi": "संभावित बहिर्वाह?"
+    },
+    {
+     "en": "Reliable estimate?",
+     "kn": "ವಿಶ್ವಾಸಾರ್ಹ ಅಂದಾಜು?",
+     "hi": "विश्वसनीय अनुमान?"
+    },
+    {
+     "en": "Provide",
+     "kn": "ಪ್ರಾವಿಷನ್",
+     "hi": "प्रावधान करें"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Four outcomes",
+    "kn": "ನಾಲ್ಕು ಫಲಿತಾಂಶ",
+    "hi": "चार परिणाम"
+   },
+   "say": {
+    "en": "Probable outflow with a reliable estimate: provide. Possible outflow: disclose a contingent liability. Remote: nothing. A possible inflow: a contingent asset, never recognised, mentioned only in the Board's report.",
+    "kn": "ವಿಶ್ವಾಸಾರ್ಹ ಅಂದಾಜಿನ ಸಂಭವನೀಯ ಹೊರಹರಿವು: ಪ್ರಾವಿಷನ್. ಸಾಧ್ಯ ಹೊರಹರಿವು: ಸಂಭಾವ್ಯ ಹೊಣೆಗಾರಿಕೆ ಬಹಿರಂಗ. ದೂರದ: ಏನೂ ಇಲ್ಲ. ಸಾಧ್ಯ ಒಳಹರಿವು: ಸಂಭಾವ್ಯ ಆಸ್ತಿ, ಎಂದಿಗೂ ಗುರುತಿಸದು, ಮಂಡಳಿ ವರದಿಯಲ್ಲಿ ಮಾತ್ರ.",
+    "hi": "विश्वसनीय अनुमान सहित संभावित बहिर्वाह: प्रावधान। संभव बहिर्वाह: आकस्मिक देयता प्रकट। दूरस्थ: कुछ नहीं। संभव अंतर्वाह: आकस्मिक आस्ति, कभी मान्य नहीं, केवल मंडल रिपोर्ट में उल्लेख।"
+   },
+   "items": [
+    {
+     "k": "P",
+     "l": {
+      "en": "Probable → provision",
+      "kn": "ಸಂಭವನೀಯ → ಪ್ರಾವಿಷನ್",
+      "hi": "संभावित → प्रावधान"
+     }
+    },
+    {
+     "k": "CL",
+     "l": {
+      "en": "Possible → disclose",
+      "kn": "ಸಾಧ್ಯ → ಬಹಿರಂಗ",
+      "hi": "संभव → प्रकट"
+     }
+    },
+    {
+     "k": "0",
+     "l": {
+      "en": "Remote → nothing",
+      "kn": "ದೂರದ → ಏನೂ ಇಲ್ಲ",
+      "hi": "दूरस्थ → कुछ नहीं"
+     }
+    },
+    {
+     "k": "CA",
+     "l": {
+      "en": "Contingent asset → Board's report",
+      "kn": "ಸಂಭಾವ್ಯ ಆಸ್ತಿ → ಮಂಡಳಿ ವರದಿ",
+      "hi": "आकस्मिक आस्ति → मंडल रिपोर्ट"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Clean-up cost: provide or not?",
+    "kn": "ಸ್ವಚ್ಛತಾ ವೆಚ್ಚ: ಪ್ರಾವಿಷನ್ ಬೇಕೇ?",
+    "hi": "सफ़ाई लागत: प्रावधान या नहीं?"
+   },
+   "say": {
+    "en": "Fitting smoke filters to operate in future can be avoided by changing operations, so no provision. Cleaning land already contaminated, when a law is virtually certain, cannot be avoided, so provide.",
+    "kn": "ಭವಿಷ್ಯದಲ್ಲಿ ಕಾರ್ಯನಿರ್ವಹಿಸಲು ಹೊಗೆ ಫಿಲ್ಟರ್ ಅಳವಡಿಕೆ ಕಾರ್ಯವಿಧಾನ ಬದಲಿಸಿ ತಪ್ಪಿಸಬಹುದು, ಪ್ರಾವಿಷನ್ ಇಲ್ಲ. ಕಾನೂನು ಬಹುತೇಕ ಖಚಿತವಾದಾಗ ಈಗಾಗಲೇ ಕಲುಷಿತ ಭೂಮಿ ಸ್ವಚ್ಛತೆ ತಪ್ಪಿಸಲಾಗದು, ಪ್ರಾವಿಷನ್.",
+    "hi": "भविष्य में संचालन हेतु धुआँ फ़िल्टर लगाना संचालन बदलकर टाला जा सकता है, अतः प्रावधान नहीं। कानून लगभग निश्चित होने पर पहले से दूषित भूमि की सफ़ाई टाली नहीं जा सकती, अतः प्रावधान करें।"
+   },
+   "left": {
+    "h": {
+     "en": "Smoke filters for future",
+     "kn": "ಭವಿಷ್ಯದ ಹೊಗೆ ಫಿಲ್ಟರ್",
+     "hi": "भविष्य हेतु धुआँ फ़िल्टर"
+    },
+    "p": {
+     "en": "Avoidable: no provision",
+     "kn": "ತಪ್ಪಿಸಬಹುದು: ಪ್ರಾವಿಷನ್ ಇಲ್ಲ",
+     "hi": "टाला जा सकता: प्रावधान नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Land already contaminated",
+     "kn": "ಈಗಾಗಲೇ ಕಲುಷಿತ ಭೂಮಿ",
+     "hi": "पहले से दूषित भूमि"
+    },
+    "p": {
+     "en": "Unavoidable: provide",
+     "kn": "ತಪ್ಪಿಸಲಾಗದು: ಪ್ರಾವಿಷನ್",
+     "hi": "अपरिहार्य: प्रावधान"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "A Ltd: warranty provision",
+    "kn": "A Ltd: ವಾರಂಟಿ ಪ್ರಾವಿಷನ್",
+    "hi": "A Ltd: वारंटी प्रावधान"
+   },
+   "say": {
+    "en": "At March twenty X two, the February twenty X zero sale is out of warranty. The December sale has less than a year left, two percent. The October sale has more than a year, three percent. New provision four thousand eight hundred fifty, less opening two thousand four hundred, gives a charge of two thousand four hundred fifty.",
+    "kn": "ಮಾರ್ಚ್ 20X2 ರಲ್ಲಿ ಫೆಬ್ರವರಿ 20X0 ಮಾರಾಟ ವಾರಂಟಿ ಹೊರಗೆ. ಡಿಸೆಂಬರ್ ಮಾರಾಟಕ್ಕೆ ಒಂದು ವರ್ಷಕ್ಕಿಂತ ಕಡಿಮೆ, ಎರಡು ಶೇಕಡಾ. ಅಕ್ಟೋಬರ್ ಮಾರಾಟಕ್ಕೆ ಒಂದು ವರ್ಷಕ್ಕಿಂತ ಹೆಚ್ಚು, ಮೂರು ಶೇಕಡಾ. ಹೊಸ ಪ್ರಾವಿಷನ್ ನಾಲ್ಕು ಸಾವಿರದ ಎಂಟುನೂರ ಐವತ್ತು, ಕಳೆ ಆರಂಭಿಕ ಎರಡು ಸಾವಿರದ ನಾನೂರು, ಶುಲ್ಕ ಎರಡು ಸಾವಿರದ ನಾನೂರ ಐವತ್ತು.",
+    "hi": "मार्च 20X2 पर फ़रवरी 20X0 की बिक्री वारंटी से बाहर है। दिसंबर की बिक्री में एक वर्ष से कम शेष, दो प्रतिशत। अक्टूबर की बिक्री में एक वर्ष से अधिक, तीन प्रतिशत। नया प्रावधान चार हज़ार आठ सौ पचास, घटा प्रारंभिक दो हज़ार चार सौ, प्रभार दो हज़ार चार सौ पचास।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Feb 20X0 sale ₹60,000 (expired)",
+      "kn": "ಫೆಬ್ 20X0 ₹60,000 (ಮುಗಿದಿದೆ)",
+      "hi": "फ़र 20X0 ₹60,000 (समाप्त)"
+     },
+     "v": {
+      "en": "0",
+      "kn": "0",
+      "hi": "0"
+     },
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "40,000 × 2%",
+      "kn": "40,000 × 2%",
+      "hi": "40,000 × 2%"
+     },
+     "v": {
+      "en": "800",
+      "kn": "800",
+      "hi": "800"
+     }
+    },
+    {
+     "l": {
+      "en": "1,35,000 × 3%",
+      "kn": "1,35,000 × 3%",
+      "hi": "1,35,000 × 3%"
+     },
+     "v": {
+      "en": "4,050",
+      "kn": "4,050",
+      "hi": "4,050"
+     }
+    },
+    {
+     "l": {
+      "en": "Provision at 31.3.20X2",
+      "kn": "31.3.20X2 ಪ್ರಾವಿಷನ್",
+      "hi": "31.3.20X2 प्रावधान"
+     },
+     "v": {
+      "en": "4,850",
+      "kn": "4,850",
+      "hi": "4,850"
+     }
+    },
+    {
+     "l": {
+      "en": "Less opening provision",
+      "kn": "ಕಳೆ ಆರಂಭಿಕ ಪ್ರಾವಿಷನ್",
+      "hi": "घटा प्रारंभिक प्रावधान"
+     },
+     "v": {
+      "en": "(2,400)",
+      "kn": "(2,400)",
+      "hi": "(2,400)"
+     }
+    },
+    {
+     "l": {
+      "en": "Charge to P&L",
+      "kn": "ಲಾಭ-ನಷ್ಟ ಶುಲ್ಕ",
+      "hi": "लाभ-हानि प्रभार"
+     },
+     "v": {
+      "en": "2,450",
+      "kn": "2,450",
+      "hi": "2,450"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Twenty law suits: expected loss",
+    "kn": "ಇಪ್ಪತ್ತು ಮೊಕದ್ದಮೆ: ನಿರೀಕ್ಷಿತ ನಷ್ಟ",
+    "hi": "बीस मुकदमे: अपेक्षित हानि"
+   },
+   "say": {
+    "en": "No case is likely to be lost, so no provision. For the note, use expected values: sixty-eight thousand for each of ten cases, seventy-two thousand for each of five. Total ten lakh forty thousand, disclosed as a contingent liability.",
+    "kn": "ಯಾವ ಪ್ರಕರಣವೂ ಸೋಲುವ ಸಂಭವವಿಲ್ಲ, ಪ್ರಾವಿಷನ್ ಇಲ್ಲ. ಟಿಪ್ಪಣಿಗೆ ನಿರೀಕ್ಷಿತ ಮೌಲ್ಯ: ಹತ್ತು ಪ್ರಕರಣಕ್ಕೆ ತಲಾ ಅರವತ್ತೆಂಟು ಸಾವಿರ, ಐದಕ್ಕೆ ತಲಾ ಎಪ್ಪತ್ತೆರಡು ಸಾವಿರ. ಒಟ್ಟು ಹತ್ತು ಲಕ್ಷ ನಲವತ್ತು ಸಾವಿರ, ಸಂಭಾವ್ಯ ಹೊಣೆಗಾರಿಕೆ.",
+    "hi": "कोई मुकदमा हारना संभावित नहीं, अतः प्रावधान नहीं। टिप्पणी हेतु अपेक्षित मूल्य: दस मुकदमों में प्रत्येक अड़सठ हज़ार, पाँच में प्रत्येक बहत्तर हज़ार। कुल दस लाख चालीस हज़ार, आकस्मिक देयता के रूप में प्रकट।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "5 cases: certain win",
+      "kn": "5 ಪ್ರಕರಣ: ಖಚಿತ ಗೆಲುವು",
+      "hi": "5 मुकदमे: निश्चित जीत"
+     },
+     "v": {
+      "en": "0",
+      "kn": "0",
+      "hi": "0"
+     }
+    },
+    {
+     "l": {
+      "en": "10 × (48,000 + 20,000)",
+      "kn": "10 × (48,000 + 20,000)",
+      "hi": "10 × (48,000 + 20,000)"
+     },
+     "v": {
+      "en": "6,80,000",
+      "kn": "6,80,000",
+      "hi": "6,80,000"
+     }
+    },
+    {
+     "l": {
+      "en": "5 × (30,000 + 42,000)",
+      "kn": "5 × (30,000 + 42,000)",
+      "hi": "5 × (30,000 + 42,000)"
+     },
+     "v": {
+      "en": "3,60,000",
+      "kn": "3,60,000",
+      "hi": "3,60,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Provision",
+      "kn": "ಪ್ರಾವಿಷನ್",
+      "hi": "प्रावधान"
+     },
+     "v": {
+      "en": "Nil",
+      "kn": "Nil",
+      "hi": "Nil"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Contingent liability (note)",
+      "kn": "ಸಂಭಾವ್ಯ ಹೊಣೆಗಾರಿಕೆ (ಟಿಪ್ಪಣಿ)",
+      "hi": "आकस्मिक देयता (टिप्पणी)"
+     },
+     "v": {
+      "en": "10,40,000",
+      "kn": "10,40,000",
+      "hi": "10,40,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Measuring a provision",
+    "kn": "ಪ್ರಾವಿಷನ್ ಅಳತೆ",
+    "hi": "प्रावधान का माप"
+   },
+   "say": {
+    "en": "Use the best estimate, before tax. Do not discount, except decommissioning and restoration. Ignore expected gains on selling assets. Recognise a reimbursement separately, and only when it is virtually certain.",
+    "kn": "ಉತ್ತಮ ಅಂದಾಜು, ತೆರಿಗೆ ಪೂರ್ವ. ರಿಯಾಯಿತಿ ಇಲ್ಲ, ಡಿಕಮಿಷನಿಂಗ್ ಮತ್ತು ಪುನಃಸ್ಥಾಪನೆ ಹೊರತು. ಆಸ್ತಿ ಮಾರಾಟದ ನಿರೀಕ್ಷಿತ ಲಾಭ ಕಡೆಗಣಿಸಿ. ಮರುಪಾವತಿ ಪ್ರತ್ಯೇಕವಾಗಿ, ಬಹುತೇಕ ಖಚಿತವಾದಾಗ ಮಾತ್ರ.",
+    "hi": "सर्वोत्तम अनुमान, कर-पूर्व। छूट नहीं, डीकमीशनिंग और पुनर्स्थापन को छोड़कर। आस्तियाँ बेचने के अपेक्षित लाभ अनदेखे करें। प्रतिपूर्ति अलग से, और केवल लगभग निश्चित होने पर मान्य करें।"
+   },
+   "items": [
+    {
+     "k": "≈",
+     "l": {
+      "en": "Best estimate",
+      "kn": "ಉತ್ತಮ ಅಂದಾಜು",
+      "hi": "सर्वोत्तम अनुमान"
+     }
+    },
+    {
+     "k": "%",
+     "l": {
+      "en": "Pre-tax; no discounting (except decommissioning)",
+      "kn": "ತೆರಿಗೆ ಪೂರ್ವ; ರಿಯಾಯಿತಿ ಇಲ್ಲ (ಡಿಕಮಿಷನಿಂಗ್ ಹೊರತು)",
+      "hi": "कर-पूर्व; छूट नहीं (डीकमीशनिंग छोड़कर)"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Ignore asset sale gains",
+      "kn": "ಆಸ್ತಿ ಮಾರಾಟ ಲಾಭ ಕಡೆಗಣಿಸಿ",
+      "hi": "आस्ति बिक्री लाभ अनदेखा"
+     }
+    },
+    {
+     "k": "↩",
+     "l": {
+      "en": "Reimbursement: separate asset if virtually certain",
+      "kn": "ಮರುಪಾವತಿ: ಬಹುತೇಕ ಖಚಿತವಾದರೆ ಪ್ರತ್ಯೇಕ ಆಸ್ತಿ",
+      "hi": "प्रतिपूर्ति: लगभग निश्चित हो तो अलग आस्ति"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Restructuring: when does the obligation arise?",
+    "kn": "ಪುನರ್ರಚನೆ: ಬಾಧ್ಯತೆ ಯಾವಾಗ?",
+    "hi": "पुनर्गठन: दायित्व कब बनता है?"
+   },
+   "say": {
+    "en": "A board decision alone is not enough. The obligation arises once the plan is announced to those affected or implementation starts, and for a sale, only when a binding sale agreement exists. Even then, include only direct costs.",
+    "kn": "ಮಂಡಳಿ ನಿರ್ಧಾರ ಮಾತ್ರ ಸಾಕಾಗದು. ಪರಿಣಾಮಿತರಿಗೆ ಘೋಷಿಸಿದಾಗ ಅಥವಾ ಅನುಷ್ಠಾನ ಆರಂಭವಾದಾಗ ಬಾಧ್ಯತೆ; ಮಾರಾಟಕ್ಕೆ ಬದ್ಧ ಒಪ್ಪಂದ ಇದ್ದಾಗ ಮಾತ್ರ. ಆಗಲೂ ನೇರ ವೆಚ್ಚ ಮಾತ್ರ.",
+    "hi": "केवल मंडल का निर्णय पर्याप्त नहीं। योजना प्रभावितों को घोषित होने या क्रियान्वयन शुरू होने पर दायित्व बनता है, और बिक्री हेतु केवल बाध्यकारी बिक्री अनुबंध होने पर। तब भी केवल प्रत्यक्ष लागतें शामिल।"
+   },
+   "items": [
+    {
+     "y": "Board",
+     "l": {
+      "en": "Plan approved: no provision yet",
+      "kn": "ಯೋಜನೆ ಅನುಮೋದನೆ: ಇನ್ನೂ ಪ್ರಾವಿಷನ್ ಇಲ್ಲ",
+      "hi": "योजना अनुमोदित: अभी प्रावधान नहीं"
+     }
+    },
+    {
+     "y": "Announce",
+     "l": {
+      "en": "Announced or started: provide",
+      "kn": "ಘೋಷಣೆ ಅಥವಾ ಆರಂಭ: ಪ್ರಾವಿಷನ್",
+      "hi": "घोषित या शुरू: प्रावधान"
+     }
+    },
+    {
+     "y": "Sale",
+     "l": {
+      "en": "Binding sale agreement needed",
+      "kn": "ಬದ್ಧ ಮಾರಾಟ ಒಪ್ಪಂದ ಬೇಕು",
+      "hi": "बाध्यकारी बिक्री अनुबंध आवश्यक"
+     }
+    },
+    {
+     "y": "Costs",
+     "l": {
+      "en": "Direct costs only",
+      "kn": "ನೇರ ವೆಚ್ಚ ಮಾತ್ರ",
+      "hi": "केवल प्रत्यक्ष लागतें"
+     }
+    }
+   ]
+  }
+ ]
+}
