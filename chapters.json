@@ -177,7 +177,7 @@
   "title": "AS 4 Events after Balance Sheet Date",
   "pages": 14,
   "week": 7,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-21",
@@ -186,7 +186,7 @@
   "title": "AS 5 Prior Period Items & Policy Changes",
   "pages": 17,
   "week": 7,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-22",

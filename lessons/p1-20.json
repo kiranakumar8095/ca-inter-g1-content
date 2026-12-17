@@ -1,0 +1,341 @@
+{
+ "id": "p1-20",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "The window AS 4 looks at",
+    "kn": "AS 4 ನೋಡುವ ಅವಧಿ",
+    "hi": "AS 4 जिस अवधि को देखता है"
+   },
+   "say": {
+    "en": "The year ends on thirty-first March. The Board approves the accounts later, say on fourth September. Only events in this window count. Anything after approval belongs to next year's story.",
+    "kn": "ವರ್ಷ ಮೂವತ್ತೊಂದು ಮಾರ್ಚ್‌ಗೆ ಮುಗಿಯುತ್ತದೆ. ಮಂಡಳಿ ನಂತರ, ಉದಾ ನಾಲ್ಕು ಸೆಪ್ಟೆಂಬರ್‌ಗೆ ಅನುಮೋದಿಸುತ್ತದೆ. ಈ ಅವಧಿಯ ಘಟನೆಗಳು ಮಾತ್ರ. ಅನುಮೋದನೆಯ ನಂತರದ್ದು ಮುಂದಿನ ವರ್ಷದ ಕಥೆ.",
+    "hi": "वर्ष इकतीस मार्च को समाप्त होता है। मंडल बाद में, मान लें चार सितंबर को, लेखे अनुमोदित करता है। केवल इसी अवधि की घटनाएँ गिनी जाती हैं। अनुमोदन के बाद की हर बात अगले वर्ष की कहानी है।"
+   },
+   "items": [
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Balance sheet date",
+      "kn": "ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ದಿನ",
+      "hi": "तुलन-पत्र तिथि"
+     }
+    },
+    {
+     "y": "Apr-Aug",
+     "l": {
+      "en": "Events after the balance sheet date",
+      "kn": "ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ನಂತರದ ಘಟನೆ",
+      "hi": "तुलन-पत्र तिथि के बाद की घटनाएँ"
+     }
+    },
+    {
+     "y": "4 Sep",
+     "l": {
+      "en": "Board approves",
+      "kn": "ಮಂಡಳಿ ಅನುಮೋದನೆ",
+      "hi": "मंडल अनुमोदन"
+     }
+    },
+    {
+     "y": "Later",
+     "l": {
+      "en": "Outside AS 4",
+      "kn": "AS 4 ಹೊರಗೆ",
+      "hi": "AS 4 से बाहर"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Adjusting or non-adjusting?",
+    "kn": "ಹೊಂದಾಣಿಕೆಯೇ, ಅಲ್ಲವೇ?",
+    "hi": "समायोजन या गैर-समायोजन?"
+   },
+   "say": {
+    "en": "Ask: did the condition exist on the balance sheet date? A debtor who was already weak goes insolvent: adjust. A fire that starts in April: do not adjust, just disclose.",
+    "kn": "ಕೇಳಿ: ಆ ಸ್ಥಿತಿ ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ದಿನ ಇತ್ತೇ? ಈಗಾಗಲೇ ದುರ್ಬಲ ಸಾಲಗಾರ ದಿವಾಳಿ: ಹೊಂದಿಸಿ. ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಬೆಂಕಿ: ಹೊಂದಿಸಬೇಡಿ, ಬಹಿರಂಗ ಮಾತ್ರ.",
+    "hi": "पूछें: क्या स्थिति तुलन-पत्र तिथि पर थी? पहले से कमज़ोर देनदार दिवालिया: समायोजन करें। अप्रैल में लगी आग: समायोजन नहीं, केवल प्रकट करें।"
+   },
+   "left": {
+    "h": {
+     "en": "Non-adjusting",
+     "kn": "ಹೊಂದಾಣಿಕೆಯಲ್ಲದ",
+     "hi": "गैर-समायोजन"
+    },
+    "p": {
+     "en": "Fire in April: disclose only",
+     "kn": "ಏಪ್ರಿಲ್ ಬೆಂಕಿ: ಬಹಿರಂಗ ಮಾತ್ರ",
+     "hi": "अप्रैल में आग: केवल प्रकट"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Adjusting",
+     "kn": "ಹೊಂದಾಣಿಕೆ",
+     "hi": "समायोजन"
+    },
+    "p": {
+     "en": "Weak debtor goes insolvent: change figures",
+     "kn": "ದುರ್ಬಲ ಸಾಲಗಾರ ದಿವಾಳಿ: ಅಂಕಿ ಬದಲಿಸಿ",
+     "hi": "कमज़ोर देनदार दिवालिया: आँकड़े बदलें"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Sort these events",
+    "kn": "ಈ ಘಟನೆಗಳನ್ನು ವಿಂಗಡಿಸಿ",
+    "hi": "इन घटनाओं को छाँटें"
+   },
+   "say": {
+    "en": "A theft of March found in April: adjust. A court decision on an old case: adjust. Share prices fall in April: do not adjust. A dividend proposed after year-end: notes only, not a liability.",
+    "kn": "ಮಾರ್ಚ್ ಕಳ್ಳತನ ಏಪ್ರಿಲ್‌ನಲ್ಲಿ ಪತ್ತೆ: ಹೊಂದಿಸಿ. ಹಳೆಯ ಪ್ರಕರಣದ ತೀರ್ಪು: ಹೊಂದಿಸಿ. ಏಪ್ರಿಲ್ ಷೇರು ಬೆಲೆ ಕುಸಿತ: ಹೊಂದಿಸಬೇಡಿ. ವರ್ಷಾಂತ್ಯದ ನಂತರದ ಪ್ರಸ್ತಾವಿತ ಲಾಭಾಂಶ: ಟಿಪ್ಪಣಿ ಮಾತ್ರ, ಹೊಣೆಗಾರಿಕೆಯಲ್ಲ.",
+    "hi": "मार्च की चोरी अप्रैल में पकड़ी गई: समायोजन। पुराने मुकदमे का निर्णय: समायोजन। अप्रैल में शेयर मूल्य गिरे: समायोजन नहीं। वर्षांत के बाद प्रस्तावित लाभांश: केवल टिप्पणी, देयता नहीं।"
+   },
+   "items": [
+    {
+     "k": "✓",
+     "l": {
+      "en": "Theft of March found in April",
+      "kn": "ಮಾರ್ಚ್ ಕಳ್ಳತನ ಏಪ್ರಿಲ್ ಪತ್ತೆ",
+      "hi": "मार्च की चोरी अप्रैल में पकड़ी"
+     }
+    },
+    {
+     "k": "✓",
+     "l": {
+      "en": "Court decides old case",
+      "kn": "ಹಳೆಯ ಪ್ರಕರಣಕ್ಕೆ ತೀರ್ಪು",
+      "hi": "पुराने मुकदमे का निर्णय"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "Share prices fall in April",
+      "kn": "ಏಪ್ರಿಲ್ ಷೇರು ಬೆಲೆ ಕುಸಿತ",
+      "hi": "अप्रैल में शेयर मूल्य गिरे"
+     }
+    },
+    {
+     "k": "i",
+     "l": {
+      "en": "Proposed dividend: notes",
+      "kn": "ಪ್ರಸ್ತಾವಿತ ಲಾಭಾಂಶ: ಟಿಪ್ಪಣಿ",
+      "hi": "प्रस्तावित लाभांश: टिप्पणी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Raj Ltd: the court decides",
+    "kn": "Raj Ltd: ನ್ಯಾಯಾಲಯ ತೀರ್ಪು",
+    "hi": "Raj Ltd: न्यायालय का निर्णय"
+   },
+   "say": {
+    "en": "Raj Ltd had provided ten lakh. In May, before approval, the court orders fourteen lakh. The suit existed at year-end, so it is adjusting. Raise the provision by four lakh.",
+    "kn": "Raj Ltd ಹತ್ತು ಲಕ್ಷ ಪ್ರಾವಿಷನ್ ಮಾಡಿತ್ತು. ಮೇ ತಿಂಗಳಲ್ಲಿ, ಅನುಮೋದನೆಗೆ ಮುನ್ನ, ಹದಿನಾಲ್ಕು ಲಕ್ಷ ತೀರ್ಪು. ದಾವೆ ವರ್ಷಾಂತ್ಯದಲ್ಲಿತ್ತು, ಹೊಂದಾಣಿಕೆ. ಪ್ರಾವಿಷನ್ ನಾಲ್ಕು ಲಕ್ಷ ಹೆಚ್ಚಿಸಿ.",
+    "hi": "Raj Ltd ने दस लाख का प्रावधान किया था। मई में, अनुमोदन से पहले, न्यायालय ने चौदह लाख का आदेश दिया। मुकदमा वर्षांत पर था, अतः समायोजन घटना। प्रावधान चार लाख बढ़ाएँ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Provision at 31 March",
+      "kn": "31 ಮಾರ್ಚ್ ಪ್ರಾವಿಷನ್",
+      "hi": "31 मार्च का प्रावधान"
+     },
+     "v": {
+      "en": "10,00,000",
+      "kn": "10,00,000",
+      "hi": "10,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Court order (18 May)",
+      "kn": "ನ್ಯಾಯಾಲಯ ಆದೇಶ (18 ಮೇ)",
+      "hi": "न्यायालय आदेश (18 मई)"
+     },
+     "v": {
+      "en": "14,00,000",
+      "kn": "14,00,000",
+      "hi": "14,00,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Extra provision",
+      "kn": "ಹೆಚ್ಚುವರಿ ಪ್ರಾವಿಷನ್",
+      "hi": "अतिरिक्त प्रावधान"
+     },
+     "v": {
+      "en": "4,00,000",
+      "kn": "4,00,000",
+      "hi": "4,00,000"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "If the order came after approval",
+      "kn": "ಅನುಮೋದನೆಯ ನಂತರ ಆದೇಶ ಬಂದಿದ್ದರೆ",
+      "hi": "आदेश अनुमोदन के बाद आता तो"
+     },
+     "v": {
+      "en": "4,00,000",
+      "kn": "4,00,000",
+      "hi": "4,00,000"
+     },
+     "strike": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "MN Ltd: property sale",
+    "kn": "MN Ltd: ಆಸ್ತಿ ಮಾರಾಟ",
+    "hi": "MN Ltd: संपत्ति बिक्री"
+   },
+   "say": {
+    "en": "Contracts were exchanged in March, before year-end, and the sale finished in May. So it is adjusting. Sale price thirty-nine lakh seventy-five thousand, less book value thirty-seven lakh fifty thousand, gives a profit of two lakh twenty-five thousand in this year's accounts.",
+    "kn": "ಒಪ್ಪಂದ ಮಾರ್ಚ್‌ನಲ್ಲಿ, ವರ್ಷಾಂತ್ಯಕ್ಕೆ ಮುನ್ನ; ಮಾರಾಟ ಮೇ ತಿಂಗಳಲ್ಲಿ ಪೂರ್ಣ. ಹೊಂದಾಣಿಕೆ. ಮಾರಾಟ ಬೆಲೆ ಮೂವತ್ತೊಂಬತ್ತು ಲಕ್ಷ ಎಪ್ಪತ್ತೈದು ಸಾವಿರ, ಕಳೆ ಪುಸ್ತಕ ಮೌಲ್ಯ ಮೂವತ್ತೇಳು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ, ಈ ವರ್ಷ ಎರಡು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ಲಾಭ.",
+    "hi": "अनुबंध मार्च में, वर्षांत से पहले हुए, और बिक्री मई में पूरी हुई। अतः समायोजन घटना। बिक्री मूल्य उनतालीस लाख पचहत्तर हज़ार, घटा पुस्तक मूल्य सैंतीस लाख पचास हज़ार, इस वर्ष के लेखों में दो लाख पच्चीस हज़ार का लाभ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sale price",
+      "kn": "ಮಾರಾಟ ಬೆಲೆ",
+      "hi": "बिक्री मूल्य"
+     },
+     "v": {
+      "en": "39,75,000",
+      "kn": "39,75,000",
+      "hi": "39,75,000"
+     }
+    },
+    {
+     "l": {
+      "en": "Book value",
+      "kn": "ಪುಸ್ತಕ ಮೌಲ್ಯ",
+      "hi": "पुस्तक मूल्य"
+     },
+     "v": {
+      "en": "(37,50,000)",
+      "kn": "(37,50,000)",
+      "hi": "(37,50,000)"
+     }
+    },
+    {
+     "l": {
+      "en": "Profit in 20X0-X1",
+      "kn": "20X0-X1 ಲಾಭ",
+      "hi": "20X0-X1 में लाभ"
+     },
+     "v": {
+      "en": "2,25,000",
+      "kn": "2,25,000",
+      "hi": "2,25,000"
+     },
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "A disaster after year-end",
+    "kn": "ವರ್ಷಾಂತ್ಯದ ನಂತರ ವಿಪತ್ತು",
+    "hi": "वर्षांत के बाद आपदा"
+   },
+   "say": {
+    "en": "An earthquake destroys a warehouse in May. It is non-adjusting, so no loss this year. But check going concern. If the business can still go on, disclose the event and the loss in the Board's report. If it cannot, prepare accounts on a liquidation basis.",
+    "kn": "ಮೇ ತಿಂಗಳಲ್ಲಿ ಭೂಕಂಪ ಗೋದಾಮು ನಾಶ. ಹೊಂದಾಣಿಕೆಯಲ್ಲದ, ಈ ವರ್ಷ ನಷ್ಟ ಇಲ್ಲ. ಆದರೆ going concern ಪರಿಶೀಲಿಸಿ. ವ್ಯವಹಾರ ಮುಂದುವರಿಯಬಹುದಾದರೆ ಮಂಡಳಿ ವರದಿಯಲ್ಲಿ ಘಟನೆ ಮತ್ತು ನಷ್ಟ. ಆಗದಿದ್ದರೆ ವಿಸರ್ಜನಾ ಆಧಾರ.",
+    "hi": "मई में भूकंप ने गोदाम नष्ट किया। यह गैर-समायोजन है, अतः इस वर्ष हानि नहीं। पर चालू व्यवसाय जाँचें। व्यवसाय चल सकता हो तो मंडल रिपोर्ट में घटना और हानि प्रकट करें। न चल सके तो लेखे परिसमापन आधार पर बनाएँ।"
+   },
+   "items": [
+    {
+     "en": "Earthquake in May",
+     "kn": "ಮೇ ಭೂಕಂಪ",
+     "hi": "मई में भूकंप"
+    },
+    {
+     "en": "Non-adjusting: no loss this year",
+     "kn": "ಹೊಂದಾಣಿಕೆಯಲ್ಲದ: ಈ ವರ್ಷ ನಷ್ಟ ಇಲ್ಲ",
+     "hi": "गैर-समायोजन: इस वर्ष हानि नहीं"
+    },
+    {
+     "en": "Check going concern",
+     "kn": "going concern ಪರಿಶೀಲಿಸಿ",
+     "hi": "चालू व्यवसाय जाँचें"
+    },
+    {
+     "en": "Valid: disclose in Board's report",
+     "kn": "ಮಾನ್ಯ: ಮಂಡಳಿ ವರದಿಯಲ್ಲಿ",
+     "hi": "मान्य: मंडल रिपोर्ट में प्रकट"
+    },
+    {
+     "en": "Not valid: liquidation basis",
+     "kn": "ಅಮಾನ್ಯ: ವಿಸರ್ಜನಾ ಆಧಾರ",
+     "hi": "अमान्य: परिसमापन आधार"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Contingencies still under AS 4",
+    "kn": "AS 4 ಅಡಿ ಇನ್ನೂ ಆಕಸ್ಮಿಕತೆ",
+    "hi": "AS 4 के अंतर्गत अब भी आकस्मिकताएँ"
+   },
+   "say": {
+    "en": "Doubtful debts are still an AS 4 matter. A likely loss is provided on an estimate, even if the exact amount is unknown. Contingent gains are never recognised until virtually certain.",
+    "kn": "ಸಂಶಯಾಸ್ಪದ ಸಾಲ ಇನ್ನೂ AS 4 ವಿಷಯ. ನಿಖರ ಮೊತ್ತ ತಿಳಿಯದಿದ್ದರೂ ಸಂಭಾವ್ಯ ನಷ್ಟಕ್ಕೆ ಅಂದಾಜಿನ ಪ್ರಾವಿಷನ್. ಆಕಸ್ಮಿಕ ಲಾಭ ಬಹುತೇಕ ಖಚಿತವಾಗುವವರೆಗೆ ಗುರುತಿಸದು.",
+    "hi": "संदिग्ध ऋण अब भी AS 4 का विषय हैं। संभावित हानि का प्रावधान अनुमान पर होता है, भले सटीक राशि अज्ञात हो। आकस्मिक लाभ लगभग निश्चित होने तक कभी मान्य नहीं होते।"
+   },
+   "items": [
+    {
+     "k": "₹",
+     "l": {
+      "en": "Doubtful debts: provide on estimate",
+      "kn": "ಸಂಶಯಾಸ್ಪದ ಸಾಲ: ಅಂದಾಜಿನ ಪ್ರಾವಿಷನ್",
+      "hi": "संदिग्ध ऋण: अनुमान पर प्रावधान"
+     }
+    },
+    {
+     "k": "?",
+     "l": {
+      "en": "Can't estimate: disclose",
+      "kn": "ಅಂದಾಜಿಸಲಾಗದು: ಬಹಿರಂಗ",
+      "hi": "अनुमान नहीं: प्रकट"
+     }
+    },
+    {
+     "k": "+",
+     "l": {
+      "en": "Contingent gain: not recognised",
+      "kn": "ಆಕಸ್ಮಿಕ ಲಾಭ: ಗುರುತಿಸದು",
+      "hi": "आकस्मिक लाभ: मान्य नहीं"
+     }
+    },
+    {
+     "k": "📄",
+     "l": {
+      "en": "Guarantees: note",
+      "kn": "ಖಾತರಿ: ಟಿಪ್ಪಣಿ",
+      "hi": "गारंटी: टिप्पणी"
+     }
+    }
+   ]
+  }
+ ]
+}

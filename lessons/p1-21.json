@@ -1,0 +1,300 @@
+{
+ "id": "p1-21",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Five boxes of AS 5",
+    "kn": "AS 5 ನ ಐದು ಪೆಟ್ಟಿಗೆಗಳು",
+    "hi": "AS 5 के पाँच खाने"
+   },
+   "say": {
+    "en": "Every item in the profit and loss statement goes into one of five boxes. Ordinary items, extraordinary items, prior period items, changes in estimates, and changes in policies. Most questions just ask which box.",
+    "kn": "ಲಾಭ-ನಷ್ಟ ಹೇಳಿಕೆಯ ಪ್ರತಿ ಐಟಂ ಐದು ಪೆಟ್ಟಿಗೆಗಳಲ್ಲಿ ಒಂದಕ್ಕೆ. ಸಾಮಾನ್ಯ, ಅಸಾಧಾರಣ, ಹಿಂದಿನ ಅವಧಿ, ಅಂದಾಜು ಬದಲಾವಣೆ, ನೀತಿ ಬದಲಾವಣೆ. ಹೆಚ್ಚಿನ ಪ್ರಶ್ನೆಗಳು ಯಾವ ಪೆಟ್ಟಿಗೆ ಎಂದೇ ಕೇಳುತ್ತವೆ.",
+    "hi": "लाभ-हानि विवरण की हर मद पाँच खानों में से एक में जाती है। साधारण, असाधारण, पूर्व अवधि, अनुमान परिवर्तन और नीति परिवर्तन। अधिकतर प्रश्न बस यही पूछते हैं कि कौन-सा खाना।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Ordinary",
+      "kn": "ಸಾಮಾನ್ಯ",
+      "hi": "साधारण"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Extraordinary",
+      "kn": "ಅಸಾಧಾರಣ",
+      "hi": "असाधारण"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Prior period",
+      "kn": "ಹಿಂದಿನ ಅವಧಿ",
+      "hi": "पूर्व अवधि"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "Estimate change",
+      "kn": "ಅಂದಾಜು ಬದಲಾವಣೆ",
+      "hi": "अनुमान परिवर्तन"
+     }
+    },
+    {
+     "k": "5",
+     "l": {
+      "en": "Policy change",
+      "kn": "ನೀತಿ ಬದಲಾವಣೆ",
+      "hi": "नीति परिवर्तन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Extraordinary depends on the business",
+    "kn": "ಅಸಾಧಾರಣ ವ್ಯವಹಾರವನ್ನು ಅವಲಂಬಿಸಿದೆ",
+    "hi": "असाधारण व्यवसाय पर निर्भर"
+   },
+   "say": {
+    "en": "An earthquake destroys a factory. For the manufacturer, that loss is extraordinary. For an insurance company paying earthquake claims, it is ordinary business.",
+    "kn": "ಭೂಕಂಪ ಕಾರ್ಖಾನೆ ನಾಶ ಮಾಡುತ್ತದೆ. ತಯಾರಕರಿಗೆ ಆ ನಷ್ಟ ಅಸಾಧಾರಣ. ಭೂಕಂಪ ಹಕ್ಕು ಪಾವತಿಸುವ ವಿಮಾ ಕಂಪನಿಗೆ ಅದು ಸಾಮಾನ್ಯ ವ್ಯವಹಾರ.",
+    "hi": "भूकंप एक कारखाना नष्ट करता है। विनिर्माता के लिए यह हानि असाधारण है। भूकंप दावे चुकाने वाली बीमा कंपनी के लिए यह साधारण व्यवसाय है।"
+   },
+   "left": {
+    "h": {
+     "en": "Insurer pays claims",
+     "kn": "ವಿಮಾದಾರ ಹಕ್ಕು ಪಾವತಿ",
+     "hi": "बीमाकर्ता दावे चुकाता है"
+    },
+    "p": {
+     "en": "Ordinary",
+     "kn": "ಸಾಮಾನ್ಯ",
+     "hi": "साधारण"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Manufacturer loses factory",
+     "kn": "ತಯಾರಕ ಕಾರ್ಖಾನೆ ಕಳೆದುಕೊಳ್ಳುತ್ತಾನೆ",
+     "hi": "विनिर्माता का कारखाना नष्ट"
+    },
+    "p": {
+     "en": "Extraordinary",
+     "kn": "ಅಸಾಧಾರಣ",
+     "hi": "असाधारण"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Is it a prior period item?",
+    "kn": "ಇದು ಹಿಂದಿನ ಅವಧಿ ಐಟಂ ಆಗಿದೆಯೇ?",
+    "hi": "क्या यह पूर्व अवधि मद है?"
+   },
+   "say": {
+    "en": "Ask three questions. Does it relate to an earlier year? Was there a mistake or omission then, with information that was available? If yes to both, it is a prior period item. Disclose it separately.",
+    "kn": "ಮೂರು ಪ್ರಶ್ನೆ ಕೇಳಿ. ಹಿಂದಿನ ವರ್ಷಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆಯೇ? ಆಗ ಲಭ್ಯ ಮಾಹಿತಿಯೊಂದಿಗೆ ತಪ್ಪು ಅಥವಾ ಬಿಟ್ಟದ್ದು ಇತ್ತೇ? ಎರಡಕ್ಕೂ ಹೌದಾದರೆ ಹಿಂದಿನ ಅವಧಿ ಐಟಂ. ಪ್ರತ್ಯೇಕ ಬಹಿರಂಗ.",
+    "hi": "तीन प्रश्न पूछें। क्या यह पिछले वर्ष से संबंधित है? क्या तब उपलब्ध जानकारी के साथ कोई भूल या चूक हुई? दोनों का उत्तर हाँ हो तो यह पूर्व अवधि मद है। इसे अलग प्रकट करें।"
+   },
+   "items": [
+    {
+     "en": "Relates to an earlier year?",
+     "kn": "ಹಿಂದಿನ ವರ್ಷಕ್ಕೆ ಸಂಬಂಧಿಸಿದೆಯೇ?",
+     "hi": "पिछले वर्ष से संबंधित?"
+    },
+    {
+     "en": "Error or omission then?",
+     "kn": "ಆಗ ತಪ್ಪು ಅಥವಾ ಬಿಟ್ಟದ್ದು?",
+     "hi": "तब त्रुटि या चूक?"
+    },
+    {
+     "en": "Yes: prior period item",
+     "kn": "ಹೌದು: ಹಿಂದಿನ ಅವಧಿ ಐಟಂ",
+     "hi": "हाँ: पूर्व अवधि मद"
+    },
+    {
+     "en": "Disclose separately",
+     "kn": "ಪ್ರತ್ಯೇಕ ಬಹಿರಂಗ",
+     "hi": "अलग प्रकट करें"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Sneha's omitted salary",
+    "kn": "ಸ್ನೇಹಾ ಅವರ ಬಿಟ್ಟ ಸಂಬಳ",
+    "hi": "स्नेहा का छूटा वेतन"
+   },
+   "say": {
+    "en": "Sneha earns one lakh fifty thousand a month. Three months of last year were missed. Those four lakh fifty thousand are a prior period item. The six months of this year, nine lakh, are ordinary salary.",
+    "kn": "ಸ್ನೇಹಾ ತಿಂಗಳಿಗೆ ಒಂದು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಹಿಂದಿನ ವರ್ಷದ ಮೂರು ತಿಂಗಳು ಬಿಟ್ಟಿತ್ತು. ಆ ನಾಲ್ಕು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ಹಿಂದಿನ ಅವಧಿ ಐಟಂ. ಈ ವರ್ಷದ ಆರು ತಿಂಗಳು, ಒಂಬತ್ತು ಲಕ್ಷ, ಸಾಮಾನ್ಯ ಸಂಬಳ.",
+    "hi": "स्नेहा का मासिक वेतन एक लाख पचास हज़ार है। पिछले वर्ष के तीन माह छूट गए। वे चार लाख पचास हज़ार पूर्व अवधि मद हैं। इस वर्ष के छह माह, नौ लाख, साधारण वेतन हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "3 months of last year (omitted)",
+      "kn": "ಹಿಂದಿನ ವರ್ಷದ 3 ತಿಂಗಳು (ಬಿಟ್ಟದ್ದು)",
+      "hi": "पिछले वर्ष के 3 माह (छूटे)"
+     },
+     "v": "₹4,50,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "6 months of this year",
+      "kn": "ಈ ವರ್ಷದ 6 ತಿಂಗಳು",
+      "hi": "इस वर्ष के 6 माह"
+     },
+     "v": "₹9,00,000"
+    },
+    {
+     "l": {
+      "en": "Total paid on 1 October",
+      "kn": "1 ಅಕ್ಟೋಬರ್ ಪಾವತಿ ಒಟ್ಟು",
+      "hi": "1 अक्टूबर को कुल भुगतान"
+     },
+     "v": "₹13,50,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Estimate change: Sachin's machine",
+    "kn": "ಅಂದಾಜು ಬದಲಾವಣೆ: ಸಚಿನ್ ಯಂತ್ರ",
+    "hi": "अनुमान परिवर्तन: सचिन की मशीन"
+   },
+   "say": {
+    "en": "The machine cost ten lakh for ten years. After five years, five lakh is left. Now only two years remain, so depreciation becomes two lakh fifty thousand a year. No past figures change.",
+    "kn": "ಯಂತ್ರ ಹತ್ತು ಲಕ್ಷ, ಹತ್ತು ವರ್ಷ. ಐದು ವರ್ಷದ ನಂತರ ಐದು ಲಕ್ಷ ಉಳಿದಿದೆ. ಈಗ ಎರಡೇ ವರ್ಷ ಉಳಿದಿದೆ, ಸವಕಳಿ ವರ್ಷಕ್ಕೆ ಎರಡು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ. ಹಿಂದಿನ ಅಂಕಿ ಬದಲಾಗದು.",
+    "hi": "मशीन दस लाख की, दस वर्ष के लिए। पाँच वर्ष बाद पाँच लाख बचे। अब केवल दो वर्ष बचे, अतः मूल्यह्रास दो लाख पचास हज़ार वार्षिक। पिछले आँकड़े नहीं बदलते।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost",
+      "kn": "ವೆಚ್ಚ",
+      "hi": "लागत"
+     },
+     "v": "₹10,00,000"
+    },
+    {
+     "l": {
+      "en": "Depreciation for 5 years",
+      "kn": "5 ವರ್ಷದ ಸವಕಳಿ",
+      "hi": "5 वर्षों का मूल्यह्रास"
+     },
+     "v": "₹5,00,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಉಳಿಕೆ ಮೊತ್ತ",
+      "hi": "वहन राशि"
+     },
+     "v": "₹5,00,000"
+    },
+    {
+     "l": {
+      "en": "New yearly charge (÷ 2)",
+      "kn": "ಹೊಸ ವಾರ್ಷಿಕ (÷ 2)",
+      "hi": "नया वार्षिक (÷ 2)"
+     },
+     "v": "₹2,50,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Only three reasons to change a policy",
+    "kn": "ನೀತಿ ಬದಲಿಸಲು ಮೂರೇ ಕಾರಣ",
+    "hi": "नीति बदलने के केवल तीन कारण"
+   },
+   "say": {
+    "en": "A company may change an accounting policy only if the law requires it, an Accounting Standard requires it, or it gives a more appropriate presentation. A new gratuity scheme or a brand new pension is not a policy change.",
+    "kn": "ಕಾನೂನು, AS ಕಡ್ಡಾಯ ಅಥವಾ ಹೆಚ್ಚು ಸೂಕ್ತ ಪ್ರಸ್ತುತಿ ಆದರೆ ಮಾತ್ರ ಕಂಪನಿ ನೀತಿ ಬದಲಿಸಬಹುದು. ಹೊಸ ಗ್ರಾಚ್ಯುಟಿ ಯೋಜನೆ ಅಥವಾ ಹೊಸ ಪಿಂಚಣಿ ನೀತಿ ಬದಲಾವಣೆ ಅಲ್ಲ.",
+    "hi": "कंपनी लेखांकन नीति तभी बदल सकती है जब कानून या लेखा मानक अपेक्षित करे, या इससे अधिक उपयुक्त प्रस्तुति हो। नई उपदान योजना या बिल्कुल नई पेंशन नीति परिवर्तन नहीं है।"
+   },
+   "items": [
+    {
+     "k": "⚖",
+     "l": {
+      "en": "Statute",
+      "kn": "ಕಾನೂನು",
+      "hi": "कानून"
+     }
+    },
+    {
+     "k": "AS",
+     "l": {
+      "en": "Accounting Standard",
+      "kn": "ಲೆಕ್ಕ ಮಾನಕ",
+      "hi": "लेखा मानक"
+     }
+    },
+    {
+     "k": "✓",
+     "l": {
+      "en": "Better presentation",
+      "kn": "ಉತ್ತಮ ಪ್ರಸ್ತುತಿ",
+      "hi": "बेहतर प्रस्तुति"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Doubt: policy or estimate?",
+    "kn": "ಸಂಶಯ: ನೀತಿಯೋ ಅಂದಾಜೋ?",
+    "hi": "संदेह: नीति या अनुमान?"
+   },
+   "say": {
+    "en": "If you cannot tell whether a change is a policy change or an estimate change, AS 5 says treat it as a change in estimate. So moving from straight line to written down value depreciation is an ordinary expense, never extraordinary.",
+    "kn": "ನೀತಿ ಬದಲಾವಣೆಯೋ ಅಂದಾಜು ಬದಲಾವಣೆಯೋ ತಿಳಿಯದಿದ್ದರೆ AS 5 ಅಂದಾಜು ಬದಲಾವಣೆ ಎನ್ನುತ್ತದೆ. ಆದ್ದರಿಂದ ನೇರ ರೇಖೆಯಿಂದ ಇಳಿಕೆ ಮೌಲ್ಯ ಸವಕಳಿಗೆ ಬದಲಾವಣೆ ಸಾಮಾನ್ಯ ವೆಚ್ಚ, ಅಸಾಧಾರಣವಲ್ಲ.",
+    "hi": "यदि यह तय न हो कि परिवर्तन नीति का है या अनुमान का, तो AS 5 कहता है इसे अनुमान परिवर्तन मानें। अतः सीधी रेखा से ह्रासित मूल्य मूल्यह्रास पर जाना साधारण व्यय है, कभी असाधारण नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Policy change",
+     "kn": "ನೀತಿ ಬದಲಾವಣೆ",
+     "hi": "नीति परिवर्तन"
+    },
+    "p": {
+     "en": "Needs a reason and disclosure",
+     "kn": "ಕಾರಣ ಮತ್ತು ಬಹಿರಂಗ ಬೇಕು",
+     "hi": "कारण और प्रकटीकरण चाहिए"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Estimate change",
+     "kn": "ಅಂದಾಜು ಬದಲಾವಣೆ",
+     "hi": "अनुमान परिवर्तन"
+    },
+    "p": {
+     "en": "Default when in doubt",
+     "kn": "ಸಂಶಯವಿದ್ದರೆ ಇದೇ",
+     "hi": "संदेह हो तो यही"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}
