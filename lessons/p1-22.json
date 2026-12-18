@@ -1,0 +1,264 @@
+{
+ "id": "p1-22",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "Monetary or non-monetary?",
+    "kn": "ಹಣರೂಪವೋ ಹಣರೂಪವಲ್ಲವೋ?",
+    "hi": "मौद्रिक या गैर-मौद्रिक?"
+   },
+   "say": {
+    "en": "First sort every item. If it will be settled in a fixed number of dollars, like a debtor, creditor or loan, it is monetary. Machinery, stock and shares are non-monetary.",
+    "kn": "ಮೊದಲು ಪ್ರತಿ ಐಟಂ ವಿಂಗಡಿಸಿ. ನಿಗದಿತ ಡಾಲರ್‌ನಲ್ಲಿ ಇತ್ಯರ್ಥವಾಗುವುದಾದರೆ, ಸಾಲಗಾರ, ಸಾಲದಾತ, ಸಾಲದಂತೆ, ಅದು ಹಣರೂಪ. ಯಂತ್ರ, ದಾಸ್ತಾನು, ಷೇರು ಹಣರೂಪವಲ್ಲ.",
+    "hi": "पहले हर मद छाँटें। यदि वह नियत डॉलर राशि में निपटेगी, जैसे देनदार, लेनदार या ऋण, तो मौद्रिक है। मशीनरी, स्टॉक और शेयर गैर-मौद्रिक हैं।"
+   },
+   "left": {
+    "h": {
+     "en": "Non-monetary",
+     "kn": "ಹಣರೂಪವಲ್ಲ",
+     "hi": "गैर-मौद्रिक"
+    },
+    "p": {
+     "en": "Machinery, inventory, shares: historical rate",
+     "kn": "ಯಂತ್ರ, ದಾಸ್ತಾನು, ಷೇರು: ಐತಿಹಾಸಿಕ ದರ",
+     "hi": "मशीनरी, माल, शेयर: ऐतिहासिक दर"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Monetary",
+     "kn": "ಹಣರೂಪ",
+     "hi": "मौद्रिक"
+    },
+    "p": {
+     "en": "Debtors, creditors, loans: closing rate",
+     "kn": "ಸಾಲಗಾರ, ಸಾಲದಾತ, ಸಾಲ: ಮುಕ್ತಾಯ ದರ",
+     "hi": "देनदार, लेनदार, ऋण: अंतिम दर"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "One import bill across two years",
+    "kn": "ಎರಡು ವರ್ಷದ ಒಂದು ಆಮದು ಬಿಲ್",
+    "hi": "दो वर्षों में एक आयात बिल"
+   },
+   "say": {
+    "en": "Goods of fifteen thousand dollars are bought at seventy-five rupees. At year-end the dollar is seventy-four, so the creditor falls and we book a gain of fifteen thousand. We pay at seventy-three, another gain of fifteen thousand next year.",
+    "kn": "ಹದಿನೈದು ಸಾವಿರ ಡಾಲರ್ ಸರಕು ಎಪ್ಪತ್ತೈದು ರೂಪಾಯಿಯಲ್ಲಿ ಖರೀದಿ. ವರ್ಷಾಂತ್ಯ ಡಾಲರ್ ಎಪ್ಪತ್ನಾಲ್ಕು, ಸಾಲದಾತ ಕಡಿಮೆ, ಹದಿನೈದು ಸಾವಿರ ಲಾಭ. ಎಪ್ಪತ್ಮೂರಕ್ಕೆ ಪಾವತಿ, ಮುಂದಿನ ವರ್ಷ ಇನ್ನೊಂದು ಹದಿನೈದು ಸಾವಿರ ಲಾಭ.",
+    "hi": "पंद्रह हज़ार डॉलर का माल पचहत्तर रुपये पर खरीदा। वर्षांत पर डॉलर चौहत्तर, लेनदार घटा और पंद्रह हज़ार का लाभ। तिहत्तर पर भुगतान, अगले वर्ष फिर पंद्रह हज़ार का लाभ।"
+   },
+   "items": [
+    {
+     "y": "1 Jan · ₹75",
+     "l": {
+      "en": "Record ₹11,25,000",
+      "kn": "₹11,25,000 ದಾಖಲು",
+      "hi": "₹11,25,000 दर्ज"
+     }
+    },
+    {
+     "y": "31 Mar · ₹74",
+     "l": {
+      "en": "Restate ₹11,10,000: gain ₹15,000",
+      "kn": "₹11,10,000: ₹15,000 ಲಾಭ",
+      "hi": "₹11,10,000: ₹15,000 लाभ"
+     }
+    },
+    {
+     "y": "7 Jul · ₹73",
+     "l": {
+      "en": "Pay ₹10,95,000: gain ₹15,000",
+      "kn": "₹10,95,000 ಪಾವತಿ: ₹15,000 ಲಾಭ",
+      "hi": "₹10,95,000 भुगतान: ₹15,000 लाभ"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Kalim Ltd's dollar loan",
+    "kn": "Kalim Ltd ಡಾಲರ್ ಸಾಲ",
+    "hi": "Kalim Ltd का डॉलर ऋण"
+   },
+   "say": {
+    "en": "Kalim borrowed four lakh fifty thousand dollars at forty-eight. At year-end the dollar is forty-nine, so the loan grows by four lakh fifty thousand rupees. That is a loss. Repaying at forty-nine fifty adds another two lakh twenty-five thousand.",
+    "kn": "Kalim ನಾಲ್ಕು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ಡಾಲರ್ ನಲವತ್ತೆಂಟರಲ್ಲಿ ಸಾಲ. ವರ್ಷಾಂತ್ಯ ನಲವತ್ತೊಂಬತ್ತು, ಸಾಲ ನಾಲ್ಕು ಲಕ್ಷ ಐವತ್ತು ಸಾವಿರ ರೂಪಾಯಿ ಹೆಚ್ಚು. ಅದು ನಷ್ಟ. ನಲವತ್ತೊಂಬತ್ತೂವರೆಗೆ ಮರುಪಾವತಿ, ಇನ್ನೂ ಎರಡು ಲಕ್ಷ ಇಪ್ಪತ್ತೈದು ಸಾವಿರ.",
+    "hi": "Kalim ने अड़तालीस पर चार लाख पचास हज़ार डॉलर उधार लिए। वर्षांत पर डॉलर उनचास, ऋण चार लाख पचास हज़ार रुपये बढ़ा। यह हानि है। साढ़े उनचास पर चुकाने से और दो लाख पच्चीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Loan recorded ($4,50,000 × ₹48)",
+      "kn": "ಸಾಲ ದಾಖಲು ($4,50,000 × ₹48)",
+      "hi": "ऋण दर्ज ($4,50,000 × ₹48)"
+     },
+     "v": "₹2,16,00,000"
+    },
+    {
+     "l": {
+      "en": "31 March at ₹49: loss",
+      "kn": "31 ಮಾರ್ಚ್ ₹49: ನಷ್ಟ",
+      "hi": "31 मार्च ₹49: हानि"
+     },
+     "v": "₹4,50,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Repaid at ₹49.50: further loss",
+      "kn": "₹49.50 ಮರುಪಾವತಿ: ಇನ್ನಷ್ಟು ನಷ್ಟ",
+      "hi": "₹49.50 पर भुगतान: और हानि"
+     },
+     "v": "₹2,25,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Total paid",
+      "kn": "ಒಟ್ಟು ಪಾವತಿ",
+      "hi": "कुल भुगतान"
+     },
+     "v": "₹2,22,75,000"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Where does the difference go?",
+    "kn": "ವ್ಯತ್ಯಾಸ ಎಲ್ಲಿಗೆ?",
+    "hi": "अंतर कहाँ जाता है?"
+   },
+   "say": {
+    "en": "Normally to profit and loss. Under para forty-six A, long-term loans for a depreciable asset can add it to the asset's cost, other long-term items to FCMITDA. A non-integral foreign operation sends it to the translation reserve.",
+    "kn": "ಸಾಮಾನ್ಯವಾಗಿ ಲಾಭ-ನಷ್ಟಕ್ಕೆ. ಪ್ಯಾರಾ ನಲವತ್ತಾರು A ಅಡಿ ಸವಕಳಿ ಆಸ್ತಿಯ ದೀರ್ಘಾವಧಿ ಸಾಲ ಆಸ್ತಿ ವೆಚ್ಚಕ್ಕೆ, ಇತರ ದೀರ್ಘಾವಧಿ ಐಟಂ FCMITDA ಗೆ. ಸಮಗ್ರವಲ್ಲದ ಕಾರ್ಯಾಚರಣೆ ಪರಿವರ್ತನಾ ಮೀಸಲಿಗೆ.",
+    "hi": "सामान्यतः लाभ-हानि में। पैरा छियालीस A के अंतर्गत मूल्यह्रास योग्य आस्ति हेतु दीर्घकालिक ऋण का अंतर आस्ति लागत में, अन्य दीर्घकालिक मदों का FCMITDA में। गैर-एकीकृत विदेशी परिचालन का अंतर अनुवाद संचय में।"
+   },
+   "items": [
+    {
+     "k": "P&L",
+     "l": {
+      "en": "Normal rule",
+      "kn": "ಸಾಮಾನ್ಯ ನಿಯಮ",
+      "hi": "सामान्य नियम"
+     }
+    },
+    {
+     "k": "Asset",
+     "l": {
+      "en": "46A: loan for depreciable asset",
+      "kn": "46A: ಸವಕಳಿ ಆಸ್ತಿ ಸಾಲ",
+      "hi": "46A: मूल्यह्रास आस्ति ऋण"
+     }
+    },
+    {
+     "k": "FCMITDA",
+     "l": {
+      "en": "46A: other long-term items",
+      "kn": "46A: ಇತರ ದೀರ್ಘಾವಧಿ",
+      "hi": "46A: अन्य दीर्घकालिक"
+     }
+    },
+    {
+     "k": "FCTR",
+     "l": {
+      "en": "Non-integral operation",
+      "kn": "ಸಮಗ್ರವಲ್ಲದ ಕಾರ್ಯಾಚರಣೆ",
+      "hi": "गैर-एकीकृत परिचालन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Integral or non-integral?",
+    "kn": "ಸಮಗ್ರವೋ ಸಮಗ್ರವಲ್ಲವೋ?",
+    "hi": "एकीकृत या गैर-एकीकृत?"
+   },
+   "say": {
+    "en": "A branch that only sells head office goods and sends money home is integral: translate it as if head office did everything, difference to profit and loss. An independent subsidiary is non-integral: closing rate for the balance sheet, average for profit and loss, difference to reserve.",
+    "kn": "ಮುಖ್ಯ ಕಚೇರಿ ಸರಕು ಮಾರಿ ಹಣ ಕಳುಹಿಸುವ ಶಾಖೆ ಸಮಗ್ರ: ಮುಖ್ಯ ಕಚೇರಿ ಮಾಡಿದಂತೆ ಪರಿವರ್ತನೆ, ವ್ಯತ್ಯಾಸ ಲಾಭ-ನಷ್ಟಕ್ಕೆ. ಸ್ವತಂತ್ರ ಅಂಗಸಂಸ್ಥೆ ಸಮಗ್ರವಲ್ಲ: ಬ್ಯಾಲೆನ್ಸ್ ಶೀಟ್ ಮುಕ್ತಾಯ, ಲಾಭ-ನಷ್ಟ ಸರಾಸರಿ, ವ್ಯತ್ಯಾಸ ಮೀಸಲಿಗೆ.",
+    "hi": "जो शाखा केवल मुख्यालय का माल बेचकर पैसा भेजे वह एकीकृत है: मानो मुख्यालय ने सब किया, अंतर लाभ-हानि में। स्वतंत्र सहायक कंपनी गैर-एकीकृत है: तुलन-पत्र अंतिम दर, लाभ-हानि औसत दर, अंतर संचय में।"
+   },
+   "left": {
+    "h": {
+     "en": "Integral branch",
+     "kn": "ಸಮಗ್ರ ಶಾಖೆ",
+     "hi": "एकीकृत शाखा"
+    },
+    "p": {
+     "en": "Many rates; difference to P&L",
+     "kn": "ಹಲವು ದರ; ವ್ಯತ್ಯಾಸ ಲಾಭ-ನಷ್ಟಕ್ಕೆ",
+     "hi": "कई दरें; अंतर लाभ-हानि में"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Non-integral subsidiary",
+     "kn": "ಸಮಗ್ರವಲ್ಲದ ಅಂಗಸಂಸ್ಥೆ",
+     "hi": "गैर-एकीकृत सहायक"
+    },
+    "p": {
+     "en": "Closing and average; difference to FCTR",
+     "kn": "ಮುಕ್ತಾಯ, ಸರಾಸರಿ; ವ್ಯತ್ಯಾಸ FCTR",
+     "hi": "अंतिम और औसत; अंतर FCTR में"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Forward contract premium (Rau Ltd)",
+    "kn": "ಫಾರ್ವರ್ಡ್ ಒಪ್ಪಂದ ಪ್ರೀಮಿಯಂ (Rau Ltd)",
+    "hi": "वायदा अनुबंध प्रीमियम (Rau Ltd)"
+   },
+   "say": {
+    "en": "Rau fixes the dollar at forty-nine fifteen when spot is forty-eight eighty-five. The thirty paise premium on one lakh dollars is thirty thousand rupees, spread over three months. Two months fall in this year, so twenty thousand is this year's expense.",
+    "kn": "Rau ಸ್ಪಾಟ್ ನಲವತ್ತೆಂಟು ಎಂಬತ್ತೈದು ಇದ್ದಾಗ ಡಾಲರ್ ನಲವತ್ತೊಂಬತ್ತು ಹದಿನೈದಕ್ಕೆ ನಿಗದಿ. ಒಂದು ಲಕ್ಷ ಡಾಲರ್ ಮೇಲೆ ಮೂವತ್ತು ಪೈಸೆ ಪ್ರೀಮಿಯಂ ಮೂವತ್ತು ಸಾವಿರ, ಮೂರು ತಿಂಗಳಿಗೆ. ಎರಡು ತಿಂಗಳು ಈ ವರ್ಷ, ಇಪ್ಪತ್ತು ಸಾವಿರ ಈ ವರ್ಷದ ವೆಚ್ಚ.",
+    "hi": "Rau हाजिर अड़तालीस पचासी पर डॉलर उनचास पंद्रह पर तय करती है। एक लाख डॉलर पर तीस पैसे का प्रीमियम तीस हज़ार रुपये, तीन माह में फैलता है। दो माह इस वर्ष में, अतः बीस हज़ार इस वर्ष का व्यय।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Forward ₹49.15 − spot ₹48.85",
+      "kn": "ಫಾರ್ವರ್ಡ್ ₹49.15 − ಸ್ಪಾಟ್ ₹48.85",
+      "hi": "वायदा ₹49.15 − हाजिर ₹48.85"
+     },
+     "v": "₹0.30"
+    },
+    {
+     "l": {
+      "en": "× $1,00,000 = premium",
+      "kn": "× $1,00,000 = ಪ್ರೀಮಿಯಂ",
+      "hi": "× $1,00,000 = प्रीमियम"
+     },
+     "v": "₹30,000"
+    },
+    {
+     "l": {
+      "en": "This year (2 of 3 months)",
+      "kn": "ಈ ವರ್ಷ (3 ರಲ್ಲಿ 2)",
+      "hi": "इस वर्ष (3 में से 2 माह)"
+     },
+     "v": "₹20,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Next year",
+      "kn": "ಮುಂದಿನ ವರ್ಷ",
+      "hi": "अगला वर्ष"
+     },
+     "v": "₹10,000"
+    }
+   ]
+  }
+ ]
+}

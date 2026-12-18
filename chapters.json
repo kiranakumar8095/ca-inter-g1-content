@@ -195,7 +195,7 @@
   "title": "AS 11 Foreign Exchange Rates",
   "pages": 28,
   "week": 7,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-23",
@@ -384,7 +384,7 @@
   "title": "Management & Administration",
   "pages": 118,
   "week": 7,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-08",

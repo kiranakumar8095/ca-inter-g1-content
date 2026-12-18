@@ -1,0 +1,318 @@
+{
+ "id": "p2-07",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "The AGM calendar",
+    "kn": "AGM ಕ್ಯಾಲೆಂಡರ್",
+    "hi": "AGM कैलेंडर"
+   },
+   "say": {
+    "en": "The year ends on thirty-first March. The AGM must be held by thirtieth September, within six months. Then the annual return goes to the Registrar within sixty days of the AGM. The first AGM gets nine months, with no extension.",
+    "kn": "ವರ್ಷ ಮೂವತ್ತೊಂದು ಮಾರ್ಚ್‌ಗೆ ಮುಗಿಯುತ್ತದೆ. AGM ಆರು ತಿಂಗಳಲ್ಲಿ, ಮೂವತ್ತು ಸೆಪ್ಟೆಂಬರ್‌ರೊಳಗೆ. ನಂತರ AGM ನ ಅರವತ್ತು ದಿನದಲ್ಲಿ ವಾರ್ಷಿಕ ರಿಟರ್ನ್ ರಿಜಿಸ್ಟ್ರಾರ್‌ಗೆ. ಮೊದಲ AGM ಗೆ ಒಂಬತ್ತು ತಿಂಗಳು, ವಿಸ್ತರಣೆ ಇಲ್ಲ.",
+    "hi": "वर्ष इकतीस मार्च को समाप्त होता है। AGM छह माह में, तीस सितंबर तक होनी चाहिए। फिर AGM के साठ दिनों में वार्षिक विवरणी रजिस्ट्रार को जाती है। पहली AGM को नौ माह मिलते हैं, कोई विस्तार नहीं।"
+   },
+   "items": [
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Year ends",
+      "kn": "ವರ್ಷಾಂತ್ಯ",
+      "hi": "वर्ष समाप्त"
+     }
+    },
+    {
+     "y": "30 Sep",
+     "l": {
+      "en": "AGM deadline (6 months)",
+      "kn": "AGM ಗಡುವು (6 ತಿಂಗಳು)",
+      "hi": "AGM अंतिम तिथि (6 माह)"
+     }
+    },
+    {
+     "y": "+30 days",
+     "l": {
+      "en": "Minutes, MGT-14, AGM report",
+      "kn": "ನಡಾವಳಿ, MGT-14, AGM ವರದಿ",
+      "hi": "कार्यवृत्त, MGT-14, AGM रिपोर्ट"
+     }
+    },
+    {
+     "y": "+60 days",
+     "l": {
+      "en": "Annual return MGT-7",
+      "kn": "ವಾರ್ಷಿಕ ರಿಟರ್ನ್ MGT-7",
+      "hi": "वार्षिक विवरणी MGT-7"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Counting 21 clear days",
+    "kn": "21 ಪೂರ್ಣ ದಿನ ಎಣಿಕೆ",
+    "hi": "21 स्पष्ट दिन गिनना"
+   },
+   "say": {
+    "en": "Madurai Bakes posted its notice on sixteenth August for a meeting on seventh September. Add forty-eight hours for postal service: eighteenth August. Leave out that day and the meeting day. Only nineteen clear days. Two days short, so the meeting is invalid.",
+    "kn": "Madurai Bakes ಏಳು ಸೆಪ್ಟೆಂಬರ್ ಸಭೆಗೆ ಹದಿನಾರು ಆಗಸ್ಟ್ ನೋಟಿಸ್ ಅಂಚೆ. ಅಂಚೆ ಸೇವೆಗೆ ನಲವತ್ತೆಂಟು ಗಂಟೆ: ಹದಿನೆಂಟು ಆಗಸ್ಟ್. ಆ ದಿನ ಮತ್ತು ಸಭೆಯ ದಿನ ಬಿಡಿ. ಹತ್ತೊಂಬತ್ತು ಪೂರ್ಣ ದಿನ ಮಾತ್ರ. ಎರಡು ದಿನ ಕಡಿಮೆ, ಸಭೆ ಅಮಾನ್ಯ.",
+    "hi": "Madurai Bakes ने सात सितंबर की सभा की सूचना सोलह अगस्त को डाक से भेजी। डाक तामील हेतु अड़तालीस घंटे जोड़ें: अठारह अगस्त। वह दिन और सभा का दिन छोड़ें। केवल उन्नीस स्पष्ट दिन। दो दिन कम, अतः सभा अवैध।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Posted",
+      "kn": "ಅಂಚೆ",
+      "hi": "डाक से भेजी"
+     },
+     "v": "16 Aug"
+    },
+    {
+     "l": {
+      "en": "Deemed served (+48 hours)",
+      "kn": "ಸೇವೆ (+48 ಗಂಟೆ)",
+      "hi": "तामील मानी (+48 घंटे)"
+     },
+     "v": "18 Aug"
+    },
+    {
+     "l": {
+      "en": "Clear days 19 Aug to 6 Sep",
+      "kn": "ಪೂರ್ಣ ದಿನ 19 ಆಗ ರಿಂದ 6 ಸೆಪ್ಟ",
+      "hi": "स्पष्ट दिन 19 अग से 6 सित"
+     },
+     "v": "19",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Required",
+      "kn": "ಬೇಕು",
+      "hi": "आवश्यक"
+     },
+     "v": "21",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Quorum by size",
+    "kn": "ಗಾತ್ರದ ಪ್ರಕಾರ ಕೋರಂ",
+    "hi": "आकार अनुसार गणपूर्ति"
+   },
+   "say": {
+    "en": "A private company needs two members in person. A public company needs five up to one thousand members, fifteen up to five thousand, and thirty above that. Proxies never count.",
+    "kn": "ಖಾಸಗಿ ಕಂಪನಿಗೆ ಇಬ್ಬರು ಖುದ್ದು. ಸಾರ್ವಜನಿಕ ಕಂಪನಿಗೆ ಸಾವಿರದವರೆಗೆ ಐದು, ಐದು ಸಾವಿರದವರೆಗೆ ಹದಿನೈದು, ಅದಕ್ಕಿಂತ ಹೆಚ್ಚು ಮೂವತ್ತು. ಪ್ರಾಕ್ಸಿ ಎಂದಿಗೂ ಎಣಿಕೆಯಿಲ್ಲ.",
+    "hi": "निजी कंपनी को दो सदस्य व्यक्तिगत रूप से चाहिए। सार्वजनिक कंपनी को एक हज़ार सदस्यों तक पाँच, पाँच हज़ार तक पंद्रह, और उससे अधिक पर तीस। प्रॉक्सी कभी नहीं गिने जाते।"
+   },
+   "items": [
+    {
+     "k": "2",
+     "l": {
+      "en": "Private",
+      "kn": "ಖಾಸಗಿ",
+      "hi": "निजी"
+     }
+    },
+    {
+     "k": "5",
+     "l": {
+      "en": "Public, up to 1,000",
+      "kn": "ಸಾರ್ವಜನಿಕ, 1,000 ವರೆಗೆ",
+      "hi": "सार्वजनिक, 1,000 तक"
+     }
+    },
+    {
+     "k": "15",
+     "l": {
+      "en": "Public, up to 5,000",
+      "kn": "ಸಾರ್ವಜನಿಕ, 5,000 ವರೆಗೆ",
+      "hi": "सार्वजनिक, 5,000 तक"
+     }
+    },
+    {
+     "k": "30",
+     "l": {
+      "en": "Public, above 5,000",
+      "kn": "ಸಾರ್ವಜನಿಕ, 5,000 ಮೇಲೆ",
+      "hi": "सार्वजनिक, 5,000 से अधिक"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "No quorum? What happens",
+    "kn": "ಕೋರಂ ಇಲ್ಲವೇ? ಏನಾಗುತ್ತದೆ",
+    "hi": "गणपूर्ति नहीं? क्या होता है"
+   },
+   "say": {
+    "en": "Wait half an hour. If there is still no quorum, the meeting moves to the same day next week, same time and place. But a meeting called by requisitionists is simply cancelled. At the adjourned meeting, whoever turns up is the quorum.",
+    "kn": "ಅರ್ಧ ಗಂಟೆ ಕಾಯಿರಿ. ಇನ್ನೂ ಕೋರಂ ಇಲ್ಲದಿದ್ದರೆ ಸಭೆ ಮುಂದಿನ ವಾರದ ಅದೇ ದಿನ, ಸಮಯ, ಸ್ಥಳಕ್ಕೆ. ಆದರೆ ಕೋರಿದವರು ಕರೆದ ಸಭೆ ರದ್ದು. ಮುಂದೂಡಿದ ಸಭೆಯಲ್ಲಿ ಬಂದವರೇ ಕೋರಂ.",
+    "hi": "आधा घंटा प्रतीक्षा करें। फिर भी गणपूर्ति न हो तो सभा अगले सप्ताह उसी दिन, समय और स्थान पर जाती है। पर माँगकर्ताओं द्वारा बुलाई सभा सीधे रद्द हो जाती है। स्थगित सभा में जो भी आएँ, वही गणपूर्ति है।"
+   },
+   "items": [
+    {
+     "en": "Wait 30 minutes",
+     "kn": "30 ನಿಮಿಷ ಕಾಯಿರಿ",
+     "hi": "30 मिनट प्रतीक्षा"
+    },
+    {
+     "en": "Requisition meeting: cancelled",
+     "kn": "ಕೋರಿಕೆ ಸಭೆ: ರದ್ದು",
+     "hi": "माँग सभा: रद्द"
+    },
+    {
+     "en": "Others: same day next week",
+     "kn": "ಇತರ: ಮುಂದಿನ ವಾರ ಅದೇ ದಿನ",
+     "hi": "अन्य: अगले सप्ताह उसी दिन"
+    },
+    {
+     "en": "Adjourned meeting: members present are quorum",
+     "kn": "ಮುಂದೂಡಿದ ಸಭೆ: ಹಾಜರಿರುವವರೇ ಕೋರಂ",
+     "hi": "स्थगित सभा: उपस्थित सदस्य ही गणपूर्ति"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Member or proxy?",
+    "kn": "ಸದಸ್ಯರೋ ಪ್ರಾಕ್ಸಿಯೋ?",
+    "hi": "सदस्य या प्रॉक्सी?"
+   },
+   "say": {
+    "en": "A proxy can attend, but cannot speak and can vote only on a poll. A proxy is not counted for quorum, but can join a demand for a poll. Lodge it at least forty-eight hours before the meeting.",
+    "kn": "ಪ್ರಾಕ್ಸಿ ಹಾಜರಾಗಬಹುದು, ಆದರೆ ಮಾತನಾಡುವಂತಿಲ್ಲ, ಪೋಲ್‌ನಲ್ಲಿ ಮಾತ್ರ ಮತ. ಕೋರಂಗೆ ಎಣಿಕೆಯಿಲ್ಲ, ಆದರೆ ಪೋಲ್ ಕೇಳಿಕೆಯಲ್ಲಿ ಸೇರಬಹುದು. ಸಭೆಗೆ ಕನಿಷ್ಠ ನಲವತ್ತೆಂಟು ಗಂಟೆ ಮುನ್ನ ಠೇವಣಿ.",
+    "hi": "प्रॉक्सी उपस्थित हो सकता है, पर बोल नहीं सकता और केवल पोल पर मत दे सकता है। गणपूर्ति में नहीं गिना जाता, पर पोल की माँग में शामिल हो सकता है। सभा से कम से कम अड़तालीस घंटे पहले जमा करें।"
+   },
+   "left": {
+    "h": {
+     "en": "Member in person",
+     "kn": "ಖುದ್ದು ಸದಸ್ಯ",
+     "hi": "स्वयं सदस्य"
+    },
+    "p": {
+     "en": "Speaks, votes by hands and poll, counts for quorum",
+     "kn": "ಮಾತು, ಕೈ ಮತ್ತು ಪೋಲ್ ಮತ, ಕೋರಂ ಎಣಿಕೆ",
+     "hi": "बोलता है, हाथ और पोल पर मत, गणपूर्ति में गिना"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Proxy",
+     "kn": "ಪ್ರಾಕ್ಸಿ",
+     "hi": "प्रॉक्सी"
+    },
+    "p": {
+     "en": "Silent, poll only, not in quorum",
+     "kn": "ಮೌನ, ಪೋಲ್ ಮಾತ್ರ, ಕೋರಂ ಇಲ್ಲ",
+     "hi": "मौन, केवल पोल, गणपूर्ति में नहीं"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Special resolution test",
+    "kn": "ವಿಶೇಷ ನಿರ್ಣಯ ಪರೀಕ್ಷೆ",
+    "hi": "विशेष संकल्प की कसौटी"
+   },
+   "say": {
+    "en": "Sixty members attend. Ten vote against and five abstain. Ignore the five. Forty-five vote in favour. Three times ten is thirty, and forty-five is more, so the special resolution is passed.",
+    "kn": "ಅರವತ್ತು ಸದಸ್ಯರು. ಹತ್ತು ವಿರೋಧ, ಐದು ಗೈರು. ಐದನ್ನು ಬಿಡಿ. ನಲವತ್ತೈದು ಪರ. ಹತ್ತರ ಮೂರು ಪಟ್ಟು ಮೂವತ್ತು, ನಲವತ್ತೈದು ಹೆಚ್ಚು, ವಿಶೇಷ ನಿರ್ಣಯ ಅಂಗೀಕಾರ.",
+    "hi": "साठ सदस्य उपस्थित। दस विपक्ष में और पाँच विरत। पाँच को छोड़ें। पैंतालीस पक्ष में। दस का तीन गुना तीस, और पैंतालीस अधिक है, अतः विशेष संकल्प पारित।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Present",
+      "kn": "ಹಾಜರು",
+      "hi": "उपस्थित"
+     },
+     "v": "60"
+    },
+    {
+     "l": {
+      "en": "Abstained",
+      "kn": "ಗೈರು",
+      "hi": "विरत"
+     },
+     "v": "5",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Against",
+      "kn": "ವಿರೋಧ",
+      "hi": "विपक्ष"
+     },
+     "v": "10",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "In favour (need 30)",
+      "kn": "ಪರ (30 ಬೇಕು)",
+      "hi": "पक्ष (30 चाहिए)"
+     },
+     "v": "45",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "The 30-day jobs",
+    "kn": "30 ದಿನದ ಕೆಲಸಗಳು",
+    "hi": "30 दिन के कार्य"
+   },
+   "say": {
+    "en": "After a meeting, three things must be done within thirty days: sign the minutes, file special resolutions in MGT-14, and, for a listed company, file the AGM report in MGT-15. The annual return gets sixty days.",
+    "kn": "ಸಭೆಯ ನಂತರ ಮೂವತ್ತು ದಿನದಲ್ಲಿ ಮೂರು ಕೆಲಸ: ನಡಾವಳಿ ಸಹಿ, MGT-14 ರಲ್ಲಿ ವಿಶೇಷ ನಿರ್ಣಯ, ಪಟ್ಟಿಯ ಕಂಪನಿಗೆ MGT-15 ರಲ್ಲಿ AGM ವರದಿ. ವಾರ್ಷಿಕ ರಿಟರ್ನ್‌ಗೆ ಅರವತ್ತು ದಿನ.",
+    "hi": "सभा के बाद तीस दिनों में तीन कार्य: कार्यवृत्त पर हस्ताक्षर, MGT-14 में विशेष संकल्प दाखिल, और सूचीबद्ध कंपनी हेतु MGT-15 में AGM रिपोर्ट। वार्षिक विवरणी को साठ दिन मिलते हैं।"
+   },
+   "items": [
+    {
+     "k": "30",
+     "l": {
+      "en": "Minutes signed",
+      "kn": "ನಡಾವಳಿ ಸಹಿ",
+      "hi": "कार्यवृत्त हस्ताक्षरित"
+     }
+    },
+    {
+     "k": "30",
+     "l": {
+      "en": "MGT-14 resolutions",
+      "kn": "MGT-14 ನಿರ್ಣಯ",
+      "hi": "MGT-14 संकल्प"
+     }
+    },
+    {
+     "k": "30",
+     "l": {
+      "en": "MGT-15 AGM report (listed)",
+      "kn": "MGT-15 AGM ವರದಿ (ಪಟ್ಟಿ)",
+      "hi": "MGT-15 AGM रिपोर्ट (सूचीबद्ध)"
+     }
+    },
+    {
+     "k": "60",
+     "l": {
+      "en": "MGT-7 annual return",
+      "kn": "MGT-7 ವಾರ್ಷಿಕ ರಿಟರ್ನ್",
+      "hi": "MGT-7 वार्षिक विवरणी"
+     }
+    }
+   ]
+  }
+ ]
+}
