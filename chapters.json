@@ -204,7 +204,7 @@
   "title": "AS 22 Taxes on Income",
   "pages": 19,
   "week": 8,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-24",
@@ -555,7 +555,7 @@
   "title": "TDS, TCS & Advance Tax",
   "pages": 127,
   "week": 7,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-12",

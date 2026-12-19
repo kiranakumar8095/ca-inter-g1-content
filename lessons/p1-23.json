@@ -1,0 +1,300 @@
+{
+ "id": "p1-23",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Tax expense has two parts",
+    "kn": "ತೆರಿಗೆ ವೆಚ್ಚಕ್ಕೆ ಎರಡು ಭಾಗ",
+    "hi": "कर व्यय के दो भाग"
+   },
+   "say": {
+    "en": "Under AS 22, tax expense in the profit and loss account is current tax plus or minus deferred tax. Current tax is what the law says you pay this year. Deferred tax fixes the timing gap.",
+    "kn": "AS 22 ಪ್ರಕಾರ ಲಾಭನಷ್ಟ ಖಾತೆಯ ತೆರಿಗೆ ವೆಚ್ಚ ಚಾಲ್ತಿ ತೆರಿಗೆ ಜೊತೆಗೆ ಅಥವಾ ಕಳೆದು ಮುಂದೂಡಿದ ತೆರಿಗೆ. ಚಾಲ್ತಿ ತೆರಿಗೆ ಕಾನೂನು ಪ್ರಕಾರ ಈ ವರ್ಷ ಪಾವತಿಸುವುದು. ಮುಂದೂಡಿದ ತೆರಿಗೆ ಸಮಯದ ಅಂತರ ಸರಿಪಡಿಸುತ್ತದೆ.",
+    "hi": "AS 22 के अनुसार लाभ-हानि खाते में कर व्यय चालू कर जमा या घटा आस्थगित कर है। चालू कर वह है जो कानून के अनुसार इस वर्ष देना है। आस्थगित कर समय का अंतर ठीक करता है।"
+   },
+   "items": [
+    {
+     "en": "Book profit (accounting income)",
+     "kn": "ಪುಸ್ತಕ ಲಾಭ (ಲೆಕ್ಕ ಆದಾಯ)",
+     "hi": "बही लाभ (लेखांकन आय)"
+    },
+    {
+     "en": "Taxable income → current tax",
+     "kn": "ತೆರಿಗೆ ಆದಾಯ → ಚಾಲ್ತಿ ತೆರಿಗೆ",
+     "hi": "कर योग्य आय → चालू कर"
+    },
+    {
+     "en": "Timing differences → deferred tax",
+     "kn": "ಸಮಯ ವ್ಯತ್ಯಾಸ → ಮುಂದೂಡಿದ ತೆರಿಗೆ",
+     "hi": "समय अंतर → आस्थगित कर"
+    },
+    {
+     "en": "Tax expense = current ± deferred",
+     "kn": "ತೆರಿಗೆ ವೆಚ್ಚ = ಚಾಲ್ತಿ ± ಮುಂದೂಡಿದ",
+     "hi": "कर व्यय = चालू ± आस्थगित"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Which differences create deferred tax?",
+    "kn": "ಯಾವ ವ್ಯತ್ಯಾಸ ಮುಂದೂಡಿದ ತೆರಿಗೆ ಉಂಟುಮಾಡುತ್ತದೆ?",
+    "hi": "कौन-से अंतर आस्थगित कर बनाते हैं?"
+   },
+   "say": {
+    "en": "A permanent difference, like exempt income or a penalty, never reverses, so there is no deferred tax. A timing difference, like extra tax depreciation, reverses later, so deferred tax is recognised.",
+    "kn": "ಶಾಶ್ವತ ವ್ಯತ್ಯಾಸ, ಉದಾ. ವಿನಾಯಿತಿ ಆದಾಯ ಅಥವಾ ದಂಡ, ಎಂದಿಗೂ ಹಿಮ್ಮುಖವಾಗದು, ಮುಂದೂಡಿದ ತೆರಿಗೆ ಇಲ್ಲ. ಸಮಯ ವ್ಯತ್ಯಾಸ, ಉದಾ. ಹೆಚ್ಚಿನ ತೆರಿಗೆ ಸವಕಳಿ, ಮುಂದೆ ಹಿಮ್ಮುಖ, ಮುಂದೂಡಿದ ತೆರಿಗೆ ಗುರುತಿಸಿ.",
+    "hi": "स्थायी अंतर, जैसे छूट आय या दंड, कभी नहीं उलटता, अतः आस्थगित कर नहीं। समय अंतर, जैसे अतिरिक्त कर मूल्यह्रास, बाद में उलटता है, अतः आस्थगित कर मान्य।"
+   },
+   "left": {
+    "h": {
+     "en": "Permanent difference",
+     "kn": "ಶಾಶ್ವತ ವ್ಯತ್ಯಾಸ",
+     "hi": "स्थायी अंतर"
+    },
+    "p": {
+     "en": "Never reverses: no deferred tax",
+     "kn": "ಹಿಮ್ಮುಖವಿಲ್ಲ: ಮುಂದೂಡಿದ ತೆರಿಗೆ ಇಲ್ಲ",
+     "hi": "कभी नहीं उलटता: आस्थगित कर नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Timing difference",
+     "kn": "ಸಮಯ ವ್ಯತ್ಯಾಸ",
+     "hi": "समय अंतर"
+    },
+    "p": {
+     "en": "Reverses later: DTA or DTL",
+     "kn": "ಮುಂದೆ ಹಿಮ್ಮುಖ: DTA ಅಥವಾ DTL",
+     "hi": "बाद में उलटता है: DTA या DTL"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "G Ltd: DTL on depreciation",
+    "kn": "G Ltd: ಸವಕಳಿಯ DTL",
+    "hi": "G Ltd: मूल्यह्रास पर DTL"
+   },
+   "say": {
+    "en": "G Ltd charges two lakh depreciation in its books, but claims five lakh for tax. Taxable income is three lakh lower now and will be higher later. At forty five percent, the deferred tax liability is one lakh thirty five thousand.",
+    "kn": "G Ltd ಪುಸ್ತಕದಲ್ಲಿ ಎರಡು ಲಕ್ಷ ಸವಕಳಿ, ತೆರಿಗೆಗೆ ಐದು ಲಕ್ಷ. ತೆರಿಗೆ ಆದಾಯ ಈಗ ಮೂರು ಲಕ್ಷ ಕಡಿಮೆ, ಮುಂದೆ ಹೆಚ್ಚು. ನಲವತ್ತೈದು ಶೇಕಡಾದಲ್ಲಿ DTL ಒಂದು ಲಕ್ಷ ಮೂವತ್ತೈದು ಸಾವಿರ.",
+    "hi": "G Ltd बही में दो लाख मूल्यह्रास लगाता है, पर कर हेतु पाँच लाख। कर योग्य आय अभी तीन लाख कम, बाद में अधिक। पैंतालीस प्रतिशत पर DTL एक लाख पैंतीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Tax depreciation",
+      "kn": "ತೆರಿಗೆ ಸವಕಳಿ",
+      "hi": "कर मूल्यह्रास"
+     },
+     "v": "₹5,00,000"
+    },
+    {
+     "l": {
+      "en": "Book depreciation",
+      "kn": "ಪುಸ್ತಕ ಸವಕಳಿ",
+      "hi": "बही मूल्यह्रास"
+     },
+     "v": "₹2,00,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Timing difference",
+      "kn": "ಸಮಯ ವ್ಯತ್ಯಾಸ",
+      "hi": "समय अंतर"
+     },
+     "v": "₹3,00,000"
+    },
+    {
+     "l": {
+      "en": "DTL at 45%",
+      "kn": "45% ನಲ್ಲಿ DTL",
+      "hi": "45% पर DTL"
+     },
+     "v": "₹1,35,000",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "DTL vs DTA: recognition",
+    "kn": "DTL ವಿರುದ್ಧ DTA: ಗುರುತಿಸುವಿಕೆ",
+    "hi": "DTL बनाम DTA: मान्यता"
+   },
+   "say": {
+    "en": "A deferred tax liability is always recognised. A deferred tax asset is recognised only with reasonable certainty of future taxable income. If there are unabsorbed depreciation or carried forward losses, you need virtual certainty backed by convincing evidence.",
+    "kn": "DTL ಯಾವಾಗಲೂ ಗುರುತಿಸಲ್ಪಡುತ್ತದೆ. ಭವಿಷ್ಯದ ತೆರಿಗೆ ಆದಾಯದ ಸಮಂಜಸ ಖಚಿತತೆ ಇದ್ದರೆ ಮಾತ್ರ DTA. ಹೀರಿಕೊಳ್ಳದ ಸವಕಳಿ ಅಥವಾ ನಷ್ಟ ಇದ್ದರೆ ಮನವರಿಕೆ ಪುರಾವೆ ಸಹಿತ ವಾಸ್ತವಿಕ ಖಚಿತತೆ ಬೇಕು.",
+    "hi": "DTL सदैव मान्य होती है। DTA तभी मान्य जब भावी कर योग्य आय की उचित निश्चितता हो। अनवशोषित मूल्यह्रास या आगे लाई हानि हो तो ठोस साक्ष्य सहित आभासी निश्चितता चाहिए।"
+   },
+   "left": {
+    "h": {
+     "en": "DTL",
+     "kn": "DTL",
+     "hi": "DTL"
+    },
+    "p": {
+     "en": "No conditions: always recognise",
+     "kn": "ಷರತ್ತಿಲ್ಲ: ಯಾವಾಗಲೂ ಗುರುತಿಸಿ",
+     "hi": "कोई शर्त नहीं: सदैव मान्य"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "DTA",
+     "kn": "DTA",
+     "hi": "DTA"
+    },
+    "p": {
+     "en": "Only with reasonable or virtual certainty",
+     "kn": "ಸಮಂಜಸ ಅಥವಾ ವಾಸ್ತವಿಕ ಖಚಿತತೆ ಇದ್ದರೆ ಮಾತ್ರ",
+     "hi": "केवल उचित या आभासी निश्चितता पर"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Measurement rules",
+    "kn": "ಅಳತೆ ನಿಯಮಗಳು",
+    "hi": "मापन नियम"
+   },
+   "say": {
+    "en": "Use tax rates enacted or substantively enacted by the balance sheet date. Never discount deferred tax. Review a recognised asset every year, and re-assess the unrecognised ones.",
+    "kn": "ತುಲನಾಪತ್ರ ದಿನಾಂಕಕ್ಕೆ ಜಾರಿಯಾದ ಅಥವಾ ಸಾರತಃ ಜಾರಿಯಾದ ದರ ಬಳಸಿ. ಮುಂದೂಡಿದ ತೆರಿಗೆ ರಿಯಾಯಿತಿ ಮಾಡಬೇಡಿ. ಗುರುತಿಸಿದ ಆಸ್ತಿ ಪ್ರತಿ ವರ್ಷ ಪರಿಶೀಲಿಸಿ, ಗುರುತಿಸದವು ಮರುಮೌಲ್ಯಮಾಪನ ಮಾಡಿ.",
+    "hi": "तुलन पत्र तिथि तक अधिनियमित या सारतः अधिनियमित दरें प्रयोग करें। आस्थगित कर का बट्टाकरण कभी नहीं। मान्य आस्ति की हर वर्ष समीक्षा करें, और अमान्य का पुनर्मूल्यांकन।"
+   },
+   "items": [
+    {
+     "k": "%",
+     "l": {
+      "en": "Enacted rates",
+      "kn": "ಜಾರಿಯಾದ ದರ",
+      "hi": "अधिनियमित दरें"
+     }
+    },
+    {
+     "k": "✗",
+     "l": {
+      "en": "No discounting",
+      "kn": "ರಿಯಾಯಿತಿ ಇಲ್ಲ",
+      "hi": "बट्टाकरण नहीं"
+     }
+    },
+    {
+     "k": "↻",
+     "l": {
+      "en": "Review DTA yearly",
+      "kn": "DTA ವಾರ್ಷಿಕ ಪರಿಶೀಲನೆ",
+      "hi": "DTA की वार्षिक समीक्षा"
+     }
+    },
+    {
+     "k": "⇄",
+     "l": {
+      "en": "Set off only under same law",
+      "kn": "ಒಂದೇ ಕಾನೂನಿನಲ್ಲಿ ಮಾತ್ರ ಸರಿದೂಗಿಸಿ",
+      "hi": "एक ही कानून में ही समायोजन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Ultra Ltd: net deferred tax",
+    "kn": "Ultra Ltd: ನಿವ್ವಳ ಮುಂದೂಡಿದ ತೆರಿಗೆ",
+    "hi": "Ultra Ltd: शुद्ध आस्थगित कर"
+   },
+   "say": {
+    "en": "Tax depreciation exceeds book depreciation by six lakh, which creates a liability. Thirty thousand of expense disallowed now creates an asset. Net timing difference is five lakh seventy thousand. At fifty percent, net DTL is two lakh eighty five thousand.",
+    "kn": "ತೆರಿಗೆ ಸವಕಳಿ ಪುಸ್ತಕಕ್ಕಿಂತ ಆರು ಲಕ್ಷ ಹೆಚ್ಚು, ಹೊಣೆ. ಈಗ ಅನುಮತಿಸದ ಮೂವತ್ತು ಸಾವಿರ ವೆಚ್ಚ ಆಸ್ತಿ. ನಿವ್ವಳ ಐದು ಲಕ್ಷ ಎಪ್ಪತ್ತು ಸಾವಿರ. ಐವತ್ತು ಶೇಕಡಾದಲ್ಲಿ ನಿವ್ವಳ DTL ಎರಡು ಲಕ್ಷ ಎಂಬತ್ತೈದು ಸಾವಿರ.",
+    "hi": "कर मूल्यह्रास बही से छह लाख अधिक, जिससे देयता बनती है। अभी अस्वीकृत तीस हज़ार व्यय से आस्ति बनती है। शुद्ध समय अंतर पाँच लाख सत्तर हज़ार। पचास प्रतिशत पर शुद्ध DTL दो लाख पचासी हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Depreciation difference",
+      "kn": "ಸವಕಳಿ ವ್ಯತ್ಯಾಸ",
+      "hi": "मूल्यह्रास अंतर"
+     },
+     "v": "₹6,00,000"
+    },
+    {
+     "l": {
+      "en": "Less: expense disallowed now",
+      "kn": "ಕಳೆ: ಈಗ ಅನುಮತಿಸದ ವೆಚ್ಚ",
+      "hi": "घटाएँ: अभी अस्वीकृत व्यय"
+     },
+     "v": "₹30,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Net timing difference",
+      "kn": "ನಿವ್ವಳ ಸಮಯ ವ್ಯತ್ಯಾಸ",
+      "hi": "शुद्ध समय अंतर"
+     },
+     "v": "₹5,70,000"
+    },
+    {
+     "l": {
+      "en": "Net DTL at 50%",
+      "kn": "50% ನಲ್ಲಿ ನಿವ್ವಳ DTL",
+      "hi": "50% पर शुद्ध DTL"
+     },
+     "v": "₹2,85,000",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Tax holiday: which differences count?",
+    "kn": "ತೆರಿಗೆ ರಜೆ: ಯಾವ ವ್ಯತ್ಯಾಸ ಲೆಕ್ಕ?",
+    "hi": "कर अवकाश: कौन-से अंतर गिनें?"
+   },
+   "say": {
+    "en": "During a tax holiday, differences that reverse inside the holiday are ignored. Only those reversing after it get deferred tax, recognised in the year they arise. The first ones to arise are the first to reverse.",
+    "kn": "ತೆರಿಗೆ ರಜೆಯಲ್ಲಿ ರಜೆಯೊಳಗೇ ಹಿಮ್ಮುಖವಾಗುವ ವ್ಯತ್ಯಾಸ ನಿರ್ಲಕ್ಷಿಸಿ. ನಂತರ ಹಿಮ್ಮುಖವಾಗುವವಕ್ಕೆ ಮಾತ್ರ ಮುಂದೂಡಿದ ತೆರಿಗೆ, ಉದ್ಭವದ ವರ್ಷದಲ್ಲಿ. ಮೊದಲು ಹುಟ್ಟಿದವು ಮೊದಲು ಹಿಮ್ಮುಖ.",
+    "hi": "कर अवकाश में, अवकाश के भीतर उलटने वाले अंतर अनदेखे किए जाते हैं। केवल बाद में उलटने वालों पर आस्थगित कर, उत्पत्ति वर्ष में। पहले उत्पन्न अंतर पहले उलटते हैं।"
+   },
+   "items": [
+    {
+     "y": "Year 1-5",
+     "l": {
+      "en": "Tax holiday: reversals inside it ignored",
+      "kn": "ತೆರಿಗೆ ರಜೆ: ಒಳಗಿನ ಹಿಮ್ಮುಖ ನಿರ್ಲಕ್ಷ್ಯ",
+      "hi": "कर अवकाश: भीतर के उलटाव अनदेखे"
+     }
+    },
+    {
+     "y": "Year 6+",
+     "l": {
+      "en": "Reversals after it: deferred tax recognised",
+      "kn": "ನಂತರದ ಹಿಮ್ಮುಖ: ಮುಂದೂಡಿದ ತೆರಿಗೆ",
+      "hi": "बाद के उलटाव: आस्थगित कर मान्य"
+     }
+    },
+    {
+     "y": "FIFO",
+     "l": {
+      "en": "First to arise, first to reverse",
+      "kn": "ಮೊದಲು ಹುಟ್ಟಿದ್ದು ಮೊದಲು ಹಿಮ್ಮುಖ",
+      "hi": "पहले उत्पन्न, पहले उलटे"
+     }
+    }
+   ]
+  }
+ ]
+}

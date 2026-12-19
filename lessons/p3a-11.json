@@ -1,0 +1,292 @@
+{
+ "id": "p3a-11",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three ways tax is paid during the year",
+    "kn": "ವರ್ಷದಲ್ಲೇ ತೆರಿಗೆ ಪಾವತಿಯ ಮೂರು ದಾರಿ",
+    "hi": "वर्ष के दौरान कर चुकाने के तीन तरीके"
+   },
+   "say": {
+    "en": "The government collects tax during the year in three ways. The payer deducts it before paying you: that is TDS. The seller collects it from the buyer: that is TCS. And you pay it yourself in instalments: that is advance tax.",
+    "kn": "ಸರ್ಕಾರ ವರ್ಷದಲ್ಲೇ ಮೂರು ರೀತಿ ತೆರಿಗೆ ಸಂಗ್ರಹಿಸುತ್ತದೆ. ಪಾವತಿದಾರ ಪಾವತಿಗೂ ಮುನ್ನ ಕಡಿತ: ಅದು TDS. ಮಾರಾಟಗಾರ ಖರೀದಿದಾರರಿಂದ ಸಂಗ್ರಹ: ಅದು TCS. ನೀವು ಕಂತುಗಳಲ್ಲಿ ಸ್ವತಃ ಪಾವತಿ: ಅದು ಮುಂಗಡ ತೆರಿಗೆ.",
+    "hi": "सरकार वर्ष के दौरान तीन तरीकों से कर लेती है। भुगतानकर्ता आपको देने से पहले काटता है: यह TDS है। विक्रेता क्रेता से संग्रह करता है: यह TCS है। और आप स्वयं किस्तों में चुकाते हैं: यह अग्रिम कर है।"
+   },
+   "items": [
+    {
+     "k": "TDS",
+     "l": {
+      "en": "Payer deducts (392, 393)",
+      "kn": "ಪಾವತಿದಾರ ಕಡಿತ (392, 393)",
+      "hi": "भुगतानकर्ता काटता है (392, 393)"
+     }
+    },
+    {
+     "k": "TCS",
+     "l": {
+      "en": "Seller collects (394)",
+      "kn": "ಮಾರಾಟಗಾರ ಸಂಗ್ರಹ (394)",
+      "hi": "विक्रेता संग्रह करता है (394)"
+     }
+    },
+    {
+     "k": "AT",
+     "l": {
+      "en": "You pay in instalments (403-410)",
+      "kn": "ನೀವು ಕಂತುಗಳಲ್ಲಿ (403-410)",
+      "hi": "आप किस्तों में (403-410)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Four questions for every TDS problem",
+    "kn": "ಪ್ರತಿ TDS ಪ್ರಶ್ನೆಗೆ ನಾಲ್ಕು ಪ್ರಶ್ನೆ",
+    "hi": "हर TDS प्रश्न के चार सवाल"
+   },
+   "say": {
+    "en": "Who is paying, and are they a specified person? What is being paid? Has it crossed the threshold? Then apply the rate on the whole amount, at credit or payment, whichever is earlier.",
+    "kn": "ಯಾರು ಪಾವತಿಸುತ್ತಾರೆ, ಅವರು ನಿರ್ದಿಷ್ಟ ವ್ಯಕ್ತಿಯೇ? ಏನು ಪಾವತಿ? ಮಿತಿ ದಾಟಿದೆಯೇ? ನಂತರ ಪೂರ್ತಿ ಮೊತ್ತಕ್ಕೆ ದರ, ಜಮೆ ಅಥವಾ ಪಾವತಿ ಯಾವುದು ಮೊದಲೋ ಆಗ.",
+    "hi": "कौन चुका रहा है, और क्या वह विनिर्दिष्ट व्यक्ति है? क्या चुकाया जा रहा है? क्या सीमा पार हुई? फिर पूरी राशि पर दर लगाएँ, जमा या भुगतान, जो पहले हो।"
+   },
+   "items": [
+    {
+     "en": "Who pays? (specified person?)",
+     "kn": "ಯಾರು ಪಾವತಿ? (ನಿರ್ದಿಷ್ಟ ವ್ಯಕ್ತಿ?)",
+     "hi": "कौन चुकाता है? (विनिर्दिष्ट व्यक्ति?)"
+    },
+    {
+     "en": "What is paid? (Sl. No.)",
+     "kn": "ಏನು ಪಾವತಿ? (ಕ್ರ. ಸಂ.)",
+     "hi": "क्या चुकाया? (क्र. सं.)"
+    },
+    {
+     "en": "Threshold crossed?",
+     "kn": "ಮಿತಿ ದಾಟಿದೆಯೇ?",
+     "hi": "सीमा पार?"
+    },
+    {
+     "en": "Rate × whole amount",
+     "kn": "ದರ × ಪೂರ್ತಿ ಮೊತ್ತ",
+     "hi": "दर × पूरी राशि"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Aman's house: TDS on property",
+    "kn": "ಅಮನ್ ಮನೆ: ಆಸ್ತಿ TDS",
+    "hi": "श्री अमन का मकान: संपत्ति पर TDS"
+   },
+   "say": {
+    "en": "Aman pays forty nine lakh, but the stamp duty value is fifty two lakh. The higher figure crosses fifty lakh, so he deducts one percent of fifty two lakh: fifty two thousand.",
+    "kn": "ಅಮನ್ ನಲವತ್ತೊಂಬತ್ತು ಲಕ್ಷ ಪಾವತಿಸುತ್ತಾರೆ, ಆದರೆ ಸ್ಟಾಂಪ್ ಮೌಲ್ಯ ಐವತ್ತೆರಡು ಲಕ್ಷ. ಹೆಚ್ಚಿನದು ಐವತ್ತು ಲಕ್ಷ ದಾಟಿದೆ, ಆದ್ದರಿಂದ ಐವತ್ತೆರಡು ಲಕ್ಷದ ಒಂದು ಶೇಕಡಾ: ಐವತ್ತೆರಡು ಸಾವಿರ.",
+    "hi": "अमन उनचास लाख चुकाते हैं, पर स्टांप शुल्क मूल्य बावन लाख है। अधिक राशि पचास लाख पार करती है, अतः बावन लाख का एक प्रतिशत काटें: बावन हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Consideration",
+      "kn": "ಮೊತ್ತ",
+      "hi": "प्रतिफल"
+     },
+     "v": "₹49,00,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Stamp duty value (higher)",
+      "kn": "ಸ್ಟಾಂಪ್ ಮೌಲ್ಯ (ಹೆಚ್ಚು)",
+      "hi": "स्टांप शुल्क मूल्य (अधिक)"
+     },
+     "v": "₹52,00,000"
+    },
+    {
+     "l": {
+      "en": "TDS at 1%",
+      "kn": "1% TDS",
+      "hi": "1% पर TDS"
+     },
+     "v": "₹52,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Fees: technical services vs director",
+    "kn": "ಶುಲ್ಕ: ತಾಂತ್ರಿಕ ಸೇವೆ ಮತ್ತು ನಿರ್ದೇಶಕ",
+    "hi": "फीस: तकनीकी सेवा बनाम निदेशक"
+   },
+   "say": {
+    "en": "Technical fees of twenty five thousand and royalty of twenty thousand: each category is below fifty thousand, so no TDS. But nineteen thousand of sitting fees to a director: there is no threshold, so ten percent, one thousand nine hundred.",
+    "kn": "ಇಪ್ಪತ್ತೈದು ಸಾವಿರ ತಾಂತ್ರಿಕ ಶುಲ್ಕ ಮತ್ತು ಇಪ್ಪತ್ತು ಸಾವಿರ ರಾಯಧನ: ಪ್ರತಿ ವರ್ಗ ಐವತ್ತು ಸಾವಿರಕ್ಕಿಂತ ಕಡಿಮೆ, TDS ಇಲ್ಲ. ಆದರೆ ನಿರ್ದೇಶಕನಿಗೆ ಹತ್ತೊಂಬತ್ತು ಸಾವಿರ ಸಿಟ್ಟಿಂಗ್ ಶುಲ್ಕ: ಮಿತಿ ಇಲ್ಲ, ಹತ್ತು ಶೇಕಡಾ, ಸಾವಿರದ ಒಂಬೈನೂರು.",
+    "hi": "पच्चीस हज़ार तकनीकी फीस और बीस हज़ार रॉयल्टी: प्रत्येक श्रेणी पचास हज़ार से कम, अतः TDS नहीं। पर निदेशक को उन्नीस हज़ार सिटिंग फीस: कोई सीमा नहीं, अतः दस प्रतिशत, एक हज़ार नौ सौ।"
+   },
+   "left": {
+    "h": {
+     "en": "FTS ₹25,000 + royalty ₹20,000",
+     "kn": "FTS ₹25,000 + ರಾಯಧನ ₹20,000",
+     "hi": "FTS ₹25,000 + रॉयल्टी ₹20,000"
+    },
+    "p": {
+     "en": "No TDS: each below ₹50,000",
+     "kn": "TDS ಇಲ್ಲ: ಪ್ರತಿಯೊಂದೂ ₹50,000 ಒಳಗೆ",
+     "hi": "TDS नहीं: प्रत्येक ₹50,000 से कम"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Director's fees ₹19,000",
+     "kn": "ನಿರ್ದೇಶಕ ಶುಲ್ಕ ₹19,000",
+     "hi": "निदेशक फीस ₹19,000"
+    },
+    "p": {
+     "en": "TDS ₹1,900: no threshold",
+     "kn": "TDS ₹1,900: ಮಿತಿ ಇಲ್ಲ",
+     "hi": "TDS ₹1,900: कोई सीमा नहीं"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "TCS on LRS: only the excess",
+    "kn": "LRS TCS: ಹೆಚ್ಚುವರಿಗೆ ಮಾತ್ರ",
+    "hi": "LRS पर TCS: केवल आधिक्य पर"
+   },
+   "say": {
+    "en": "Ravi sends twelve lakh abroad to invest in shares. The first ten lakh is free. On the extra two lakh the bank collects twenty percent: forty thousand.",
+    "kn": "ರವಿ ಷೇರು ಹೂಡಿಕೆಗೆ ಹನ್ನೆರಡು ಲಕ್ಷ ವಿದೇಶಕ್ಕೆ ಕಳುಹಿಸುತ್ತಾರೆ. ಮೊದಲ ಹತ್ತು ಲಕ್ಷ ಮುಕ್ತ. ಹೆಚ್ಚುವರಿ ಎರಡು ಲಕ್ಷಕ್ಕೆ ಬ್ಯಾಂಕ್ ಇಪ್ಪತ್ತು ಶೇಕಡಾ: ನಲವತ್ತು ಸಾವಿರ.",
+    "hi": "रवि शेयरों में निवेश हेतु बारह लाख विदेश भेजते हैं। पहले दस लाख मुक्त हैं। अतिरिक्त दो लाख पर बैंक बीस प्रतिशत संग्रह करता है: चालीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Remitted",
+      "kn": "ರವಾನೆ",
+      "hi": "प्रेषित"
+     },
+     "v": "₹12,00,000"
+    },
+    {
+     "l": {
+      "en": "Free limit",
+      "kn": "ಮುಕ್ತ ಮಿತಿ",
+      "hi": "मुक्त सीमा"
+     },
+     "v": "₹10,00,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Excess",
+      "kn": "ಹೆಚ್ಚುವರಿ",
+      "hi": "आधिक्य"
+     },
+     "v": "₹2,00,000"
+    },
+    {
+     "l": {
+      "en": "TCS at 20%",
+      "kn": "20% TCS",
+      "hi": "20% पर TCS"
+     },
+     "v": "₹40,000",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Advance tax: Mr. Sameer's instalments",
+    "kn": "ಮುಂಗಡ ತೆರಿಗೆ: ಸಮೀರ್ ಕಂತುಗಳು",
+    "hi": "अग्रिम कर: श्री समीर की किस्तें"
+   },
+   "say": {
+    "en": "Sameer's tax is eighty thousand, less twelve thousand TDS: sixty eight thousand. He pays fifteen percent by fifteenth June, forty five by September, seventy five by December, and the rest by fifteenth March.",
+    "kn": "ಸಮೀರ್ ತೆರಿಗೆ ಎಂಬತ್ತು ಸಾವಿರ, ಹನ್ನೆರಡು ಸಾವಿರ TDS ಕಳೆದು ಅರವತ್ತೆಂಟು ಸಾವಿರ. ಹದಿನೈದು ಜೂನ್ ಒಳಗೆ ಹದಿನೈದು ಶೇಕಡಾ, ಸೆಪ್ಟೆಂಬರ್ ನಲವತ್ತೈದು, ಡಿಸೆಂಬರ್ ಎಪ್ಪತ್ತೈದು, ಉಳಿದದ್ದು ಹದಿನೈದು ಮಾರ್ಚ್ ಒಳಗೆ.",
+    "hi": "समीर का कर अस्सी हज़ार, बारह हज़ार TDS घटाकर अड़सठ हज़ार। वे पंद्रह जून तक पंद्रह प्रतिशत, सितंबर तक पैंतालीस, दिसंबर तक पचहत्तर, और शेष पंद्रह मार्च तक चुकाते हैं।"
+   },
+   "items": [
+    {
+     "y": "15 Jun",
+     "l": {
+      "en": "15%: ₹10,200",
+      "kn": "15%: ₹10,200",
+      "hi": "15%: ₹10,200"
+     }
+    },
+    {
+     "y": "15 Sep",
+     "l": {
+      "en": "45%: ₹20,400 more",
+      "kn": "45%: ಇನ್ನೂ ₹20,400",
+      "hi": "45%: ₹20,400 और"
+     }
+    },
+    {
+     "y": "15 Dec",
+     "l": {
+      "en": "75%: ₹20,400 more",
+      "kn": "75%: ಇನ್ನೂ ₹20,400",
+      "hi": "75%: ₹20,400 और"
+     }
+    },
+    {
+     "y": "15 Mar",
+     "l": {
+      "en": "100%: ₹17,000 more",
+      "kn": "100%: ಇನ್ನೂ ₹17,000",
+      "hi": "100%: ₹17,000 और"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Who is free from advance tax?",
+    "kn": "ಮುಂಗಡ ತೆರಿಗೆಯಿಂದ ಯಾರು ಮುಕ್ತ?",
+    "hi": "अग्रिम कर से कौन मुक्त?"
+   },
+   "say": {
+    "en": "A senior citizen of sixty or more with only pension and interest pays no advance tax, even if the tax is large. But if there is any business or professional income, the normal rules apply.",
+    "kn": "ಪಿಂಚಣಿ ಮತ್ತು ಬಡ್ಡಿ ಮಾತ್ರ ಇರುವ ಅರವತ್ತು ಅಥವಾ ಹೆಚ್ಚಿನ ಹಿರಿಯ ನಾಗರಿಕ ತೆರಿಗೆ ದೊಡ್ಡದಿದ್ದರೂ ಮುಂಗಡ ತೆರಿಗೆ ಪಾವತಿಸಬೇಕಿಲ್ಲ. ಆದರೆ ವ್ಯಾಪಾರ ಅಥವಾ ವೃತ್ತಿ ಆದಾಯ ಇದ್ದರೆ ಸಾಮಾನ್ಯ ನಿಯಮ.",
+    "hi": "केवल पेंशन और ब्याज वाले साठ या अधिक आयु के वरिष्ठ नागरिक अग्रिम कर नहीं चुकाते, कर बड़ा होने पर भी। पर व्यवसाय या पेशे की कोई आय हो तो सामान्य नियम लागू।"
+   },
+   "left": {
+    "h": {
+     "en": "Senior with business income",
+     "kn": "ವ್ಯಾಪಾರ ಆದಾಯದ ಹಿರಿಯರು",
+     "hi": "व्यावसायिक आय वाले वरिष्ठ"
+    },
+    "p": {
+     "en": "Pays if tax ≥ ₹10,000",
+     "kn": "ತೆರಿಗೆ ≥ ₹10,000 ಆದರೆ ಪಾವತಿ",
+     "hi": "कर ≥ ₹10,000 हो तो चुकाएँ"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Mrs. Kavita, 68: pension + interest",
+     "kn": "ಕವಿತಾ, 68: ಪಿಂಚಣಿ + ಬಡ್ಡಿ",
+     "hi": "श्रीमती कविता, 68: पेंशन + ब्याज"
+    },
+    "p": {
+     "en": "No advance tax",
+     "kn": "ಮುಂಗಡ ತೆರಿಗೆ ಇಲ್ಲ",
+     "hi": "अग्रिम कर नहीं"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}
