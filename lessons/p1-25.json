@@ -1,0 +1,280 @@
+{
+ "id": "p1-25",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three sources of revenue",
+    "kn": "ಆದಾಯದ ಮೂರು ಮೂಲ",
+    "hi": "राजस्व के तीन स्रोत"
+   },
+   "say": {
+    "en": "AS 9 covers revenue from three sources: selling goods, rendering services, and letting others use your resources, which gives interest, royalties and dividends.",
+    "kn": "AS 9 ಮೂರು ಮೂಲದ ಆದಾಯ: ಸರಕು ಮಾರಾಟ, ಸೇವೆ ನೀಡುವಿಕೆ, ಮತ್ತು ಇತರರು ನಿಮ್ಮ ಸಂಪನ್ಮೂಲ ಬಳಸುವುದು, ಇದರಿಂದ ಬಡ್ಡಿ, ರಾಯಧನ, ಲಾಭಾಂಶ.",
+    "hi": "AS 9 तीन स्रोतों के राजस्व को आच्छादित करता है: माल बेचना, सेवाएँ देना, और दूसरों को अपने संसाधन उपयोग करने देना, जिससे ब्याज, रॉयल्टी और लाभांश मिलते हैं।"
+   },
+   "items": [
+    {
+     "k": "📦",
+     "l": {
+      "en": "Sale of goods",
+      "kn": "ಸರಕು ಮಾರಾಟ",
+      "hi": "माल की बिक्री"
+     }
+    },
+    {
+     "k": "🛠",
+     "l": {
+      "en": "Rendering of services",
+      "kn": "ಸೇವೆ",
+      "hi": "सेवाएँ देना"
+     }
+    },
+    {
+     "k": "%",
+     "l": {
+      "en": "Interest, royalty, dividend",
+      "kn": "ಬಡ್ಡಿ, ರಾಯಧನ, ಲಾಭಾಂಶ",
+      "hi": "ब्याज, रॉयल्टी, लाभांश"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Principal or agent?",
+    "kn": "ಪ್ರಧಾನ ಅಥವಾ ಏಜೆಂಟ್?",
+    "hi": "प्रधान या एजेंट?"
+   },
+   "say": {
+    "en": "Zigato delivers food but does not cook it, so for the food it is only an agent and its revenue is the delivery charge of sixty lakh. Trip Deal buys tickets and bears the loss on unsold ones, so it is a principal and records full ticket sales.",
+    "kn": "Zigato ಆಹಾರ ವಿತರಿಸುತ್ತದೆ, ಆದರೆ ಅಡುಗೆ ಮಾಡುವುದಿಲ್ಲ, ಆದ್ದರಿಂದ ಆಹಾರಕ್ಕೆ ಏಜೆಂಟ್, ಆದಾಯ ಅರವತ್ತು ಲಕ್ಷ ವಿತರಣಾ ಶುಲ್ಕ. Trip Deal ಟಿಕೆಟ್ ಖರೀದಿಸಿ ಮಾರಾಗದ ನಷ್ಟ ಹೊರುತ್ತದೆ, ಆದ್ದರಿಂದ ಪ್ರಧಾನ, ಪೂರ್ತಿ ಟಿಕೆಟ್ ಮಾರಾಟ ದಾಖಲು.",
+    "hi": "Zigato भोजन पहुँचाता है पर पकाता नहीं, अतः भोजन हेतु वह केवल एजेंट है और उसका राजस्व साठ लाख डिलीवरी शुल्क है। Trip Deal टिकट खरीदता है और न बिके टिकटों की हानि उठाता है, अतः वह प्रधान है और पूरी टिकट बिक्री दर्ज करता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Zigato (agent)",
+     "kn": "Zigato (ಏಜೆಂಟ್)",
+     "hi": "Zigato (एजेंट)"
+    },
+    "p": {
+     "en": "Revenue ₹60 lakh delivery only",
+     "kn": "ಆದಾಯ ₹60 ಲಕ್ಷ ವಿತರಣೆ ಮಾತ್ರ",
+     "hi": "राजस्व केवल ₹60 लाख डिलीवरी"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Trip Deal (principal)",
+     "kn": "Trip Deal (ಪ್ರಧಾನ)",
+     "hi": "Trip Deal (प्रधान)"
+    },
+    "p": {
+     "en": "Full ticket sales",
+     "kn": "ಪೂರ್ತಿ ಟಿಕೆಟ್ ಮಾರಾಟ",
+     "hi": "पूरी टिकट बिक्री"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When is a sale of goods complete?",
+    "kn": "ಸರಕು ಮಾರಾಟ ಯಾವಾಗ ಪೂರ್ಣ?",
+    "hi": "माल की बिक्री कब पूर्ण?"
+   },
+   "say": {
+    "en": "First, have property or the significant risks and rewards passed to the buyer? Second, is the amount certain? Third, is collection reasonably expected? If all three are yes, recognise the revenue.",
+    "kn": "ಮೊದಲು, ಸ್ವಾಮ್ಯ ಅಥವಾ ಮಹತ್ವದ ಅಪಾಯ-ಪ್ರತಿಫಲ ಖರೀದಿದಾರನಿಗೆ ಹೋಗಿದೆಯೇ? ಎರಡನೆಯದು, ಮೊತ್ತ ಖಚಿತವೇ? ಮೂರನೆಯದು, ವಸೂಲಿ ನಿರೀಕ್ಷಿತವೇ? ಮೂರೂ ಹೌದಾದರೆ ಆದಾಯ.",
+    "hi": "पहला, क्या स्वामित्व या महत्वपूर्ण जोखिम और प्रतिफल क्रेता को गए? दूसरा, क्या राशि निश्चित है? तीसरा, क्या वसूली की उचित अपेक्षा है? तीनों हाँ हों तो राजस्व मान्य करें।"
+   },
+   "items": [
+    {
+     "en": "Property or risks and rewards passed?",
+     "kn": "ಸ್ವಾಮ್ಯ ಅಥವಾ ಅಪಾಯ-ಪ್ರತಿಫಲ ಹೋಗಿದೆಯೇ?",
+     "hi": "स्वामित्व या जोखिम-प्रतिफल गए?"
+    },
+    {
+     "en": "Amount certain?",
+     "kn": "ಮೊತ್ತ ಖಚಿತವೇ?",
+     "hi": "राशि निश्चित?"
+    },
+    {
+     "en": "Collection reasonably expected?",
+     "kn": "ವಸೂಲಿ ನಿರೀಕ್ಷಿತವೇ?",
+     "hi": "वसूली की उचित अपेक्षा?"
+    },
+    {
+     "en": "Recognise revenue",
+     "kn": "ಆದಾಯ ಗುರುತಿಸಿ",
+     "hi": "राजस्व मान्य करें"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Meghna Ltd: how much revenue?",
+    "kn": "Meghna Ltd: ಎಷ್ಟು ಆದಾಯ?",
+    "hi": "Meghna Ltd: कितना राजस्व?"
+   },
+   "say": {
+    "en": "The bill and hold sale counts in full. Only the consigned goods actually sold count. The approval sale counts once approved or once the period ends. Cash sales count after the trade discount.",
+    "kn": "ತಡ ವಿತರಣೆ ಮಾರಾಟ ಪೂರ್ತಿ. ರವಾನೆಯಲ್ಲಿ ಮಾರಿದ್ದು ಮಾತ್ರ. ಅನುಮೋದನೆ ಮಾರಾಟ ಒಪ್ಪಿಗೆ ಅಥವಾ ಅವಧಿ ಮುಗಿದಾಗ. ನಗದು ಮಾರಾಟ ವ್ಯಾಪಾರ ರಿಯಾಯಿತಿ ಕಳೆದು.",
+    "hi": "विलंबित सुपुर्दगी वाली बिक्री पूरी गिनें। प्रेषण में केवल वास्तव में बिका माल। अनुमोदन बिक्री अनुमोदन या अवधि समाप्ति पर। नकद बिक्री व्यापार छूट घटाकर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Bill and hold",
+      "kn": "ತಡ ವಿತರಣೆ",
+      "hi": "विलंबित सुपुर्दगी"
+     },
+     "v": "₹60,000"
+    },
+    {
+     "l": {
+      "en": "Consignment (80% sold)",
+      "kn": "ರವಾನೆ (80% ಮಾರಾಟ)",
+      "hi": "प्रेषण (80% बिका)"
+     },
+     "v": "₹1,20,000"
+    },
+    {
+     "l": {
+      "en": "Approval (approved + period expired)",
+      "kn": "ಅನುಮೋದನೆ",
+      "hi": "अनुमोदन (स्वीकृत + अवधि समाप्त)"
+     },
+     "v": "₹1,20,000"
+    },
+    {
+     "l": {
+      "en": "Cash sales less 5% trade discount",
+      "kn": "ನಗದು − 5% ರಿಯಾಯಿತಿ",
+      "hi": "नकद बिक्री − 5% व्यापार छूट"
+     },
+     "v": "₹7,41,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Trade discount vs cash discount",
+    "kn": "ವ್ಯಾಪಾರ ಮತ್ತು ನಗದು ರಿಯಾಯಿತಿ",
+    "hi": "व्यापार छूट बनाम नकद छूट"
+   },
+   "say": {
+    "en": "A trade discount is part of the price, so it reduces revenue. A cash discount is for paying early, so revenue stays at the gross amount and the discount is an expense.",
+    "kn": "ವ್ಯಾಪಾರ ರಿಯಾಯಿತಿ ಬೆಲೆಯ ಭಾಗ, ಆದಾಯ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ. ನಗದು ರಿಯಾಯಿತಿ ಮುಂಚಿತ ಪಾವತಿಗೆ, ಆದಾಯ ಒಟ್ಟು ಮೊತ್ತದಲ್ಲೇ, ರಿಯಾಯಿತಿ ವೆಚ್ಚ.",
+    "hi": "व्यापार छूट मूल्य का भाग है, अतः राजस्व घटाती है। नकद छूट शीघ्र भुगतान हेतु है, अतः राजस्व सकल राशि पर रहता है और छूट व्यय है।"
+   },
+   "left": {
+    "h": {
+     "en": "Cash discount",
+     "kn": "ನಗದು ರಿಯಾಯಿತಿ",
+     "hi": "नकद छूट"
+    },
+    "p": {
+     "en": "Expense; revenue at gross",
+     "kn": "ವೆಚ್ಚ; ಆದಾಯ ಒಟ್ಟು",
+     "hi": "व्यय; राजस्व सकल"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Trade discount",
+     "kn": "ವ್ಯಾಪಾರ ರಿಯಾಯಿತಿ",
+     "hi": "व्यापार छूट"
+    },
+    "p": {
+     "en": "Deducted from revenue",
+     "kn": "ಆದಾಯದಿಂದ ಕಳೆಯಿರಿ",
+     "hi": "राजस्व से घटाएँ"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Dividend: proposed is not declared",
+    "kn": "ಲಾಭಾಂಶ: ಪ್ರಸ್ತಾವ ಘೋಷಣೆಯಲ್ಲ",
+    "hi": "लाभांश: प्रस्तावित घोषित नहीं"
+   },
+   "say": {
+    "en": "Dividend income arises only when the right to receive it is established, that is on declaration. A dividend proposed on tenth April and declared on fifteenth June belongs to the year that includes fifteenth June.",
+    "kn": "ಪಡೆಯುವ ಹಕ್ಕು ಸ್ಥಾಪಿತವಾದಾಗ, ಅಂದರೆ ಘೋಷಣೆಯಲ್ಲಿ ಮಾತ್ರ ಲಾಭಾಂಶ ಆದಾಯ. ಹತ್ತು ಏಪ್ರಿಲ್ ಪ್ರಸ್ತಾವ, ಹದಿನೈದು ಜೂನ್ ಘೋಷಣೆ: ಹದಿನೈದು ಜೂನ್ ಇರುವ ವರ್ಷದ ಆದಾಯ.",
+    "hi": "लाभांश आय तभी होती है जब उसे प्राप्त करने का अधिकार स्थापित हो, अर्थात घोषणा पर। दस अप्रैल को प्रस्तावित और पंद्रह जून को घोषित लाभांश उस वर्ष का है जिसमें पंद्रह जून आता है।"
+   },
+   "items": [
+    {
+     "y": "31 Mar",
+     "l": {
+      "en": "Year ends: no dividend income",
+      "kn": "ವರ್ಷಾಂತ್ಯ: ಲಾಭಾಂಶ ಆದಾಯ ಇಲ್ಲ",
+      "hi": "वर्षांत: लाभांश आय नहीं"
+     }
+    },
+    {
+     "y": "10 Apr",
+     "l": {
+      "en": "Proposed: still no right",
+      "kn": "ಪ್ರಸ್ತಾವ: ಹಕ್ಕು ಇಲ್ಲ",
+      "hi": "प्रस्तावित: अभी अधिकार नहीं"
+     }
+    },
+    {
+     "y": "15 Jun",
+     "l": {
+      "en": "Declared: recognise now",
+      "kn": "ಘೋಷಣೆ: ಈಗ ಗುರುತಿಸಿ",
+      "hi": "घोषित: अब मान्य करें"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Doubt at the sale or later?",
+    "kn": "ಮಾರಾಟದಲ್ಲೇ ಸಂಶಯವೋ ನಂತರವೋ?",
+    "hi": "संदेह बिक्री पर या बाद में?"
+   },
+   "say": {
+    "en": "If you already doubt collection at the time of sale, postpone the revenue. If doubt arises only later, keep the revenue and write off or provide for the bad debt.",
+    "kn": "ಮಾರಾಟದ ಸಮಯದಲ್ಲೇ ವಸೂಲಿ ಸಂಶಯವಿದ್ದರೆ ಆದಾಯ ಮುಂದೂಡಿ. ನಂತರ ಸಂಶಯ ಬಂದರೆ ಆದಾಯ ಉಳಿಸಿ, ಕೆಟ್ಟ ಸಾಲ ರದ್ದು ಅಥವಾ ಪ್ರಾವಿಷನ್.",
+    "hi": "यदि बिक्री के समय ही वसूली पर संदेह है, तो राजस्व स्थगित करें। यदि संदेह बाद में उत्पन्न हो, तो राजस्व बनाए रखें और डूबत ऋण अपलिखित करें या प्रावधान करें।"
+   },
+   "left": {
+    "h": {
+     "en": "Doubt at sale (CD short of cash)",
+     "kn": "ಮಾರಾಟದಲ್ಲೇ ಸಂಶಯ",
+     "hi": "बिक्री पर संदेह (CD के पास नकदी नहीं)"
+    },
+    "p": {
+     "en": "Postpone revenue",
+     "kn": "ಆದಾಯ ಮುಂದೂಡಿ",
+     "hi": "राजस्व स्थगित"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Doubt later (CD liquidated)",
+     "kn": "ನಂತರ ಸಂಶಯ (CD ದಿವಾಳಿ)",
+     "hi": "बाद में संदेह (CD परिसमाप्त)"
+    },
+    "p": {
+     "en": "Keep revenue, write off bad debt",
+     "kn": "ಆದಾಯ ಉಳಿಸಿ, ಕೆಟ್ಟ ಸಾಲ ರದ್ದು",
+     "hi": "राजस्व रखें, डूबत ऋण अपलिखित"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

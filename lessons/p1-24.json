@@ -1,0 +1,311 @@
+{
+ "id": "p1-24",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Why AS 7? A flyover takes years",
+    "kn": "AS 7 ಏಕೆ? ಫ್ಲೈಓವರ್‌ಗೆ ವರ್ಷಗಳು",
+    "hi": "AS 7 क्यों? फ्लाईओवर में वर्षों लगते हैं"
+   },
+   "say": {
+    "en": "A contractor starts a flyover in year one and finishes in year three. If profit were shown only at the end, years one and two would look like losses. AS 7 spreads revenue and cost over the years as the work is done.",
+    "kn": "ಗುತ್ತಿಗೆದಾರ ಮೊದಲ ವರ್ಷ ಫ್ಲೈಓವರ್ ಆರಂಭಿಸಿ ಮೂರನೇ ವರ್ಷ ಮುಗಿಸುತ್ತಾನೆ. ಕೊನೆಯಲ್ಲಿ ಮಾತ್ರ ಲಾಭ ತೋರಿಸಿದರೆ ಒಂದು ಮತ್ತು ಎರಡನೇ ವರ್ಷ ನಷ್ಟದಂತೆ ಕಾಣುತ್ತದೆ. AS 7 ಕೆಲಸವಾದಂತೆ ಆದಾಯ ಮತ್ತು ವೆಚ್ಚವನ್ನು ವರ್ಷಗಳಲ್ಲಿ ಹಂಚುತ್ತದೆ.",
+    "hi": "ठेकेदार पहले वर्ष फ्लाईओवर शुरू करता है और तीसरे वर्ष पूरा करता है। यदि लाभ केवल अंत में दिखे, तो पहले और दूसरे वर्ष हानि जैसे दिखेंगे। AS 7 कार्य होने के साथ आय और लागत को वर्षों में बाँटता है।"
+   },
+   "items": [
+    {
+     "y": "Year 1",
+     "l": {
+      "en": "Work starts: revenue by % done",
+      "kn": "ಕೆಲಸ ಆರಂಭ: % ಆದಂತೆ ಆದಾಯ",
+      "hi": "कार्य आरंभ: % अनुसार आय"
+     }
+    },
+    {
+     "y": "Year 2",
+     "l": {
+      "en": "More work: more revenue",
+      "kn": "ಇನ್ನಷ್ಟು ಕೆಲಸ: ಇನ್ನಷ್ಟು ಆದಾಯ",
+      "hi": "अधिक कार्य: अधिक आय"
+     }
+    },
+    {
+     "y": "Year 3",
+     "l": {
+      "en": "Complete: balance revenue",
+      "kn": "ಪೂರ್ಣ: ಉಳಿದ ಆದಾಯ",
+      "hi": "पूर्ण: शेष आय"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Inside AS 7 or not?",
+    "kn": "AS 7 ಒಳಗೋ ಹೊರಗೋ?",
+    "hi": "AS 7 के भीतर या नहीं?"
+   },
+   "say": {
+    "en": "AS 7 needs two parties, a contractor and a customer. If a company's own engineers build a machine for its own factory, there is no customer, so it is a self-constructed asset under AS 10.",
+    "kn": "AS 7 ಗೆ ಎರಡು ಪಕ್ಷ ಬೇಕು, ಗುತ್ತಿಗೆದಾರ ಮತ್ತು ಗ್ರಾಹಕ. ಕಂಪನಿಯ ಸ್ವಂತ ಎಂಜಿನಿಯರ್‌ಗಳು ಸ್ವಂತ ಕಾರ್ಖಾನೆಗೆ ಯಂತ್ರ ಕಟ್ಟಿದರೆ ಗ್ರಾಹಕ ಇಲ್ಲ, ಅದು AS 10 ಅಡಿ ಸ್ವಯಂ-ನಿರ್ಮಿತ ಆಸ್ತಿ.",
+    "hi": "AS 7 में दो पक्ष चाहिए, ठेकेदार और ग्राहक। यदि कंपनी के अपने इंजीनियर अपने कारखाने हेतु मशीन बनाएँ, तो ग्राहक नहीं, अतः यह AS 10 के अंतर्गत स्व-निर्मित आस्ति है।"
+   },
+   "left": {
+    "h": {
+     "en": "Own division builds own machine",
+     "kn": "ಸ್ವಂತ ವಿಭಾಗ ಸ್ವಂತ ಯಂತ್ರ",
+     "hi": "अपना विभाग अपनी मशीन"
+    },
+    "p": {
+     "en": "AS 10, not AS 7",
+     "kn": "AS 10, AS 7 ಅಲ್ಲ",
+     "hi": "AS 10, AS 7 नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Contractor builds dam for government",
+     "kn": "ಗುತ್ತಿಗೆದಾರ ಸರ್ಕಾರಕ್ಕೆ ಅಣೆಕಟ್ಟು",
+     "hi": "ठेकेदार सरकार हेतु बाँध बनाता है"
+    },
+    "p": {
+     "en": "AS 7 applies",
+     "kn": "AS 7 ಅನ್ವಯ",
+     "hi": "AS 7 लागू"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "AB Contractors: building up contract revenue",
+    "kn": "AB Contractors: ಒಪ್ಪಂದ ಆದಾಯ ಕಟ್ಟುವುದು",
+    "hi": "AB Contractors: अनुबंध आय बनाना"
+   },
+   "say": {
+    "en": "Start with the fixed price of five crore. Add the early completion incentive, the agreed escalations, the extra floor and the approval claim. Contract revenue becomes seven crore forty lakh.",
+    "kn": "ಐದು ಕೋಟಿ ಸ್ಥಿರ ಬೆಲೆಯಿಂದ ಆರಂಭಿಸಿ. ಮುಂಚಿತ ಪೂರ್ಣತೆ ಪ್ರೋತ್ಸಾಹ, ಒಪ್ಪಿದ ಏರಿಕೆ, ಹೆಚ್ಚುವರಿ ಮಹಡಿ ಮತ್ತು ಅನುಮೋದನೆ ಕ್ಲೈಮ್ ಸೇರಿಸಿ. ಒಪ್ಪಂದ ಆದಾಯ ಏಳು ಕೋಟಿ ನಲವತ್ತು ಲಕ್ಷ.",
+    "hi": "पाँच करोड़ के स्थिर मूल्य से शुरू करें। शीघ्र पूर्णता प्रोत्साहन, सहमत वृद्धियाँ, अतिरिक्त मंज़िल और अनुमोदन दावा जोड़ें। अनुबंध आय सात करोड़ चालीस लाख हो जाती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Fixed price",
+      "kn": "ಸ್ಥಿರ ಬೆಲೆ",
+      "hi": "स्थिर मूल्य"
+     },
+     "v": "₹5.00 cr"
+    },
+    {
+     "l": {
+      "en": "Incentive",
+      "kn": "ಪ್ರೋತ್ಸಾಹ",
+      "hi": "प्रोत्साहन"
+     },
+     "v": "+ ₹0.50 cr"
+    },
+    {
+     "l": {
+      "en": "Material + labour escalation",
+      "kn": "ಸಾಮಗ್ರಿ + ಕಾರ್ಮಿಕ ಏರಿಕೆ",
+      "hi": "सामग्री + श्रम वृद्धि"
+     },
+     "v": "+ ₹0.70 cr"
+    },
+    {
+     "l": {
+      "en": "Extra floor + claim",
+      "kn": "ಹೆಚ್ಚುವರಿ ಮಹಡಿ + ಕ್ಲೈಮ್",
+      "hi": "अतिरिक्त मंज़िल + दावा"
+     },
+     "v": "+ ₹1.20 cr"
+    },
+    {
+     "l": {
+      "en": "Contract revenue",
+      "kn": "ಒಪ್ಪಂದ ಆದಾಯ",
+      "hi": "अनुबंध आय"
+     },
+     "v": "₹7.40 cr",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Percentage of completion in four steps",
+    "kn": "ನಾಲ್ಕು ಹಂತದಲ್ಲಿ ಶೇಕಡಾ ಪೂರ್ಣತೆ",
+    "hi": "चार चरणों में प्रतिशत पूर्णता"
+   },
+   "say": {
+    "en": "Find the total estimated cost. Divide cost to date by it to get the stage of completion. Multiply the contract price by that stage to get cumulative revenue. Subtract revenue already shown in earlier years.",
+    "kn": "ಅಂದಾಜು ಒಟ್ಟು ವೆಚ್ಚ ಕಂಡುಹಿಡಿಯಿರಿ. ಇದುವರೆಗಿನ ವೆಚ್ಚವನ್ನು ಅದರಿಂದ ಭಾಗಿಸಿ ಹಂತ ಪಡೆಯಿರಿ. ಒಪ್ಪಂದ ಬೆಲೆಯನ್ನು ಆ ಹಂತದಿಂದ ಗುಣಿಸಿ ಸಂಚಿತ ಆದಾಯ. ಹಿಂದಿನ ವರ್ಷಗಳ ಆದಾಯ ಕಳೆಯಿರಿ.",
+    "hi": "कुल अनुमानित लागत निकालें। अब तक की लागत को उससे भाग देकर पूर्णता चरण पाएँ। अनुबंध मूल्य को उस चरण से गुणा कर संचयी आय पाएँ। पिछले वर्षों में दिखाई आय घटाएँ।"
+   },
+   "items": [
+    {
+     "en": "Total cost = to date + to complete",
+     "kn": "ಒಟ್ಟು ವೆಚ್ಚ = ಇದುವರೆಗೆ + ಮುಂದೆ",
+     "hi": "कुल लागत = अब तक + शेष"
+    },
+    {
+     "en": "Stage = to date ÷ total",
+     "kn": "ಹಂತ = ಇದುವರೆಗೆ ÷ ಒಟ್ಟು",
+     "hi": "चरण = अब तक ÷ कुल"
+    },
+    {
+     "en": "Cumulative revenue = price × stage",
+     "kn": "ಸಂಚಿತ ಆದಾಯ = ಬೆಲೆ × ಹಂತ",
+     "hi": "संचयी आय = मूल्य × चरण"
+    },
+    {
+     "en": "This year = cumulative − earlier",
+     "kn": "ಈ ವರ್ಷ = ಸಂಚಿತ − ಹಿಂದಿನದು",
+     "hi": "इस वर्ष = संचयी − पूर्व"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Vishwakarma: a loss-making contract",
+    "kn": "ವಿಶ್ವಕರ್ಮ: ನಷ್ಟದ ಒಪ್ಪಂದ",
+    "hi": "विश्वकर्मा: हानि वाला अनुबंध"
+   },
+   "say": {
+    "en": "Total cost ninety seven lakh against a price of eighty five lakh: a loss of twelve lakh, booked now. Percentage completion already shows eight lakh four thousand, so the provision is three lakh ninety six thousand.",
+    "kn": "ಎಂಬತ್ತೈದು ಲಕ್ಷ ಬೆಲೆಗೆ ತೊಂಬತ್ತೇಳು ಲಕ್ಷ ಒಟ್ಟು ವೆಚ್ಚ: ಹನ್ನೆರಡು ಲಕ್ಷ ನಷ್ಟ, ಈಗಲೇ ದಾಖಲು. ಶೇಕಡಾ ಪೂರ್ಣತೆ ಈಗಾಗಲೇ ಎಂಟು ಲಕ್ಷ ನಾಲ್ಕು ಸಾವಿರ ತೋರಿಸುತ್ತದೆ, ಆದ್ದರಿಂದ ಪ್ರಾವಿಷನ್ ಮೂರು ಲಕ್ಷ ತೊಂಬತ್ತಾರು ಸಾವಿರ.",
+    "hi": "पचासी लाख मूल्य के विरुद्ध सत्तानवे लाख कुल लागत: बारह लाख की हानि, अभी दर्ज। प्रतिशत पूर्णता पहले ही आठ लाख चार हज़ार दिखाती है, अतः प्रावधान तीन लाख छियानवे हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Total cost − price",
+      "kn": "ಒಟ್ಟು ವೆಚ್ಚ − ಬೆಲೆ",
+      "hi": "कुल लागत − मूल्य"
+     },
+     "v": "₹12,00,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Revenue 67% of ₹85 lakh",
+      "kn": "ಆದಾಯ ₹85 ಲಕ್ಷದ 67%",
+      "hi": "आय ₹85 लाख का 67%"
+     },
+     "v": "₹56,95,000"
+    },
+    {
+     "l": {
+      "en": "Loss already (cost 64,99,000 − revenue)",
+      "kn": "ಈಗಾಗಲೇ ನಷ್ಟ",
+      "hi": "पहले से हानि (लागत − आय)"
+     },
+     "v": "₹8,04,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Provision needed",
+      "kn": "ಬೇಕಾದ ಪ್ರಾವಿಷನ್",
+      "hi": "आवश्यक प्रावधान"
+     },
+     "v": "₹3,96,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Outcome reliable or not?",
+    "kn": "ಫಲಿತಾಂಶ ವಿಶ್ವಾಸಾರ್ಹವೋ ಅಲ್ಲವೋ?",
+    "hi": "परिणाम विश्वसनीय या नहीं?"
+   },
+   "say": {
+    "en": "If the outcome can be estimated reliably, use percentage of completion. If not, recognise revenue only equal to recoverable costs, so there is no profit, but any expected loss is still booked immediately.",
+    "kn": "ಫಲಿತಾಂಶ ವಿಶ್ವಾಸಾರ್ಹವಾಗಿ ಅಂದಾಜಿಸಬಹುದಾದರೆ ಶೇಕಡಾ ಪೂರ್ಣತೆ. ಇಲ್ಲದಿದ್ದರೆ ವಸೂಲಿಸಬಹುದಾದ ವೆಚ್ಚದಷ್ಟು ಮಾತ್ರ ಆದಾಯ, ಲಾಭ ಇಲ್ಲ, ಆದರೆ ನಿರೀಕ್ಷಿತ ನಷ್ಟ ತಕ್ಷಣ ದಾಖಲು.",
+    "hi": "परिणाम विश्वसनीय रूप से अनुमानित हो तो प्रतिशत पूर्णता। न हो तो केवल वसूल योग्य लागत के बराबर आय, अतः लाभ नहीं, पर अपेक्षित हानि फिर भी तुरंत दर्ज।"
+   },
+   "left": {
+    "h": {
+     "en": "Not reliable (PQ & Associates)",
+     "kn": "ವಿಶ್ವಾಸಾರ್ಹವಲ್ಲ (PQ)",
+     "hi": "विश्वसनीय नहीं (PQ)"
+    },
+    "p": {
+     "en": "Revenue = cost ₹3 lakh; profit nil",
+     "kn": "ಆದಾಯ = ವೆಚ್ಚ ₹3 ಲಕ್ಷ; ಲಾಭ ಶೂನ್ಯ",
+     "hi": "आय = लागत ₹3 लाख; लाभ शून्य"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Reliable (X Ltd)",
+     "kn": "ವಿಶ್ವಾಸಾರ್ಹ (X Ltd)",
+     "hi": "विश्वसनीय (X Ltd)"
+    },
+    "p": {
+     "en": "45% done: revenue ₹90,000, profit ₹9,000",
+     "kn": "45%: ಆದಾಯ ₹90,000, ಲಾಭ ₹9,000",
+     "hi": "45%: आय ₹90,000, लाभ ₹9,000"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Revathi bridges: due to customers",
+    "kn": "ರೇವತಿ ಸೇತುವೆ: ಗ್ರಾಹಕರಿಗೆ ಬಾಕಿ",
+    "hi": "रेवती पुल: ग्राहकों को देय"
+   },
+   "say": {
+    "en": "Costs six hundred five lakh, minus the recognised loss of one hundred, minus billings of five hundred forty. The answer is minus thirty five lakh, so thirty five lakh is due to the customer, a liability.",
+    "kn": "ವೆಚ್ಚ ಆರುನೂರ ಐದು ಲಕ್ಷ, ಗುರುತಿಸಿದ ನಷ್ಟ ನೂರು ಕಳೆದು, ಬಿಲ್ ಐನೂರ ನಲವತ್ತು ಕಳೆದು. ಉತ್ತರ ಮೈನಸ್ ಮೂವತ್ತೈದು ಲಕ್ಷ, ಗ್ರಾಹಕರಿಗೆ ಮೂವತ್ತೈದು ಲಕ್ಷ ಬಾಕಿ, ಹೊಣೆ.",
+    "hi": "लागत छह सौ पाँच लाख, घटा मान्य हानि सौ, घटा बिल पाँच सौ चालीस। उत्तर ऋण पैंतीस लाख, अतः ग्राहक को पैंतीस लाख देय, एक देयता।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Costs incurred",
+      "kn": "ಖರ್ಚಾದ ವೆಚ್ಚ",
+      "hi": "व्यय लागत"
+     },
+     "v": "605"
+    },
+    {
+     "l": {
+      "en": "Less: recognised loss",
+      "kn": "ಕಳೆ: ನಷ್ಟ",
+      "hi": "घटाएँ: मान्य हानि"
+     },
+     "v": "(100)",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Less: progress billings",
+      "kn": "ಕಳೆ: ಪ್ರಗತಿ ಬಿಲ್",
+      "hi": "घटाएँ: प्रगति बिल"
+     },
+     "v": "(540)",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Due to customers (₹ lakh)",
+      "kn": "ಗ್ರಾಹಕರಿಗೆ ಬಾಕಿ (₹ ಲಕ್ಷ)",
+      "hi": "ग्राहकों को देय (₹ लाख)"
+     },
+     "v": "35",
+     "bad": true
+    }
+   ]
+  }
+ ]
+}

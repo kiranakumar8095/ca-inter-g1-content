@@ -213,7 +213,7 @@
   "title": "AS 7 Construction Contracts",
   "pages": 35,
   "week": 8,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-25",
@@ -222,7 +222,7 @@
   "title": "AS 9 Revenue Recognition",
   "pages": 25,
   "week": 8,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-26",
