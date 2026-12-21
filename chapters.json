@@ -564,7 +564,7 @@
   "title": "Return of Income",
   "pages": 58,
   "week": 8,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3a-13",
@@ -573,7 +573,7 @@
   "title": "Tax Liability Computation",
   "pages": 76,
   "week": 8,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-01",

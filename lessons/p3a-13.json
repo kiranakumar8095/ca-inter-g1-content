@@ -1,0 +1,355 @@
+{
+ "id": "p3a-13",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "From income to tax payable",
+    "kn": "ಆದಾಯದಿಂದ ಪಾವತಿಸಬೇಕಾದ ತೆರಿಗೆವರೆಗೆ",
+    "hi": "आय से देय कर तक"
+   },
+   "say": {
+    "en": "Compute the five heads. Club and set off to reach gross total income. Subtract Chapter VIII to get total income. Apply the slab rates, take away the rebate, add surcharge and cess. Finally subtract TDS, TCS and advance tax.",
+    "kn": "ಐದು ಶೀರ್ಷಿಕೆ ಲೆಕ್ಕ. ಕ್ಲಬ್, ಸೆಟ್-ಆಫ್ ಮಾಡಿ GTI. ಅಧ್ಯಾಯ VIII ಕಳೆದು ಒಟ್ಟು ಆದಾಯ. ಸ್ಲ್ಯಾಬ್ ದರ, ರಿಯಾಯಿತಿ ಕಳೆದು, ಸರ್‌ಚಾರ್ಜ್, ಸೆಸ್ ಸೇರಿಸಿ. ಕೊನೆಗೆ TDS, TCS, ಮುಂಗಡ ತೆರಿಗೆ ಕಳೆಯಿರಿ.",
+    "hi": "पाँच शीर्षों की गणना करें। क्लब और मुजरा कर सकल कुल आय पाएँ। अध्याय VIII घटाकर कुल आय। स्लैब दरें लगाएँ, छूट घटाएँ, अधिभार और उपकर जोड़ें। अंत में TDS, TCS और अग्रिम कर घटाएँ।"
+   },
+   "items": [
+    {
+     "en": "Five heads",
+     "kn": "ಐದು ಶೀರ್ಷಿಕೆ",
+     "hi": "पाँच शीर्ष"
+    },
+    {
+     "en": "Clubbing, set-off → GTI",
+     "kn": "ಕ್ಲಬ್ಬಿಂಗ್, ಸೆಟ್-ಆಫ್ → GTI",
+     "hi": "क्लबिंग, मुजरा → GTI"
+    },
+    {
+     "en": "− Chapter VIII → Total income",
+     "kn": "− ಅಧ್ಯಾಯ VIII → ಒಟ್ಟು ಆದಾಯ",
+     "hi": "− अध्याय VIII → कुल आय"
+    },
+    {
+     "en": "Tax − rebate + surcharge + 4% cess",
+     "kn": "ತೆರಿಗೆ − ರಿಯಾಯಿತಿ + ಸರ್‌ಚಾರ್ಜ್ + 4% ಸೆಸ್",
+     "hi": "कर − छूट + अधिभार + 4% उपकर"
+    },
+    {
+     "en": "− TDS, TCS, advance tax",
+     "kn": "− TDS, TCS, ಮುಂಗಡ ತೆರಿಗೆ",
+     "hi": "− TDS, TCS, अग्रिम कर"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Default regime slabs",
+    "kn": "ಡೀಫಾಲ್ಟ್ ಸ್ಲ್ಯಾಬ್‌ಗಳು",
+    "hi": "डिफ़ॉल्ट स्लैब"
+   },
+   "say": {
+    "en": "Nil up to 4 lakh. Then every 4 lakh the rate rises by 5 percent: 5, 10, 15, 20, 25, and 30 percent above 24 lakh.",
+    "kn": "₹4 ಲಕ್ಷವರೆಗೆ ಶೂನ್ಯ. ನಂತರ ಪ್ರತಿ ₹4 ಲಕ್ಷಕ್ಕೆ ದರ 5% ಏರುತ್ತದೆ: 5, 10, 15, 20, 25, ₹24 ಲಕ್ಷ ಮೇಲೆ 30%.",
+    "hi": "4 लाख तक शून्य। फिर हर 4 लाख पर दर 5 प्रतिशत बढ़ती है: 5, 10, 15, 20, 25, और 24 लाख से ऊपर 30 प्रतिशत।"
+   },
+   "items": [
+    {
+     "y": "4L",
+     "l": {
+      "en": "Nil up to here",
+      "kn": "ಇಲ್ಲಿವರೆಗೆ ಶೂನ್ಯ",
+      "hi": "यहाँ तक शून्य"
+     }
+    },
+    {
+     "y": "8L",
+     "l": {
+      "en": "5%",
+      "kn": "5%",
+      "hi": "5%"
+     }
+    },
+    {
+     "y": "12L",
+     "l": {
+      "en": "10%",
+      "kn": "10%",
+      "hi": "10%"
+     }
+    },
+    {
+     "y": "16L",
+     "l": {
+      "en": "15%",
+      "kn": "15%",
+      "hi": "15%"
+     }
+    },
+    {
+     "y": "20L",
+     "l": {
+      "en": "20%",
+      "kn": "20%",
+      "hi": "20%"
+     }
+    },
+    {
+     "y": "24L",
+     "l": {
+      "en": "25%, then 30%",
+      "kn": "25%, ನಂತರ 30%",
+      "hi": "25%, फिर 30%"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Just above ₹12 lakh: marginal relief",
+    "kn": "₹12 ಲಕ್ಷದ ಸ್ವಲ್ಪ ಮೇಲೆ: ಸೀಮಾಂತ ಪರಿಹಾರ",
+    "hi": "₹12 लाख से थोड़ा ऊपर: सीमांत राहत"
+   },
+   "say": {
+    "en": "Income is 12 lakh 10 thousand. Slab tax is 61,500. But you earned only 10,000 above 12 lakh, so tax is limited to 10,000. The rebate is 51,500.",
+    "kn": "ಆದಾಯ ₹12,10,000. ಸ್ಲ್ಯಾಬ್ ತೆರಿಗೆ ₹61,500. ಆದರೆ ₹12 ಲಕ್ಷ ಮೇಲೆ ₹10,000 ಮಾತ್ರ ಗಳಿಸಿದ್ದೀರಿ, ತೆರಿಗೆ ₹10,000 ಕ್ಕೆ ಸೀಮಿತ. ರಿಯಾಯಿತಿ ₹51,500.",
+    "hi": "आय 12 लाख 10 हज़ार है। स्लैब कर 61,500। पर 12 लाख से ऊपर केवल 10,000 कमाए, अतः कर 10,000 तक सीमित। छूट 51,500।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Total income",
+      "kn": "ಒಟ್ಟು ಆದಾಯ",
+      "hi": "कुल आय"
+     },
+     "v": "₹12,10,000"
+    },
+    {
+     "l": {
+      "en": "Tax at slab rates",
+      "kn": "ಸ್ಲ್ಯಾಬ್ ತೆರಿಗೆ",
+      "hi": "स्लैब दर कर"
+     },
+     "v": "₹61,500",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Excess over ₹12 lakh",
+      "kn": "₹12 ಲಕ್ಷ ಮೀರಿದ್ದು",
+      "hi": "₹12 लाख से आधिक्य"
+     },
+     "v": "₹10,000"
+    },
+    {
+     "l": {
+      "en": "Rebate u/s 156",
+      "kn": "ಸೆ. 156 ರಿಯಾಯಿತಿ",
+      "hi": "धारा 156 छूट"
+     },
+     "v": "₹51,500"
+    },
+    {
+     "l": {
+      "en": "Tax before cess",
+      "kn": "ಸೆಸ್ ಮುನ್ನ ತೆರಿಗೆ",
+      "hi": "उपकर से पहले कर"
+     },
+     "v": "₹10,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Mr. A: which regime?",
+    "kn": "ಎ: ಯಾವ ಪದ್ಧತಿ?",
+    "hi": "श्री A: कौन सी व्यवस्था?"
+   },
+   "say": {
+    "en": "In the default regime Mr. A pays 78,780. Opting out, he gets HRA exemption, house loan interest and Chapter Eight deductions, and pays only 44,410. So he should opt out.",
+    "kn": "ಡೀಫಾಲ್ಟ್‌ನಲ್ಲಿ ಎ ₹78,780 ಕಟ್ಟುತ್ತಾರೆ. ಹೊರಬಂದರೆ HRA ವಿನಾಯಿತಿ, ಮನೆ ಸಾಲ ಬಡ್ಡಿ, ಅಧ್ಯಾಯ VIII ಕಡಿತ ಸಿಗುತ್ತವೆ, ₹44,410 ಮಾತ್ರ. ಆದ್ದರಿಂದ ಹೊರಬರಬೇಕು.",
+    "hi": "डिफ़ॉल्ट में श्री A 78,780 चुकाते हैं। बाहर निकलने पर HRA छूट, गृह ऋण ब्याज और अध्याय आठ कटौतियाँ मिलती हैं, और केवल 44,410 चुकाते हैं। अतः बाहर निकलना चाहिए।"
+   },
+   "left": {
+    "h": {
+     "en": "Default: total income ₹13,05,000",
+     "kn": "ಡೀಫಾಲ್ಟ್: ಒಟ್ಟು ಆದಾಯ ₹13,05,000",
+     "hi": "डिफ़ॉल्ट: कुल आय ₹13,05,000"
+    },
+    "p": {
+     "en": "Tax ₹78,780",
+     "kn": "ತೆರಿಗೆ ₹78,780",
+     "hi": "कर ₹78,780"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Optional: total income ₹6,51,000",
+     "kn": "ಐಚ್ಛಿಕ: ಒಟ್ಟು ಆದಾಯ ₹6,51,000",
+     "hi": "वैकल्पिक: कुल आय ₹6,51,000"
+    },
+    "p": {
+     "en": "Tax ₹44,410",
+     "kn": "ತೆರಿಗೆ ₹44,410",
+     "hi": "कर ₹44,410"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Mr. Gupta: surcharge with marginal relief",
+    "kn": "ಗುಪ್ತಾ: ಸೀಮಾಂತ ಪರಿಹಾರದೊಂದಿಗೆ ಸರ್‌ಚಾರ್ಜ್",
+    "hi": "श्री गुप्ता: सीमांत राहत सहित अधिभार"
+   },
+   "say": {
+    "en": "Income is one crore one lakh fifty thousand. Tax plus 15 percent surcharge is 30 lakh 18 thousand 750. But it cannot exceed the tax at one crore, 28 lakh 38 thousand, plus the extra income of 1 lakh 50 thousand. So he pays 29 lakh 88 thousand plus cess.",
+    "kn": "ಆದಾಯ ₹1,01,50,000. ತೆರಿಗೆ+15% ಸರ್‌ಚಾರ್ಜ್ ₹30,18,750. ಆದರೆ ₹1 ಕೋಟಿಯ ತೆರಿಗೆ ₹28,38,000 + ಹೆಚ್ಚುವರಿ ಆದಾಯ ₹1,50,000 ಮೀರುವಂತಿಲ್ಲ. ಆದ್ದರಿಂದ ₹29,88,000 + ಸೆಸ್.",
+    "hi": "आय एक करोड़ डेढ़ लाख। कर और 15 प्रतिशत अधिभार 30,18,750। पर यह एक करोड़ पर कर 28,38,000 जोड़ अतिरिक्त आय 1,50,000 से अधिक नहीं हो सकता। अतः वे 29,88,000 और उपकर चुकाते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Tax + 15% surcharge",
+      "kn": "ತೆರಿಗೆ + 15%",
+      "hi": "कर + 15% अधिभार"
+     },
+     "v": "₹30,18,750",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Tax + 10% on ₹1 crore",
+      "kn": "₹1 ಕೋಟಿ ತೆರಿಗೆ + 10%",
+      "hi": "₹1 करोड़ पर कर + 10%"
+     },
+     "v": "₹28,38,000"
+    },
+    {
+     "l": {
+      "en": "Add: income above ₹1 crore",
+      "kn": "ಸೇರಿಸಿ: ₹1 ಕೋಟಿ ಮೀರಿದ ಆದಾಯ",
+      "hi": "जोड़ें: ₹1 करोड़ से ऊपर आय"
+     },
+     "v": "₹1,50,000"
+    },
+    {
+     "l": {
+      "en": "Tax + surcharge payable",
+      "kn": "ಪಾವತಿಸಬೇಕಾದ ತೆರಿಗೆ + ಸರ್‌ಚಾರ್ಜ್",
+      "hi": "देय कर + अधिभार"
+     },
+     "v": "₹29,88,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Marginal relief",
+      "kn": "ಸೀಮಾಂತ ಪರಿಹಾರ",
+      "hi": "सीमांत राहत"
+     },
+     "v": "₹30,750"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "AMT: Mr. X",
+    "kn": "AMT: X",
+    "hi": "AMT: श्री X"
+   },
+   "say": {
+    "en": "Add back the SEZ deduction and the section 46 deduction less depreciation. Adjusted total income is 1 crore 38 lakh 50 thousand. AMT at 18.5 percent with surcharge and cess is 30 lakh 64 thousand 450, more than regular tax of 19 lakh 81 thousand 980. He pays AMT and carries forward the difference as credit.",
+    "kn": "SEZ ಕಡಿತ ಮತ್ತು ಸೆ. 46 ಕಡಿತ ಮೈನಸ್ ಸವಕಳಿ ಮರುಸೇರಿಸಿ. ATI ₹1,38,50,000. 18.5% AMT ಸರ್‌ಚಾರ್ಜ್, ಸೆಸ್ ಸಹಿತ ₹30,64,450, ನಿಯಮಿತ ತೆರಿಗೆ ₹19,81,980 ಗಿಂತ ಹೆಚ್ಚು. AMT ಕಟ್ಟಿ ವ್ಯತ್ಯಾಸವನ್ನು ಜಮೆಯಾಗಿ ಮುಂದಕ್ಕೆ.",
+    "hi": "SEZ कटौती और धारा 46 कटौती घटा मूल्यह्रास वापस जोड़ें। समायोजित कुल आय 1 करोड़ 38 लाख 50 हज़ार। अधिभार और उपकर सहित 18.5 प्रतिशत AMT 30,64,450, नियमित कर 19,81,980 से अधिक। वे AMT चुकाते हैं और अंतर जमा के रूप में आगे ले जाते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Total income",
+      "kn": "ಒಟ್ಟು ಆದಾಯ",
+      "hi": "कुल आय"
+     },
+     "v": "₹64,00,000"
+    },
+    {
+     "l": {
+      "en": "+ s. 144 + (s. 46 − depreciation)",
+      "kn": "+ ಸೆ. 144 + (ಸೆ. 46 − ಸವಕಳಿ)",
+      "hi": "+ धारा 144 + (धारा 46 − मूल्यह्रास)"
+     },
+     "v": "₹74,50,000"
+    },
+    {
+     "l": {
+      "en": "Adjusted total income",
+      "kn": "ಹೊಂದಿಸಿದ ಒಟ್ಟು ಆದಾಯ",
+      "hi": "समायोजित कुल आय"
+     },
+     "v": "₹1,38,50,000"
+    },
+    {
+     "l": {
+      "en": "AMT payable",
+      "kn": "ಪಾವತಿಸಬೇಕಾದ AMT",
+      "hi": "देय AMT"
+     },
+     "v": "₹30,64,450",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "AMT credit carried forward",
+      "kn": "ಮುಂದಕ್ಕೆ AMT ಜಮೆ",
+      "hi": "आगे AMT जमा"
+     },
+     "v": "₹10,82,470",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Mr. Kadam: HRA or rent-free house?",
+    "kn": "ಕದಮ್: HRA ಅಥವಾ ಬಾಡಿಗೆ ರಹಿತ ಮನೆ?",
+    "hi": "श्री कदम: HRA या किराया-मुक्त आवास?"
+   },
+   "say": {
+    "en": "Compare cash in hand, not just tax. With HRA he keeps 4 lakh 90 thousand 330 after rent and tax. With a rent-free house he keeps 4 lakh 92 thousand, because the rebate makes his tax nil. Choose the rent-free house.",
+    "kn": "ತೆರಿಗೆ ಮಾತ್ರವಲ್ಲ, ಕೈಯಲ್ಲಿನ ನಗದು ಹೋಲಿಸಿ. HRA ಯಲ್ಲಿ ಬಾಡಿಗೆ, ತೆರಿಗೆ ನಂತರ ₹4,90,330. ಬಾಡಿಗೆ ರಹಿತ ಮನೆಯಲ್ಲಿ ₹4,92,000, ರಿಯಾಯಿತಿಯಿಂದ ತೆರಿಗೆ ಶೂನ್ಯ. ಬಾಡಿಗೆ ರಹಿತ ಮನೆ ಆಯ್ಕೆ.",
+    "hi": "केवल कर नहीं, हाथ में नकद की तुलना करें। HRA में किराया और कर के बाद 4,90,330 बचते हैं। किराया-मुक्त आवास में 4,92,000, क्योंकि छूट से कर शून्य। किराया-मुक्त आवास चुनें।"
+   },
+   "left": {
+    "h": {
+     "en": "HRA: tax ₹13,670, rent ₹72,000",
+     "kn": "HRA: ತೆರಿಗೆ ₹13,670, ಬಾಡಿಗೆ ₹72,000",
+     "hi": "HRA: कर ₹13,670, किराया ₹72,000"
+    },
+    "p": {
+     "en": "Net cash ₹4,90,330",
+     "kn": "ನಿವ್ವಳ ನಗದು ₹4,90,330",
+     "hi": "शुद्ध नकद ₹4,90,330"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Rent-free house: tax nil",
+     "kn": "ಬಾಡಿಗೆ ರಹಿತ: ತೆರಿಗೆ ಶೂನ್ಯ",
+     "hi": "किराया-मुक्त: कर शून्य"
+    },
+    "p": {
+     "en": "Net cash ₹4,92,000",
+     "kn": "ನಿವ್ವಳ ನಗದು ₹4,92,000",
+     "hi": "शुद्ध नकद ₹4,92,000"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}
