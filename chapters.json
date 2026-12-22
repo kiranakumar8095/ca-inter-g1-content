@@ -231,7 +231,7 @@
   "title": "AS 12 Government Grants",
   "pages": 23,
   "week": 9,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-27",
@@ -240,7 +240,7 @@
   "title": "AS 14 Amalgamations",
   "pages": 23,
   "week": 9,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-28",

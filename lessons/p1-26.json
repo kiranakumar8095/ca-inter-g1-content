@@ -1,0 +1,295 @@
+{
+ "id": "p1-26",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Should we record the grant yet?",
+    "kn": "ಅನುದಾನ ಈಗ ದಾಖಲಿಸಬೇಕೆ?",
+    "hi": "क्या अनुदान अभी दर्ज करें?"
+   },
+   "say": {
+    "en": "First ask two questions. Will we meet the conditions? Will the money actually come? Only when both answers are a reasonable yes do we record the grant. Getting the cash alone is not enough.",
+    "kn": "ಮೊದಲು ಎರಡು ಪ್ರಶ್ನೆ. ಷರತ್ತು ಪೂರೈಸುತ್ತೇವೆಯೇ? ಹಣ ನಿಜವಾಗಿ ಬರುತ್ತದೆಯೇ? ಎರಡಕ್ಕೂ ಸಮಂಜಸ ಹೌದು ಇದ್ದಾಗ ಮಾತ್ರ ದಾಖಲಿಸಿ. ನಗದು ಬಂದದ್ದೇ ಸಾಕಾಗದು.",
+    "hi": "पहले दो प्रश्न पूछें। क्या हम शर्तें पूरी करेंगे? क्या धन वास्तव में आएगा? दोनों का उचित हाँ होने पर ही अनुदान दर्ज करें। केवल नकद मिलना पर्याप्त नहीं।"
+   },
+   "items": [
+    {
+     "en": "Conditions will be met?",
+     "kn": "ಷರತ್ತು ಪೂರೈಕೆ?",
+     "hi": "शर्तें पूरी होंगी?"
+    },
+    {
+     "en": "Grant will be received?",
+     "kn": "ಅನುದಾನ ಸಿಗುತ್ತದೆಯೇ?",
+     "hi": "अनुदान मिलेगा?"
+    },
+    {
+     "en": "Both yes: recognise",
+     "kn": "ಎರಡೂ ಹೌದು: ಗುರುತಿಸಿ",
+     "hi": "दोनों हाँ: मान्य करें"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Where does the grant go?",
+    "kn": "ಅನುದಾನ ಎಲ್ಲಿಗೆ?",
+    "hi": "अनुदान कहाँ जाता है?"
+   },
+   "say": {
+    "en": "It depends on what the grant was for. For a machine: reduce its cost or keep it as deferred income. For expenses: profit and loss. For the total investment, like promoters' money: capital reserve. Free land: a nominal value.",
+    "kn": "ಅನುದಾನ ಯಾವುದಕ್ಕೆ ಎಂಬುದರ ಮೇಲೆ. ಯಂತ್ರಕ್ಕೆ: ವೆಚ್ಚ ಕಡಿಮೆ ಅಥವಾ ಮುಂದೂಡಿದ ಆದಾಯ. ವೆಚ್ಚಕ್ಕೆ: ಲಾಭ-ನಷ್ಟ. ಒಟ್ಟು ಹೂಡಿಕೆಗೆ, ಪ್ರವರ್ತಕರ ಹಣದಂತೆ: ಬಂಡವಾಳ ಮೀಸಲು. ಉಚಿತ ಭೂಮಿ: ನಾಮಮಾತ್ರ ಮೌಲ್ಯ.",
+    "hi": "यह इस पर निर्भर कि अनुदान किसके लिए था। मशीन के लिए: लागत घटाएँ या आस्थगित आय। खर्चों के लिए: लाभ-हानि। कुल निवेश के लिए, प्रवर्तकों के धन जैसा: पूँजी संचय। मुफ्त भूमि: नाममात्र मूल्य।"
+   },
+   "items": [
+    {
+     "k": "Asset",
+     "l": {
+      "en": "Reduce cost or deferred income",
+      "kn": "ವೆಚ್ಚ ಕಡಿತ ಅಥವಾ ಮುಂದೂಡಿದ ಆದಾಯ",
+      "hi": "लागत घटाएँ या आस्थगित आय"
+     }
+    },
+    {
+     "k": "Expense",
+     "l": {
+      "en": "P&L: other income or less expense",
+      "kn": "P&L: ಇತರ ಆದಾಯ ಅಥವಾ ಕಡಿಮೆ ವೆಚ್ಚ",
+      "hi": "P&L: अन्य आय या कम खर्च"
+     }
+    },
+    {
+     "k": "Investment",
+     "l": {
+      "en": "Capital reserve",
+      "kn": "ಬಂಡವಾಳ ಮೀಸಲು",
+      "hi": "पूँजी संचय"
+     }
+    },
+    {
+     "k": "Free land",
+     "l": {
+      "en": "Nominal value",
+      "kn": "ನಾಮಮಾತ್ರ ಮೌಲ್ಯ",
+      "hi": "नाममात्र मूल्य"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Z Ltd: two methods, same profit",
+    "kn": "Z ಲಿ.: ಎರಡು ವಿಧಾನ, ಒಂದೇ ಲಾಭ",
+    "hi": "Z लि.: दो विधियाँ, समान लाभ"
+   },
+   "say": {
+    "en": "Machine 50 lakh, salvage 5 lakh, 5 years, grant 10 lakh. Method one: depreciation on 40 lakh is 7 lakh. Method two: depreciation 9 lakh, but 2 lakh of grant comes back as income. Both charge 7 lakh net.",
+    "kn": "ಯಂತ್ರ ₹50 ಲಕ್ಷ, ಉಳಿಕೆ ₹5 ಲಕ್ಷ, 5 ವರ್ಷ, ಅನುದಾನ ₹10 ಲಕ್ಷ. ವಿಧಾನ I: ₹40 ಲಕ್ಷದ ಮೇಲೆ ಸವಕಳಿ ₹7 ಲಕ್ಷ. ವಿಧಾನ II: ಸವಕಳಿ ₹9 ಲಕ್ಷ, ಆದರೆ ₹2 ಲಕ್ಷ ಅನುದಾನ ಆದಾಯ. ಎರಡೂ ನಿವ್ವಳ ₹7 ಲಕ್ಷ.",
+    "hi": "मशीन 50 लाख, अवशेष 5 लाख, 5 वर्ष, अनुदान 10 लाख। विधि एक: 40 लाख पर मूल्यह्रास 7 लाख। विधि दो: मूल्यह्रास 9 लाख, पर 2 लाख अनुदान आय के रूप में लौटता है। दोनों में शुद्ध भार 7 लाख।"
+   },
+   "left": {
+    "h": {
+     "en": "Method I: net asset ₹40 lakh",
+     "kn": "ವಿಧಾನ I: ನಿವ್ವಳ ಆಸ್ತಿ ₹40 ಲಕ್ಷ",
+     "hi": "विधि I: शुद्ध आस्ति ₹40 लाख"
+    },
+    "p": {
+     "en": "Depreciation ₹7 lakh",
+     "kn": "ಸವಕಳಿ ₹7 ಲಕ್ಷ",
+     "hi": "मूल्यह्रास ₹7 लाख"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Method II: asset ₹50 lakh + deferred grant",
+     "kn": "ವಿಧಾನ II: ಆಸ್ತಿ ₹50 ಲಕ್ಷ + ಮುಂದೂಡಿದ ಅನುದಾನ",
+     "hi": "विधि II: आस्ति ₹50 लाख + आस्थगित अनुदान"
+    },
+    "p": {
+     "en": "₹9 lakh − ₹2 lakh = ₹7 lakh",
+     "kn": "₹9 ಲಕ್ಷ − ₹2 ಲಕ್ಷ = ₹7 ಲಕ್ಷ",
+     "hi": "₹9 लाख − ₹2 लाख = ₹7 लाख"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Co X hospital: salary grant",
+    "kn": "Co X ಆಸ್ಪತ್ರೆ: ಸಂಬಳ ಅನುದಾನ",
+    "hi": "Co X अस्पताल: वेतन अनुदान"
+   },
+   "say": {
+    "en": "The hospital gets 90 lakh to cover 5 years of salary. Each year 18 lakh comes out of deferred income. Shown against salary, the net salary cost is 12 lakh.",
+    "kn": "ಆಸ್ಪತ್ರೆಗೆ 5 ವರ್ಷದ ಸಂಬಳಕ್ಕೆ ₹90 ಲಕ್ಷ. ಪ್ರತಿ ವರ್ಷ ₹18 ಲಕ್ಷ ಮುಂದೂಡಿದ ಆದಾಯದಿಂದ. ಸಂಬಳದ ವಿರುದ್ಧ ತೋರಿಸಿದರೆ ನಿವ್ವಳ ₹12 ಲಕ್ಷ.",
+    "hi": "अस्पताल को 5 वर्षों के वेतन हेतु 90 लाख मिलते हैं। हर वर्ष 18 लाख आस्थगित आय से निकलते हैं। वेतन के सामने दिखाने पर शुद्ध वेतन लागत 12 लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Grant received (deferred)",
+      "kn": "ಅನುದಾನ (ಮುಂದೂಡಿದ)",
+      "hi": "प्राप्त अनुदान (आस्थगित)"
+     },
+     "v": "₹90 lakh"
+    },
+    {
+     "l": {
+      "en": "Released each year (90/5)",
+      "kn": "ಪ್ರತಿ ವರ್ಷ ಬಿಡುಗಡೆ",
+      "hi": "प्रति वर्ष जारी"
+     },
+     "v": "₹18 lakh",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Salary cost",
+      "kn": "ಸಂಬಳ ವೆಚ್ಚ",
+      "hi": "वेतन लागत"
+     },
+     "v": "₹30 lakh",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Net salary if deducted",
+      "kn": "ಕಳೆದರೆ ನಿವ್ವಳ ಸಂಬಳ",
+      "hi": "घटाने पर शुद्ध वेतन"
+     },
+     "v": "₹12 lakh"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Top & Top: investment subsidy",
+    "kn": "Top & Top: ಹೂಡಿಕೆ ಸಬ್ಸಿಡಿ",
+    "hi": "Top & Top: निवेश सब्सिडी"
+   },
+   "say": {
+    "en": "Top and Top got 10 crore, 20 percent of its 50 crore investment, with no link to any asset. It wanted to show it as income to cut its loss. Wrong. It is like promoters' money, so it goes to capital reserve.",
+    "kn": "Top & Top ₹50 ಕೋಟಿ ಹೂಡಿಕೆಯ 20% ₹10 ಕೋಟಿ ಪಡೆಯಿತು, ಯಾವ ಆಸ್ತಿಗೂ ಸಂಬಂಧವಿಲ್ಲ. ನಷ್ಟ ಕಡಿಮೆ ಮಾಡಲು ಆದಾಯವಾಗಿ ತೋರಿಸಲು ಬಯಸಿತು. ತಪ್ಪು. ಇದು ಪ್ರವರ್ತಕರ ಹಣದಂತೆ, ಬಂಡವಾಳ ಮೀಸಲಿಗೆ.",
+    "hi": "Top & Top को अपने 50 करोड़ निवेश का 20 प्रतिशत, 10 करोड़ मिले, किसी आस्ति से संबंध नहीं। वह हानि घटाने हेतु इसे आय दिखाना चाहती थी। गलत। यह प्रवर्तकों के धन जैसा है, अतः पूँजी संचय में।"
+   },
+   "left": {
+    "h": {
+     "en": "Company's wish: credit P&L",
+     "kn": "ಕಂಪನಿಯ ಇಚ್ಛೆ: P&L ಗೆ",
+     "hi": "कंपनी की इच्छा: P&L में"
+    },
+    "p": {
+     "en": "Not allowed",
+     "kn": "ಅನುಮತಿಯಿಲ್ಲ",
+     "hi": "अनुमत नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "AS 12: capital reserve ₹10 crore",
+     "kn": "AS 12: ಬಂಡವಾಳ ಮೀಸಲು ₹10 ಕೋಟಿ",
+     "hi": "AS 12: पूँजी संचय ₹10 करोड़"
+    },
+    "p": {
+     "en": "No dividend from it",
+     "kn": "ಅದರಿಂದ ಲಾಭಾಂಶ ಇಲ್ಲ",
+     "hi": "इससे लाभांश नहीं"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Refund: depreciation goes forward only",
+    "kn": "ಮರುಪಾವತಿ: ಸವಕಳಿ ಮುಂದಕ್ಕೆ ಮಾತ್ರ",
+    "hi": "वापसी: मूल्यह्रास केवल आगे"
+   },
+   "say": {
+    "en": "Machine 20 lakh, grant 8 lakh, residual 4 lakh, 4 years. Year 1 depreciation is 2 lakh, book value 10 lakh. Then 5 lakh of grant is refunded: book value becomes 15 lakh. Spread 11 lakh over the 3 years left: 3.67 lakh a year. Never redo year 1.",
+    "kn": "ಯಂತ್ರ ₹20 ಲಕ್ಷ, ಅನುದಾನ ₹8 ಲಕ್ಷ, ಉಳಿಕೆ ₹4 ಲಕ್ಷ, 4 ವರ್ಷ. 1ನೇ ವರ್ಷ ಸವಕಳಿ ₹2 ಲಕ್ಷ, ಪುಸ್ತಕ ಮೌಲ್ಯ ₹10 ಲಕ್ಷ. ನಂತರ ₹5 ಲಕ್ಷ ಮರುಪಾವತಿ: ಮೌಲ್ಯ ₹15 ಲಕ್ಷ. ಉಳಿದ 3 ವರ್ಷದಲ್ಲಿ ₹11 ಲಕ್ಷ: ವರ್ಷಕ್ಕೆ ₹3.67 ಲಕ್ಷ. 1ನೇ ವರ್ಷ ಮರುಲೆಕ್ಕ ಬೇಡ.",
+    "hi": "मशीन 20 लाख, अनुदान 8 लाख, अवशेष 4 लाख, 4 वर्ष। वर्ष 1 का मूल्यह्रास 2 लाख, बही मूल्य 10 लाख। फिर अनुदान के 5 लाख लौटाए: बही मूल्य 15 लाख। शेष 3 वर्षों में 11 लाख: 3.67 लाख वार्षिक। वर्ष 1 दोबारा कभी नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost less grant",
+      "kn": "ವೆಚ್ಚ ಮೈನಸ್ ಅನುದಾನ",
+      "hi": "लागत घटा अनुदान"
+     },
+     "v": "₹12 lakh"
+    },
+    {
+     "l": {
+      "en": "Year 1 depreciation",
+      "kn": "1ನೇ ವರ್ಷ ಸವಕಳಿ",
+      "hi": "वर्ष 1 मूल्यह्रास"
+     },
+     "v": "₹2 lakh"
+    },
+    {
+     "l": {
+      "en": "Add: grant refunded",
+      "kn": "ಸೇರಿಸಿ: ಮರುಪಾವತಿ",
+      "hi": "जोड़ें: लौटाया अनुदान"
+     },
+     "v": "₹5 lakh",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Revised book value",
+      "kn": "ಪರಿಷ್ಕೃತ ಪುಸ್ತಕ ಮೌಲ್ಯ",
+      "hi": "संशोधित बही मूल्य"
+     },
+     "v": "₹15 lakh"
+    },
+    {
+     "l": {
+      "en": "Depreciation years 2-4 (15 − 4)/3",
+      "kn": "2-4 ವರ್ಷ ಸವಕಳಿ",
+      "hi": "वर्ष 2-4 मूल्यह्रास"
+     },
+     "v": "₹3.67 lakh",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Santosh Ltd: two mistakes",
+    "kn": "ಸಂತೋಷ್ ಲಿ.: ಎರಡು ತಪ್ಪು",
+    "hi": "संतोष लि.: दो गलतियाँ"
+   },
+   "say": {
+    "en": "Santosh paid dividend out of its factory grant and did not record land it got free. Both are wrong. A grant for a factory is used for the factory, and free land is still recorded at a nominal value.",
+    "kn": "ಸಂತೋಷ್ ಕಾರ್ಖಾನೆ ಅನುದಾನದಿಂದ ಲಾಭಾಂಶ ನೀಡಿತು, ಉಚಿತ ಭೂಮಿ ದಾಖಲಿಸಲಿಲ್ಲ. ಎರಡೂ ತಪ್ಪು. ಕಾರ್ಖಾನೆ ಅನುದಾನ ಕಾರ್ಖಾನೆಗೆ, ಉಚಿತ ಭೂಮಿ ನಾಮಮಾತ್ರ ಮೌಲ್ಯದಲ್ಲಿ.",
+    "hi": "संतोष ने कारखाना अनुदान से लाभांश दिया और मुफ्त मिली भूमि दर्ज नहीं की। दोनों गलत। कारखाने का अनुदान कारखाने में लगे, और मुफ्त भूमि भी नाममात्र मूल्य पर दर्ज हो।"
+   },
+   "items": [
+    {
+     "k": "₹2 cr",
+     "l": {
+      "en": "Dividend from grant: wrong",
+      "kn": "ಅನುದಾನದಿಂದ ಲಾಭಾಂಶ: ತಪ್ಪು",
+      "hi": "अनुदान से लाभांश: गलत"
+     }
+    },
+    {
+     "k": "Land",
+     "l": {
+      "en": "Not recorded: wrong",
+      "kn": "ದಾಖಲಿಸಿಲ್ಲ: ತಪ್ಪು",
+      "hi": "दर्ज नहीं: गलत"
+     }
+    }
+   ]
+  }
+ ]
+}

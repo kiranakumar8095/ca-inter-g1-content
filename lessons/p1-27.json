@@ -1,0 +1,294 @@
+{
+ "id": "p1-27",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Two companies become one",
+    "kn": "ಎರಡು ಕಂಪನಿ ಒಂದಾಗುತ್ತವೆ",
+    "hi": "दो कंपनियाँ एक बनती हैं"
+   },
+   "say": {
+    "en": "Amalgamation means companies join under company law. The company that disappears is the transferor. The company that takes over is the transferee. First we decide: is it a merger or a purchase?",
+    "kn": "ಸಮಾಮೇಲನ ಎಂದರೆ ಕಂಪನಿ ಕಾನೂನಿನಡಿ ಕಂಪನಿಗಳು ಸೇರುವುದು. ಕಣ್ಮರೆಯಾಗುವ ಕಂಪನಿ ವರ್ಗಾಯಿಸುವ ಕಂಪನಿ. ವಹಿಸಿಕೊಳ್ಳುವುದು ವರ್ಗಾವಣೆ ಪಡೆಯುವ ಕಂಪನಿ. ಮೊದಲು ನಿರ್ಧರಿಸಿ: ವಿಲೀನವೇ ಖರೀದಿಯೇ?",
+    "hi": "समामेलन का अर्थ है कंपनी कानून के अंतर्गत कंपनियों का मिलना। जो कंपनी समाप्त होती है वह अंतरक है। जो लेती है वह अंतरिती है। पहले तय करें: विलय है या क्रय?"
+   },
+   "items": [
+    {
+     "en": "Transferor company",
+     "kn": "ವರ್ಗಾಯಿಸುವ ಕಂಪನಿ",
+     "hi": "अंतरक कंपनी"
+    },
+    {
+     "en": "Transferee company",
+     "kn": "ವರ್ಗಾವಣೆ ಪಡೆಯುವ ಕಂಪನಿ",
+     "hi": "अंतरिती कंपनी"
+    },
+    {
+     "en": "Merger or purchase?",
+     "kn": "ವಿಲೀನವೇ ಖರೀದಿಯೇ?",
+     "hi": "विलय या क्रय?"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Five tests for a merger",
+    "kn": "ವಿಲೀನಕ್ಕೆ ಐದು ಪರೀಕ್ಷೆ",
+    "hi": "विलय की पाँच कसौटियाँ"
+   },
+   "say": {
+    "en": "All five must pass. All assets and liabilities move. Ninety percent of equity holders join. They get only equity shares, cash only for fractions. The business continues. Book values stay. Fail one, and it is a purchase.",
+    "kn": "ಐದೂ ಪೂರೈಸಬೇಕು. ಎಲ್ಲ ಆಸ್ತಿ-ಹೊಣೆ ವರ್ಗಾವಣೆ. 90% ಈಕ್ವಿಟಿ ಧಾರಕರು ಸೇರುತ್ತಾರೆ. ಅವರಿಗೆ ಈಕ್ವಿಟಿ ಷೇರು ಮಾತ್ರ, ಭಾಗಶಃಕ್ಕೆ ನಗದು. ವ್ಯವಹಾರ ಮುಂದುವರಿಕೆ. ಪುಸ್ತಕ ಮೌಲ್ಯ ಉಳಿಕೆ. ಒಂದು ವಿಫಲವಾದರೆ ಖರೀದಿ.",
+    "hi": "पाँचों पास होनी चाहिए। सभी आस्तियाँ और दायित्व जाएँ। नब्बे प्रतिशत इक्विटी धारक जुड़ें। उन्हें केवल इक्विटी अंश, भिन्नों हेतु ही नकद। व्यवसाय जारी रहे। बही मूल्य यथावत। एक भी फेल, तो क्रय।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "All assets and liabilities",
+      "kn": "ಎಲ್ಲ ಆಸ್ತಿ-ಹೊಣೆ",
+      "hi": "सभी आस्तियाँ-दायित्व"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "90% equity holders join",
+      "kn": "90% ಈಕ್ವಿಟಿ ಧಾರಕರು",
+      "hi": "90% इक्विटी धारक"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Only equity shares (cash for fractions)",
+      "kn": "ಈಕ್ವಿಟಿ ಮಾತ್ರ (ಭಾಗಶಃಕ್ಕೆ ನಗದು)",
+      "hi": "केवल इक्विटी (भिन्नों हेतु नकद)"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "Business continued",
+      "kn": "ವ್ಯವಹಾರ ಮುಂದುವರಿಕೆ",
+      "hi": "व्यवसाय जारी"
+     }
+    },
+    {
+     "k": "5",
+     "l": {
+      "en": "Book values kept",
+      "kn": "ಪುಸ್ತಕ ಮೌಲ್ಯ ಉಳಿಕೆ",
+      "hi": "बही मूल्य यथावत"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "P Ltd and Q Ltd: only 85% join",
+    "kn": "P ಮತ್ತು Q: 85% ಮಾತ್ರ",
+    "hi": "P और Q: केवल 85%"
+   },
+   "say": {
+    "en": "Everything is taken over and the business continues. But only 85 percent of Q's equity holders get P's shares. Test two fails, so this is a purchase, not a merger.",
+    "kn": "ಎಲ್ಲವೂ ವಹಿಸಲಾಗಿದೆ, ವ್ಯವಹಾರ ಮುಂದುವರಿಕೆ. ಆದರೆ Q ಯ 85% ಧಾರಕರಿಗೆ ಮಾತ್ರ P ಷೇರು. ಪರೀಕ್ಷೆ ಎರಡು ವಿಫಲ, ಆದ್ದರಿಂದ ಖರೀದಿ, ವಿಲೀನ ಅಲ್ಲ.",
+    "hi": "सब कुछ लिया गया और व्यवसाय जारी है। पर Q के केवल 85 प्रतिशत इक्विटी धारकों को P के अंश मिले। कसौटी दो फेल, अतः यह क्रय है, विलय नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Merger?",
+     "kn": "ವಿಲೀನ?",
+     "hi": "विलय?"
+    },
+    "p": {
+     "en": "Business continues, all assets taken",
+     "kn": "ವ್ಯವಹಾರ ಮುಂದುವರಿಕೆ, ಎಲ್ಲ ಆಸ್ತಿ",
+     "hi": "व्यवसाय जारी, सभी आस्तियाँ"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Purchase",
+     "kn": "ಖರೀದಿ",
+     "hi": "क्रय"
+    },
+    "p": {
+     "en": "85% is below 90%",
+     "kn": "85% < 90%",
+     "hi": "85% < 90%"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Two methods",
+    "kn": "ಎರಡು ವಿಧಾನ",
+    "hi": "दो विधियाँ"
+   },
+   "say": {
+    "en": "Merger uses pooling of interests: book values, and every reserve keeps its name. Purchase uses the purchase method: book or fair values, reserves vanish except statutory ones, and the difference becomes goodwill or capital reserve.",
+    "kn": "ವಿಲೀನಕ್ಕೆ ಹಿತಾಸಕ್ತಿ ಸಂಗ್ರಹ: ಪುಸ್ತಕ ಮೌಲ್ಯ, ಪ್ರತಿ ಮೀಸಲು ತನ್ನ ಹೆಸರಿನಲ್ಲೇ. ಖರೀದಿಗೆ ಖರೀದಿ ವಿಧಾನ: ಪುಸ್ತಕ ಅಥವಾ ನ್ಯಾಯ ಮೌಲ್ಯ, ಶಾಸನಬದ್ಧ ಹೊರತು ಮೀಸಲು ಕಣ್ಮರೆ, ವ್ಯತ್ಯಾಸ ಸುನಾಮ ಅಥವಾ ಬಂಡವಾಳ ಮೀಸಲು.",
+    "hi": "विलय में हितों का संयोजन: बही मूल्य, और हर संचय अपना नाम रखता है। क्रय में क्रय विधि: बही या उचित मूल्य, वैधानिक छोड़कर संचय गायब, और अंतर ख्याति या पूँजी संचय बनता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Pooling of interests",
+     "kn": "ಹಿತಾಸಕ್ತಿ ಸಂಗ್ರಹ",
+     "hi": "हितों का संयोजन"
+    },
+    "p": {
+     "en": "Book values, reserves kept, no goodwill",
+     "kn": "ಪುಸ್ತಕ ಮೌಲ್ಯ, ಮೀಸಲು ಉಳಿಕೆ, ಸುನಾಮ ಇಲ್ಲ",
+     "hi": "बही मूल्य, संचय यथावत, ख्याति नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Purchase method",
+     "kn": "ಖರೀದಿ ವಿಧಾನ",
+     "hi": "क्रय विधि"
+    },
+    "p": {
+     "en": "Goodwill or capital reserve; only statutory reserves kept",
+     "kn": "ಸುನಾಮ ಅಥವಾ ಬಂಡವಾಳ ಮೀಸಲು; ಶಾಸನಬದ್ಧ ಮಾತ್ರ",
+     "hi": "ख्याति या पूँजी संचय; केवल वैधानिक संचय"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Tina Ltd: purchase consideration",
+    "kn": "ಟೀನಾ ಲಿ.: ಖರೀದಿ ಪರಿಗಣನೆ",
+    "hi": "टीना लि.: क्रय प्रतिफल"
+   },
+   "say": {
+    "en": "Add only what goes to shareholders. Equity shares at 15 rupees: 7.5 lakh. Cash: 50 thousand. Preference shares: 2 lakh. Total 10 lakh. The debentures are left out, because debenture holders are creditors, not shareholders.",
+    "kn": "ಷೇರುದಾರರಿಗೆ ಹೋಗುವುದನ್ನು ಮಾತ್ರ ಕೂಡಿಸಿ. ₹15 ರ ಈಕ್ವಿಟಿ: ₹7.5 ಲಕ್ಷ. ನಗದು: ₹50 ಸಾವಿರ. ಆದ್ಯತೆ: ₹2 ಲಕ್ಷ. ಒಟ್ಟು ₹10 ಲಕ್ಷ. ಸಾಲಪತ್ರ ಬಿಡಿ, ಅವರು ಸಾಲಗಾರರು, ಷೇರುದಾರರಲ್ಲ.",
+    "hi": "केवल अंशधारकों को जाने वाला जोड़ें। 15 रुपये पर इक्विटी अंश: 7.5 लाख। नकद: 50 हज़ार। अधिमान अंश: 2 लाख। कुल 10 लाख। ऋणपत्र छोड़ें, क्योंकि ऋणपत्रधारक लेनदार हैं, अंशधारक नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Equity 50,000 × ₹15",
+      "kn": "ಈಕ್ವಿಟಿ 50,000 × ₹15",
+      "hi": "इक्विटी 50,000 × ₹15"
+     },
+     "v": "7,50,000"
+    },
+    {
+     "l": {
+      "en": "Cash to equity holders",
+      "kn": "ಈಕ್ವಿಟಿ ಧಾರಕರಿಗೆ ನಗದು",
+      "hi": "इक्विटी धारकों को नकद"
+     },
+     "v": "50,000"
+    },
+    {
+     "l": {
+      "en": "12% preference 2,000 × ₹100",
+      "kn": "12% ಆದ್ಯತೆ 2,000 × ₹100",
+      "hi": "12% अधिमान 2,000 × ₹100"
+     },
+     "v": "2,00,000"
+    },
+    {
+     "l": {
+      "en": "Debentures (not included)",
+      "kn": "ಸಾಲಪತ್ರ (ಸೇರಿಸಿಲ್ಲ)",
+      "hi": "ऋणपत्र (शामिल नहीं)"
+     },
+     "v": "20,000",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Purchase consideration",
+      "kn": "ಖರೀದಿ ಪರಿಗಣನೆ",
+      "hi": "क्रय प्रतिफल"
+     },
+     "v": "10,00,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "C Ltd: goodwill or capital reserve",
+    "kn": "C ಲಿ.: ಸುನಾಮ ಅಥವಾ ಬಂಡವಾಳ ಮೀಸಲು",
+    "hi": "C लि.: ख्याति या पूँजी संचय"
+   },
+   "say": {
+    "en": "C Ltd paid 1,650 lakh for A's net assets of 1,540: goodwill 110. It paid 1,200 lakh for B's net assets of 1,290: capital reserve 90. Set off, net goodwill is 20 lakh.",
+    "kn": "C ಲಿ. A ಯ ₹1,540 ನಿವ್ವಳ ಆಸ್ತಿಗೆ ₹1,650 ಲಕ್ಷ: ಸುನಾಮ 110. B ಯ ₹1,290 ಕ್ಕೆ ₹1,200: ಬಂಡವಾಳ ಮೀಸಲು 90. ಸರಿದೂಗಿಸಿ ನಿವ್ವಳ ಸುನಾಮ ₹20 ಲಕ್ಷ.",
+    "hi": "C लि. ने A की 1,540 की शुद्ध आस्तियों हेतु 1,650 लाख दिए: ख्याति 110। B की 1,290 हेतु 1,200 लाख: पूँजी संचय 90। समायोजन बाद शुद्ध ख्याति 20 लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "A: 1,650 − 1,540 goodwill",
+      "kn": "A: 1,650 − 1,540 ಸುನಾಮ",
+      "hi": "A: 1,650 − 1,540 ख्याति"
+     },
+     "v": "110",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "B: 1,200 − 1,290 capital reserve",
+      "kn": "B: 1,200 − 1,290 ಬಂಡವಾಳ ಮೀಸಲು",
+      "hi": "B: 1,200 − 1,290 पूँजी संचय"
+     },
+     "v": "(90)",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Net goodwill (₹ lakh)",
+      "kn": "ನಿವ್ವಳ ಸುನಾಮ (₹ ಲಕ್ಷ)",
+      "hi": "शुद्ध ख्याति (₹ लाख)"
+     },
+     "v": "20"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Keeping a statutory reserve",
+    "kn": "ಶಾಸನಬದ್ಧ ಮೀಸಲು ಉಳಿಸುವುದು",
+    "hi": "वैधानिक संचय रखना"
+   },
+   "say": {
+    "en": "In a purchase, a reserve the law says must stay, like an Investment Allowance Reserve, is kept. Credit the reserve, and debit Amalgamation Adjustment Reserve. Show both on separate lines. Reverse them when the law no longer needs the reserve.",
+    "kn": "ಖರೀದಿಯಲ್ಲಿ ಕಾನೂನು ಉಳಿಸಲು ಹೇಳುವ ಮೀಸಲು, ಉದಾ. ಹೂಡಿಕೆ ಭತ್ಯೆ ಮೀಸಲು, ಉಳಿಯುತ್ತದೆ. ಮೀಸಲಿಗೆ ಜಮೆ, ಸಮಾಮೇಲನ ಹೊಂದಾಣಿಕೆ ಮೀಸಲಿಗೆ ಡೆಬಿಟ್. ಪ್ರತ್ಯೇಕ ಸಾಲುಗಳಲ್ಲಿ. ಅಗತ್ಯ ಮುಗಿದಾಗ ರದ್ದು.",
+    "hi": "क्रय में कानूनन रखा जाने वाला संचय, जैसे निवेश भत्ता संचय, बना रहता है। संचय को जमा, और समामेलन समायोजन संचय को नामे करें। दोनों अलग पंक्तियों में दिखाएँ। कानूनी आवश्यकता समाप्त होने पर उलट दें।"
+   },
+   "items": [
+    {
+     "en": "Cr Investment Allowance Reserve ₹100 lakh",
+     "kn": "ಹೂಡಿಕೆ ಭತ್ಯೆ ಮೀಸಲು ಜಮೆ ₹100 ಲಕ್ಷ",
+     "hi": "निवेश भत्ता संचय जमा ₹100 लाख"
+    },
+    {
+     "en": "Dr Amalgamation Adjustment Reserve ₹100 lakh",
+     "kn": "ಸಮಾಮೇಲನ ಹೊಂದಾಣಿಕೆ ಮೀಸಲು ಡೆಬಿಟ್ ₹100 ಲಕ್ಷ",
+     "hi": "समामेलन समायोजन संचय नामे ₹100 लाख"
+    },
+    {
+     "en": "Reverse when no longer required",
+     "kn": "ಅಗತ್ಯ ಮುಗಿದಾಗ ರದ್ದು",
+     "hi": "आवश्यकता न रहने पर उलटें"
+    }
+   ]
+  }
+ ]
+}
