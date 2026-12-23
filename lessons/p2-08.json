@@ -1,0 +1,320 @@
+{
+ "id": "p2-08",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Who decides the dividend?",
+    "kn": "ಲಾಭಾಂಶ ಯಾರು ನಿರ್ಧರಿಸುತ್ತಾರೆ?",
+    "hi": "लाभांश कौन तय करता है?"
+   },
+   "say": {
+    "en": "The Board recommends a rate. Members declare it at the AGM, at that rate or lower, never higher. Interim dividend is different: the Board declares it on its own.",
+    "kn": "ಮಂಡಳಿ ದರ ಶಿಫಾರಸು ಮಾಡುತ್ತದೆ. ಸದಸ್ಯರು AGM ನಲ್ಲಿ ಆ ದರ ಅಥವಾ ಕಡಿಮೆ ಘೋಷಿಸುತ್ತಾರೆ, ಹೆಚ್ಚು ಎಂದೂ ಅಲ್ಲ. ಮಧ್ಯಂತರ ಲಾಭಾಂಶ ಬೇರೆ: ಮಂಡಳಿಯೇ ಘೋಷಿಸುತ್ತದೆ.",
+    "hi": "बोर्ड दर की सिफारिश करता है। सदस्य AGM में उसी दर या कम पर घोषित करते हैं, अधिक पर कभी नहीं। अंतरिम लाभांश अलग है: बोर्ड स्वयं घोषित करता है।"
+   },
+   "items": [
+    {
+     "en": "Board recommends",
+     "kn": "ಮಂಡಳಿ ಶಿಫಾರಸು",
+     "hi": "बोर्ड सिफारिश करता है"
+    },
+    {
+     "en": "Members declare at AGM (same or lower)",
+     "kn": "AGM ನಲ್ಲಿ ಸದಸ್ಯರ ಘೋಷಣೆ (ಅದೇ/ಕಡಿಮೆ)",
+     "hi": "AGM में सदस्य घोषित (समान या कम)"
+    },
+    {
+     "en": "Interim: Board alone",
+     "kn": "ಮಧ್ಯಂತರ: ಮಂಡಳಿ ಮಾತ್ರ",
+     "hi": "अंतरिम: केवल बोर्ड"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Dividend is on face value",
+    "kn": "ಲಾಭಾಂಶ ಮುಖಬೆಲೆಯ ಮೇಲೆ",
+    "hi": "लाभांश अंकित मूल्य पर"
+   },
+   "say": {
+    "en": "Shekar bought 1,000 shares at 300 rupees. The face value is 10 rupees and dividend is 20 percent. He gets 2 rupees a share, so 2,000 rupees. Market price does not matter.",
+    "kn": "ಶೇಖರ್ ₹300 ಕ್ಕೆ 1,000 ಷೇರು ಖರೀದಿಸಿದರು. ಮುಖಬೆಲೆ ₹10, ಲಾಭಾಂಶ 20%. ಷೇರಿಗೆ ₹2, ಒಟ್ಟು ₹2,000. ಮಾರುಕಟ್ಟೆ ಬೆಲೆ ಮುಖ್ಯವಲ್ಲ.",
+    "hi": "शेखर ने 300 रुपये पर 1,000 अंश खरीदे। अंकित मूल्य 10 रुपये और लाभांश 20 प्रतिशत। उन्हें प्रति अंश 2 रुपये, कुल 2,000 रुपये मिलेंगे। बाजार मूल्य मायने नहीं रखता।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Market price paid",
+      "kn": "ಕೊಟ್ಟ ಮಾರುಕಟ್ಟೆ ಬೆಲೆ",
+      "hi": "चुकाया बाजार मूल्य"
+     },
+     "v": "₹300",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Face value",
+      "kn": "ಮುಖಬೆಲೆ",
+      "hi": "अंकित मूल्य"
+     },
+     "v": "₹10"
+    },
+    {
+     "l": {
+      "en": "20% of face value",
+      "kn": "ಮುಖಬೆಲೆಯ 20%",
+      "hi": "अंकित मूल्य का 20%"
+     },
+     "v": "₹2"
+    },
+    {
+     "l": {
+      "en": "× 1,000 shares",
+      "kn": "× 1,000 ಷೇರು",
+      "hi": "× 1,000 अंश"
+     },
+     "v": "₹2,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Revaluation profit for dividend?",
+    "kn": "ಮರುಮೌಲ್ಯ ಲಾಭದಿಂದ ಲಾಭಾಂಶ?",
+    "hi": "पुनर्मूल्यांकन लाभ से लाभांश?"
+   },
+   "say": {
+    "en": "Shreyas Mechanics revalued its land and booked 20 lakh profit. It wants to add this to its 24 lakh free reserves. Not allowed. Revaluation gains are not free reserves; only 24 lakh can be used.",
+    "kn": "ಶ್ರೇಯಸ್ ಮೆಕಾನಿಕ್ಸ್ ಭೂಮಿ ಮರುಮೌಲ್ಯದಿಂದ ₹20 ಲಕ್ಷ ಲಾಭ. ₹24 ಲಕ್ಷ ಮುಕ್ತ ಮೀಸಲಿಗೆ ಸೇರಿಸಲು ಬಯಸುತ್ತದೆ. ಅನುಮತಿಯಿಲ್ಲ. ಮರುಮೌಲ್ಯ ಲಾಭ ಮುಕ್ತ ಮೀಸಲಲ್ಲ; ₹24 ಲಕ್ಷ ಮಾತ್ರ.",
+    "hi": "श्रेयस मैकेनिक्स ने भूमि का पुनर्मूल्यांकन कर 20 लाख लाभ दर्ज किया। वह इसे 24 लाख मुक्त संचयों में जोड़ना चाहती है। अनुमति नहीं। पुनर्मूल्यांकन लाभ मुक्त संचय नहीं; केवल 24 लाख उपयोग योग्य।"
+   },
+   "left": {
+    "h": {
+     "en": "₹44 lakh available",
+     "kn": "₹44 ಲಕ್ಷ ಲಭ್ಯ",
+     "hi": "₹44 लाख उपलब्ध"
+    },
+    "p": {
+     "en": "Free reserves + revaluation",
+     "kn": "ಮುಕ್ತ ಮೀಸಲು + ಮರುಮೌಲ್ಯ",
+     "hi": "मुक्त संचय + पुनर्मूल्यांकन"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "₹24 lakh available",
+     "kn": "₹24 ಲಕ್ಷ ಲಭ್ಯ",
+     "hi": "₹24 लाख उपलब्ध"
+    },
+    "p": {
+     "en": "Free reserves only",
+     "kn": "ಮುಕ್ತ ಮೀಸಲು ಮಾತ್ರ",
+     "hi": "केवल मुक्त संचय"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Capricorn: dividend from reserves",
+    "kn": "ಕ್ಯಾಪ್ರಿಕಾರ್ನ್: ಮೀಸಲಿನಿಂದ ಲಾಭಾಂಶ",
+    "hi": "कैप्रिकॉर्न: संचयों से लाभांश"
+   },
+   "say": {
+    "en": "Capital 200 lakh, reserves 240, loss 30. The average rate would allow 20.67 lakh. But the 10 percent cap gives 44, and 30 must first cover the loss, leaving 14. The lowest wins: 14 lakh, which is 7 percent.",
+    "kn": "ಬಂಡವಾಳ ₹200 ಲಕ್ಷ, ಮೀಸಲು 240, ನಷ್ಟ 30. ಸರಾಸರಿ ದರ ₹20.67 ಲಕ್ಷ ಅನುಮತಿಸುತ್ತದೆ. ಆದರೆ 10% ಮಿತಿ 44, ಮೊದಲು 30 ನಷ್ಟಕ್ಕೆ, ಉಳಿದದ್ದು 14. ಕನಿಷ್ಠವೇ ಉತ್ತರ: ₹14 ಲಕ್ಷ, ಅಂದರೆ 7%.",
+    "hi": "पूँजी 200 लाख, संचय 240, हानि 30। औसत दर 20.67 लाख देती है। पर 10 प्रतिशत सीमा 44 देती है, और 30 पहले हानि में जाता है, बचता 14। सबसे कम मान्य: 14 लाख, यानी 7 प्रतिशत।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Average rate 10.33% × 200",
+      "kn": "ಸರಾಸರಿ 10.33% × 200",
+      "hi": "औसत दर 10.33% × 200"
+     },
+     "v": "20.67",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "10% of (200 + 240)",
+      "kn": "(200 + 240) ರ 10%",
+      "hi": "(200 + 240) का 10%"
+     },
+     "v": "44"
+    },
+    {
+     "l": {
+      "en": "Less: current year loss",
+      "kn": "ಕಳೆಯಿರಿ: ನಷ್ಟ",
+      "hi": "घटाएँ: चालू वर्ष हानि"
+     },
+     "v": "(30)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Dividend allowed (₹ lakh)",
+      "kn": "ಅನುಮತಿಸಿದ ಲಾಭಾಂಶ (₹ ಲಕ್ಷ)",
+      "hi": "अनुमत लाभांश (₹ लाख)"
+     },
+     "v": "14 = 7%",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Reserves left 196 ≥ 15% of 200",
+      "kn": "ಉಳಿದ ಮೀಸಲು 196 ≥ 30",
+      "hi": "शेष संचय 196 ≥ 200 का 15%"
+     },
+     "v": "OK"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "The dividend clock",
+    "kn": "ಲಾಭಾಂಶ ಗಡಿಯಾರ",
+    "hi": "लाभांश घड़ी"
+   },
+   "say": {
+    "en": "Day 0, declaration. By day 5, money in a separate bank account. By day 30, paid or warrants posted. Next 7 days, unpaid amount to the Unpaid Dividend Account. Within 90 days, list on the website. After 7 years, to the IEPF.",
+    "kn": "ದಿನ 0 ಘೋಷಣೆ. 5 ದಿನದೊಳಗೆ ಪ್ರತ್ಯೇಕ ಖಾತೆಗೆ. 30 ದಿನದೊಳಗೆ ಪಾವತಿ ಅಥವಾ ವಾರಂಟ್. ನಂತರದ 7 ದಿನ ಪಾವತಿಯಾಗದ ಖಾತೆಗೆ. 90 ದಿನದೊಳಗೆ ವೆಬ್‌ಸೈಟ್ ಪಟ್ಟಿ. 7 ವರ್ಷದ ನಂತರ IEPF.",
+    "hi": "दिन 0, घोषणा। दिन 5 तक अलग बैंक खाते में राशि। दिन 30 तक भुगतान या वारंट भेजे। अगले 7 दिन में अदत्त राशि अदत्त लाभांश खाते में। 90 दिन में वेबसाइट पर सूची। 7 वर्ष बाद IEPF में।"
+   },
+   "items": [
+    {
+     "y": "Day 0",
+     "l": {
+      "en": "Dividend declared",
+      "kn": "ಲಾಭಾಂಶ ಘೋಷಣೆ",
+      "hi": "लाभांश घोषित"
+     }
+    },
+    {
+     "y": "5 days",
+     "l": {
+      "en": "Separate bank account",
+      "kn": "ಪ್ರತ್ಯೇಕ ಬ್ಯಾಂಕ್ ಖಾತೆ",
+      "hi": "अलग बैंक खाता"
+     }
+    },
+    {
+     "y": "30 days",
+     "l": {
+      "en": "Pay or post warrants",
+      "kn": "ಪಾವತಿ ಅಥವಾ ವಾರಂಟ್",
+      "hi": "भुगतान या वारंट"
+     }
+    },
+    {
+     "y": "+7 days",
+     "l": {
+      "en": "Unpaid Dividend Account",
+      "kn": "ಪಾವತಿಯಾಗದ ಲಾಭಾಂಶ ಖಾತೆ",
+      "hi": "अदत्त लाभांश खाता"
+     }
+    },
+    {
+     "y": "90 days",
+     "l": {
+      "en": "Statement on website",
+      "kn": "ವೆಬ್‌ಸೈಟ್ ಹೇಳಿಕೆ",
+      "hi": "वेबसाइट पर विवरण"
+     }
+    },
+    {
+     "y": "7 years",
+     "l": {
+      "en": "Transfer to IEPF",
+      "kn": "IEPF ಗೆ",
+      "hi": "IEPF में अंतरण"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Late payment: offence or not?",
+    "kn": "ತಡ ಪಾವತಿ: ಅಪರಾಧವೇ?",
+    "hi": "देर से भुगतान: अपराध या नहीं?"
+   },
+   "say": {
+    "en": "Sheela's bank returned her dividend and the company never told her: that is an offence, with 18 percent interest. Mohan's successor was not paid because a court stopped it: no offence, because of the operation of law.",
+    "kn": "ಶೀಲಾ ಬ್ಯಾಂಕ್ ಲಾಭಾಂಶ ಹಿಂತಿರುಗಿಸಿತು, ಕಂಪನಿ ತಿಳಿಸಲಿಲ್ಲ: ಅಪರಾಧ, 18% ಬಡ್ಡಿ. ಮೋಹನ್ ಉತ್ತರಾಧಿಕಾರಿಗೆ ನ್ಯಾಯಾಲಯ ತಡೆ: ಕಾನೂನಿನ ಕಾರಣ, ಅಪರಾಧವಲ್ಲ.",
+    "hi": "शीला के बैंक ने लाभांश लौटाया और कंपनी ने कभी नहीं बताया: अपराध, 18 प्रतिशत ब्याज के साथ। मोहन के उत्तराधिकारी को न्यायालय के रोकने से भुगतान नहीं हुआ: विधि के प्रवर्तन से, अपराध नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Sheela Bhatt: offence",
+     "kn": "ಶೀಲಾ ಭಟ್: ಅಪರಾಧ",
+     "hi": "शीला भट्ट: अपराध"
+    },
+    "p": {
+     "en": "Not communicated",
+     "kn": "ತಿಳಿಸಲಿಲ್ಲ",
+     "hi": "सूचित नहीं किया"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Mohan's successor: no offence",
+     "kn": "ಮೋಹನ್ ಉತ್ತರಾಧಿಕಾರಿ: ಅಪರಾಧವಲ್ಲ",
+     "hi": "मोहन का उत्तराधिकारी: अपराध नहीं"
+    },
+    "p": {
+     "en": "Court order (operation of law)",
+     "kn": "ನ್ಯಾಯಾಲಯ ಆದೇಶ (ಕಾನೂನು)",
+     "hi": "न्यायालय आदेश (विधि का प्रवर्तन)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three numbers to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಮೂರು ಸಂಖ್ಯೆ",
+    "hi": "याद रखने योग्य तीन संख्याएँ"
+   },
+   "say": {
+    "en": "Twelve percent interest if the company is late moving money to the Unpaid Dividend Account. Eighteen percent if it fails to pay within 30 days. And never pay dividend from capital.",
+    "kn": "ಪಾವತಿಯಾಗದ ಖಾತೆಗೆ ವರ್ಗಾವಣೆ ತಡವಾದರೆ 12% ಬಡ್ಡಿ. 30 ದಿನದಲ್ಲಿ ಪಾವತಿಸದಿದ್ದರೆ 18%. ಬಂಡವಾಳದಿಂದ ಲಾಭಾಂಶ ಎಂದೂ ಇಲ್ಲ.",
+    "hi": "अदत्त लाभांश खाते में राशि देर से डालने पर 12 प्रतिशत ब्याज। 30 दिन में भुगतान न करने पर 18 प्रतिशत। और पूँजी से लाभांश कभी नहीं।"
+   },
+   "items": [
+    {
+     "k": "12%",
+     "l": {
+      "en": "Late transfer to Unpaid Dividend Account",
+      "kn": "ಪಾವತಿಯಾಗದ ಖಾತೆಗೆ ತಡ ವರ್ಗಾವಣೆ",
+      "hi": "अदत्त लाभांश खाते में देर से अंतरण"
+     }
+    },
+    {
+     "k": "18%",
+     "l": {
+      "en": "Not paid within 30 days",
+      "kn": "30 ದಿನದಲ್ಲಿ ಪಾವತಿಯಿಲ್ಲ",
+      "hi": "30 दिन में भुगतान नहीं"
+     }
+    },
+    {
+     "k": "0",
+     "l": {
+      "en": "Dividend out of capital",
+      "kn": "ಬಂಡವಾಳದಿಂದ ಲಾಭಾಂಶ",
+      "hi": "पूँजी से लाभांश"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "id": "p1-28",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "One group, one set of figures",
+    "kn": "ಒಂದು ಗುಂಪು, ಒಂದೇ ಅಂಕಿಗಳು",
+    "hi": "एक समूह, एक आँकड़े"
+   },
+   "say": {
+    "en": "A parent controls a subsidiary by owning more than half the votes or by controlling its board. In law they are two companies, but in substance they are one business. So the parent also shows the group as a single company.",
+    "kn": "ಮಾತೃ ಕಂಪನಿ ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ ಅಥವಾ ಮಂಡಳಿ ನಿಯಂತ್ರಣದ ಮೂಲಕ ಅಂಗಸಂಸ್ಥೆ ನಿಯಂತ್ರಿಸುತ್ತದೆ. ಕಾನೂನಿನಲ್ಲಿ ಎರಡು ಕಂಪನಿ, ವಾಸ್ತವದಲ್ಲಿ ಒಂದೇ ವ್ಯವಹಾರ. ಆದ್ದರಿಂದ ಮಾತೃ ಗುಂಪನ್ನು ಒಂದೇ ಕಂಪನಿಯಂತೆ ತೋರಿಸುತ್ತದೆ.",
+    "hi": "मूल कंपनी आधे से अधिक मत या मंडल पर नियंत्रण से सहायक को नियंत्रित करती है। कानून में दो कंपनियाँ, पर सार में एक व्यवसाय। इसलिए मूल समूह को एक कंपनी की तरह भी दिखाती है।"
+   },
+   "items": [
+    {
+     "en": "More than 50% votes, or",
+     "kn": "50% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ, ಅಥವಾ",
+     "hi": "50% से अधिक मत, या"
+    },
+    {
+     "en": "Control of the board",
+     "kn": "ಮಂಡಳಿ ನಿಯಂತ್ರಣ",
+     "hi": "मंडल पर नियंत्रण"
+    },
+    {
+     "en": "Group = parent + subsidiaries",
+     "kn": "ಗುಂಪು = ಮಾತೃ + ಅಂಗಸಂಸ್ಥೆ",
+     "hi": "समूह = मूल + सहायक"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "45% votes but controls the board",
+    "kn": "45% ಮತ, ಆದರೆ ಮಂಡಳಿ ನಿಯಂತ್ರಣ",
+    "hi": "45% मत पर मंडल पर नियंत्रण"
+   },
+   "say": {
+    "en": "P holds only 45 percent of S's votes, but an agreement lets P appoint most of S's directors. Is S a subsidiary? Yes. Control of the board is enough.",
+    "kn": "P ಗೆ S ನಲ್ಲಿ 45% ಮತ ಮಾತ್ರ, ಆದರೆ ಒಪ್ಪಂದದಿಂದ ಬಹುಪಾಲು ನಿರ್ದೇಶಕರ ನೇಮಕ. S ಅಂಗಸಂಸ್ಥೆಯೇ? ಹೌದು. ಮಂಡಳಿ ನಿಯಂತ್ರಣ ಸಾಕು.",
+    "hi": "P के पास S के केवल 45 प्रतिशत मत हैं, पर समझौते से P अधिकांश निदेशक नियुक्त करती है। क्या S सहायक है? हाँ। मंडल पर नियंत्रण पर्याप्त है।"
+   },
+   "left": {
+    "h": {
+     "en": "Not a subsidiary",
+     "kn": "ಅಂಗಸಂಸ್ಥೆ ಅಲ್ಲ",
+     "hi": "सहायक नहीं"
+    },
+    "p": {
+     "en": "Votes below 50%",
+     "kn": "ಮತ 50% ಕ್ಕಿಂತ ಕಡಿಮೆ",
+     "hi": "मत 50% से कम"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Subsidiary",
+     "kn": "ಅಂಗಸಂಸ್ಥೆ",
+     "hi": "सहायक"
+    },
+    "p": {
+     "en": "Board controlled by P",
+     "kn": "P ಮಂಡಳಿ ನಿಯಂತ್ರಣ",
+     "hi": "मंडल P के नियंत्रण में"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "How to consolidate",
+    "kn": "ಏಕೀಕರಿಸುವುದು ಹೇಗೆ",
+    "hi": "समेकन कैसे करें"
+   },
+   "say": {
+    "en": "Add the two companies line by line. Remove the investment against the parent's share of equity. Show outsiders' share as minority interest. Remove everything the group did with itself, in full.",
+    "kn": "ಎರಡೂ ಕಂಪನಿಗಳನ್ನು ಸಾಲು-ಸಾಲಾಗಿ ಕೂಡಿಸಿ. ಹೂಡಿಕೆಯನ್ನು ಮಾತೃ ಈಕ್ವಿಟಿ ಪಾಲಿನ ವಿರುದ್ಧ ತೆಗೆಯಿರಿ. ಹೊರಗಿನವರ ಪಾಲು ಅಲ್ಪಸಂಖ್ಯಾತ ಹಿತಾಸಕ್ತಿ. ಗುಂಪಿನೊಳಗಿನ ಎಲ್ಲ ವ್ಯವಹಾರ ಪೂರ್ಣ ತೆಗೆಯಿರಿ.",
+    "hi": "दोनों कंपनियों को पंक्ति-दर-पंक्ति जोड़ें। निवेश को मूल के इक्विटी हिस्से से हटाएँ। बाहरी हिस्सा अल्पांश हित के रूप में दिखाएँ। समूह के आपसी सब संव्यवहार पूर्णतः हटाएँ।"
+   },
+   "items": [
+    {
+     "en": "Add line by line",
+     "kn": "ಸಾಲು-ಸಾಲಾಗಿ ಕೂಡಿಸಿ",
+     "hi": "पंक्ति-दर-पंक्ति जोड़ें"
+    },
+    {
+     "en": "Investment vs share of equity",
+     "kn": "ಹೂಡಿಕೆ vs ಈಕ್ವಿಟಿ ಪಾಲು",
+     "hi": "निवेश बनाम इक्विटी हिस्सा"
+    },
+    {
+     "en": "Minority interest",
+     "kn": "ಅಲ್ಪಸಂಖ್ಯಾತ ಹಿತಾಸಕ್ತಿ",
+     "hi": "अल्पांश हित"
+    },
+    {
+     "en": "Remove intragroup items",
+     "kn": "ಗುಂಪಿನೊಳಗಿನ ಅಂಶ ತೆಗೆಯಿರಿ",
+     "hi": "अंतर-समूह मदें हटाएँ"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Hemant Ltd: goodwill",
+    "kn": "ಹೇಮಂತ್ ಲಿ.: ಸುನಾಮ",
+    "hi": "हेमंत लि.: ख्याति"
+   },
+   "say": {
+    "en": "Hemant paid 2 lakh 10 thousand for 80 percent of Power. Power had capital of 1.5 lakh and profit of 90 thousand on that day. Hemant's share is 1 lakh 92 thousand, so goodwill is 18 thousand.",
+    "kn": "ಹೇಮಂತ್ ಪವರ್ ನ 80% ಗೆ ₹2,10,000 ಕೊಟ್ಟಿತು. ಆ ದಿನ ಬಂಡವಾಳ ₹1,50,000, ಲಾಭ ₹90,000. ಹೇಮಂತ್ ಪಾಲು ₹1,92,000, ಸುನಾಮ ₹18,000.",
+    "hi": "हेमंत ने पावर के 80 प्रतिशत हेतु 2 लाख 10 हज़ार दिए। उस दिन पावर की पूँजी 1.5 लाख और लाभ 90 हज़ार था। हेमंत का हिस्सा 1 लाख 92 हज़ार, अतः ख्याति 18 हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost of shares",
+      "kn": "ಷೇರು ವೆಚ್ಚ",
+      "hi": "अंशों की लागत"
+     },
+     "v": "2,10,000"
+    },
+    {
+     "l": {
+      "en": "80% of capital",
+      "kn": "ಬಂಡವಾಳದ 80%",
+      "hi": "पूँजी का 80%"
+     },
+     "v": "(1,20,000)"
+    },
+    {
+     "l": {
+      "en": "80% of pre-acquisition profit",
+      "kn": "ಪೂರ್ವ ಲಾಭದ 80%",
+      "hi": "अधिग्रहण-पूर्व लाभ का 80%"
+     },
+     "v": "(72,000)"
+    },
+    {
+     "l": {
+      "en": "Goodwill",
+      "kn": "ಸುನಾಮ",
+      "hi": "ख्याति"
+     },
+     "v": "18,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Hemant Ltd: minority interest",
+    "kn": "ಹೇಮಂತ್ ಲಿ.: ಅಲ್ಪಸಂಖ್ಯಾತ ಹಿತಾಸಕ್ತಿ",
+    "hi": "हेमंत लि.: अल्पांश हित"
+   },
+   "say": {
+    "en": "Outsiders own 20 percent, and they share in all profits, before and after acquisition. On day one: 20 percent of 2.4 lakh is 48 thousand. At year end, after profit of 30 thousand and dividend of 22,500: 20 percent of 2,47,500 is 49,500.",
+    "kn": "ಹೊರಗಿನವರು 20%, ಸ್ವಾಧೀನದ ಮೊದಲು ಮತ್ತು ನಂತರದ ಎಲ್ಲ ಲಾಭದಲ್ಲಿ ಪಾಲು. ಮೊದಲ ದಿನ: 2.4 ಲಕ್ಷದ 20% = ₹48,000. ವರ್ಷಾಂತ್ಯ, ₹30,000 ಲಾಭ ಮತ್ತು ₹22,500 ಲಾಭಾಂಶದ ನಂತರ: 2,47,500 ರ 20% = ₹49,500.",
+    "hi": "बाहरी लोग 20 प्रतिशत के मालिक हैं और अधिग्रहण से पहले और बाद के सभी लाभों में हिस्सा पाते हैं। पहले दिन: 2.4 लाख का 20 प्रतिशत 48 हज़ार। वर्षांत, 30 हज़ार लाभ और 22,500 लाभांश के बाद: 2,47,500 का 20 प्रतिशत 49,500।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Capital + P&L on 1 Jan",
+      "kn": "1 ಜನವರಿ ಬಂಡವಾಳ + P&L",
+      "hi": "1 जनवरी पूँजी + P&L"
+     },
+     "v": "2,40,000"
+    },
+    {
+     "l": {
+      "en": "Minority 20% on 1 Jan",
+      "kn": "1 ಜನವರಿ 20%",
+      "hi": "1 जनवरी अल्पांश 20%"
+     },
+     "v": "48,000"
+    },
+    {
+     "l": {
+      "en": "Add profit, less dividend",
+      "kn": "ಲಾಭ ಸೇರಿಸಿ, ಲಾಭಾಂಶ ಕಳೆಯಿರಿ",
+      "hi": "लाभ जोड़ें, लाभांश घटाएँ"
+     },
+     "v": "+7,500"
+    },
+    {
+     "l": {
+      "en": "Minority 20% on 31 Dec",
+      "kn": "31 ಡಿಸೆಂಬರ್ 20%",
+      "hi": "31 दिसंबर अल्पांश 20%"
+     },
+     "v": "49,500",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Unrealised profit in inventory",
+    "kn": "ದಾಸ್ತಾನಿನ ಅವಾಸ್ತವಿಕ ಲಾಭ",
+    "hi": "स्टॉक में अप्राप्त लाभ"
+   },
+   "say": {
+    "en": "A sold goods to its subsidiary at a profit of 2 lakh, and a quarter of them are still unsold. For the group, that 50 thousand is not yet earned. Remove it from inventory and from consolidated profit.",
+    "kn": "A ಅಂಗಸಂಸ್ಥೆಗೆ ₹2 ಲಕ್ಷ ಲಾಭದಲ್ಲಿ ಮಾರಿತು, ಕಾಲು ಭಾಗ ಇನ್ನೂ ಮಾರಾಟವಾಗಿಲ್ಲ. ಗುಂಪಿಗೆ ಆ ₹50,000 ಇನ್ನೂ ಗಳಿಸಿಲ್ಲ. ದಾಸ್ತಾನು ಮತ್ತು ಏಕೀಕೃತ ಲಾಭದಿಂದ ತೆಗೆಯಿರಿ.",
+    "hi": "A ने अपनी सहायक को 2 लाख लाभ पर माल बेचा, और एक चौथाई अभी बिका नहीं। समूह के लिए वह 50 हज़ार अभी अर्जित नहीं। उसे स्टॉक और समेकित लाभ से हटाएँ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Profit on intragroup sale",
+      "kn": "ಗುಂಪಿನೊಳಗಿನ ಮಾರಾಟ ಲಾಭ",
+      "hi": "अंतर-समूह बिक्री पर लाभ"
+     },
+     "v": "2,00,000"
+    },
+    {
+     "l": {
+      "en": "Still in inventory: 25%",
+      "kn": "ದಾಸ್ತಾನಿನಲ್ಲಿ: 25%",
+      "hi": "स्टॉक में: 25%"
+     },
+     "v": "× 25%"
+    },
+    {
+     "l": {
+      "en": "Unrealised profit removed",
+      "kn": "ತೆಗೆದ ಅವಾಸ್ತವಿಕ ಲಾಭ",
+      "hi": "हटाया अप्राप्त लाभ"
+     },
+     "v": "50,000",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Remember the numbers",
+    "kn": "ಸಂಖ್ಯೆಗಳನ್ನು ನೆನಪಿಡಿ",
+    "hi": "संख्याएँ याद रखें"
+   },
+   "say": {
+    "en": "More than 50 percent of votes means control. Temporary control means disposal within about 12 months. Reporting dates can differ by at most 6 months.",
+    "kn": "50% ಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ ಎಂದರೆ ನಿಯಂತ್ರಣ. ತಾತ್ಕಾಲಿಕ ನಿಯಂತ್ರಣ ಎಂದರೆ ಸುಮಾರು 12 ತಿಂಗಳೊಳಗೆ ಮಾರಾಟ. ವರದಿ ದಿನಾಂಕ ಗರಿಷ್ಠ 6 ತಿಂಗಳ ಅಂತರ.",
+    "hi": "50 प्रतिशत से अधिक मत यानी नियंत्रण। अस्थायी नियंत्रण यानी लगभग 12 माह में निपटान। रिपोर्टिंग तिथियों में अधिकतम 6 माह का अंतर।"
+   },
+   "items": [
+    {
+     "k": ">50%",
+     "l": {
+      "en": "Votes for control",
+      "kn": "ನಿಯಂತ್ರಣಕ್ಕೆ ಮತ",
+      "hi": "नियंत्रण हेतु मत"
+     }
+    },
+    {
+     "k": "12 m",
+     "l": {
+      "en": "Temporary control (exclude)",
+      "kn": "ತಾತ್ಕಾಲಿಕ ನಿಯಂತ್ರಣ (ಹೊರಗಿಡಿ)",
+      "hi": "अस्थायी नियंत्रण (बाहर)"
+     }
+    },
+    {
+     "k": "6 m",
+     "l": {
+      "en": "Max reporting date gap",
+      "kn": "ಗರಿಷ್ಠ ವರದಿ ದಿನಾಂಕ ಅಂತರ",
+      "hi": "अधिकतम रिपोर्टिंग तिथि अंतर"
+     }
+    }
+   ]
+  }
+ ]
+}
