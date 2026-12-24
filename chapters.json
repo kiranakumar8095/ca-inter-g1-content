@@ -582,7 +582,7 @@
   "title": "GST in India: Introduction",
   "pages": 66,
   "week": 9,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-02",
@@ -591,7 +591,7 @@
   "title": "Supply",
   "pages": 100,
   "week": 9,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-03",

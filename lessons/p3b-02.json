@@ -1,0 +1,291 @@
+{
+ "id": "p3b-02",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Is it a supply? Three tests",
+    "kn": "ಪೂರೈಕೆಯೇ? ಮೂರು ಪರೀಕ್ಷೆ",
+    "hi": "क्या यह आपूर्ति है? तीन परीक्षण"
+   },
+   "say": {
+    "en": "Ask three questions. Is it goods or services? Is there consideration? Is it in the course of business? If all three are yes, it is a supply. Then check the exceptions.",
+    "kn": "ಮೂರು ಪ್ರಶ್ನೆ ಕೇಳಿ. ಸರಕು ಅಥವಾ ಸೇವೆಯೇ? ಪ್ರತಿಫಲವಿದೆಯೇ? ವ್ಯವಹಾರದ ಕ್ರಮದಲ್ಲಿದೆಯೇ? ಮೂರೂ ಹೌದಾದರೆ ಪೂರೈಕೆ. ನಂತರ ವಿನಾಯಿತಿ ನೋಡಿ.",
+    "hi": "तीन प्रश्न पूछें। क्या यह माल या सेवा है? क्या प्रतिफल है? क्या यह कारोबार के अनुक्रम में है? तीनों हाँ हों तो आपूर्ति है। फिर अपवाद देखें।"
+   },
+   "items": [
+    {
+     "en": "Goods or services?",
+     "kn": "ಸರಕು ಅಥವಾ ಸೇವೆ?",
+     "hi": "माल या सेवा?"
+    },
+    {
+     "en": "For consideration?",
+     "kn": "ಪ್ರತಿಫಲಕ್ಕಾಗಿ?",
+     "hi": "प्रतिफल हेतु?"
+    },
+    {
+     "en": "In course of business?",
+     "kn": "ವ್ಯವಹಾರದ ಕ್ರಮದಲ್ಲಿ?",
+     "hi": "कारोबार के अनुक्रम में?"
+    },
+    {
+     "en": "Not in Schedule III? Then supply",
+     "kn": "ಅನುಸೂಚಿ III ಅಲ್ಲವೇ? ಹಾಗಾದರೆ ಪೂರೈಕೆ",
+     "hi": "अनुसूची III में नहीं? तो आपूर्ति"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Personal car sold vs. architect from New York",
+    "kn": "ವೈಯಕ್ತಿಕ ಕಾರು ಮಾರಾಟ vs ನ್ಯೂಯಾರ್ಕ್ ವಾಸ್ತುಶಿಲ್ಪಿ",
+    "hi": "निजी कार की बिक्री बनाम न्यूयॉर्क का वास्तुकार"
+   },
+   "say": {
+    "en": "Rishabh sells his personal car: not a supply, because it is not business. Ramaiyaa pays a New York architect for his own house: supply, because import of services for consideration is supply even for personal use.",
+    "kn": "ರಿಷಭ್ ವೈಯಕ್ತಿಕ ಕಾರು ಮಾರಾಟ: ವ್ಯವಹಾರವಲ್ಲ, ಪೂರೈಕೆಯಲ್ಲ. ರಾಮಯ್ಯ ತನ್ನ ಮನೆಗೆ ನ್ಯೂಯಾರ್ಕ್ ವಾಸ್ತುಶಿಲ್ಪಿಗೆ ಹಣ: ಪ್ರತಿಫಲಕ್ಕೆ ಸೇವೆ ಆಮದು ವೈಯಕ್ತಿಕವಾದರೂ ಪೂರೈಕೆ.",
+    "hi": "ऋषभ अपनी निजी कार बेचता है: आपूर्ति नहीं, क्योंकि कारोबार नहीं। रमैया अपने घर हेतु न्यूयॉर्क के वास्तुकार को भुगतान करता है: आपूर्ति, क्योंकि प्रतिफल हेतु सेवा आयात निजी उपयोग हेतु भी आपूर्ति है।"
+   },
+   "left": {
+    "h": {
+     "en": "Personal car sale",
+     "kn": "ವೈಯಕ್ತಿಕ ಕಾರು",
+     "hi": "निजी कार बिक्री"
+    },
+    "p": {
+     "en": "Not supply",
+     "kn": "ಪೂರೈಕೆಯಲ್ಲ",
+     "hi": "आपूर्ति नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Paid import of service",
+     "kn": "ಪ್ರತಿಫಲ ಸಹಿತ ಸೇವೆ ಆಮದು",
+     "hi": "प्रतिफल सहित सेवा आयात"
+    },
+    "p": {
+     "en": "Supply, s.7(1)(b)",
+     "kn": "ಪೂರೈಕೆ, ಸೆ.7(1)(b)",
+     "hi": "आपूर्ति, धारा 7(1)(b)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Schedule I: supply even when free",
+    "kn": "ಅನುಸೂಚಿ I: ಉಚಿತವಾದರೂ ಪೂರೈಕೆ",
+    "hi": "अनुसूची I: मुफ्त हो तब भी आपूर्ति"
+   },
+   "say": {
+    "en": "Four free transactions are still supply. Business assets given away after taking credit. Supplies to related or distinct persons, except gifts to employees up to 50,000 rupees a year. Goods between principal and agent. Services from a related person abroad for business.",
+    "kn": "ನಾಲ್ಕು ಉಚಿತ ವಹಿವಾಟು ಪೂರೈಕೆ. ITC ಪಡೆದ ವ್ಯವಹಾರ ಆಸ್ತಿ ಉಚಿತ ನೀಡುವುದು. ಸಂಬಂಧಿತ/ಪ್ರತ್ಯೇಕ ವ್ಯಕ್ತಿಗಳಿಗೆ ಪೂರೈಕೆ, ಉದ್ಯೋಗಿಗೆ ವರ್ಷಕ್ಕೆ ₹50,000 ವರೆಗೆ ಹೊರತು. ಪ್ರಧಾನ-ಏಜೆಂಟ್ ಸರಕು. ವಿದೇಶದ ಸಂಬಂಧಿತರಿಂದ ವ್ಯವಹಾರಕ್ಕೆ ಸೇವೆ.",
+    "hi": "चार मुफ्त लेनदेन भी आपूर्ति हैं। जमा लेने के बाद दी गई कारोबारी आस्तियाँ। संबंधित या सुभिन्न व्यक्तियों को आपूर्ति, कर्मचारियों को वर्ष में 50,000 रुपये तक के उपहार छोड़कर। प्रधान और अभिकर्ता के बीच माल। कारोबार हेतु विदेश के संबंधित व्यक्ति से सेवाएँ।"
+   },
+   "items": [
+    {
+     "k": "1",
+     "l": {
+      "en": "Business assets with ITC",
+      "kn": "ITC ಪಡೆದ ವ್ಯವಹಾರ ಆಸ್ತಿ",
+      "hi": "ITC वाली कारोबारी आस्तियाँ"
+     }
+    },
+    {
+     "k": "2",
+     "l": {
+      "en": "Related / distinct persons (gift limit ₹50,000)",
+      "kn": "ಸಂಬಂಧಿತ / ಪ್ರತ್ಯೇಕ (₹50,000 ಮಿತಿ)",
+      "hi": "संबंधित / सुभिन्न (उपहार सीमा ₹50,000)"
+     }
+    },
+    {
+     "k": "3",
+     "l": {
+      "en": "Principal ↔ agent goods",
+      "kn": "ಪ್ರಧಾನ ↔ ಏಜೆಂಟ್ ಸರಕು",
+      "hi": "प्रधान ↔ अभिकर्ता माल"
+     }
+    },
+    {
+     "k": "4",
+     "l": {
+      "en": "Import of services from related person",
+      "kn": "ಸಂಬಂಧಿತರಿಂದ ಸೇವೆ ಆಮದು",
+      "hi": "संबंधित व्यक्ति से सेवा आयात"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Stock transfer: one registration or two?",
+    "kn": "ಸ್ಟಾಕ್ ವರ್ಗಾವಣೆ: ಒಂದು ನೋಂದಣಿಯೇ ಎರಡೇ?",
+    "hi": "स्टॉक अंतरण: एक पंजीकरण या दो?"
+   },
+   "say": {
+    "en": "Raghubir sends shirts from Lucknow to Kanpur under one UP registration: not a supply. Sending them from Lucknow to a registered Delhi showroom is a supply, because the two registrations are distinct persons.",
+    "kn": "ರಘುಬೀರ್ ಒಂದೇ UP ನೋಂದಣಿಯಡಿ ಲಖನೌನಿಂದ ಕಾನ್ಪುರಕ್ಕೆ: ಪೂರೈಕೆಯಲ್ಲ. ನೋಂದಾಯಿತ ದೆಹಲಿ ಶೋರೂಂಗೆ: ಪೂರೈಕೆ, ಎರಡು ನೋಂದಣಿಗಳು ಪ್ರತ್ಯೇಕ ವ್ಯಕ್ತಿಗಳು.",
+    "hi": "रघुबीर एक UP पंजीकरण में लखनऊ से कानपुर कमीज़ें भेजता है: आपूर्ति नहीं। लखनऊ से पंजीकृत दिल्ली शोरूम भेजना आपूर्ति है, क्योंकि दो पंजीकरण सुभिन्न व्यक्ति हैं।"
+   },
+   "left": {
+    "h": {
+     "en": "Lucknow → Kanpur, one registration",
+     "kn": "ಲಖನೌ → ಕಾನ್ಪುರ, ಒಂದು ನೋಂದಣಿ",
+     "hi": "लखनऊ → कानपुर, एक पंजीकरण"
+    },
+    "p": {
+     "en": "Not supply",
+     "kn": "ಪೂರೈಕೆಯಲ್ಲ",
+     "hi": "आपूर्ति नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Lucknow → Delhi, two registrations",
+     "kn": "ಲಖನೌ → ದೆಹಲಿ, ಎರಡು ನೋಂದಣಿ",
+     "hi": "लखनऊ → दिल्ली, दो पंजीकरण"
+    },
+    "p": {
+     "en": "Supply (distinct persons)",
+     "kn": "ಪೂರೈಕೆ (ಪ್ರತ್ಯೇಕ ವ್ಯಕ್ತಿಗಳು)",
+     "hi": "आपूर्ति (सुभिन्न व्यक्ति)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Schedule II: goods or services?",
+    "kn": "ಅನುಸೂಚಿ II: ಸರಕೋ ಸೇವೆಯೋ?",
+    "hi": "अनुसूची II: माल या सेवा?"
+   },
+   "say": {
+    "en": "If ownership passes, it is goods: a sale, or hire purchase. If only use passes, it is services: renting, job work, software, and restaurant food.",
+    "kn": "ಸ್ವಾಮ್ಯ ಹಸ್ತಾಂತರವಾದರೆ ಸರಕು: ಮಾರಾಟ, ಹೈರ್ ಪರ್ಚೇಸ್. ಬಳಕೆ ಮಾತ್ರ: ಸೇವೆ: ಬಾಡಿಗೆ, ಜಾಬ್ ವರ್ಕ್, ಸಾಫ್ಟ್‌ವೇರ್, ರೆಸ್ಟೋರೆಂಟ್ ಆಹಾರ.",
+    "hi": "स्वामित्व जाए तो माल: बिक्री, या किराया-क्रय। केवल उपयोग जाए तो सेवा: किराया, जॉब वर्क, सॉफ्टवेयर, और रेस्तराँ का भोजन।"
+   },
+   "items": [
+    {
+     "k": "Goods",
+     "l": {
+      "en": "Sale; hire purchase; transfer of title",
+      "kn": "ಮಾರಾಟ; ಹೈರ್ ಪರ್ಚೇಸ್",
+      "hi": "बिक्री; किराया-क्रय"
+     }
+    },
+    {
+     "k": "Services",
+     "l": {
+      "en": "Renting; job work; software; works contract; restaurant food",
+      "kn": "ಬಾಡಿಗೆ; ಜಾಬ್ ವರ್ಕ್; ಸಾಫ್ಟ್‌ವೇರ್; ಕಾಮಗಾರಿ; ರೆಸ್ಟೋರೆಂಟ್",
+      "hi": "किराया; जॉब वर्क; सॉफ्टवेयर; संकर्म संविदा; रेस्तराँ भोजन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Schedule III: not a supply at all",
+    "kn": "ಅನುಸೂಚಿ III: ಪೂರೈಕೆಯೇ ಅಲ್ಲ",
+    "hi": "अनुसूची III: आपूर्ति ही नहीं"
+   },
+   "say": {
+    "en": "Services of an employee to the employer, courts, MPs and MLAs, funeral services, sale of land and finished buildings, and most actionable claims are outside GST.",
+    "kn": "ಉದ್ಯೋಗಿ ಉದ್ಯೋಗದಾತನಿಗೆ ಸೇವೆ, ನ್ಯಾಯಾಲಯ, ಸಂಸದ-ಶಾಸಕರು, ಅಂತ್ಯಕ್ರಿಯೆ, ಭೂಮಿ ಮತ್ತು ಪೂರ್ಣ ಕಟ್ಟಡ ಮಾರಾಟ, ಹೆಚ್ಚಿನ ಕ್ರಿಯಾಯೋಗ್ಯ ಹಕ್ಕುಗಳು GST ಹೊರಗೆ.",
+    "hi": "कर्मचारी की नियोक्ता को सेवा, न्यायालय, सांसद और विधायक, अंत्येष्टि सेवाएँ, भूमि और पूर्ण भवन की बिक्री, और अधिकांश अनुयोज्य दावे GST से बाहर हैं।"
+   },
+   "items": [
+    {
+     "k": "Employee",
+     "l": {
+      "en": "Services to employer",
+      "kn": "ಉದ್ಯೋಗದಾತನಿಗೆ ಸೇವೆ",
+      "hi": "नियोक्ता को सेवा"
+     }
+    },
+    {
+     "k": "Court",
+     "l": {
+      "en": "Court or tribunal",
+      "kn": "ನ್ಯಾಯಾಲಯ/ನ್ಯಾಯಮಂಡಳಿ",
+      "hi": "न्यायालय या अधिकरण"
+     }
+    },
+    {
+     "k": "Funeral",
+     "l": {
+      "en": "Funeral, burial, crematorium",
+      "kn": "ಅಂತ್ಯಕ್ರಿಯೆ, ಸಮಾಧಿ, ಸ್ಮಶಾನ",
+      "hi": "अंत्येष्टि, दफ़न, श्मशान"
+     }
+    },
+    {
+     "k": "Land",
+     "l": {
+      "en": "Sale of land and finished building",
+      "kn": "ಭೂಮಿ ಮತ್ತು ಪೂರ್ಣ ಕಟ್ಟಡ ಮಾರಾಟ",
+      "hi": "भूमि और पूर्ण भवन की बिक्री"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Composite or mixed?",
+    "kn": "ಸಂಯೋಜಿತ ಅಥವಾ ಮಿಶ್ರ?",
+    "hi": "संयुक्त या मिश्रित?"
+   },
+   "say": {
+    "en": "A laptop with its bag is naturally bundled, so the whole 55,000 rupees is taxed at the laptop's 18 percent. A gift pack of chocolates, juice and balloons is not naturally bundled, so the whole pack takes the highest rate.",
+    "kn": "ಲ್ಯಾಪ್‌ಟಾಪ್ ಮತ್ತು ಬ್ಯಾಗ್ ಸ್ವಾಭಾವಿಕ ಜೋಡಣೆ, ₹55,000 ಕ್ಕೆ ಲ್ಯಾಪ್‌ಟಾಪ್ ದರ 18%. ಚಾಕೊಲೇಟ್, ಜ್ಯೂಸ್, ಬಲೂನ್ ಗಿಫ್ಟ್ ಪ್ಯಾಕ್ ಸ್ವಾಭಾವಿಕವಲ್ಲ, ಅತಿ ಹೆಚ್ಚಿನ ದರ.",
+    "hi": "बैग के साथ लैपटॉप स्वाभाविक रूप से बंडल है, अतः पूरे 55,000 रुपये पर लैपटॉप की 18 प्रतिशत दर। चॉकलेट, जूस और गुब्बारों का गिफ्ट पैक स्वाभाविक बंडल नहीं, अतः पूरे पैक पर उच्चतम दर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Laptop ₹52,000 (18%) + bag ₹3,000 (28%)",
+      "kn": "ಲ್ಯಾಪ್‌ಟಾಪ್ + ಬ್ಯಾಗ್",
+      "hi": "लैपटॉप ₹52,000 (18%) + बैग ₹3,000 (28%)"
+     },
+     "v": "₹55,000"
+    },
+    {
+     "l": {
+      "en": "Bag at 28% separately?",
+      "kn": "ಬ್ಯಾಗ್‌ಗೆ ಪ್ರತ್ಯೇಕ 28%?",
+      "hi": "बैग पर अलग 28%?"
+     },
+     "v": "✗",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Composite: laptop rate on all",
+      "kn": "ಸಂಯೋಜಿತ: ಎಲ್ಲಕ್ಕೂ ಲ್ಯಾಪ್‌ಟಾಪ್ ದರ",
+      "hi": "संयुक्त: सब पर लैपटॉप की दर"
+     },
+     "v": "18%",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Mixed gift pack: highest rate",
+      "kn": "ಮಿಶ್ರ ಗಿಫ್ಟ್ ಪ್ಯಾಕ್: ಅತಿ ಹೆಚ್ಚು ದರ",
+      "hi": "मिश्रित गिफ्ट पैक: उच्चतम दर"
+     },
+     "v": "Highest",
+     "good": true
+    }
+   ]
+  }
+ ]
+}

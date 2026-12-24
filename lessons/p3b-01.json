@@ -1,0 +1,302 @@
+{
+ "id": "p3b-01",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "The road to GST",
+    "kn": "GST ಯತ್ತ ಪಯಣ",
+    "hi": "GST तक का सफ़र"
+   },
+   "say": {
+    "en": "The idea came in 2000. The Constitution Amendment Bill passed Parliament in 2016 and got the President's assent on 8 September 2016 as the 101st Amendment Act. The GST laws got assent in April 2017, and GST began on 1 July 2017.",
+    "kn": "ಕಲ್ಪನೆ 2000 ರಲ್ಲಿ. ಸಂವಿಧಾನ ತಿದ್ದುಪಡಿ ಮಸೂದೆ 2016 ರಲ್ಲಿ ಸಂಸತ್ತಿನಲ್ಲಿ ಅಂಗೀಕಾರ, 8 ಸೆಪ್ಟೆಂಬರ್ 2016 ರಂದು ರಾಷ್ಟ್ರಪತಿ ಒಪ್ಪಿಗೆ, 101ನೇ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ. GST ಕಾನೂನುಗಳಿಗೆ ಏಪ್ರಿಲ್ 2017 ರಲ್ಲಿ ಒಪ್ಪಿಗೆ, GST 1 ಜುಲೈ 2017 ರಿಂದ.",
+    "hi": "विचार 2000 में आया। संविधान संशोधन विधेयक 2016 में संसद से पारित हुआ और 8 सितंबर 2016 को राष्ट्रपति की स्वीकृति से 101वाँ संशोधन अधिनियम बना। GST विधियों को अप्रैल 2017 में स्वीकृति मिली और GST 1 जुलाई 2017 से शुरू हुआ।"
+   },
+   "items": [
+    {
+     "y": "2000",
+     "l": {
+      "en": "Idea of GST",
+      "kn": "GST ಕಲ್ಪನೆ",
+      "hi": "GST का विचार"
+     }
+    },
+    {
+     "y": "2014",
+     "l": {
+      "en": "122nd Amendment Bill",
+      "kn": "122ನೇ ತಿದ್ದುಪಡಿ ಮಸೂದೆ",
+      "hi": "122वाँ संशोधन विधेयक"
+     }
+    },
+    {
+     "y": "8 Sep 2016",
+     "l": {
+      "en": "101st Amendment Act",
+      "kn": "101ನೇ ತಿದ್ದುಪಡಿ ಕಾಯ್ದೆ",
+      "hi": "101वाँ संशोधन अधिनियम"
+     }
+    },
+    {
+     "y": "12 Apr 2017",
+     "l": {
+      "en": "CGST, IGST, UTGST Acts",
+      "kn": "CGST, IGST, UTGST ಕಾಯ್ದೆಗಳು",
+      "hi": "CGST, IGST, UTGST अधिनियम"
+     }
+    },
+    {
+     "y": "1 Jul 2017",
+     "l": {
+      "en": "GST starts",
+      "kn": "GST ಆರಂಭ",
+      "hi": "GST शुरू"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Old system: tax on tax",
+    "kn": "ಹಳೆಯ ವ್ಯವಸ್ಥೆ: ತೆರಿಗೆಯ ಮೇಲೆ ತೆರಿಗೆ",
+    "hi": "पुरानी व्यवस्था: कर पर कर"
+   },
+   "say": {
+    "en": "A product costs 1,000 rupees. Excise at 12.5 percent makes it 1,125. Then VAT is charged on 1,125, not on 1,000. That is tax on tax, called cascading. GST removes it.",
+    "kn": "ವಸ್ತುವಿನ ಬೆಲೆ ₹1,000. 12.5% ಅಬಕಾರಿ ಸೇರಿ ₹1,125. ನಂತರ VAT ₹1,000 ಮೇಲಲ್ಲ, ₹1,125 ಮೇಲೆ. ಇದು ತೆರಿಗೆಯ ಮೇಲೆ ತೆರಿಗೆ, ಕ್ಯಾಸ್ಕೇಡಿಂಗ್. GST ಇದನ್ನು ತೆಗೆಯಿತು.",
+    "hi": "वस्तु का मूल्य 1,000 रुपये। 12.5 प्रतिशत उत्पाद शुल्क से 1,125। फिर VAT 1,000 पर नहीं, 1,125 पर लगता है। यह कर पर कर है, कैस्केडिंग। GST इसे हटाता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Price",
+      "kn": "ಬೆಲೆ",
+      "hi": "मूल्य"
+     },
+     "v": "₹1,000"
+    },
+    {
+     "l": {
+      "en": "Excise 12.5%",
+      "kn": "ಅಬಕಾರಿ 12.5%",
+      "hi": "उत्पाद शुल्क 12.5%"
+     },
+     "v": "₹125"
+    },
+    {
+     "l": {
+      "en": "VAT 14.30% on ₹1,125",
+      "kn": "₹1,125 ಮೇಲೆ VAT",
+      "hi": "₹1,125 पर VAT"
+     },
+     "v": "₹160.88",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Invoice",
+      "kn": "ಬಿಲ್",
+      "hi": "बीजक"
+     },
+     "v": "₹1,285.88"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Only value added is taxed",
+    "kn": "ಸೇರಿಸಿದ ಮೌಲ್ಯಕ್ಕೆ ಮಾತ್ರ ತೆರಿಗೆ",
+    "hi": "केवल जोड़े मूल्य पर कर"
+   },
+   "say": {
+    "en": "The manufacturer pays 18,000. The distributor adds 11,200 and pays only 2,016 after credit. The retailer adds 24,640 and pays 4,435. The consumer bears the total, 24,451 rupees.",
+    "kn": "ತಯಾರಕ ₹18,000. ವಿತರಕ ₹11,200 ಸೇರಿಸಿ ಜಮೆ ನಂತರ ₹2,016 ಮಾತ್ರ. ಚಿಲ್ಲರೆ ₹24,640 ಸೇರಿಸಿ ₹4,435. ಗ್ರಾಹಕ ಒಟ್ಟು ₹24,451 ಹೊರುತ್ತಾನೆ.",
+    "hi": "निर्माता 18,000 देता है। वितरक 11,200 जोड़ता है और जमा के बाद केवल 2,016 देता है। खुदरा 24,640 जोड़कर 4,435 देता है। उपभोक्ता कुल 24,451 रुपये वहन करता है।"
+   },
+   "items": [
+    {
+     "en": "Manufacturer pays ₹18,000",
+     "kn": "ತಯಾರಕ ₹18,000",
+     "hi": "निर्माता ₹18,000"
+    },
+    {
+     "en": "Distributor pays ₹2,016",
+     "kn": "ವಿತರಕ ₹2,016",
+     "hi": "वितरक ₹2,016"
+    },
+    {
+     "en": "Retailer pays ₹4,435",
+     "kn": "ಚಿಲ್ಲರೆ ₹4,435",
+     "hi": "खुदरा ₹4,435"
+    },
+    {
+     "en": "Consumer bears ₹24,451",
+     "kn": "ಗ್ರಾಹಕ ₹24,451",
+     "hi": "उपभोक्ता ₹24,451"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Bengaluru to Bengaluru, or Bengaluru to Chennai?",
+    "kn": "ಬೆಂಗಳೂರು-ಬೆಂಗಳೂರು ಅಥವಾ ಬೆಂಗಳೂರು-ಚೆನ್ನೈ?",
+    "hi": "बेंगलुरु से बेंगलुरु, या बेंगलुरु से चेन्नई?"
+   },
+   "say": {
+    "en": "A sale inside Karnataka is intra-State: CGST plus SGST. A sale from Karnataka to Tamil Nadu is inter-State: only IGST, collected by the Centre.",
+    "kn": "ಕರ್ನಾಟಕದೊಳಗಿನ ಮಾರಾಟ ರಾಜ್ಯಾಂತರ್ಗತ: CGST + SGST. ಕರ್ನಾಟಕದಿಂದ ತಮಿಳುನಾಡಿಗೆ ಅಂತರರಾಜ್ಯ: IGST ಮಾತ್ರ, ಕೇಂದ್ರ ಸಂಗ್ರಹಿಸುತ್ತದೆ.",
+    "hi": "कर्नाटक के भीतर बिक्री राज्यांतरिक है: CGST और SGST। कर्नाटक से तमिलनाडु बिक्री अंतर-राज्यीय है: केवल IGST, केंद्र वसूलता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Intra-State",
+     "kn": "ರಾಜ್ಯಾಂತರ್ಗತ",
+     "hi": "राज्यांतरिक"
+    },
+    "p": {
+     "en": "CGST + SGST",
+     "kn": "CGST + SGST",
+     "hi": "CGST + SGST"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Inter-State",
+     "kn": "ಅಂತರರಾಜ್ಯ",
+     "hi": "अंतर-राज्यीय"
+    },
+    "p": {
+     "en": "IGST by the Centre",
+     "kn": "ಕೇಂದ್ರದ IGST",
+     "hi": "केंद्र द्वारा IGST"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Order of using credit",
+    "kn": "ಜಮೆ ಬಳಕೆಯ ಕ್ರಮ",
+    "hi": "जमा उपयोग का क्रम"
+   },
+   "say": {
+    "en": "Use IGST credit first, against IGST, then against CGST and SGST. CGST credit goes to CGST then IGST. SGST credit goes to SGST then IGST. CGST and SGST never cross.",
+    "kn": "ಮೊದಲು IGST ಜಮೆ IGST ಗೆ, ನಂತರ CGST, SGST ಗೆ. CGST ಜಮೆ CGST ನಂತರ IGST. SGST ಜಮೆ SGST ನಂತರ IGST. CGST, SGST ಎಂದೂ ಅಡ್ಡ ಬಳಕೆಯಿಲ್ಲ.",
+    "hi": "पहले IGST जमा, IGST पर, फिर CGST और SGST पर। CGST जमा CGST फिर IGST पर। SGST जमा SGST फिर IGST पर। CGST और SGST कभी नहीं मिलते।"
+   },
+   "items": [
+    {
+     "en": "IGST credit → IGST, then CGST/SGST",
+     "kn": "IGST ಜಮೆ → IGST, ನಂತರ CGST/SGST",
+     "hi": "IGST जमा → IGST, फिर CGST/SGST"
+    },
+    {
+     "en": "CGST credit → CGST, then IGST",
+     "kn": "CGST ಜಮೆ → CGST, ನಂತರ IGST",
+     "hi": "CGST जमा → CGST, फिर IGST"
+    },
+    {
+     "en": "SGST credit → SGST, then IGST",
+     "kn": "SGST ಜಮೆ → SGST, ನಂತರ IGST",
+     "hi": "SGST जमा → SGST, फिर IGST"
+    },
+    {
+     "en": "CGST ↔ SGST: never",
+     "kn": "CGST ↔ SGST: ಎಂದೂ ಇಲ್ಲ",
+     "hi": "CGST ↔ SGST: कभी नहीं"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "What tax applies?",
+    "kn": "ಯಾವ ತೆರಿಗೆ?",
+    "hi": "कौन-सा कर लगता है?"
+   },
+   "say": {
+    "en": "Alcohol is outside GST: State excise and VAT. Petrol and diesel: excise and VAT until GST is notified. Tobacco: GST plus central excise. Opium: GST plus State excise.",
+    "kn": "ಮದ್ಯ GST ಹೊರಗೆ: ರಾಜ್ಯ ಅಬಕಾರಿ, VAT. ಪೆಟ್ರೋಲ್, ಡೀಸೆಲ್: GST ಅಧಿಸೂಚನೆವರೆಗೆ ಅಬಕಾರಿ, VAT. ತಂಬಾಕು: GST + ಕೇಂದ್ರ ಅಬಕಾರಿ. ಅಫೀಮು: GST + ರಾಜ್ಯ ಅಬಕಾರಿ.",
+    "hi": "शराब GST से बाहर: राज्य उत्पाद शुल्क और VAT। पेट्रोल-डीज़ल: GST अधिसूचना तक उत्पाद शुल्क और VAT। तंबाकू: GST और केंद्रीय उत्पाद शुल्क। अफीम: GST और राज्य उत्पाद शुल्क।"
+   },
+   "items": [
+    {
+     "k": "Alcohol",
+     "l": {
+      "en": "State excise + VAT/CST",
+      "kn": "ರಾಜ್ಯ ಅಬಕಾರಿ + VAT/CST",
+      "hi": "राज्य उत्पाद शुल्क + VAT/CST"
+     }
+    },
+    {
+     "k": "Petrol",
+     "l": {
+      "en": "Central excise + VAT/CST",
+      "kn": "ಕೇಂದ್ರ ಅಬಕಾರಿ + VAT/CST",
+      "hi": "केंद्रीय उत्पाद शुल्क + VAT/CST"
+     }
+    },
+    {
+     "k": "Tobacco",
+     "l": {
+      "en": "GST + central excise",
+      "kn": "GST + ಕೇಂದ್ರ ಅಬಕಾರಿ",
+      "hi": "GST + केंद्रीय उत्पाद शुल्क"
+     }
+    },
+    {
+     "k": "Opium",
+     "l": {
+      "en": "GST + State excise",
+      "kn": "GST + ರಾಜ್ಯ ಅಬಕಾರಿ",
+      "hi": "GST + राज्य उत्पाद शुल्क"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three key Articles",
+    "kn": "ಮೂರು ಮುಖ್ಯ ಅನುಚ್ಛೇದಗಳು",
+    "hi": "तीन मुख्य अनुच्छेद"
+   },
+   "say": {
+    "en": "Article 246A gives the power to make GST laws. Article 269A covers IGST on inter-State supply and imports. Article 279A creates the GST Council, chaired by the Union Finance Minister.",
+    "kn": "ಅನು. 246A GST ಕಾನೂನು ಅಧಿಕಾರ. ಅನು. 269A ಅಂತರರಾಜ್ಯ ಮತ್ತು ಆಮದಿಗೆ IGST. ಅನು. 279A GST ಮಂಡಳಿ, ಕೇಂದ್ರ ಹಣಕಾಸು ಸಚಿವ ಅಧ್ಯಕ್ಷ.",
+    "hi": "अनुच्छेद 246A GST विधि बनाने की शक्ति देता है। अनुच्छेद 269A अंतर-राज्यीय आपूर्ति और आयात पर IGST। अनुच्छेद 279A GST परिषद बनाता है, अध्यक्ष केंद्रीय वित्त मंत्री।"
+   },
+   "items": [
+    {
+     "k": "246A",
+     "l": {
+      "en": "Power to make GST laws",
+      "kn": "GST ಕಾನೂನು ಅಧಿಕಾರ",
+      "hi": "GST विधि बनाने की शक्ति"
+     }
+    },
+    {
+     "k": "269A",
+     "l": {
+      "en": "IGST on inter-State supply",
+      "kn": "ಅಂತರರಾಜ್ಯ ಪೂರೈಕೆಗೆ IGST",
+      "hi": "अंतर-राज्यीय आपूर्ति पर IGST"
+     }
+    },
+    {
+     "k": "279A",
+     "l": {
+      "en": "GST Council",
+      "kn": "GST ಮಂಡಳಿ",
+      "hi": "GST परिषद"
+     }
+    }
+   ]
+  }
+ ]
+}
