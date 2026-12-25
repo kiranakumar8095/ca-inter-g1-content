@@ -1,0 +1,316 @@
+{
+ "id": "p2-09",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Books of account: four rules",
+    "kn": "ಲೆಕ್ಕ ಪುಸ್ತಕ: ನಾಲ್ಕು ನಿಯಮ",
+    "hi": "लेखा पुस्तकें: चार नियम"
+   },
+   "say": {
+    "en": "Every company keeps books on accrual basis and double entry, at the registered office or another place decided by the Board with notice to the Registrar in seven days. Electronic books need a daily backup on servers in India, and books are kept for eight years.",
+    "kn": "ಪ್ರತಿ ಕಂಪನಿ ಸಂಚಯ ಮತ್ತು ದ್ವಿ-ನಮೂದು ಪುಸ್ತಕ ಇಡಬೇಕು, ನೋಂದಾಯಿತ ಕಚೇರಿಯಲ್ಲಿ ಅಥವಾ ಮಂಡಳಿ ನಿರ್ಧರಿಸಿದ ಸ್ಥಳದಲ್ಲಿ, 7 ದಿನದಲ್ಲಿ ಸೂಚನೆ. ಇಲೆಕ್ಟ್ರಾನಿಕ್ ಪುಸ್ತಕಕ್ಕೆ ಭಾರತದ ಸರ್ವರ್‌ನಲ್ಲಿ ಪ್ರತಿದಿನ ಬ್ಯಾಕಪ್, 8 ವರ್ಷ ಸಂರಕ್ಷಣೆ.",
+    "hi": "हर कंपनी उपार्जन आधार और दोहरी प्रविष्टि पर पुस्तकें रखती है, पंजीकृत कार्यालय में या बोर्ड द्वारा तय अन्य स्थान पर, सात दिन में रजिस्ट्रार को सूचना के साथ। इलेक्ट्रॉनिक पुस्तकों का भारत के सर्वर पर दैनिक बैकअप, और पुस्तकें आठ वर्ष रखी जाती हैं।"
+   },
+   "items": [
+    {
+     "k": "Basis",
+     "l": {
+      "en": "Accrual + double entry",
+      "kn": "ಸಂಚಯ + ದ್ವಿ-ನಮೂದು",
+      "hi": "उपार्जन + दोहरी प्रविष्टि"
+     }
+    },
+    {
+     "k": "Place",
+     "l": {
+      "en": "Other place: tell ROC in 7 days",
+      "kn": "ಇತರ ಸ್ಥಳ: 7 ದಿನದಲ್ಲಿ ಸೂಚನೆ",
+      "hi": "अन्य स्थान: 7 दिन में ROC को सूचना"
+     }
+    },
+    {
+     "k": "Backup",
+     "l": {
+      "en": "Daily, servers in India",
+      "kn": "ಪ್ರತಿದಿನ, ಭಾರತದ ಸರ್ವರ್",
+      "hi": "दैनिक, भारत में सर्वर"
+     }
+    },
+    {
+     "k": "Keep",
+     "l": {
+      "en": "8 years",
+      "kn": "8 ವರ್ಷ",
+      "hi": "8 वर्ष"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Reopening vs revision",
+    "kn": "ಮರುತೆರೆ vs ಪರಿಷ್ಕರಣೆ",
+    "hi": "पुनः खोलना बनाम संशोधन"
+   },
+   "say": {
+    "en": "Reopening under section 130 is forced by an order of a court or tribunal, for up to eight past years. Revision under section 131 is voluntary: the directors ask the Tribunal, for any of three past years, once a year.",
+    "kn": "ಸೆ.130 ಮರುತೆರೆ ನ್ಯಾಯಾಲಯ ಆದೇಶದಿಂದ, 8 ವರ್ಷದವರೆಗೆ. ಸೆ.131 ಪರಿಷ್ಕರಣೆ ಸ್ವಯಂ: ನಿರ್ದೇಶಕರು ನ್ಯಾಯಮಂಡಳಿಗೆ, 3 ವರ್ಷ, ವರ್ಷಕ್ಕೊಮ್ಮೆ.",
+    "hi": "धारा 130 में पुनः खोलना न्यायालय या अधिकरण के आदेश से, पिछले आठ वर्षों तक। धारा 131 में संशोधन स्वैच्छिक है: निदेशक अधिकरण से माँगते हैं, पिछले तीन में से किसी वर्ष का, वर्ष में एक बार।"
+   },
+   "left": {
+    "h": {
+     "en": "s.130 Reopening",
+     "kn": "ಸೆ.130 ಮರುತೆರೆ",
+     "hi": "धारा 130 पुनः खोलना"
+    },
+    "p": {
+     "en": "Court order; 8 years",
+     "kn": "ಆದೇಶ; 8 ವರ್ಷ",
+     "hi": "न्यायालय आदेश; 8 वर्ष"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "s.131 Revision",
+     "kn": "ಸೆ.131 ಪರಿಷ್ಕರಣೆ",
+     "hi": "धारा 131 संशोधन"
+    },
+    "p": {
+     "en": "Voluntary; 3 years; once a year",
+     "kn": "ಸ್ವಯಂ; 3 ವರ್ಷ",
+     "hi": "स्वैच्छिक; 3 वर्ष; वर्ष में एक बार"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "From books to the Registrar",
+    "kn": "ಪುಸ್ತಕದಿಂದ ನೋಂದಣಾಧಿಕಾರಿಗೆ",
+    "hi": "पुस्तकों से रजिस्ट्रार तक"
+   },
+   "say": {
+    "en": "The Board approves and the right people sign. The auditor reports. Members get copies twenty-one days before the AGM. The AGM adopts the accounts, and they are filed with the Registrar within thirty days.",
+    "kn": "ಮಂಡಳಿ ಅನುಮೋದನೆ, ಸಹಿ. ಲೆಕ್ಕಪರಿಶೋಧಕ ವರದಿ. AGM ಗೆ 21 ದಿನ ಮುನ್ನ ಸದಸ್ಯರಿಗೆ. AGM ಅಂಗೀಕಾರ, 30 ದಿನದಲ್ಲಿ ಸಲ್ಲಿಕೆ.",
+    "hi": "बोर्ड अनुमोदित करता है और सही लोग हस्ताक्षर करते हैं। लेखापरीक्षक रिपोर्ट देता है। सदस्यों को AGM से इक्कीस दिन पहले प्रतियाँ। AGM लेखे अंगीकृत करती है, और तीस दिन में रजिस्ट्रार के पास दाखिल।"
+   },
+   "items": [
+    {
+     "en": "Board approves and signs (s.134)",
+     "kn": "ಮಂಡಳಿ ಅನುಮೋದನೆ (ಸೆ.134)",
+     "hi": "बोर्ड अनुमोदन और हस्ताक्षर (धारा 134)"
+    },
+    {
+     "en": "Auditor's report",
+     "kn": "ಲೆಕ್ಕಪರಿಶೋಧಕ ವರದಿ",
+     "hi": "लेखापरीक्षक रिपोर्ट"
+    },
+    {
+     "en": "Copies to members, 21 days (s.136)",
+     "kn": "ಸದಸ್ಯರಿಗೆ 21 ದಿನ (ಸೆ.136)",
+     "hi": "सदस्यों को प्रतियाँ, 21 दिन (धारा 136)"
+    },
+    {
+     "en": "AGM adopts",
+     "kn": "AGM ಅಂಗೀಕಾರ",
+     "hi": "AGM अंगीकरण"
+    },
+    {
+     "en": "File with ROC in 30 days (s.137)",
+     "kn": "30 ದಿನದಲ್ಲಿ ಸಲ್ಲಿಕೆ (ಸೆ.137)",
+     "hi": "30 दिन में ROC में दाखिल (धारा 137)"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "CSR for a young company",
+    "kn": "ಹೊಸ ಕಂಪನಿಯ CSR",
+    "hi": "नई कंपनी का CSR"
+   },
+   "say": {
+    "en": "Modern Furniture was formed in August 2023, so it has only two past years. Average them: twenty plus thirty-eight, divided by two, is twenty-nine crore. Two percent is fifty-eight lakh.",
+    "kn": "ಮಾಡರ್ನ್ ಫರ್ನಿಚರ್ ಆಗಸ್ಟ್ 2023ರಲ್ಲಿ ರಚನೆ, 2 ವರ್ಷ ಮಾತ್ರ. ಸರಾಸರಿ (20 + 38)/2 = ₹29 ಕೋಟಿ. 2% = ₹58 ಲಕ್ಷ.",
+    "hi": "मॉडर्न फर्नीचर अगस्त 2023 में बनी, अतः केवल दो पिछले वर्ष। औसत: बीस जमा अड़तीस, भाग दो, उनतीस करोड़। दो प्रतिशत, अट्ठावन लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "2023-24 net profit",
+      "kn": "2023-24 ಲಾಭ",
+      "hi": "2023-24 शुद्ध लाभ"
+     },
+     "v": "₹20 cr"
+    },
+    {
+     "l": {
+      "en": "2024-25 net profit",
+      "kn": "2024-25 ಲಾಭ",
+      "hi": "2024-25 शुद्ध लाभ"
+     },
+     "v": "₹38 cr"
+    },
+    {
+     "l": {
+      "en": "Average",
+      "kn": "ಸರಾಸರಿ",
+      "hi": "औसत"
+     },
+     "v": "₹29 cr"
+    },
+    {
+     "l": {
+      "en": "CSR at 2%",
+      "kn": "2% CSR",
+      "hi": "2% पर CSR"
+     },
+     "v": "₹58 lakh",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Does this count as CSR?",
+    "kn": "ಇದು CSR ಆಗುತ್ತದೆಯೇ?",
+    "hi": "क्या यह CSR गिना जाएगा?"
+   },
+   "say": {
+    "en": "Money spent only on your own employees, on a political party, or on marketing does not count. Training sportspersons who represent India counts, even when the training is abroad.",
+    "kn": "ಸ್ವಂತ ಉದ್ಯೋಗಿಗಳಿಗೆ, ರಾಜಕೀಯ ಪಕ್ಷಕ್ಕೆ, ಮಾರುಕಟ್ಟೆಗೆ ಖರ್ಚು CSR ಅಲ್ಲ. ಭಾರತ ಪ್ರತಿನಿಧಿಸುವ ಕ್ರೀಡಾಪಟು ತರಬೇತಿ ವಿದೇಶದಲ್ಲಾದರೂ CSR.",
+    "hi": "केवल अपने कर्मचारियों, राजनीतिक दल या विपणन पर खर्च गिना नहीं जाता। भारत का प्रतिनिधित्व करने वाले खिलाड़ियों का प्रशिक्षण गिना जाता है, विदेश में हो तब भी।"
+   },
+   "left": {
+    "h": {
+     "en": "Employees only / political / marketing",
+     "kn": "ಉದ್ಯೋಗಿ / ರಾಜಕೀಯ / ಮಾರುಕಟ್ಟೆ",
+     "hi": "केवल कर्मचारी / राजनीतिक / विपणन"
+    },
+    "p": {
+     "en": "Not CSR",
+     "kn": "CSR ಅಲ್ಲ",
+     "hi": "CSR नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Training India's sportspersons",
+     "kn": "ಭಾರತದ ಕ್ರೀಡಾಪಟು ತರಬೇತಿ",
+     "hi": "भारत के खिलाड़ियों का प्रशिक्षण"
+    },
+    "p": {
+     "en": "CSR",
+     "kn": "CSR",
+     "hi": "CSR"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Unspent CSR on an ongoing project",
+    "kn": "ಚಾಲ್ತಿ ಯೋಜನೆಯ ಉಳಿಕೆ CSR",
+    "hi": "चालू परियोजना पर अव्ययित CSR"
+   },
+   "say": {
+    "en": "At year end, the unspent amount goes to a special Unspent CSR Account within thirty days. The company has three years to spend it. Anything still left goes to a Schedule seven fund within thirty days after that.",
+    "kn": "ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ಉಳಿಕೆ 30 ದಿನದಲ್ಲಿ Unspent CSR ಖಾತೆಗೆ. 3 ವರ್ಷದಲ್ಲಿ ಖರ್ಚು. ಉಳಿದದ್ದು ನಂತರ 30 ದಿನದಲ್ಲಿ ಅನುಸೂಚಿ VII ನಿಧಿಗೆ.",
+    "hi": "वर्षांत पर अव्ययित राशि तीस दिन में विशेष अव्ययित CSR खाते में जाती है। कंपनी के पास खर्च हेतु तीन वर्ष हैं। फिर भी बचा हिस्सा उसके बाद तीस दिन में अनुसूची सात निधि में।"
+   },
+   "items": [
+    {
+     "y": "Year end",
+     "l": {
+      "en": "Amount unspent",
+      "kn": "ಉಳಿಕೆ ಮೊತ್ತ",
+      "hi": "अव्ययित राशि"
+     }
+    },
+    {
+     "y": "+30 days",
+     "l": {
+      "en": "Unspent CSR Account",
+      "kn": "Unspent CSR ಖಾತೆ",
+      "hi": "अव्ययित CSR खाता"
+     }
+    },
+    {
+     "y": "3 years",
+     "l": {
+      "en": "Spend on the project",
+      "kn": "ಯೋಜನೆಗೆ ಖರ್ಚು",
+      "hi": "परियोजना पर खर्च"
+     }
+    },
+    {
+     "y": "+30 days",
+     "l": {
+      "en": "Balance to Schedule VII fund",
+      "kn": "ಉಳಿದದ್ದು ನಿಧಿಗೆ",
+      "hi": "शेष अनुसूची VII निधि में"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Internal audit: test at any time",
+    "kn": "ಆಂತರಿಕ ಲೆಕ್ಕಪರಿಶೋಧನೆ: ಯಾವುದೇ ಸಮಯ",
+    "hi": "आंतरिक लेखापरीक्षा: किसी भी समय परीक्षण"
+   },
+   "say": {
+    "en": "SDF Limited is below every limit at year end, but its bank loan touched one hundred point five nine crore in September. Loans are tested at any time in the year, so an internal auditor is compulsory.",
+    "kn": "SDF ಲಿ. ವರ್ಷಾಂತ್ಯದಲ್ಲಿ ಮಿತಿಗಿಂತ ಕೆಳಗೆ, ಆದರೆ ಸೆಪ್ಟೆಂಬರ್‌ನಲ್ಲಿ ಸಾಲ ₹100.59 ಕೋಟಿ. ಯಾವುದೇ ಸಮಯ ಪರೀಕ್ಷೆ, ಆದ್ದರಿಂದ ಆಂತರಿಕ ಲೆಕ್ಕಪರಿಶೋಧಕ ಕಡ್ಡಾಯ.",
+    "hi": "SDF लि. वर्षांत पर हर सीमा से नीचे है, पर सितंबर में उसका बैंक ऋण सौ दशमलव पाँच नौ करोड़ पहुँचा। ऋण वर्ष में किसी भी समय परखे जाते हैं, अतः आंतरिक लेखापरीक्षक अनिवार्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Paid-up capital (limit ₹50 cr)",
+      "kn": "ಬಂಡವಾಳ (₹50 ಕೋಟಿ)",
+      "hi": "प्रदत्त पूँजी (सीमा ₹50 करोड़)"
+     },
+     "v": "₹48 cr"
+    },
+    {
+     "l": {
+      "en": "Turnover (limit ₹200 cr)",
+      "kn": "ವಹಿವಾಟು (₹200 ಕೋಟಿ)",
+      "hi": "टर्नओवर (सीमा ₹200 करोड़)"
+     },
+     "v": "₹195 cr"
+    },
+    {
+     "l": {
+      "en": "Loan on 30-9-2025 (limit > ₹100 cr)",
+      "kn": "30-9-2025 ಸಾಲ (> ₹100 ಕೋಟಿ)",
+      "hi": "30-9-2025 को ऋण (सीमा > ₹100 करोड़)"
+     },
+     "v": "₹100.59 cr",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Internal auditor needed?",
+      "kn": "ಆಂತರಿಕ ಲೆಕ್ಕಪರಿಶೋಧಕ ಬೇಕೇ?",
+      "hi": "आंतरिक लेखापरीक्षक आवश्यक?"
+     },
+     "v": {
+      "en": "Yes",
+      "kn": "ಹೌದು",
+      "hi": "हाँ"
+     },
+     "good": true
+    }
+   ]
+  }
+ ]
+}

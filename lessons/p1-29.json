@@ -1,0 +1,309 @@
+{
+ "id": "p1-29",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "How much do you own?",
+    "kn": "ಎಷ್ಟು ಪಾಲು?",
+    "hi": "कितना हिस्सा?"
+   },
+   "say": {
+    "en": "More than half the votes means a subsidiary, added line by line under AS 21. Twenty to fifty percent usually means an associate, shown with the equity method under AS 23. Below twenty percent is a simple investment under AS 13.",
+    "kn": "ಅರ್ಧಕ್ಕಿಂತ ಹೆಚ್ಚು ಮತ: ಅಂಗಸಂಸ್ಥೆ, AS 21. 20 ರಿಂದ 50%: ಸಹವರ್ತಿ, AS 23 ಈಕ್ವಿಟಿ ವಿಧಾನ. 20% ಕೆಳಗೆ: ಸಾಮಾನ್ಯ ಹೂಡಿಕೆ, AS 13.",
+    "hi": "आधे से अधिक मत यानी सहायक, AS 21 में पंक्ति-दर-पंक्ति। बीस से पचास प्रतिशत सामान्यतः सहयोगी, AS 23 में इक्विटी पद्धति। बीस प्रतिशत से कम साधारण निवेश, AS 13।"
+   },
+   "items": [
+    {
+     "k": ">50%",
+     "l": {
+      "en": "Subsidiary: AS 21",
+      "kn": "ಅಂಗಸಂಸ್ಥೆ: AS 21",
+      "hi": "सहायक: AS 21"
+     }
+    },
+    {
+     "k": "20-50%",
+     "l": {
+      "en": "Associate: AS 23 equity method",
+      "kn": "ಸಹವರ್ತಿ: AS 23",
+      "hi": "सहयोगी: AS 23 इक्विटी पद्धति"
+     }
+    },
+    {
+     "k": "<20%",
+     "l": {
+      "en": "Investment: AS 13",
+      "kn": "ಹೂಡಿಕೆ: AS 13",
+      "hi": "निवेश: AS 13"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Direct plus indirect",
+    "kn": "ನೇರ + ಪರೋಕ್ಷ",
+    "hi": "प्रत्यक्ष + अप्रत्यक्ष"
+   },
+   "say": {
+    "en": "A owns 10 percent of C, and its subsidiary B owns 11 percent. For the associate test add them fully: 21 percent, so C is an associate. For sharing profits in CFS, use 10 plus 90 percent of 11, which is 19.9 percent.",
+    "kn": "A C ಯಲ್ಲಿ 10%, ಅಂಗಸಂಸ್ಥೆ B 11%. ಸಹವರ್ತಿ ಪರೀಕ್ಷೆಗೆ 21%, ಆದ್ದರಿಂದ ಸಹವರ್ತಿ. CFS ಲಾಭ ಪಾಲಿಗೆ 10 + 90% × 11 = 19.9%.",
+    "hi": "A के पास C का 10 प्रतिशत, और उसकी सहायक B के पास 11 प्रतिशत। सहयोगी परीक्षण हेतु पूरा जोड़ें: 21 प्रतिशत, अतः C सहयोगी। CFS में लाभ बाँटने हेतु 10 जमा 11 का 90 प्रतिशत, यानी 19.9 प्रतिशत।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Direct holding",
+      "kn": "ನೇರ ಪಾಲು",
+      "hi": "प्रत्यक्ष धारिता"
+     },
+     "v": "10%"
+    },
+    {
+     "l": {
+      "en": "Through subsidiary B",
+      "kn": "B ಮೂಲಕ",
+      "hi": "सहायक B के माध्यम से"
+     },
+     "v": "11%"
+    },
+    {
+     "l": {
+      "en": "Associate test",
+      "kn": "ಸಹವರ್ತಿ ಪರೀಕ್ಷೆ",
+      "hi": "सहयोगी परीक्षण"
+     },
+     "v": "21%",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Effective share in CFS",
+      "kn": "CFS ಪರಿಣಾಮಕಾರಿ ಪಾಲು",
+      "hi": "CFS में प्रभावी हिस्सा"
+     },
+     "v": "19.9%"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Equity method in one year",
+    "kn": "ಒಂದು ವರ್ಷದ ಈಕ್ವಿಟಿ ವಿಧಾನ",
+    "hi": "एक वर्ष में इक्विटी पद्धति"
+   },
+   "say": {
+    "en": "A pays 15 lakh for 45 percent of B. Its share of net assets is 7.2 lakh, so goodwill is 7.8 lakh. B earns 3 lakh: add 1.35 lakh. B pays 1 lakh dividend: subtract 45,000. The investment ends at 15.9 lakh.",
+    "kn": "A B ಯ 45% ಗೆ ₹15 ಲಕ್ಷ. ನಿವ್ವಳ ಆಸ್ತಿ ಪಾಲು ₹7.2 ಲಕ್ಷ, ಸುನಾಮ ₹7.8 ಲಕ್ಷ. B ₹3 ಲಕ್ಷ ಲಾಭ: ₹1.35 ಲಕ್ಷ ಸೇರಿಸಿ. ₹1 ಲಕ್ಷ ಲಾಭಾಂಶ: ₹45,000 ಕಳೆಯಿರಿ. ಹೂಡಿಕೆ ₹15.9 ಲಕ್ಷ.",
+    "hi": "A, B के 45 प्रतिशत हेतु 15 लाख देता है। शुद्ध आस्तियों का हिस्सा 7.2 लाख, अतः ख्याति 7.8 लाख। B 3 लाख कमाती है: 1.35 लाख जोड़ें। B 1 लाख लाभांश देती है: 45,000 घटाएँ। निवेश 15.9 लाख पर समाप्त।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Cost",
+      "kn": "ವೆಚ್ಚ",
+      "hi": "लागत"
+     },
+     "v": "₹15,00,000"
+    },
+    {
+     "l": {
+      "en": "+ 45% of profit",
+      "kn": "+ ಲಾಭದ 45%",
+      "hi": "+ लाभ का 45%"
+     },
+     "v": "₹1,35,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "− 45% of dividend",
+      "kn": "− ಲಾಭಾಂಶದ 45%",
+      "hi": "− लाभांश का 45%"
+     },
+     "v": "(₹45,000)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Carrying amount",
+      "kn": "ಮೊತ್ತ",
+      "hi": "अग्रणीत राशि"
+     },
+     "v": "₹15,90,000"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Dividend from an associate",
+    "kn": "ಸಹವರ್ತಿಯ ಲಾಭಾಂಶ",
+    "hi": "सहयोगी से लाभांश"
+   },
+   "say": {
+    "en": "In consolidated statements, a dividend from an associate is not income. The profit was already added to the investment, so the dividend simply takes some of it back out.",
+    "kn": "ಏಕೀಕೃತ ಹೇಳಿಕೆಯಲ್ಲಿ ಸಹವರ್ತಿ ಲಾಭಾಂಶ ಆದಾಯವಲ್ಲ. ಲಾಭ ಈಗಾಗಲೇ ಹೂಡಿಕೆಗೆ ಸೇರಿದೆ, ಲಾಭಾಂಶ ಅದರ ಭಾಗವನ್ನು ಹೊರತೆಗೆಯುತ್ತದೆ.",
+    "hi": "समेकित विवरणों में सहयोगी से लाभांश आय नहीं है। लाभ पहले ही निवेश में जोड़ा जा चुका है, अतः लाभांश उसका कुछ भाग वापस निकालता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Income in P&L",
+     "kn": "P&L ಆದಾಯ",
+     "hi": "P&L में आय"
+    },
+    "p": {
+     "en": "Double counting",
+     "kn": "ಎರಡು ಬಾರಿ ಎಣಿಕೆ",
+     "hi": "दोहरी गिनती"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Reduces investment",
+     "kn": "ಹೂಡಿಕೆ ಕಡಿಮೆ",
+     "hi": "निवेश घटाता है"
+    },
+    "p": {
+     "en": "Correct under AS 23",
+     "kn": "AS 23 ಪ್ರಕಾರ ಸರಿ",
+     "hi": "AS 23 में सही"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Losses stop at nil",
+    "kn": "ನಷ್ಟ ಶೂನ್ಯದಲ್ಲಿ ನಿಲ್ಲುತ್ತದೆ",
+    "hi": "हानियाँ शून्य पर रुकती हैं"
+   },
+   "say": {
+    "en": "A pays 10 lakh for 40 percent. Year one loss share 4 lakh: 6 lakh left. Year two 5 lakh: 1 lakh left. Year three share is 2 lakh, but only 1 lakh can be taken, and the investment shows nil.",
+    "kn": "A 40% ಗೆ ₹10 ಲಕ್ಷ. ವರ್ಷ 1 ನಷ್ಟ ₹4 ಲಕ್ಷ: ₹6 ಲಕ್ಷ. ವರ್ಷ 2 ₹5 ಲಕ್ಷ: ₹1 ಲಕ್ಷ. ವರ್ಷ 3 ಪಾಲು ₹2 ಲಕ್ಷ, ₹1 ಲಕ್ಷ ಮಾತ್ರ, ಹೂಡಿಕೆ ಶೂನ್ಯ.",
+    "hi": "A, 40 प्रतिशत हेतु 10 लाख देता है। वर्ष 1 हानि-हिस्सा 4 लाख: 6 लाख शेष। वर्ष 2 में 5 लाख: 1 लाख शेष। वर्ष 3 का हिस्सा 2 लाख, पर केवल 1 लाख लिया जा सकता है, और निवेश शून्य दिखता है।"
+   },
+   "items": [
+    {
+     "y": "Start",
+     "l": {
+      "en": "₹10,00,000",
+      "kn": "₹10,00,000",
+      "hi": "₹10,00,000"
+     }
+    },
+    {
+     "y": "Year 1",
+     "l": {
+      "en": "₹6,00,000",
+      "kn": "₹6,00,000",
+      "hi": "₹6,00,000"
+     }
+    },
+    {
+     "y": "Year 2",
+     "l": {
+      "en": "₹1,00,000",
+      "kn": "₹1,00,000",
+      "hi": "₹1,00,000"
+     }
+    },
+    {
+     "y": "Year 3",
+     "l": {
+      "en": "Nil (₹1,00,000 unrecognised)",
+      "kn": "ಶೂನ್ಯ (₹1,00,000 ಗುರುತಿಸಿಲ್ಲ)",
+      "hi": "शून्य (₹1,00,000 अपहचानित)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When the equity method is not used",
+    "kn": "ಈಕ್ವಿಟಿ ವಿಧಾನ ಬಳಸದಾಗ",
+    "hi": "इक्विटी पद्धति कब नहीं"
+   },
+   "say": {
+    "en": "Two exceptions: shares bought only to sell soon, and an associate under severe long-term restrictions on sending money. Use AS 13. If influence is lost later, stop from that date and treat the carrying amount as cost.",
+    "kn": "ಎರಡು ವಿನಾಯಿತಿ: ಬೇಗ ಮಾರಲು ಮಾತ್ರ ಖರೀದಿ, ಹಣ ಕಳುಹಿಸಲು ತೀವ್ರ ದೀರ್ಘಾವಧಿ ನಿರ್ಬಂಧ. AS 13 ಬಳಸಿ. ನಂತರ ಪ್ರಭಾವ ಕಳೆದರೆ ಆ ದಿನದಿಂದ ನಿಲ್ಲಿಸಿ, ಮೊತ್ತವೇ ವೆಚ್ಚ.",
+    "hi": "दो अपवाद: केवल जल्द बेचने हेतु खरीदे अंश, और धन भेजने पर कठोर दीर्घकालिक प्रतिबंधों वाला सहयोगी। AS 13 लगाएँ। बाद में प्रभाव खोने पर उस तिथि से बंद करें और अग्रणीत राशि को लागत मानें।"
+   },
+   "items": [
+    {
+     "en": "Held for disposal in near future",
+     "kn": "ಸಮೀಪ ವಿಲೇವಾರಿಗೆ",
+     "hi": "निकट भविष्य में निपटान हेतु"
+    },
+    {
+     "en": "Severe long-term restrictions",
+     "kn": "ತೀವ್ರ ದೀರ್ಘಾವಧಿ ನಿರ್ಬಂಧ",
+     "hi": "कठोर दीर्घकालिक प्रतिबंध"
+    },
+    {
+     "en": "Then: AS 13",
+     "kn": "ಆಗ: AS 13",
+     "hi": "तब: AS 13"
+    },
+    {
+     "en": "Lost influence: stop, carrying amount = cost",
+     "kn": "ಪ್ರಭಾವ ಹೋದರೆ: ನಿಲ್ಲಿಸಿ, ಮೊತ್ತ = ವೆಚ್ಚ",
+     "hi": "प्रभाव खोया: बंद करें, अग्रणीत राशि = लागत"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Separate vs consolidated",
+    "kn": "ಪ್ರತ್ಯೇಕ vs ಏಕೀಕೃತ",
+    "hi": "पृथक बनाम समेकित"
+   },
+   "say": {
+    "en": "Bright Limited pays 2 lakh for 30 percent and gets back 15,000 of pre-acquisition dividend: 1.85 lakh in its own books. In CFS add 75,000 profit share: 2.6 lakh. After a later 18,000 dividend: 2.42 lakh.",
+    "kn": "ಬ್ರೈಟ್ ಲಿ. 30% ಗೆ ₹2 ಲಕ್ಷ, ಸ್ವಾಧೀನ-ಪೂರ್ವ ಲಾಭಾಂಶ ₹15,000: ಸ್ವಂತ ಪುಸ್ತಕದಲ್ಲಿ ₹1.85 ಲಕ್ಷ. CFS ನಲ್ಲಿ ₹75,000 ಲಾಭ ಪಾಲು: ₹2.6 ಲಕ್ಷ. ನಂತರ ₹18,000 ಲಾಭಾಂಶ: ₹2.42 ಲಕ್ಷ.",
+    "hi": "ब्राइट लि. 30 प्रतिशत हेतु 2 लाख देती है और 15,000 अधिग्रहण-पूर्व लाभांश वापस पाती है: अपनी पुस्तकों में 1.85 लाख। CFS में 75,000 लाभ-हिस्सा जोड़ें: 2.6 लाख। बाद के 18,000 लाभांश के बाद: 2.42 लाख।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Separate FS (AS 13)",
+      "kn": "ಪ್ರತ್ಯೇಕ FS",
+      "hi": "पृथक FS (AS 13)"
+     },
+     "v": "₹1,85,000"
+    },
+    {
+     "l": {
+      "en": "+ 10-month profit share",
+      "kn": "+ 10 ತಿಂಗಳ ಲಾಭ",
+      "hi": "+ 10 माह का लाभ-हिस्सा"
+     },
+     "v": "₹75,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "CFS at year end",
+      "kn": "ವರ್ಷಾಂತ್ಯ CFS",
+      "hi": "वर्षांत CFS"
+     },
+     "v": "₹2,60,000"
+    },
+    {
+     "l": {
+      "en": "After June dividend",
+      "kn": "ಜೂನ್ ಲಾಭಾಂಶದ ನಂತರ",
+      "hi": "जून लाभांश के बाद"
+     },
+     "v": "₹2,42,000"
+    }
+   ]
+  }
+ ]
+}

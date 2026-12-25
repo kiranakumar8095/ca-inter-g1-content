@@ -258,7 +258,7 @@
   "title": "AS 23 Associates",
   "pages": 25,
   "week": 10,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-30",
@@ -402,7 +402,7 @@
   "title": "Accounts of Companies",
   "pages": 96,
   "week": 10,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-10",
