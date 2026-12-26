@@ -600,7 +600,7 @@
   "title": "Charge of GST",
   "pages": 100,
   "week": 10,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-04",
@@ -609,7 +609,7 @@
   "title": "Place of Supply",
   "pages": 90,
   "week": 10,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-05",

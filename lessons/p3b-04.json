@@ -1,0 +1,298 @@
+{
+ "id": "p3b-04",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Two places decide the tax",
+    "kn": "ಎರಡು ಸ್ಥಳ ತೆರಿಗೆ ನಿರ್ಧರಿಸುತ್ತವೆ",
+    "hi": "दो स्थान कर तय करते हैं"
+   },
+   "say": {
+    "en": "Find where the supplier is. Find the place of supply. If both are in the same State, charge CGST plus SGST. If they are in different States, charge IGST.",
+    "kn": "ಪೂರೈಕೆದಾರ ಎಲ್ಲಿ? ಪೂರೈಕೆ ಸ್ಥಳ ಎಲ್ಲಿ? ಒಂದೇ ರಾಜ್ಯ: CGST + SGST. ಬೇರೆ ರಾಜ್ಯ: IGST.",
+    "hi": "आपूर्तिकर्ता कहाँ है, पता करें। आपूर्ति का स्थान पता करें। दोनों एक ही राज्य में हों तो CGST जमा SGST। अलग राज्यों में हों तो IGST।"
+   },
+   "items": [
+    {
+     "en": "Location of supplier",
+     "kn": "ಪೂರೈಕೆದಾರ ಸ್ಥಳ",
+     "hi": "आपूर्तिकर्ता का स्थान"
+    },
+    {
+     "en": "Place of supply (s.10 goods / s.12 services)",
+     "kn": "ಪೂರೈಕೆ ಸ್ಥಳ (ಸೆ.10 / ಸೆ.12)",
+     "hi": "आपूर्ति का स्थान (धारा 10 वस्तुएँ / धारा 12 सेवाएँ)"
+    },
+    {
+     "en": "Same State: CGST + SGST",
+     "kn": "ಒಂದೇ ರಾಜ್ಯ: CGST + SGST",
+     "hi": "एक ही राज्य: CGST + SGST"
+    },
+    {
+     "en": "Different States: IGST",
+     "kn": "ಬೇರೆ ರಾಜ್ಯ: IGST",
+     "hi": "भिन्न राज्य: IGST"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Goods: five rules",
+    "kn": "ಸರಕು: ಐದು ನಿಯಮ",
+    "hi": "वस्तुएँ: पाँच नियम"
+   },
+   "say": {
+    "en": "If goods move, look at where the movement ends. If a third person directs delivery, use the third person's main place of business. If nothing moves, use where the goods are. Installed goods: where installed. Goods sold on a train or plane: where they were taken on board.",
+    "kn": "ಸರಕು ಚಲಿಸಿದರೆ ಚಲನೆ ಮುಗಿಯುವ ಸ್ಥಳ. ಮೂರನೇ ವ್ಯಕ್ತಿ ಸೂಚನೆ: ಅವನ ಮುಖ್ಯ ಸ್ಥಳ. ಚಲನೆ ಇಲ್ಲ: ಸರಕು ಇರುವ ಸ್ಥಳ. ಅಳವಡಿಕೆ: ಅಳವಡಿಸಿದ ಸ್ಥಳ. ರೈಲು/ವಿಮಾನ: ಏರಿಸಿದ ಸ್ಥಳ.",
+    "hi": "वस्तुएँ चलें तो देखें संचलन कहाँ समाप्त होता है। तीसरा व्यक्ति डिलीवरी का निर्देश दे तो उसका प्रधान व्यवसाय स्थल। कुछ न चले तो जहाँ वस्तुएँ हैं। स्थापित वस्तुएँ: जहाँ स्थापित। ट्रेन या विमान में बिकी वस्तुएँ: जहाँ सवार की गईं।"
+   },
+   "items": [
+    {
+     "k": "Moves",
+     "l": {
+      "en": "Where movement ends",
+      "kn": "ಚಲನೆ ಮುಗಿಯುವ ಸ್ಥಳ",
+      "hi": "जहाँ संचलन समाप्त"
+     }
+    },
+    {
+     "k": "Bill-to",
+     "l": {
+      "en": "Third person's main place",
+      "kn": "ಮೂರನೇ ವ್ಯಕ್ತಿ ಸ್ಥಳ",
+      "hi": "तीसरे व्यक्ति का प्रधान स्थल"
+     }
+    },
+    {
+     "k": "No move",
+     "l": {
+      "en": "Where goods are",
+      "kn": "ಸರಕು ಇರುವ ಸ್ಥಳ",
+      "hi": "जहाँ वस्तुएँ हैं"
+     }
+    },
+    {
+     "k": "Install",
+     "l": {
+      "en": "Where installed",
+      "kn": "ಅಳವಡಿಕೆ ಸ್ಥಳ",
+      "hi": "जहाँ स्थापित"
+     }
+    },
+    {
+     "k": "On board",
+     "l": {
+      "en": "Where taken on board",
+      "kn": "ಏರಿಸಿದ ಸ್ಥಳ",
+      "hi": "जहाँ सवार की गईं"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Bill-to-ship-to: Tolaram's washing machines",
+    "kn": "ಬಿಲ್-ಟು-ಶಿಪ್-ಟು: ಟೋಲಾರಾಮ್",
+    "hi": "बिल-टू-शिप-टू: टोलाराम की वॉशिंग मशीनें"
+   },
+   "say": {
+    "en": "Tolaram in Uttar Pradesh buys from Bholaram in Gujarat and sells to Jholaram in Rajasthan. The machines go straight from Gujarat to Jaipur. Bholaram's sale to Tolaram has place of supply Uttar Pradesh. Tolaram's sale to Jholaram has place of supply Rajasthan.",
+    "kn": "UP ಯ ಟೋಲಾರಾಮ್ ಗುಜರಾತ್‌ನ ಭೋಲಾರಾಮ್‌ನಿಂದ ಖರೀದಿ, ರಾಜಸ್ಥಾನದ ಜೋಲಾರಾಮ್‌ಗೆ ಮಾರಾಟ. ಯಂತ್ರ ನೇರ ಜೈಪುರಕ್ಕೆ. ಭೋಲಾರಾಮ್-ಟೋಲಾರಾಮ್: UP. ಟೋಲಾರಾಮ್-ಜೋಲಾರಾಮ್: ರಾಜಸ್ಥಾನ.",
+    "hi": "उत्तर प्रदेश का टोलाराम गुजरात के भोलाराम से खरीदकर राजस्थान के झोलाराम को बेचता है। मशीनें सीधे गुजरात से जयपुर जाती हैं। भोलाराम की टोलाराम को बिक्री का आपूर्ति स्थान उत्तर प्रदेश। टोलाराम की झोलाराम को बिक्री का आपूर्ति स्थान राजस्थान।"
+   },
+   "items": [
+    {
+     "y": "Order",
+     "l": {
+      "en": "Tolaram (UP) orders from Bholaram (Gujarat)",
+      "kn": "ಟೋಲಾರಾಮ್ ಆರ್ಡರ್",
+      "hi": "टोलाराम (UP) भोलाराम (गुजरात) को आदेश"
+     }
+    },
+    {
+     "y": "Ship",
+     "l": {
+      "en": "Machines go direct to Jaipur",
+      "kn": "ನೇರ ಜೈಪುರಕ್ಕೆ",
+      "hi": "मशीनें सीधे जयपुर"
+     }
+    },
+    {
+     "y": "Sale 1",
+     "l": {
+      "en": "Bholaram to Tolaram: UP (IGST)",
+      "kn": "ಭೋಲಾರಾಮ್ → ಟೋಲಾರಾಮ್: UP",
+      "hi": "भोलाराम से टोलाराम: UP (IGST)"
+     }
+    },
+    {
+     "y": "Sale 2",
+     "l": {
+      "en": "Tolaram to Jholaram: Rajasthan (IGST)",
+      "kn": "ಟೋಲಾರಾಮ್ → ಜೋಲಾರಾಮ್: ರಾಜಸ್ಥಾನ",
+      "hi": "टोलाराम से झोलाराम: राजस्थान (IGST)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "One hotel bill, two States",
+    "kn": "ಒಂದು ಹೋಟೆಲ್ ಬಿಲ್, ಎರಡು ರಾಜ್ಯ",
+    "hi": "एक होटल बिल, दो राज्य"
+   },
+   "say": {
+    "en": "Brijraj pays fifty thousand for three nights in Mumbai and two in Ahmedabad. Split by nights: thirty thousand to Maharashtra and twenty thousand to Gujarat.",
+    "kn": "ಬ್ರಿಜ್‌ರಾಜ್ ₹50,000: ಮುಂಬೈ 3, ಅಹಮದಾಬಾದ್ 2 ರಾತ್ರಿ. ಮಹಾರಾಷ್ಟ್ರ ₹30,000, ಗುಜರಾತ್ ₹20,000.",
+    "hi": "बृजराज मुंबई में तीन और अहमदाबाद में दो रातों हेतु पचास हज़ार देते हैं। रातों से बाँटें: महाराष्ट्र को तीस हज़ार और गुजरात को बीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Consolidated bill",
+      "kn": "ಒಟ್ಟು ಬಿಲ್",
+      "hi": "एकमुश्त बिल"
+     },
+     "v": "₹50,000"
+    },
+    {
+     "l": {
+      "en": "Mumbai, 3 nights",
+      "kn": "ಮುಂಬೈ, 3 ರಾತ್ರಿ",
+      "hi": "मुंबई, 3 रातें"
+     },
+     "v": "₹30,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Ahmedabad, 2 nights",
+      "kn": "ಅಹಮದಾಬಾದ್, 2 ರಾತ್ರಿ",
+      "hi": "अहमदाबाद, 2 रातें"
+     },
+     "v": "₹20,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Organising a wedding",
+    "kn": "ಮದುವೆ ಆಯೋಜನೆ",
+    "hi": "शादी का आयोजन"
+   },
+   "say": {
+    "en": "For an unregistered person, organising an event in India takes the place where it is held. If the wedding is abroad, the place of supply is the customer's own location, so Laddoo Singh's Seychelles wedding is taxed in Telangana.",
+    "kn": "ನೋಂದಾಯಿತವಲ್ಲದವರಿಗೆ ಭಾರತದಲ್ಲಿ ಕಾರ್ಯಕ್ರಮ: ನಡೆಯುವ ಸ್ಥಳ. ವಿದೇಶದಲ್ಲಿ: ಗ್ರಾಹಕನ ಸ್ಥಳ, ಆದ್ದರಿಂದ ಸೆಶೆಲ್ಸ್ ಮದುವೆಗೆ ತೆಲಂಗಾಣ.",
+    "hi": "अपंजीकृत व्यक्ति हेतु भारत में आयोजन का आपूर्ति स्थान वह जहाँ आयोजन हो। शादी विदेश में हो तो ग्राहक का अपना स्थान, अतः लड्डू सिंह की सेशेल्स की शादी पर तेलंगाना में कर।"
+   },
+   "left": {
+    "h": {
+     "en": "Wedding in New Delhi",
+     "kn": "ನವದೆಹಲಿ ಮದುವೆ",
+     "hi": "नई दिल्ली में शादी"
+    },
+    "p": {
+     "en": "Place of supply: Delhi",
+     "kn": "ಪೂರೈಕೆ ಸ್ಥಳ: ದೆಹಲಿ",
+     "hi": "आपूर्ति का स्थान: दिल्ली"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Wedding in Seychelles",
+     "kn": "ಸೆಶೆಲ್ಸ್ ಮದುವೆ",
+     "hi": "सेशेल्स में शादी"
+    },
+    "p": {
+     "en": "Place of supply: Hyderabad (recipient)",
+     "kn": "ಹೈದರಾಬಾದ್ (ಸ್ವೀಕರಿಸುವವರು)",
+     "hi": "आपूर्ति का स्थान: हैदराबाद (प्राप्तकर्ता)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Travel and transport",
+    "kn": "ಪ್ರಯಾಣ ಮತ್ತು ಸಾರಿಗೆ",
+    "hi": "यात्रा और परिवहन"
+   },
+   "say": {
+    "en": "For unregistered customers: goods transport is taxed where the goods are handed over, a passenger journey where the passenger boards, and anything sold as a service on board at the first scheduled departure point.",
+    "kn": "ನೋಂದಾಯಿತವಲ್ಲದ ಗ್ರಾಹಕರಿಗೆ: ಸರಕು ಸಾರಿಗೆ - ಹಸ್ತಾಂತರ ಸ್ಥಳ; ಪ್ರಯಾಣ - ಹತ್ತುವ ಸ್ಥಳ; ವಾಹನದೊಳಗಿನ ಸೇವೆ - ಮೊದಲ ನಿರ್ಗಮನ ಸ್ಥಳ.",
+    "hi": "अपंजीकृत ग्राहकों हेतु: माल परिवहन पर कर जहाँ माल सौंपा, यात्री यात्रा जहाँ यात्री सवार हो, और वाहन पर सेवा के रूप में बिकी कोई चीज़ पहले निर्धारित प्रस्थान बिंदु पर।"
+   },
+   "items": [
+    {
+     "k": "Goods",
+     "l": {
+      "en": "Where handed over",
+      "kn": "ಹಸ್ತಾಂತರ ಸ್ಥಳ",
+      "hi": "जहाँ सौंपा"
+     }
+    },
+    {
+     "k": "Passenger",
+     "l": {
+      "en": "Where passenger boards",
+      "kn": "ಹತ್ತುವ ಸ್ಥಳ",
+      "hi": "जहाँ यात्री सवार हो"
+     }
+    },
+    {
+     "k": "On board",
+     "l": {
+      "en": "First scheduled departure",
+      "kn": "ಮೊದಲ ನಿರ್ಗಮನ",
+      "hi": "पहला निर्धारित प्रस्थान"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Bank service: account or no account?",
+    "kn": "ಬ್ಯಾಂಕ್: ಖಾತೆ ಇದೆಯೇ?",
+    "hi": "बैंक सेवा: खाता है या नहीं?"
+   },
+   "say": {
+    "en": "If the bank service is linked to the customer's account, the place of supply is the customer's address on record. Bhushan has no account at the Pune branch, so his demand draft is taxed at the branch: Maharashtra.",
+    "kn": "ಖಾತೆಗೆ ಸಂಬಂಧಿಸಿದರೆ ಗ್ರಾಹಕನ ದಾಖಲೆ ವಿಳಾಸ. ಭೂಷಣ್‌ಗೆ ಪುಣೆಯಲ್ಲಿ ಖಾತೆ ಇಲ್ಲ, DD ಗೆ ಶಾಖೆ ಸ್ಥಳ: ಮಹಾರಾಷ್ಟ್ರ.",
+    "hi": "बैंक सेवा ग्राहक के खाते से जुड़ी हो तो आपूर्ति का स्थान अभिलेख में ग्राहक का पता। भूषण का पुणे शाखा में खाता नहीं, अतः उनके डिमांड ड्राफ्ट पर शाखा में कर: महाराष्ट्र।"
+   },
+   "left": {
+    "h": {
+     "en": "Linked to account",
+     "kn": "ಖಾತೆಗೆ ಸಂಬಂಧ",
+     "hi": "खाते से जुड़ी"
+    },
+    "p": {
+     "en": "Customer's address on record",
+     "kn": "ಗ್ರಾಹಕ ವಿಳಾಸ",
+     "hi": "अभिलेख में ग्राहक का पता"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Walk-in demand draft",
+     "kn": "ಖಾತೆ ಇಲ್ಲದ DD",
+     "hi": "वॉक-इन डिमांड ड्राफ्ट"
+    },
+    "p": {
+     "en": "Bank branch: Maharashtra",
+     "kn": "ಶಾಖೆ: ಮಹಾರಾಷ್ಟ್ರ",
+     "hi": "बैंक शाखा: महाराष्ट्र"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

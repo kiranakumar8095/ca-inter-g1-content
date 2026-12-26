@@ -1,0 +1,292 @@
+{
+ "id": "p3b-03",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Which GST applies?",
+    "kn": "ಯಾವ GST?",
+    "hi": "कौन-सा GST?"
+   },
+   "say": {
+    "en": "First ask: is the supply within one State or across States? Within a State, charge CGST plus SGST, or CGST plus UTGST in a Union territory without a legislature. Across States, or on imports, charge IGST.",
+    "kn": "ಮೊದಲು ಕೇಳಿ: ರಾಜ್ಯದೊಳಗೆಯೇ ಅಂತರರಾಜ್ಯವೇ? ರಾಜ್ಯದೊಳಗೆ CGST + SGST, ಶಾಸಕಾಂಗವಿಲ್ಲದ UT ಯಲ್ಲಿ CGST + UTGST. ಅಂತರರಾಜ್ಯ ಅಥವಾ ಆಮದು IGST.",
+    "hi": "पहले पूछें: आपूर्ति एक राज्य के भीतर है या राज्यों के पार? राज्य के भीतर CGST जमा SGST, या बिना विधायिका वाले केंद्र शासित प्रदेश में CGST जमा UTGST। राज्यों के पार या आयात पर IGST।"
+   },
+   "items": [
+    {
+     "en": "Supply of goods or services",
+     "kn": "ಸರಕು ಅಥವಾ ಸೇವೆ ಪೂರೈಕೆ",
+     "hi": "वस्तुओं या सेवाओं की आपूर्ति"
+    },
+    {
+     "en": "Intra-State: CGST + SGST/UTGST (max 20% each)",
+     "kn": "ರಾಜ್ಯದೊಳಗೆ: CGST + SGST/UTGST",
+     "hi": "अंतःराज्यीय: CGST + SGST/UTGST (प्रत्येक अधिकतम 20%)"
+    },
+    {
+     "en": "Inter-State or import: IGST (max 40%)",
+     "kn": "ಅಂತರರಾಜ್ಯ/ಆಮದು: IGST",
+     "hi": "अंतरराज्यीय या आयात: IGST (अधिकतम 40%)"
+    },
+    {
+     "en": "Liquor for humans: outside GST",
+     "kn": "ಮದ್ಯ: GST ಹೊರಗೆ",
+     "hi": "मानव हेतु शराब: GST से बाहर"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three ways tax is paid",
+    "kn": "ತೆರಿಗೆ ಪಾವತಿಯ ಮೂರು ವಿಧ",
+    "hi": "कर चुकाने के तीन तरीके"
+   },
+   "say": {
+    "en": "Normally the supplier pays: forward charge. In notified cases the recipient pays: reverse charge. For some app-based services the e-commerce operator pays, as if it were the supplier.",
+    "kn": "ಸಾಮಾನ್ಯವಾಗಿ ಪೂರೈಕೆದಾರ: ಮುಂದಿನ ಶುಲ್ಕ. ಅಧಿಸೂಚಿತ ಪ್ರಕರಣದಲ್ಲಿ ಸ್ವೀಕರಿಸುವವರು: ರಿವರ್ಸ್ ಚಾರ್ಜ್. ಕೆಲವು ಆ್ಯಪ್ ಸೇವೆಗಳಿಗೆ ECO.",
+    "hi": "सामान्यतः आपूर्तिकर्ता चुकाता है: फॉरवर्ड चार्ज। अधिसूचित मामलों में प्राप्तकर्ता: रिवर्स चार्ज। कुछ ऐप आधारित सेवाओं पर ई-कॉमर्स ऑपरेटर, मानो वही आपूर्तिकर्ता हो।"
+   },
+   "items": [
+    {
+     "k": "Forward",
+     "l": {
+      "en": "Supplier pays",
+      "kn": "ಪೂರೈಕೆದಾರ",
+      "hi": "आपूर्तिकर्ता चुकाता है"
+     }
+    },
+    {
+     "k": "RCM",
+     "l": {
+      "en": "Recipient pays, s.9(3)/9(4)",
+      "kn": "ಸ್ವೀಕರಿಸುವವರು, ಸೆ.9(3)/9(4)",
+      "hi": "प्राप्तकर्ता, धारा 9(3)/9(4)"
+     }
+    },
+    {
+     "k": "ECO",
+     "l": {
+      "en": "App pays for notified services, s.9(5)",
+      "kn": "ಆ್ಯಪ್, ಸೆ.9(5)",
+      "hi": "ऐप, अधिसूचित सेवाएँ, धारा 9(5)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Security services: who pays?",
+    "kn": "ಭದ್ರತಾ ಸೇವೆ: ಯಾರು ಪಾವತಿ?",
+    "hi": "सुरक्षा सेवाएँ: कौन चुकाता है?"
+   },
+   "say": {
+    "en": "A partnership firm supplying guards to a registered company: the company pays under reverse charge. A security company supplying guards: the supplier pays under forward charge, because reverse charge covers only suppliers that are not body corporates.",
+    "kn": "ಪಾಲುದಾರಿಕೆ ಸಂಸ್ಥೆ ಕಾವಲುಗಾರರು ನೋಂದಾಯಿತ ಕಂಪನಿಗೆ: ಕಂಪನಿ RCM. ಭದ್ರತಾ ಕಂಪನಿ ಪೂರೈಸಿದರೆ ಪೂರೈಕೆದಾರ ಪಾವತಿ.",
+    "hi": "साझेदारी फर्म पंजीकृत कंपनी को गार्ड देती है: कंपनी रिवर्स चार्ज में चुकाती है। सुरक्षा कंपनी गार्ड दे: आपूर्तिकर्ता फॉरवर्ड चार्ज में चुकाती है, क्योंकि रिवर्स चार्ज केवल निगमित निकाय न होने वाले आपूर्तिकर्ताओं पर है।"
+   },
+   "left": {
+    "h": {
+     "en": "Supplier is a company",
+     "kn": "ಪೂರೈಕೆದಾರ ಕಂಪನಿ",
+     "hi": "आपूर्तिकर्ता कंपनी"
+    },
+    "p": {
+     "en": "Forward charge",
+     "kn": "ಮುಂದಿನ ಶುಲ್ಕ",
+     "hi": "फॉरवर्ड चार्ज"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Supplier is a firm or individual",
+     "kn": "ಸಂಸ್ಥೆ ಅಥವಾ ವ್ಯಕ್ತಿ",
+     "hi": "आपूर्तिकर्ता फर्म या व्यक्ति"
+    },
+    "p": {
+     "en": "Recipient pays (RCM)",
+     "kn": "ಸ್ವೀಕರಿಸುವವರು (RCM)",
+     "hi": "प्राप्तकर्ता चुकाता है (RCM)"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Safal's reverse charge value",
+    "kn": "ಸಫಲ್ RCM ಮೌಲ್ಯ",
+    "hi": "सफल का रिवर्स चार्ज मूल्य"
+   },
+   "say": {
+    "en": "Safal Private Limited pays one lakh twenty thousand sponsorship to a society, and fifty thousand to its independent director. Both are under reverse charge, so Safal pays GST on one lakh seventy thousand.",
+    "kn": "ಸಫಲ್ ಸೊಸೈಟಿಗೆ ₹1,20,000 ಪ್ರಾಯೋಜಕತ್ವ, ನಿರ್ದೇಶಕನಿಗೆ ₹50,000. ಎರಡೂ RCM, ಒಟ್ಟು ₹1,70,000.",
+    "hi": "सफल प्राइवेट लिमिटेड सोसाइटी को एक लाख बीस हज़ार प्रायोजन और अपने स्वतंत्र निदेशक को पचास हज़ार देती है। दोनों रिवर्स चार्ज में, अतः सफल एक लाख सत्तर हज़ार पर GST चुकाती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sponsorship from a society",
+      "kn": "ಸೊಸೈಟಿ ಪ್ರಾಯೋಜಕತ್ವ",
+      "hi": "सोसाइटी से प्रायोजन"
+     },
+     "v": "₹1,20,000"
+    },
+    {
+     "l": {
+      "en": "Director's services",
+      "kn": "ನಿರ್ದೇಶಕ ಸೇವೆ",
+      "hi": "निदेशक की सेवाएँ"
+     },
+     "v": "₹50,000"
+    },
+    {
+     "l": {
+      "en": "Value under RCM",
+      "kn": "RCM ಮೌಲ್ಯ",
+      "hi": "RCM में मूल्य"
+     },
+     "v": "₹1,70,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Ordering food on an app",
+    "kn": "ಆ್ಯಪ್‌ನಲ್ಲಿ ಆಹಾರ",
+    "hi": "ऐप पर भोजन मँगाना"
+   },
+   "say": {
+    "en": "Sudheer orders food for five hundred rupees. The app collects five hundred twenty-five and pays twenty-five as GST. It keeps fifty-nine as commission with GST, and the restaurant gets four hundred forty-one.",
+    "kn": "ಸುಧೀರ್ ₹500 ಆಹಾರ. ಆ್ಯಪ್ ₹525 ಸಂಗ್ರಹ, ₹25 GST ಪಾವತಿ. ₹59 ಕಮಿಷನ್ + GST, ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ₹441.",
+    "hi": "सुधीर पाँच सौ रुपये का भोजन मँगाता है। ऐप पाँच सौ पच्चीस लेता है और पच्चीस GST जमा करता है। वह GST सहित उनसठ कमीशन रखता है, और रेस्तराँ को चार सौ इकतालीस मिलते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Food value",
+      "kn": "ಆಹಾರ ಮೌಲ್ಯ",
+      "hi": "भोजन मूल्य"
+     },
+     "v": "₹500"
+    },
+    {
+     "l": {
+      "en": "GST @ 5% paid by the app",
+      "kn": "ಆ್ಯಪ್ 5% GST",
+      "hi": "ऐप द्वारा 5% GST"
+     },
+     "v": "₹25",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Commission ₹50 + 18% GST",
+      "kn": "ಕಮಿಷನ್ ₹50 + 18%",
+      "hi": "कमीशन ₹50 + 18% GST"
+     },
+     "v": "(₹59)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Paid to restaurant",
+      "kn": "ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ",
+      "hi": "रेस्तराँ को भुगतान"
+     },
+     "v": "₹441"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Composition rates",
+    "kn": "ಸಂಯೋಜನೆ ದರಗಳು",
+    "hi": "कंपोज़िशन दरें"
+   },
+   "say": {
+    "en": "Small businesses with turnover up to one and a half crore can pay a flat rate: one percent for manufacturers and traders, five percent for restaurants. Small service providers up to fifty lakh pay six percent. They collect no tax and take no credit.",
+    "kn": "₹1.5 ಕೋಟಿವರೆಗಿನ ಸಣ್ಣ ವ್ಯವಹಾರ: ತಯಾರಕ, ವ್ಯಾಪಾರಿ 1%, ರೆಸ್ಟೋರೆಂಟ್ 5%. ₹50 ಲಕ್ಷವರೆಗಿನ ಸೇವಾ ಪೂರೈಕೆದಾರ 6%. ತೆರಿಗೆ ಸಂಗ್ರಹ, ITC ಇಲ್ಲ.",
+    "hi": "डेढ़ करोड़ तक टर्नओवर वाले छोटे व्यवसाय निश्चित दर चुका सकते हैं: निर्माता और व्यापारी एक प्रतिशत, रेस्तराँ पाँच प्रतिशत। पचास लाख तक के छोटे सेवा प्रदाता छह प्रतिशत। वे न कर लेते हैं न क्रेडिट।"
+   },
+   "items": [
+    {
+     "k": "1%",
+     "l": {
+      "en": "Manufacturer / trader (₹1.5 cr)",
+      "kn": "ತಯಾರಕ / ವ್ಯಾಪಾರಿ",
+      "hi": "निर्माता / व्यापारी (₹1.5 करोड़)"
+     }
+    },
+    {
+     "k": "5%",
+     "l": {
+      "en": "Restaurant (₹1.5 cr)",
+      "kn": "ರೆಸ್ಟೋರೆಂಟ್",
+      "hi": "रेस्तराँ (₹1.5 करोड़)"
+     }
+    },
+    {
+     "k": "6%",
+     "l": {
+      "en": "Service provider, s.10(2A) (₹50 lakh)",
+      "kn": "ಸೇವಾ ಪೂರೈಕೆದಾರ",
+      "hi": "सेवा प्रदाता, धारा 10(2A) (₹50 लाख)"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "When composition ends",
+    "kn": "ಸಂಯೋಜನೆ ಯಾವಾಗ ಮುಗಿಯುತ್ತದೆ",
+    "hi": "कंपोज़िशन कब समाप्त"
+   },
+   "say": {
+    "en": "A composition dealer starts the year under the limit. On the day turnover crosses one and a half crore, the option lapses at once. It must tell the department within seven days and pay normal GST from then on.",
+    "kn": "ವರ್ಷ ಮಿತಿಯೊಳಗೆ ಆರಂಭ. ₹1.5 ಕೋಟಿ ದಾಟಿದ ದಿನವೇ ಆಯ್ಕೆ ರದ್ದು. 7 ದಿನದಲ್ಲಿ ಸೂಚನೆ, ನಂತರ ಸಾಮಾನ್ಯ GST.",
+    "hi": "कंपोज़िशन डीलर वर्ष सीमा के भीतर शुरू करता है। जिस दिन टर्नओवर डेढ़ करोड़ पार करे, विकल्प तुरंत समाप्त। उसे सात दिन में विभाग को बताना होता है और तब से सामान्य GST चुकाना होता है।"
+   },
+   "items": [
+    {
+     "y": "1 April",
+     "l": {
+      "en": "Opts for composition",
+      "kn": "ಸಂಯೋಜನೆ ಆಯ್ಕೆ",
+      "hi": "कंपोज़िशन चुनता है"
+     }
+    },
+    {
+     "y": "December",
+     "l": {
+      "en": "Turnover crosses ₹1.5 cr: option lapses",
+      "kn": "₹1.5 ಕೋಟಿ ದಾಟಿತು: ರದ್ದು",
+      "hi": "टर्नओवर ₹1.5 करोड़ पार: विकल्प समाप्त"
+     }
+    },
+    {
+     "y": "+7 days",
+     "l": {
+      "en": "Intimation of withdrawal",
+      "kn": "ಹಿಂಪಡೆತ ಸೂಚನೆ",
+      "hi": "वापसी की सूचना"
+     }
+    },
+    {
+     "y": "After",
+     "l": {
+      "en": "Normal GST with ITC",
+      "kn": "ಸಾಮಾನ್ಯ GST",
+      "hi": "ITC सहित सामान्य GST"
+     }
+    }
+   ]
+  }
+ ]
+}
