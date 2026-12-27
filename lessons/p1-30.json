@@ -1,0 +1,294 @@
+{
+ "id": "p1-30",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three forms of joint venture",
+    "kn": "ಜಂಟಿ ಉದ್ಯಮದ ಮೂರು ರೂಪ",
+    "hi": "संयुक्त उद्यम के तीन रूप"
+   },
+   "say": {
+    "en": "In a jointly controlled operation, each partner uses its own assets. In jointly controlled assets, they own an asset together, like a pipeline. In a jointly controlled entity, they form a new company.",
+    "kn": "ಜಂಟಿ ಕಾರ್ಯಾಚರಣೆ: ಸ್ವಂತ ಆಸ್ತಿ. ಜಂಟಿ ಆಸ್ತಿ: ಒಟ್ಟಿಗೆ ಆಸ್ತಿ, ಪೈಪ್‌ಲೈನ್‌ನಂತೆ. ಜಂಟಿ ಘಟಕ: ಹೊಸ ಕಂಪನಿ.",
+    "hi": "संयुक्त रूप से नियंत्रित संचालन में हर साझेदार अपनी आस्तियाँ प्रयोग करता है। संयुक्त आस्तियों में वे मिलकर एक आस्ति, जैसे पाइपलाइन, के स्वामी हैं। संयुक्त इकाई में वे नई कंपनी बनाते हैं।"
+   },
+   "items": [
+    {
+     "k": "JCO",
+     "l": {
+      "en": "Own assets, own books",
+      "kn": "ಸ್ವಂತ ಆಸ್ತಿ, ಪುಸ್ತಕ",
+      "hi": "अपनी आस्तियाँ, अपनी पुस्तकें"
+     }
+    },
+    {
+     "k": "JCA",
+     "l": {
+      "en": "Asset owned together",
+      "kn": "ಜಂಟಿ ಆಸ್ತಿ",
+      "hi": "मिलकर स्वामित्व वाली आस्ति"
+     }
+    },
+    {
+     "k": "JCE",
+     "l": {
+      "en": "Separate company or firm",
+      "kn": "ಪ್ರತ್ಯೇಕ ಕಂಪನಿ",
+      "hi": "पृथक कंपनी या फर्म"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Venturer or investor?",
+    "kn": "ಉದ್ಯಮಿಯೇ ಹೂಡಿಕೆದಾರನೇ?",
+    "hi": "उद्यमी या निवेशक?"
+   },
+   "say": {
+    "en": "A venturer shares control under the contract, so nothing important happens without its consent. An investor in a joint venture has money in it but no joint control, so it uses AS 13, 23 or 21 instead.",
+    "kn": "ಉದ್ಯಮಿ ಒಪ್ಪಂದದಡಿ ನಿಯಂತ್ರಣ ಹಂಚಿಕೊಳ್ಳುತ್ತಾನೆ. ಹೂಡಿಕೆದಾರನಿಗೆ ಜಂಟಿ ನಿಯಂತ್ರಣ ಇಲ್ಲ, AS 13, 23 ಅಥವಾ 21.",
+    "hi": "उद्यमी अनुबंध के अंतर्गत नियंत्रण साझा करता है, अतः उसकी सहमति के बिना कुछ महत्वपूर्ण नहीं होता। संयुक्त उद्यम में निवेशक का पैसा लगा है पर संयुक्त नियंत्रण नहीं, अतः वह AS 13, 23 या 21 प्रयोग करता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Investor in JV",
+     "kn": "ಹೂಡಿಕೆದಾರ",
+     "hi": "JV में निवेशक"
+    },
+    "p": {
+     "en": "No joint control: AS 13/23/21",
+     "kn": "ಜಂಟಿ ನಿಯಂತ್ರಣ ಇಲ್ಲ",
+     "hi": "संयुक्त नियंत्रण नहीं: AS 13/23/21"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Venturer",
+     "kn": "ಉದ್ಯಮಿ",
+     "hi": "उद्यमी"
+    },
+    "p": {
+     "en": "Joint control: AS 27",
+     "kn": "ಜಂಟಿ ನಿಯಂತ್ರಣ: AS 27",
+     "hi": "संयुक्त नियंत्रण: AS 27"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Flats built jointly",
+    "kn": "ಜಂಟಿ ಫ್ಲ್ಯಾಟ್",
+    "hi": "मिलकर बने फ्लैट"
+   },
+   "say": {
+    "en": "A, B and C build flats. Sales and flats taken bring in one crore. Land, fees, materials, other costs and interest come to eighty-one lakh ten thousand. The profit of eighteen lakh ninety thousand is split equally: six lakh thirty thousand each.",
+    "kn": "A, B, C ಫ್ಲ್ಯಾಟ್. ಆದಾಯ ₹1 ಕೋಟಿ. ವೆಚ್ಚ ₹81.10 ಲಕ್ಷ. ಲಾಭ ₹18.90 ಲಕ್ಷ, ತಲಾ ₹6.30 ಲಕ್ಷ.",
+    "hi": "A, B और C फ्लैट बनाते हैं। बिक्री और लिए गए फ्लैट एक करोड़ लाते हैं। भूमि, शुल्क, सामग्री, अन्य लागत और ब्याज इक्यासी लाख दस हज़ार। अठारह लाख नब्बे हज़ार का लाभ बराबर बँटता है: प्रत्येक छह लाख तीस हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sales + flats taken",
+      "kn": "ಮಾರಾಟ + ಫ್ಲ್ಯಾಟ್",
+      "hi": "बिक्री + लिए फ्लैट"
+     },
+     "v": "₹1,00,00,000"
+    },
+    {
+     "l": {
+      "en": "Total costs incl. interest",
+      "kn": "ಒಟ್ಟು ವೆಚ್ಚ",
+      "hi": "ब्याज सहित कुल लागत"
+     },
+     "v": "(₹81,10,000)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Profit",
+      "kn": "ಲಾಭ",
+      "hi": "लाभ"
+     },
+     "v": "₹18,90,000"
+    },
+    {
+     "l": {
+      "en": "Each venturer (1/3)",
+      "kn": "ಪ್ರತಿ ಉದ್ಯಮಿ",
+      "hi": "प्रत्येक उद्यमी (1/3)"
+     },
+     "v": "₹6,30,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Proportionate consolidation, line by line",
+    "kn": "ಸಾಲಿನಿಂದ ಸಾಲಿಗೆ ಅನುಪಾತ",
+    "hi": "आनुपातिक समेकन, पंक्ति-दर-पंक्ति"
+   },
+   "say": {
+    "en": "A Limited owns half of C Limited. Add half of every line of C to A's own figures. PPE becomes thirty point five lakh plus nine point seven five lakh, that is forty lakh twenty-five thousand. The investment of two point five lakh is cancelled against half of C's capital.",
+    "kn": "A, C ಯ ಅರ್ಧ. C ಯ ಪ್ರತಿ ಸಾಲಿನ ಅರ್ಧ A ಗೆ ಸೇರಿಸಿ. PPE ₹30.5 + ₹9.75 = ₹40.25 ಲಕ್ಷ. ₹2.5 ಲಕ್ಷ ಹೂಡಿಕೆ C ಬಂಡವಾಳದ ಅರ್ಧದ ವಿರುದ್ಧ ರದ್ದು.",
+    "hi": "A लिमिटेड के पास C लिमिटेड का आधा। C की हर पंक्ति का आधा A के अपने आँकड़ों में जोड़ें। PPE तीस दशमलव पाँच लाख जमा नौ दशमलव सात पाँच लाख, यानी चालीस लाख पच्चीस हज़ार। ढाई लाख का निवेश C की पूँजी के आधे से निरस्त।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "A's own PPE",
+      "kn": "A ಯ PPE",
+      "hi": "A का अपना PPE"
+     },
+     "v": "₹30,50,000"
+    },
+    {
+     "l": {
+      "en": "+ 50% of C's PPE",
+      "kn": "+ C ಯ 50%",
+      "hi": "+ C के PPE का 50%"
+     },
+     "v": "₹9,75,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "PPE in CFS",
+      "kn": "CFS PPE",
+      "hi": "CFS में PPE"
+     },
+     "v": "₹40,25,000"
+    },
+    {
+     "l": {
+      "en": "Investment in JV",
+      "kn": "JV ಹೂಡಿಕೆ",
+      "hi": "JV में निवेश"
+     },
+     "v": "₹2,50,000 → Nil",
+     "strike": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "When not to use proportionate consolidation",
+    "kn": "ಅನುಪಾತ ಏಕೀಕರಣ ಯಾವಾಗ ಬೇಡ",
+    "hi": "आनुपातिक समेकन कब नहीं"
+   },
+   "say": {
+    "en": "Two exceptions send the interest to AS 13: shares held only to sell soon, and a venture with severe long-term limits on sending money. If joint control is lost later, switch to AS 21, AS 23 or AS 13 by the size of the interest, using the carrying amount as cost.",
+    "kn": "ಎರಡು ವಿನಾಯಿತಿ AS 13: ಬೇಗ ಮಾರಲು ಮಾತ್ರ, ಹಣ ಕಳುಹಿಸಲು ತೀವ್ರ ನಿರ್ಬಂಧ. ನಂತರ ಜಂಟಿ ನಿಯಂತ್ರಣ ಕಳೆದರೆ ಪಾಲಿನಂತೆ AS 21, 23, 13; ಅಗ್ರಣೀತ ಮೊತ್ತ ವೆಚ್ಚ.",
+    "hi": "दो अपवाद हित को AS 13 में भेजते हैं: केवल जल्द बेचने हेतु रखे अंश, और धन भेजने पर कठोर दीर्घकालिक सीमाओं वाला उद्यम। बाद में संयुक्त नियंत्रण खो जाए तो हित के आकार से AS 21, AS 23 या AS 13 पर जाएँ, अग्रणीत राशि को लागत मानकर।"
+   },
+   "items": [
+    {
+     "en": "Held for sale in near future: AS 13",
+     "kn": "ಬೇಗ ಮಾರಾಟ: AS 13",
+     "hi": "निकट भविष्य में बिक्री हेतु: AS 13"
+    },
+    {
+     "en": "Severe long-term restrictions: AS 13",
+     "kn": "ತೀವ್ರ ನಿರ್ಬಂಧ: AS 13",
+     "hi": "कठोर दीर्घकालिक प्रतिबंध: AS 13"
+    },
+    {
+     "en": "Joint control lost: >50% AS 21, 20-50% AS 23, else AS 13",
+     "kn": "ನಿಯಂತ್ರಣ ಕಳೆದರೆ: AS 21/23/13",
+     "hi": "संयुक्त नियंत्रण खोया: >50% AS 21, 20-50% AS 23, अन्यथा AS 13"
+    },
+    {
+     "en": "Carrying amount = new cost",
+     "kn": "ಅಗ್ರಣೀತ ಮೊತ್ತ = ವೆಚ್ಚ",
+     "hi": "अग्रणीत राशि = नई लागत"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Selling land to the JV",
+    "kn": "JV ಗೆ ಭೂಮಿ ಮಾರಾಟ",
+    "hi": "JV को भूमि की बिक्री"
+   },
+   "say": {
+    "en": "A fifty percent venturer sells land costing forty lakh to the joint entity for sixty lakh. Its own half of the gain is a sale to itself, so in consolidated statements it recognises only ten lakh.",
+    "kn": "50% ಉದ್ಯಮಿ ₹40 ಲಕ್ಷದ ಭೂಮಿ ₹60 ಲಕ್ಷಕ್ಕೆ. ತನ್ನ ಅರ್ಧ ಲಾಭ ತನಗೇ ಮಾರಾಟ; CFS ನಲ್ಲಿ ₹10 ಲಕ್ಷ ಮಾತ್ರ.",
+    "hi": "पचास प्रतिशत वाला उद्यमी चालीस लाख लागत की भूमि संयुक्त इकाई को साठ लाख में बेचता है। लाभ का उसका अपना आधा स्वयं को बिक्री है, अतः समेकित विवरणों में वह केवल दस लाख पहचानता है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Gain on sale",
+      "kn": "ಮಾರಾಟ ಲಾಭ",
+      "hi": "बिक्री पर लाभ"
+     },
+     "v": "₹20,00,000"
+    },
+    {
+     "l": {
+      "en": "Own 50% share (eliminated)",
+      "kn": "ಸ್ವಂತ 50% (ರದ್ದು)",
+      "hi": "अपना 50% हिस्सा (निरस्त)"
+     },
+     "v": "(₹10,00,000)",
+     "strike": true
+    },
+    {
+     "l": {
+      "en": "Recognised in CFS",
+      "kn": "CFS ನಲ್ಲಿ",
+      "hi": "CFS में पहचाना"
+     },
+     "v": "₹10,00,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "50:50, but who appoints the board?",
+    "kn": "50:50, ಆದರೆ ಮಂಡಳಿ ಯಾರು?",
+    "hi": "50:50, पर बोर्ड कौन नियुक्त करता है?"
+   },
+   "say": {
+    "en": "A and B each hold half of AB Limited. If decisions need both, it is a joint venture under AS 27. If a new agreement lets A appoint most directors, A controls AB, and AB becomes A's subsidiary under AS 21.",
+    "kn": "A, B ತಲಾ ಅರ್ಧ. ಇಬ್ಬರ ಒಪ್ಪಿಗೆ ಬೇಕಾದರೆ AS 27. A ಬಹುಮತ ನಿರ್ದೇಶಕರ ನೇಮಕ ಮಾಡಿದರೆ ನಿಯಂತ್ರಣ, AS 21 ಉಪಸಂಸ್ಥೆ.",
+    "hi": "A और B प्रत्येक के पास AB लिमिटेड का आधा। निर्णयों में दोनों की सहमति आवश्यक हो तो AS 27 में संयुक्त उद्यम। नया समझौता A को अधिकांश निदेशक नियुक्त करने दे तो A का AB पर नियंत्रण, और AB, AS 21 में A की सहायक।"
+   },
+   "left": {
+    "h": {
+     "en": "Both must agree",
+     "kn": "ಇಬ್ಬರ ಒಪ್ಪಿಗೆ",
+     "hi": "दोनों की सहमति"
+    },
+    "p": {
+     "en": "Joint venture: AS 27",
+     "kn": "ಜಂಟಿ ಉದ್ಯಮ: AS 27",
+     "hi": "संयुक्त उद्यम: AS 27"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "A appoints most directors",
+     "kn": "A ಬಹುಮತ ನಿರ್ದೇಶಕರು",
+     "hi": "A अधिकांश निदेशक नियुक्त करे"
+    },
+    "p": {
+     "en": "Subsidiary: AS 21",
+     "kn": "ಉಪಸಂಸ್ಥೆ: AS 21",
+     "hi": "सहायक: AS 21"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

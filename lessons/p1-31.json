@@ -1,0 +1,343 @@
+{
+ "id": "p1-31",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Which company is it?",
+    "kn": "ಯಾವ ಕಂಪನಿ?",
+    "hi": "कौन-सी कंपनी?"
+   },
+   "say": {
+    "en": "A private company restricts share transfer and has at most two hundred members. A subsidiary of a public company is treated as public. A small company has capital up to ten crore and turnover up to one hundred crore.",
+    "kn": "ಖಾಸಗಿ ಕಂಪನಿ ವರ್ಗಾವಣೆ ನಿರ್ಬಂಧ, 200 ಸದಸ್ಯರು. ಸಾರ್ವಜನಿಕ ಕಂಪನಿಯ ಉಪಸಂಸ್ಥೆ ಸಾರ್ವಜನಿಕ. ಸಣ್ಣ ಕಂಪನಿ: ಬಂಡವಾಳ ₹10 ಕೋಟಿ, ವಹಿವಾಟು ₹100 ಕೋಟಿ ವರೆಗೆ.",
+    "hi": "निजी कंपनी अंश अंतरण प्रतिबंधित करती है और अधिकतम दो सौ सदस्य रखती है। सार्वजनिक कंपनी की सहायक सार्वजनिक मानी जाती है। लघु कंपनी की पूँजी दस करोड़ और टर्नओवर सौ करोड़ तक होता है।"
+   },
+   "items": [
+    {
+     "k": "Private",
+     "l": {
+      "en": "≤ 200 members, transfer restricted",
+      "kn": "≤ 200 ಸದಸ್ಯರು",
+      "hi": "≤ 200 सदस्य, अंतरण प्रतिबंधित"
+     }
+    },
+    {
+     "k": "Public",
+     "l": {
+      "en": "Not private; subsidiary of public",
+      "kn": "ಸಾರ್ವಜನಿಕ",
+      "hi": "निजी नहीं; सार्वजनिक की सहायक"
+     }
+    },
+    {
+     "k": "Small",
+     "l": {
+      "en": "≤ ₹10 cr capital, ≤ ₹100 cr turnover",
+      "kn": "≤ ₹10 ಕೋಟಿ, ≤ ₹100 ಕೋಟಿ",
+      "hi": "≤ ₹10 करोड़ पूँजी, ≤ ₹100 करोड़ टर्नओवर"
+     }
+    },
+    {
+     "k": "Govt",
+     "l": {
+      "en": "≥ 51% held by Government",
+      "kn": "≥ 51% ಸರ್ಕಾರ",
+      "hi": "≥ 51% सरकार के पास"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Key deadlines",
+    "kn": "ಮುಖ್ಯ ಗಡುವು",
+    "hi": "मुख्य समय-सीमाएँ"
+   },
+   "say": {
+    "en": "Tell the Registrar within seven days if books move from the registered office. Deposit dividend in the bank within five days. File financial statements within thirty days and the annual return within sixty days of the AGM. Keep books for eight years.",
+    "kn": "ಪುಸ್ತಕ ಸ್ಥಳಾಂತರ 7 ದಿನದಲ್ಲಿ ಸೂಚನೆ. ಲಾಭಾಂಶ 5 ದಿನದಲ್ಲಿ ಬ್ಯಾಂಕ್. AGM ನಿಂದ 30 ದಿನ ಹೇಳಿಕೆ, 60 ದಿನ ರಿಟರ್ನ್. 8 ವರ್ಷ ಪುಸ್ತಕ.",
+    "hi": "पुस्तकें पंजीकृत कार्यालय से हटें तो सात दिन में रजिस्ट्रार को बताएँ। लाभांश पाँच दिन में बैंक में जमा करें। AGM के तीस दिन में वित्तीय विवरण और साठ दिन में वार्षिक विवरणी दाखिल करें। पुस्तकें आठ वर्ष रखें।"
+   },
+   "items": [
+    {
+     "y": "5 days",
+     "l": {
+      "en": "Dividend to bank account",
+      "kn": "ಲಾಭಾಂಶ ಬ್ಯಾಂಕ್",
+      "hi": "लाभांश बैंक खाते में"
+     }
+    },
+    {
+     "y": "7 days",
+     "l": {
+      "en": "Books elsewhere: tell ROC",
+      "kn": "ಪುಸ್ತಕ ಬೇರೆಡೆ: ROC",
+      "hi": "पुस्तकें अन्यत्र: ROC को सूचना"
+     }
+    },
+    {
+     "y": "30 days",
+     "l": {
+      "en": "Financial statements to ROC",
+      "kn": "ಹೇಳಿಕೆ ROC",
+      "hi": "वित्तीय विवरण ROC को"
+     }
+    },
+    {
+     "y": "60 days",
+     "l": {
+      "en": "Annual return",
+      "kn": "ವಾರ್ಷಿಕ ರಿಟರ್ನ್",
+      "hi": "वार्षिक विवरणी"
+     }
+    },
+    {
+     "y": "8 years",
+     "l": {
+      "en": "Preserve books",
+      "kn": "ಪುಸ್ತಕ ಸಂರಕ್ಷಣೆ",
+      "hi": "पुस्तकें संरक्षित"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Schedule III balance sheet, top to bottom",
+    "kn": "ಅನುಸೂಚಿ III ಆಸ್ತಿ ಪಟ್ಟಿ",
+    "hi": "अनुसूची III तुलन पत्र, ऊपर से नीचे"
+   },
+   "say": {
+    "en": "Start with shareholders' funds, then share application money pending allotment, then non-current liabilities, then current liabilities. On the asset side, non-current assets come first, then current assets.",
+    "kn": "ಷೇರುದಾರರ ನಿಧಿ, ಹಂಚಿಕೆ ಬಾಕಿ ಅರ್ಜಿ ಹಣ, ದೀರ್ಘಾವಧಿ ಹೊಣೆ, ಚಾಲ್ತಿ ಹೊಣೆ. ಆಸ್ತಿ: ದೀರ್ಘಾವಧಿ, ನಂತರ ಚಾಲ್ತಿ.",
+    "hi": "अंशधारकों की निधि से शुरू करें, फिर आवंटन हेतु लंबित आवेदन राशि, फिर गैर-चालू दायित्व, फिर चालू दायित्व। आस्ति पक्ष में पहले गैर-चालू, फिर चालू आस्तियाँ।"
+   },
+   "items": [
+    {
+     "en": "Shareholders' funds",
+     "kn": "ಷೇರುದಾರರ ನಿಧಿ",
+     "hi": "अंशधारकों की निधि"
+    },
+    {
+     "en": "Share application money pending allotment",
+     "kn": "ಹಂಚಿಕೆ ಬಾಕಿ ಹಣ",
+     "hi": "आवंटन हेतु लंबित आवेदन राशि"
+    },
+    {
+     "en": "Non-current liabilities",
+     "kn": "ದೀರ್ಘಾವಧಿ ಹೊಣೆ",
+     "hi": "गैर-चालू दायित्व"
+    },
+    {
+     "en": "Current liabilities",
+     "kn": "ಚಾಲ್ತಿ ಹೊಣೆ",
+     "hi": "चालू दायित्व"
+    },
+    {
+     "en": "Non-current assets",
+     "kn": "ದೀರ್ಘಾವಧಿ ಆಸ್ತಿ",
+     "hi": "गैर-चालू आस्तियाँ"
+    },
+    {
+     "en": "Current assets",
+     "kn": "ಚಾಲ್ತಿ ಆಸ್ತಿ",
+     "hi": "चालू आस्तियाँ"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Where does it go?",
+    "kn": "ಎಲ್ಲಿ ಹೋಗುತ್ತದೆ?",
+    "hi": "यह कहाँ जाएगा?"
+   },
+   "say": {
+    "en": "Current maturities of a long-term loan are not other current liabilities any more. Schedule III now shows them inside short-term borrowings.",
+    "kn": "ದೀರ್ಘ ಸಾಲದ ಚಾಲ್ತಿ ಕಂತು ಈಗ ಅಲ್ಪಾವಧಿ ಸಾಲದಲ್ಲಿ.",
+    "hi": "दीर्घकालिक ऋण की चालू परिपक्वताएँ अब अन्य चालू दायित्व नहीं हैं। अनुसूची III अब उन्हें अल्पकालिक उधार में दिखाती है।"
+   },
+   "left": {
+    "h": {
+     "en": "Other current liabilities",
+     "kn": "ಇತರ ಚಾಲ್ತಿ ಹೊಣೆ",
+     "hi": "अन्य चालू दायित्व"
+    },
+    "p": {
+     "en": "Old placement",
+     "kn": "ಹಳೆಯ ಸ್ಥಾನ",
+     "hi": "पुराना स्थान"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Short-term borrowings",
+     "kn": "ಅಲ್ಪಾವಧಿ ಸಾಲ",
+     "hi": "अल्पकालिक उधार"
+    },
+    "p": {
+     "en": "Current maturity of long-term debt",
+     "kn": "ದೀರ್ಘ ಸಾಲದ ಚಾಲ್ತಿ ಕಂತು",
+     "hi": "दीर्घकालिक ऋण की चालू परिपक्वता"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Haria Chemicals: profit before tax",
+    "kn": "ಹರಿಯಾ ಕೆಮಿಕಲ್ಸ್: PBT",
+    "hi": "हरिया केमिकल्स: कर पूर्व लाभ"
+   },
+   "say": {
+    "en": "Revenue forty-two point six eight lakh plus other income fifty-six thousand. Take off materials, wages, finance costs and other expenses, and add back the rise in stock. Profit before tax is six lakh one thousand.",
+    "kn": "ಆದಾಯ ₹42.68 ಲಕ್ಷ + ಇತರ ₹56,000. ವೆಚ್ಚ ಕಳೆ, ದಾಸ್ತಾನು ಏರಿಕೆ ಸೇರಿಸಿ. PBT ₹6,01,000.",
+    "hi": "राजस्व बयालीस दशमलव छह आठ लाख और अन्य आय छप्पन हज़ार। सामग्री, मज़दूरी, वित्त लागत और अन्य व्यय घटाएँ, स्टॉक वृद्धि वापस जोड़ें। कर पूर्व लाभ छह लाख एक हज़ार।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Total income",
+      "kn": "ಒಟ್ಟು ಆದಾಯ",
+      "hi": "कुल आय"
+     },
+     "v": "₹43,24,000"
+    },
+    {
+     "l": {
+      "en": "Materials consumed",
+      "kn": "ವಸ್ತು ಬಳಕೆ",
+      "hi": "उपभुक्त सामग्री"
+     },
+     "v": "(₹23,19,000)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Rise in inventory",
+      "kn": "ದಾಸ್ತಾನು ಏರಿಕೆ",
+      "hi": "मालसूची वृद्धि"
+     },
+     "v": "₹1,43,000"
+    },
+    {
+     "l": {
+      "en": "Wages, finance, other",
+      "kn": "ಕೂಲಿ, ಹಣಕಾಸು, ಇತರ",
+      "hi": "मज़दूरी, वित्त, अन्य"
+     },
+     "v": "(₹15,47,000)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Profit before tax",
+      "kn": "PBT",
+      "hi": "कर पूर्व लाभ"
+     },
+     "v": "₹6,01,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "XYZ: dividend out of reserves",
+    "kn": "XYZ: ಮೀಸಲಿನಿಂದ ಲಾಭಾಂಶ",
+    "hi": "XYZ: संचय से लाभांश"
+   },
+   "say": {
+    "en": "Ten percent on eighty lakh is eight lakh. Profit after preference dividend gives one lakh forty-two thousand five hundred, so six lakh fifty-seven thousand five hundred comes from reserves. That is within the twelve lakh twenty-five thousand limit, and eighteen lakh forty-two thousand five hundred is left, above the fifteen percent floor.",
+    "kn": "₹80 ಲಕ್ಷದ 10% = ₹8 ಲಕ್ಷ. ಲಭ್ಯ ₹1,42,500, ಮೀಸಲಿನಿಂದ ₹6,57,500. ಮಿತಿ ₹12,25,000. ಉಳಿದ ₹18,42,500 ≥ ₹14,62,500.",
+    "hi": "अस्सी लाख पर दस प्रतिशत आठ लाख। अधिमान लाभांश के बाद लाभ एक लाख बयालीस हज़ार पाँच सौ, अतः छह लाख सत्तावन हज़ार पाँच सौ संचय से। यह बारह लाख पच्चीस हज़ार की सीमा में है, और अठारह लाख बयालीस हज़ार पाँच सौ बचता है, पंद्रह प्रतिशत की न्यूनतम से ऊपर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Equity dividend 10%",
+      "kn": "ಈಕ್ವಿಟಿ ಲಾಭಾಂಶ 10%",
+      "hi": "इक्विटी लाभांश 10%"
+     },
+     "v": "₹8,00,000"
+    },
+    {
+     "l": {
+      "en": "Profit left after preference dividend",
+      "kn": "ಆದ್ಯತೆ ನಂತರ ಲಾಭ",
+      "hi": "अधिमान लाभांश के बाद शेष लाभ"
+     },
+     "v": "₹1,42,500"
+    },
+    {
+     "l": {
+      "en": "Draw from reserve",
+      "kn": "ಮೀಸಲಿನಿಂದ",
+      "hi": "संचय से निकासी"
+     },
+     "v": "₹6,57,500"
+    },
+    {
+     "l": {
+      "en": "Limit 10% of capital + free reserves",
+      "kn": "ಮಿತಿ 10%",
+      "hi": "सीमा: पूँजी + मुक्त संचय का 10%"
+     },
+     "v": "₹12,25,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Reserve left (floor ₹14,62,500)",
+      "kn": "ಉಳಿದ ಮೀಸಲು",
+      "hi": "शेष संचय (न्यूनतम ₹14,62,500)"
+     },
+     "v": "₹18,42,500",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Alpha Ltd: 10% from reserves?",
+    "kn": "ಆಲ್ಫಾ: ಮೀಸಲಿನಿಂದ 10%?",
+    "hi": "अल्फा लि.: संचय से 10%?"
+   },
+   "say": {
+    "en": "Alpha's average rate for the last three years is eight percent. A dividend out of reserves cannot go above that average, so ten percent is not allowed, even with shareholder approval.",
+    "kn": "ಆಲ್ಫಾ ಸರಾಸರಿ 8%. ಮೀಸಲಿನಿಂದ ಲಾಭಾಂಶ ಸರಾಸರಿ ಮೀರಬಾರದು; 10% ಅನುಮತಿ ಇಲ್ಲ.",
+    "hi": "अल्फा की पिछले तीन वर्षों की औसत दर आठ प्रतिशत है। संचय से लाभांश उस औसत से अधिक नहीं हो सकता, अतः दस प्रतिशत की अनुमति नहीं, अंशधारकों की सहमति से भी नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "10% dividend",
+     "kn": "10% ಲಾಭಾಂಶ",
+     "hi": "10% लाभांश"
+    },
+    "p": {
+     "en": "Above the 8% average",
+     "kn": "8% ಮೀರಿದೆ",
+     "hi": "8% औसत से अधिक"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Up to 8% only",
+     "kn": "8% ವರೆಗೆ ಮಾತ್ರ",
+     "hi": "केवल 8% तक"
+    },
+    "p": {
+     "en": "Rule 3: average of 3 years",
+     "kn": "ನಿಯಮ 3: 3 ವರ್ಷ ಸರಾಸರಿ",
+     "hi": "नियम 3: 3 वर्ष का औसत"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}
