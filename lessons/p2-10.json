@@ -1,0 +1,318 @@
+{
+ "id": "p2-10",
+ "scenes": [
+  {
+   "type": "timeline",
+   "title": {
+    "en": "From registration to the sixth AGM",
+    "kn": "ನೋಂದಣಿಯಿಂದ ಆರನೇ AGM ವರೆಗೆ",
+    "hi": "पंजीकरण से छठी AGM तक"
+   },
+   "say": {
+    "en": "The Board appoints the first auditor within thirty days of registration, only till the first AGM. If the Board fails, members do it at an EGM within ninety days. At the first AGM, members appoint the auditor till the sixth AGM and file ADT-1 within fifteen days.",
+    "kn": "ಮಂಡಳಿ 30 ದಿನದಲ್ಲಿ ಮೊದಲ ಲೆಕ್ಕಪರಿಶೋಧಕ, ಮೊದಲ AGM ವರೆಗೆ. ವಿಫಲವಾದರೆ ಸದಸ್ಯರು 90 ದಿನದಲ್ಲಿ EGM. ಮೊದಲ AGM ನಲ್ಲಿ ಆರನೇ AGM ವರೆಗೆ; ADT-1 15 ದಿನ.",
+    "hi": "बोर्ड पंजीकरण के तीस दिन में पहला लेखापरीक्षक नियुक्त करता है, केवल पहली AGM तक। बोर्ड विफल हो तो सदस्य नब्बे दिन में EGM में करते हैं। पहली AGM में सदस्य छठी AGM तक लेखापरीक्षक नियुक्त करते हैं और पंद्रह दिन में ADT-1 दाखिल होता है।"
+   },
+   "items": [
+    {
+     "y": "30 days",
+     "l": {
+      "en": "Board appoints first auditor",
+      "kn": "ಮಂಡಳಿ ಮೊದಲ ನೇಮಕ",
+      "hi": "बोर्ड पहला लेखापरीक्षक नियुक्त करे"
+     }
+    },
+    {
+     "y": "90 days",
+     "l": {
+      "en": "Else members at EGM",
+      "kn": "ಇಲ್ಲವೇ EGM",
+      "hi": "अन्यथा EGM में सदस्य"
+     }
+    },
+    {
+     "y": "1st AGM",
+     "l": {
+      "en": "Members appoint for 5 years",
+      "kn": "5 ವರ್ಷಕ್ಕೆ ನೇಮಕ",
+      "hi": "सदस्य 5 वर्ष हेतु नियुक्त करें"
+     }
+    },
+    {
+     "y": "15 days",
+     "l": {
+      "en": "ADT-1 to Registrar",
+      "kn": "ADT-1",
+      "hi": "रजिस्ट्रार को ADT-1"
+     }
+    },
+    {
+     "y": "6th AGM",
+     "l": {
+      "en": "Term ends",
+      "kn": "ಅವಧಿ ಮುಕ್ತಾಯ",
+      "hi": "कार्यकाल समाप्त"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Unicorn Steel: first auditor for 5 years?",
+    "kn": "ಯೂನಿಕಾರ್ನ್: 5 ವರ್ಷಕ್ಕೆ ಮೊದಲ ಲೆಕ್ಕಪರಿಶೋಧಕ?",
+    "hi": "यूनिकॉर्न स्टील: 5 वर्ष हेतु पहला लेखापरीक्षक?"
+   },
+   "say": {
+    "en": "The Board appointed the first auditor in time, but for five years. A first auditor can only hold office till the first AGM, so the appointment is invalid.",
+    "kn": "ಮಂಡಳಿ ಸಮಯಕ್ಕೆ ನೇಮಿಸಿತು, ಆದರೆ 5 ವರ್ಷಕ್ಕೆ. ಮೊದಲ AGM ವರೆಗೆ ಮಾತ್ರ, ಆದ್ದರಿಂದ ಅಮಾನ್ಯ.",
+    "hi": "बोर्ड ने समय पर पहला लेखापरीक्षक नियुक्त किया, पर पाँच वर्ष हेतु। पहला लेखापरीक्षक केवल पहली AGM तक पद पर रह सकता है, अतः नियुक्ति अवैध है।"
+   },
+   "left": {
+    "h": {
+     "en": "Valid",
+     "kn": "ಮಾನ್ಯ",
+     "hi": "वैध"
+    },
+    "p": {
+     "en": "Board acted within 30 days",
+     "kn": "30 ದಿನದೊಳಗೆ",
+     "hi": "बोर्ड ने 30 दिन में कार्य किया"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Invalid",
+     "kn": "ಅಮಾನ್ಯ",
+     "hi": "अवैध"
+    },
+    "p": {
+     "en": "First auditor only till first AGM",
+     "kn": "ಮೊದಲ AGM ವರೆಗೆ ಮಾತ್ರ",
+     "hi": "पहला लेखापरीक्षक केवल पहली AGM तक"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Rotation for big companies",
+    "kn": "ದೊಡ್ಡ ಕಂಪನಿಗಳ ಆವರ್ತನ",
+    "hi": "बड़ी कंपनियों में आवर्तन"
+   },
+   "say": {
+    "en": "Listed companies and bigger unlisted ones must rotate. An individual gets one term of five years, a firm gets two. After that, a five-year cooling period, and a firm sharing a partner is also kept out.",
+    "kn": "ಪಟ್ಟಿ ಮತ್ತು ದೊಡ್ಡ ಕಂಪನಿಗಳು ಆವರ್ತಿಸಬೇಕು. ವ್ಯಕ್ತಿ ಒಂದು 5 ವರ್ಷ, ಸಂಸ್ಥೆ ಎರಡು. ನಂತರ 5 ವರ್ಷ ತಂಪಾಗಿಸುವಿಕೆ; ಸಾಮಾನ್ಯ ಪಾಲುದಾರ ಸಂಸ್ಥೆಯೂ ಹೊರಗೆ.",
+    "hi": "सूचीबद्ध और बड़ी असूचीबद्ध कंपनियों को आवर्तन करना होगा। व्यक्ति को पाँच वर्ष का एक कार्यकाल, फर्म को दो। उसके बाद पाँच वर्ष की कूलिंग अवधि, और साझा भागीदार वाली फर्म भी बाहर।"
+   },
+   "items": [
+    {
+     "k": "Individual",
+     "l": {
+      "en": "1 term × 5 years",
+      "kn": "1 × 5 ವರ್ಷ",
+      "hi": "1 कार्यकाल × 5 वर्ष"
+     }
+    },
+    {
+     "k": "Firm",
+     "l": {
+      "en": "2 terms × 5 years",
+      "kn": "2 × 5 ವರ್ಷ",
+      "hi": "2 कार्यकाल × 5 वर्ष"
+     }
+    },
+    {
+     "k": "Cooling",
+     "l": {
+      "en": "5 years out",
+      "kn": "5 ವರ್ಷ ಹೊರಗೆ",
+      "hi": "5 वर्ष बाहर"
+     }
+    },
+    {
+     "k": "Applies",
+     "l": {
+      "en": "Listed; public ≥ ₹10 cr; private ≥ ₹50 cr",
+      "kn": "ಪಟ್ಟಿ; ₹10/₹50 ಕೋಟಿ",
+      "hi": "सूचीबद्ध; सार्वजनिक ≥ ₹10 करोड़; निजी ≥ ₹50 करोड़"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Removing an auditor early",
+    "kn": "ಅವಧಿಗೆ ಮುನ್ನ ತೆಗೆಯುವುದು",
+    "hi": "लेखापरीक्षक को जल्दी हटाना"
+   },
+   "say": {
+    "en": "The Board passes a resolution and applies to the Central Government in ADT-2 within thirty days. The auditor is heard. After approval, a general meeting within sixty days passes a special resolution.",
+    "kn": "ಮಂಡಳಿ ನಿರ್ಣಯ, 30 ದಿನದಲ್ಲಿ ADT-2. ಲೆಕ್ಕಪರಿಶೋಧಕನನ್ನು ಆಲಿಸಿ. ಅನುಮತಿ ನಂತರ 60 ದಿನದಲ್ಲಿ ವಿಶೇಷ ನಿರ್ಣಯ.",
+    "hi": "बोर्ड संकल्प पारित कर तीस दिन में ADT-2 में केंद्र सरकार को आवेदन करता है। लेखापरीक्षक को सुना जाता है। अनुमोदन के बाद साठ दिन में साधारण सभा विशेष संकल्प पारित करती है।"
+   },
+   "items": [
+    {
+     "en": "Board resolution",
+     "kn": "ಮಂಡಳಿ ನಿರ್ಣಯ",
+     "hi": "बोर्ड संकल्प"
+    },
+    {
+     "en": "ADT-2 to CG within 30 days",
+     "kn": "30 ದಿನದಲ್ಲಿ ADT-2",
+     "hi": "30 दिन में CG को ADT-2"
+    },
+    {
+     "en": "Auditor heard",
+     "kn": "ಆಲಿಸುವಿಕೆ",
+     "hi": "लेखापरीक्षक की सुनवाई"
+    },
+    {
+     "en": "CG approval",
+     "kn": "CG ಅನುಮತಿ",
+     "hi": "CG अनुमोदन"
+    },
+    {
+     "en": "Special resolution within 60 days",
+     "kn": "60 ದಿನದಲ್ಲಿ ವಿಶೇಷ ನಿರ್ಣಯ",
+     "hi": "60 दिन में विशेष संकल्प"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "ABC & Co: how many more audits?",
+    "kn": "ABC & Co: ಇನ್ನೆಷ್ಟು?",
+    "hi": "ABC एंड कंपनी: और कितनी लेखापरीक्षाएँ?"
+   },
+   "say": {
+    "en": "Three partners, twenty audits each, gives sixty. They already hold four, six and ten, which is twenty. So the firm can take forty more.",
+    "kn": "3 ಪಾಲುದಾರರು × 20 = 60. ಈಗ 4 + 6 + 10 = 20. ಇನ್ನೂ 40.",
+    "hi": "तीन भागीदार, हर एक बीस, कुल साठ। उनके पास पहले से चार, छह और दस, यानी बीस। अतः फर्म चालीस और ले सकती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Ceiling 3 × 20",
+      "kn": "ಮಿತಿ 3 × 20",
+      "hi": "सीमा 3 × 20"
+     },
+     "v": "60"
+    },
+    {
+     "l": {
+      "en": "Held by A, B, C",
+      "kn": "A, B, C",
+      "hi": "A, B, C के पास"
+     },
+     "v": "4 + 6 + 10 = 20",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Firm can still take",
+      "kn": "ಇನ್ನೂ ಸಾಧ್ಯ",
+      "hi": "फर्म अभी ले सकती है"
+     },
+     "v": "40",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Who holds the shares?",
+    "kn": "ಷೇರು ಯಾರ ಬಳಿ?",
+    "hi": "अंश किसके पास?"
+   },
+   "say": {
+    "en": "If the auditor himself holds even nine hundred rupees of shares, he is out. A relative may hold up to one lakh, so ninety thousand is fine. A partner's relative holding one lakh ten thousand knocks out the whole firm.",
+    "kn": "ಲೆಕ್ಕಪರಿಶೋಧಕ ₹900 ಹೊಂದಿದರೂ ಅನರ್ಹ. ಸಂಬಂಧಿ ₹1 ಲಕ್ಷದವರೆಗೆ; ₹90,000 ಸರಿ. ಪಾಲುದಾರನ ಸಂಬಂಧಿ ₹1,10,000: ಸಂಸ್ಥೆ ಅನರ್ಹ.",
+    "hi": "यदि लेखापरीक्षक स्वयं नौ सौ रुपये के अंश भी रखे, तो वह बाहर। संबंधी एक लाख तक रख सकता है, अतः नब्बे हज़ार ठीक है। भागीदार का संबंधी एक लाख दस हज़ार रखे तो पूरी फर्म बाहर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Auditor holds ₹900",
+      "kn": "ಲೆಕ್ಕಪರಿಶೋಧಕ ₹900",
+      "hi": "लेखापरीक्षक ₹900"
+     },
+     "v": {
+      "en": "Disqualified",
+      "kn": "ಅನರ್ಹ",
+      "hi": "अयोग्य"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Relative holds ₹90,000",
+      "kn": "ಸಂಬಂಧಿ ₹90,000",
+      "hi": "संबंधी ₹90,000"
+     },
+     "v": {
+      "en": "Allowed",
+      "kn": "ಅನುಮತಿ",
+      "hi": "अनुमत"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Partner's relative holds ₹1,10,000",
+      "kn": "ಪಾಲುದಾರ ಸಂಬಂಧಿ ₹1,10,000",
+      "hi": "भागीदार का संबंधी ₹1,10,000"
+     },
+     "v": {
+      "en": "Firm disqualified",
+      "kn": "ಸಂಸ್ಥೆ ಅನರ್ಹ",
+      "hi": "फर्म अयोग्य"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Can the auditor do this too?",
+    "kn": "ಲೆಕ್ಕಪರಿಶೋಧಕ ಇದನ್ನೂ ಮಾಡಬಹುದೇ?",
+    "hi": "क्या लेखापरीक्षक यह भी कर सकता है?"
+   },
+   "say": {
+    "en": "Internal audit, book keeping, actuarial work and management services are banned for the statutory auditor. A GST or tax audit is not on the banned list, so it is allowed with Board approval.",
+    "kn": "ಆಂತರಿಕ ಲೆಕ್ಕಪರಿಶೋಧನೆ, ಪುಸ್ತಕ, ಆಕ್ಚುರಿಯಲ್, ನಿರ್ವಹಣೆ ನಿಷೇಧ. GST/ತೆರಿಗೆ ಲೆಕ್ಕಪರಿಶೋಧನೆ ಮಂಡಳಿ ಅನುಮತಿಯೊಂದಿಗೆ ಸಾಧ್ಯ.",
+    "hi": "आंतरिक लेखापरीक्षा, बहीखाता, बीमांकिक कार्य और प्रबंधन सेवाएँ सांविधिक लेखापरीक्षक हेतु प्रतिबंधित हैं। GST या कर लेखापरीक्षा प्रतिबंधित सूची में नहीं, अतः बोर्ड अनुमोदन से अनुमत।"
+   },
+   "left": {
+    "h": {
+     "en": "Internal audit",
+     "kn": "ಆಂತರಿಕ ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+     "hi": "आंतरिक लेखापरीक्षा"
+    },
+    "p": {
+     "en": "Banned by s.144",
+     "kn": "ಸೆ.144 ನಿಷೇಧ",
+     "hi": "धारा 144 से प्रतिबंधित"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "GST audit",
+     "kn": "GST ಲೆಕ್ಕಪರಿಶೋಧನೆ",
+     "hi": "GST लेखापरीक्षा"
+    },
+    "p": {
+     "en": "Allowed with Board approval",
+     "kn": "ಮಂಡಳಿ ಅನುಮತಿಯೊಂದಿಗೆ",
+     "hi": "बोर्ड अनुमोदन से अनुमत"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

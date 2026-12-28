@@ -411,7 +411,7 @@
   "title": "Audit & Auditors",
   "pages": 66,
   "week": 11,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p2-11",
@@ -618,7 +618,7 @@
   "title": "Exemptions",
   "pages": 156,
   "week": 11,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-06",

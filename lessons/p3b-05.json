@@ -1,0 +1,357 @@
+{
+ "id": "p3b-05",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Four ways to give an exemption",
+    "kn": "ವಿನಾಯಿತಿಯ ನಾಲ್ಕು ರೀತಿ",
+    "hi": "छूट देने के चार तरीके"
+   },
+   "say": {
+    "en": "Some exemptions look only at the activity, some at the supplier, some at the recipient, and some need both a specified supplier and a specified recipient.",
+    "kn": "ಕೆಲವು ಚಟುವಟಿಕೆ, ಕೆಲವು ಪೂರೈಕೆದಾರ, ಕೆಲವು ಸ್ವೀಕರಿಸುವವರು, ಕೆಲವು ಎರಡೂ.",
+    "hi": "कुछ छूट केवल गतिविधि देखती हैं, कुछ आपूर्तिकर्ता, कुछ प्राप्तकर्ता, और कुछ में विनिर्दिष्ट आपूर्तिकर्ता और विनिर्दिष्ट प्राप्तकर्ता दोनों चाहिए।"
+   },
+   "items": [
+    {
+     "k": "Activity",
+     "l": {
+      "en": "Transfer of a going concern",
+      "kn": "ಚಾಲ್ತಿ ವ್ಯವಹಾರ ವರ್ಗಾವಣೆ",
+      "hi": "चालू व्यवसाय का अंतरण"
+     }
+    },
+    {
+     "k": "Supplier",
+     "l": {
+      "en": "Government service up to ₹5,000",
+      "kn": "ಸರ್ಕಾರ ₹5,000",
+      "hi": "₹5,000 तक सरकारी सेवा"
+     }
+    },
+    {
+     "k": "Recipient",
+     "l": {
+      "en": "Training funded 75% by Government",
+      "kn": "75% ಸರ್ಕಾರಿ ತರಬೇತಿ",
+      "hi": "75% सरकारी वित्तपोषित प्रशिक्षण"
+     }
+    },
+    {
+     "k": "Both",
+     "l": {
+      "en": "ESIC to insured persons",
+      "kn": "ESIC",
+      "hi": "बीमित व्यक्तियों को ESIC"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "ABC Trust: which activity is charitable?",
+    "kn": "ABC ಟ್ರಸ್ಟ್: ಯಾವುದು ದಾನ?",
+    "hi": "ABC ट्रस्ट: कौन-सी गतिविधि धर्मार्थ है?"
+   },
+   "say": {
+    "en": "Yoga training is advancement of yoga, so it is exempt. Skill training for elderly people counts only if they live in a rural area, and cricket coaching is not charitable at all.",
+    "kn": "ಯೋಗ ವಿನಾಯಿತಿ. ಹಿರಿಯರ ಕೌಶಲ ಗ್ರಾಮೀಣದಲ್ಲಿ ಮಾತ್ರ; ಕ್ರಿಕೆಟ್ ದಾನವಲ್ಲ.",
+    "hi": "योग प्रशिक्षण योग की उन्नति है, अतः छूट प्राप्त। बुज़ुर्गों का कौशल प्रशिक्षण तभी गिना जाता है जब वे ग्रामीण क्षेत्र में रहें, और क्रिकेट प्रशिक्षण धर्मार्थ है ही नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Cricket coaching; skill training in a metro",
+     "kn": "ಕ್ರಿಕೆಟ್; ನಗರ ಕೌಶಲ",
+     "hi": "क्रिकेट प्रशिक्षण; महानगर में कौशल प्रशिक्षण"
+    },
+    "p": {
+     "en": "Taxable",
+     "kn": "ತೆರಿಗೆ",
+     "hi": "कर योग्य"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Yoga training",
+     "kn": "ಯೋಗ",
+     "hi": "योग प्रशिक्षण"
+    },
+    "p": {
+     "en": "Exempt: advancement of yoga",
+     "kn": "ವಿನಾಯಿತಿ",
+     "hi": "छूट: योग की उन्नति"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Nursing home bill",
+    "kn": "ನರ್ಸಿಂಗ್ ಹೋಮ್ ಬಿಲ್",
+    "hi": "नर्सिंग होम बिल"
+   },
+   "say": {
+    "en": "Treatment, ICU and food for in-patients are all exempt. Only an ordinary room charged above five thousand rupees a day is taxable.",
+    "kn": "ಚಿಕಿತ್ಸೆ, ICU, ಆಹಾರ ವಿನಾಯಿತಿ. ₹5,000 ಮೀರಿದ ಸಾಮಾನ್ಯ ಕೊಠಡಿ ಮಾತ್ರ ತೆರಿಗೆ.",
+    "hi": "उपचार, ICU और अंतःरोगियों का भोजन सब छूट प्राप्त। केवल पाँच हज़ार रुपये प्रति दिन से अधिक का सामान्य कमरा कर योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Treatment by doctors",
+      "kn": "ವೈದ್ಯರ ಚಿಕಿತ್ಸೆ",
+      "hi": "डॉक्टरों द्वारा उपचार"
+     },
+     "v": {
+      "en": "Exempt",
+      "kn": "ವಿನಾಯಿತಿ",
+      "hi": "छूट"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "ICU at ₹12,000/day",
+      "kn": "ICU ₹12,000",
+      "hi": "ICU ₹12,000/दिन"
+     },
+     "v": {
+      "en": "Exempt",
+      "kn": "ವಿನಾಯಿತಿ",
+      "hi": "छूट"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Food to in-patients",
+      "kn": "ರೋಗಿಗಳ ಆಹಾರ",
+      "hi": "अंतःरोगियों को भोजन"
+     },
+     "v": {
+      "en": "Exempt",
+      "kn": "ವಿನಾಯಿತಿ",
+      "hi": "छूट"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Room at ₹6,000/day",
+      "kn": "₹6,000 ಕೊಠಡಿ",
+      "hi": "₹6,000/दिन का कमरा"
+     },
+     "v": {
+      "en": "Taxable",
+      "kn": "ತೆರಿಗೆ",
+      "hi": "कर योग्य"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Is this GTA service exempt?",
+    "kn": "GTA ಸೇವೆ ವಿನಾಯಿತಿಯೇ?",
+    "hi": "क्या यह GTA सेवा छूट प्राप्त है?"
+   },
+   "say": {
+    "en": "First, is it a GTA at all? No consignment note means no GTA, and road transport is exempt. Then check the goods, the freight amount, and finally the recipient.",
+    "kn": "ಮೊದಲು GTA ಯೇ? ಕನ್ಸೈನ್ಮೆಂಟ್ ನೋಟ್ ಇಲ್ಲದಿದ್ದರೆ ವಿನಾಯಿತಿ. ನಂತರ ಸರಕು, ಮೊತ್ತ, ಸ್ವೀಕರಿಸುವವರು.",
+    "hi": "पहले, क्या यह GTA है भी? परेषण नोट नहीं तो GTA नहीं, और सड़क परिवहन छूट प्राप्त। फिर माल, भाड़े की राशि, और अंत में प्राप्तकर्ता देखें।"
+   },
+   "items": [
+    {
+     "en": "Consignment note issued? If not, exempt",
+     "kn": "ಕನ್ಸೈನ್ಮೆಂಟ್ ನೋಟ್? ಇಲ್ಲದಿದ್ದರೆ ವಿನಾಯಿತಿ",
+     "hi": "परेषण नोट जारी? नहीं तो छूट"
+    },
+    {
+     "en": "Specified goods (milk, food grain, relief)? Exempt",
+     "kn": "ನಿರ್ದಿಷ್ಟ ಸರಕು? ವಿನಾಯಿತಿ",
+     "hi": "विनिर्दिष्ट माल (दूध, अनाज, राहत)? छूट"
+    },
+    {
+     "en": "Freight up to ₹1,500 (₹750 single consignee)? Exempt",
+     "kn": "₹1,500/₹750? ವಿನಾಯಿತಿ",
+     "hi": "भाड़ा ₹1,500 तक (एकल परेषिती ₹750)? छूट"
+    },
+    {
+     "en": "Unregistered, not a factory/firm/company? Exempt",
+     "kn": "ನೋಂದಣಿಯಿಲ್ಲದ ವ್ಯಕ್ತಿ? ವಿನಾಯಿತಿ",
+     "hi": "अपंजीकृत, कारखाना/फर्म/कंपनी नहीं? छूट"
+    },
+    {
+     "en": "Otherwise taxable",
+     "kn": "ಇಲ್ಲವೇ ತೆರಿಗೆ",
+     "hi": "अन्यथा कर योग्य"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Ragini's year",
+    "kn": "ರಾಗಿಣಿಯ ವರ್ಷ",
+    "hi": "रागिनी का वर्ष"
+   },
+   "say": {
+    "en": "Each contract is tested on its own. One hundred forty-eight thousand at a sabha is exempt. The jewellery brand show is taxable because she acts as a brand ambassador. Two shows of ninety and eighty-five thousand are both exempt. Paintings are still art, so taxable.",
+    "kn": "ಪ್ರತಿ ಒಪ್ಪಂದ ಪ್ರತ್ಯೇಕ. ₹1,48,000 ವಿನಾಯಿತಿ. ಆಭರಣ ಬ್ರ್ಯಾಂಡ್ ತೆರಿಗೆ. ₹90,000 ಮತ್ತು ₹85,000 ವಿನಾಯಿತಿ. ಚಿತ್ರ ತೆರಿಗೆ.",
+    "hi": "हर अनुबंध अलग परखा जाता है। सभा में एक लाख अड़तालीस हज़ार छूट प्राप्त। आभूषण ब्रांड की प्रस्तुति कर योग्य क्योंकि वह ब्रांड एंबेसडर है। नब्बे और पचासी हज़ार की दो प्रस्तुतियाँ दोनों छूट प्राप्त। चित्र स्थिर कला हैं, अतः कर योग्य।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Sabha show ₹1,48,000",
+      "kn": "ಸಭೆ ₹1,48,000",
+      "hi": "सभा प्रस्तुति ₹1,48,000"
+     },
+     "v": {
+      "en": "Exempt",
+      "kn": "ವಿನಾಯಿತಿ",
+      "hi": "छूट"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Jewellery brand ₹1,20,000",
+      "kn": "ಆಭರಣ ₹1,20,000",
+      "hi": "आभूषण ब्रांड ₹1,20,000"
+     },
+     "v": {
+      "en": "Taxable",
+      "kn": "ತೆರಿಗೆ",
+      "hi": "कर योग्य"
+     },
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Two shows ₹90,000 + ₹85,000",
+      "kn": "₹90,000 + ₹85,000",
+      "hi": "दो प्रस्तुतियाँ ₹90,000 + ₹85,000"
+     },
+     "v": {
+      "en": "Exempt",
+      "kn": "ವಿನಾಯಿತಿ",
+      "hi": "छूट"
+     },
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Madhubani paintings ₹1,40,000",
+      "kn": "ಮಧುಬನಿ ₹1,40,000",
+      "hi": "मधुबनी चित्र ₹1,40,000"
+     },
+     "v": {
+      "en": "Taxable",
+      "kn": "ತೆರಿಗೆ",
+      "hi": "कर योग्य"
+     },
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Money limits to remember",
+    "kn": "ನೆನಪಿಡಬೇಕಾದ ಮೊತ್ತ ಮಿತಿ",
+    "hi": "याद रखने योग्य राशि सीमाएँ"
+   },
+   "say": {
+    "en": "Five hundred for admission tickets, one thousand for membership fees, five thousand for Government services and hospital rooms, seven thousand five hundred for RWAs, and one lakh fifty thousand for artists.",
+    "kn": "₹500 ಪ್ರವೇಶ, ₹1,000 ಸದಸ್ಯತ್ವ, ₹5,000 ಸರ್ಕಾರ ಮತ್ತು ಕೊಠಡಿ, ₹7,500 RWA, ₹1,50,000 ಕಲಾವಿದ.",
+    "hi": "प्रवेश टिकट हेतु पाँच सौ, सदस्यता शुल्क हेतु एक हज़ार, सरकारी सेवाओं और अस्पताल कमरों हेतु पाँच हज़ार, RWA हेतु सात हज़ार पाँच सौ, और कलाकारों हेतु एक लाख पचास हज़ार।"
+   },
+   "items": [
+    {
+     "y": "₹500",
+     "l": {
+      "en": "Admission to circus, dance, theatre",
+      "kn": "ಸರ್ಕಸ್, ನೃತ್ಯ ಪ್ರವೇಶ",
+      "hi": "सर्कस, नृत्य, रंगमंच प्रवेश"
+     }
+    },
+    {
+     "y": "₹1,000",
+     "l": {
+      "en": "Membership fee per year",
+      "kn": "ಸದಸ್ಯತ್ವ ಶುಲ್ಕ",
+      "hi": "प्रति वर्ष सदस्यता शुल्क"
+     }
+    },
+    {
+     "y": "₹5,000",
+     "l": {
+      "en": "Government service; hospital room per day",
+      "kn": "ಸರ್ಕಾರ; ಕೊಠಡಿ",
+      "hi": "सरकारी सेवा; प्रति दिन अस्पताल कमरा"
+     }
+    },
+    {
+     "y": "₹7,500",
+     "l": {
+      "en": "RWA per member per month",
+      "kn": "RWA",
+      "hi": "RWA प्रति सदस्य प्रति माह"
+     }
+    },
+    {
+     "y": "₹1,50,000",
+     "l": {
+      "en": "Artist per performance",
+      "kn": "ಕಲಾವಿದ",
+      "hi": "प्रति प्रस्तुति कलाकार"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Business exhibition: where is it held?",
+    "kn": "ವ್ಯಾಪಾರ ಪ್ರದರ್ಶನ ಎಲ್ಲಿ?",
+    "hi": "व्यावसायिक प्रदर्शनी: कहाँ आयोजित?"
+   },
+   "say": {
+    "en": "Keyan Enterprises organised an exhibition in New Delhi under Make in India and claimed exemption. The exemption is only for business exhibitions held outside India, so GST is payable.",
+    "kn": "ಕೀಯನ್ ನವದೆಹಲಿಯಲ್ಲಿ ಪ್ರದರ್ಶನ. ವಿನಾಯಿತಿ ವಿದೇಶದ ಪ್ರದರ್ಶನಕ್ಕೆ ಮಾತ್ರ; GST ಪಾವತಿಸಬೇಕು.",
+    "hi": "कीयन एंटरप्राइज़ेज़ ने मेक इन इंडिया में नई दिल्ली में प्रदर्शनी आयोजित कर छूट माँगी। छूट केवल भारत के बाहर आयोजित व्यावसायिक प्रदर्शनियों हेतु है, अतः GST देय है।"
+   },
+   "left": {
+    "h": {
+     "en": "Exhibition in New Delhi",
+     "kn": "ನವದೆಹಲಿ",
+     "hi": "नई दिल्ली में प्रदर्शनी"
+    },
+    "p": {
+     "en": "Taxable",
+     "kn": "ತೆರಿಗೆ",
+     "hi": "कर योग्य"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Exhibition outside India",
+     "kn": "ಭಾರತದ ಹೊರಗೆ",
+     "hi": "भारत के बाहर प्रदर्शनी"
+    },
+    "p": {
+     "en": "Exempt",
+     "kn": "ವಿನಾಯಿತಿ",
+     "hi": "छूट"
+    }
+   },
+   "pick": "left"
+  }
+ ]
+}
