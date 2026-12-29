@@ -1,0 +1,311 @@
+{
+ "id": "p1-32",
+ "scenes": [
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Three activities, one cash change",
+    "kn": "ಮೂರು ಚಟುವಟಿಕೆ, ಒಂದು ನಗದು ಬದಲಾವಣೆ",
+    "hi": "तीन गतिविधियाँ, एक नकद परिवर्तन"
+   },
+   "say": {
+    "en": "Every cash inflow or outflow goes into one of three boxes. Their total equals the change in cash and cash equivalents.",
+    "kn": "ಪ್ರತಿ ನಗದು ಹರಿವು ಮೂರರಲ್ಲಿ ಒಂದು ಪೆಟ್ಟಿಗೆಗೆ. ಒಟ್ಟು = ನಗದು ಬದಲಾವಣೆ.",
+    "hi": "हर नकद अंतर्वाह या बहिर्वाह तीन में से एक खाने में जाता है। उनका योग नकद और नकद तुल्य के परिवर्तन के बराबर होता है।"
+   },
+   "items": [
+    {
+     "k": "Operating",
+     "l": {
+      "en": "Main business: customers, suppliers, staff, tax",
+      "kn": "ಮುಖ್ಯ ವ್ಯವಹಾರ",
+      "hi": "मुख्य व्यवसाय: ग्राहक, आपूर्तिकर्ता, कर्मचारी, कर"
+     }
+    },
+    {
+     "k": "Investing",
+     "l": {
+      "en": "Fixed assets, investments, loans given",
+      "kn": "ಸ್ಥಿರ ಆಸ್ತಿ, ಹೂಡಿಕೆ",
+      "hi": "स्थायी आस्तियाँ, निवेश, दिए ऋण"
+     }
+    },
+    {
+     "k": "Financing",
+     "l": {
+      "en": "Shares, debentures, borrowings, dividend paid",
+      "kn": "ಷೇರು, ಸಾಲ, ಲಾಭಾಂಶ",
+      "hi": "अंश, डिबेंचर, उधार, भुगतान किया लाभांश"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Is it a cash equivalent?",
+    "kn": "ಇದು ನಗದು ಸಮಾನವೇ?",
+    "hi": "क्या यह नकद तुल्य है?"
+   },
+   "say": {
+    "en": "Treasury bills of 90 days are a cash equivalent. Equity shares are not, because their value can change a lot.",
+    "kn": "90 ದಿನ ಬಿಲ್ ನಗದು ಸಮಾನ. ಈಕ್ವಿಟಿ ಷೇರು ಅಲ್ಲ.",
+    "hi": "90 दिन के ट्रेज़री बिल नकद तुल्य हैं। इक्विटी अंश नहीं, क्योंकि उनका मूल्य बहुत बदल सकता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Equity shares",
+     "kn": "ಈಕ್ವಿಟಿ ಷೇರು",
+     "hi": "इक्विटी अंश"
+    },
+    "p": {
+     "en": "Significant risk: investment",
+     "kn": "ಅಪಾಯ: ಹೂಡಿಕೆ",
+     "hi": "महत्वपूर्ण जोखिम: निवेश"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "90-day treasury bills",
+     "kn": "90 ದಿನ ಬಿಲ್",
+     "hi": "90 दिन के ट्रेज़री बिल"
+    },
+    "p": {
+     "en": "Cash equivalent",
+     "kn": "ನಗದು ಸಮಾನ",
+     "hi": "नकद तुल्य"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Interest paid by a factory company",
+    "kn": "ಕಾರ್ಖಾನೆ ಕಂಪನಿ ಬಡ್ಡಿ ಪಾವತಿ",
+    "hi": "कारखाना कंपनी द्वारा भुगतान किया ब्याज"
+   },
+   "say": {
+    "en": "For a bank, interest is part of its main business, so operating. For a factory company, interest paid is a cost of finance, so financing.",
+    "kn": "ಬ್ಯಾಂಕ್‌ಗೆ ಕಾರ್ಯಾಚರಣೆ; ಕಾರ್ಖಾನೆಗೆ ಹಣಕಾಸು.",
+    "hi": "बैंक हेतु ब्याज मुख्य व्यवसाय है, अतः परिचालन। कारखाना कंपनी हेतु भुगतान किया ब्याज वित्त की लागत है, अतः वित्तपोषण।"
+   },
+   "left": {
+    "h": {
+     "en": "Operating",
+     "kn": "ಕಾರ್ಯಾಚರಣೆ",
+     "hi": "परिचालन"
+    },
+    "p": {
+     "en": "Only for a financial enterprise",
+     "kn": "ಹಣಕಾಸು ಸಂಸ್ಥೆಗೆ ಮಾತ್ರ",
+     "hi": "केवल वित्तीय उद्यम हेतु"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Financing",
+     "kn": "ಹಣಕಾಸು",
+     "hi": "वित्तपोषण"
+    },
+    "p": {
+     "en": "Correct for other companies",
+     "kn": "ಇತರ ಕಂಪನಿಗಳಿಗೆ ಸರಿ",
+     "hi": "अन्य कंपनियों हेतु सही"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Indirect method in five steps",
+    "kn": "ಪರೋಕ್ಷ ವಿಧಾನ ಐದು ಹಂತ",
+    "hi": "पाँच चरणों में अप्रत्यक्ष विधि"
+   },
+   "say": {
+    "en": "Start with profit, add back depreciation, remove profit on sale, then adjust receivables and payables.",
+    "kn": "ಲಾಭ, ಸವಕಳಿ ಸೇರಿಸಿ, ಮಾರಾಟ ಲಾಭ ಕಳೆ, ನಂತರ ಸ್ವೀಕಾರ್ಯ/ಪಾವತಿ.",
+    "hi": "लाभ से शुरू करें, मूल्यह्रास जोड़ें, बिक्री पर लाभ हटाएँ, फिर प्राप्य और देय समायोजित करें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Net profit",
+      "kn": "ನಿವ್ವಳ ಲಾಭ",
+      "hi": "शुद्ध लाभ"
+     },
+     "v": "5,00,000"
+    },
+    {
+     "l": {
+      "en": "Add depreciation",
+      "kn": "ಸವಕಳಿ ಸೇರಿಸಿ",
+      "hi": "मूल्यह्रास जोड़ें"
+     },
+     "v": "+80,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Less profit on sale",
+      "kn": "ಮಾರಾಟ ಲಾಭ ಕಳೆ",
+      "hi": "बिक्री पर लाभ घटाएँ"
+     },
+     "v": "−20,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Less increase in receivables",
+      "kn": "ಸ್ವೀಕಾರ್ಯ ಏರಿಕೆ ಕಳೆ",
+      "hi": "प्राप्य वृद्धि घटाएँ"
+     },
+     "v": "−40,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Add increase in payables",
+      "kn": "ಪಾವತಿ ಏರಿಕೆ ಸೇರಿಸಿ",
+      "hi": "देय वृद्धि जोड़ें"
+     },
+     "v": "+30,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Cash from operations",
+      "kn": "ಕಾರ್ಯಾಚರಣಾ ನಗದು",
+      "hi": "परिचालन से नकद"
+     },
+     "v": "5,50,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Finding hidden purchases",
+    "kn": "ಮರೆಯಾದ ಖರೀದಿ ಹುಡುಕುವುದು",
+    "hi": "छिपी खरीद खोजना"
+   },
+   "say": {
+    "en": "When purchases of plant are not given, prepare the plant account. The balancing figure is the purchase.",
+    "kn": "ಖರೀದಿ ಕೊಟ್ಟಿಲ್ಲದಿದ್ದರೆ ಯಂತ್ರ ಖಾತೆ ಮಾಡಿ; ಸಮತೋಲನ ಮೊತ್ತ ಖರೀದಿ.",
+    "hi": "जब संयंत्र की खरीद न दी हो, संयंत्र खाता बनाएँ। संतुलन आँकड़ा खरीद है।"
+   },
+   "items": [
+    {
+     "en": "Opening 5,00,000",
+     "kn": "ಆರಂಭ 5,00,000",
+     "hi": "प्रारंभिक 5,00,000"
+    },
+    {
+     "en": "Less depreciation 1,25,000 and machine sold (WDV) 20,000",
+     "kn": "ಸವಕಳಿ ಮತ್ತು ಮಾರಾಟ ಕಳೆ",
+     "hi": "घटाएँ मूल्यह्रास 1,25,000 और बेची मशीन (WDV) 20,000"
+    },
+    {
+     "en": "Closing is 7,00,000",
+     "kn": "ಅಂತ್ಯ 7,00,000",
+     "hi": "अंतिम 7,00,000"
+    },
+    {
+     "en": "Purchases = 3,45,000 (investing outflow)",
+     "kn": "ಖರೀದಿ 3,45,000",
+     "hi": "खरीद = 3,45,000 (निवेश बहिर्वाह)"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Gagan Ltd: debentures and interest",
+    "kn": "ಗಗನ್: ಡಿಬೆಂಚರ್ ಮತ್ತು ಬಡ್ಡಿ",
+    "hi": "गगन लि.: डिबेंचर और ब्याज"
+   },
+   "say": {
+    "en": "Debentures of 33,000 redeemed at 5% premium take 34,650 cash. Interest paid is expense less the rise in unpaid interest.",
+    "kn": "33,000 ಡಿಬೆಂಚರ್ 5% ಪ್ರೀಮಿಯಂ = 34,650. ಬಡ್ಡಿ ಪಾವತಿ = ವೆಚ್ಚ − ಬಾಕಿ ಏರಿಕೆ.",
+    "hi": "5% प्रीमियम पर मोचित 33,000 के डिबेंचर में 34,650 नकद लगता है। भुगतान किया ब्याज व्यय घटा अदत्त ब्याज में वृद्धि है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Redemption 33,000 × 105%",
+      "kn": "ವಿಮೋಚನೆ",
+      "hi": "मोचन 33,000 × 105%"
+     },
+     "v": "(34,650)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Interest expense",
+      "kn": "ಬಡ್ಡಿ ವೆಚ್ಚ",
+      "hi": "ब्याज व्यय"
+     },
+     "v": "11,000"
+    },
+    {
+     "l": {
+      "en": "Less rise in unpaid interest",
+      "kn": "ಬಾಕಿ ಏರಿಕೆ ಕಳೆ",
+      "hi": "घटाएँ अदत्त ब्याज वृद्धि"
+     },
+     "v": "(900)"
+    },
+    {
+     "l": {
+      "en": "Interest paid (financing)",
+      "kn": "ಬಡ್ಡಿ ಪಾವತಿ",
+      "hi": "भुगतान किया ब्याज (वित्तपोषण)"
+     },
+     "v": "(10,100)",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Schedule III: rounding off",
+    "kn": "ಅನುಸೂಚಿ III: ಪೂರ್ಣಾಂಕ",
+    "hi": "अनुसूची III: पूर्णांकन"
+   },
+   "say": {
+    "en": "The rounding unit depends on total income. Below 100 crore you may use hundreds to millions; at 100 crore or more, lakhs, millions or crores.",
+    "kn": "ಪೂರ್ಣಾಂಕ ಒಟ್ಟು ಆದಾಯದ ಮೇಲೆ: 100 ಕೋಟಿಗಿಂತ ಕಡಿಮೆ ನೂರು-ಮಿಲಿಯನ್; 100 ಕೋಟಿ+ ಲಕ್ಷ-ಕೋಟಿ.",
+    "hi": "पूर्णांकन इकाई कुल आय पर निर्भर है। 100 करोड़ से कम पर सैकड़ों से मिलियन तक; 100 करोड़ या अधिक पर लाख, मिलियन या करोड़।"
+   },
+   "items": [
+    {
+     "k": "< ₹100 cr",
+     "l": {
+      "en": "Hundreds, thousands, lakhs, millions",
+      "kn": "ನೂರು, ಸಾವಿರ, ಲಕ್ಷ, ಮಿಲಿಯನ್",
+      "hi": "सैकड़े, हज़ार, लाख, मिलियन"
+     }
+    },
+    {
+     "k": "≥ ₹100 cr",
+     "l": {
+      "en": "Lakhs, millions, crores",
+      "kn": "ಲಕ್ಷ, ಮಿಲಿಯನ್, ಕೋಟಿ",
+      "hi": "लाख, मिलियन, करोड़"
+     }
+    },
+    {
+     "k": "Ratios",
+     "l": {
+      "en": "Explain change over 25%",
+      "kn": "25% ಮೀರಿದ ಬದಲಾವಣೆ ವಿವರಿಸಿ",
+      "hi": "25% से अधिक परिवर्तन समझाएँ"
+     }
+    }
+   ]
+  }
+ ]
+}

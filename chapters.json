@@ -285,7 +285,7 @@
   "title": "Cash Flow Statements (+ Schedule III annex)",
   "pages": 104,
   "week": 12,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-33",
@@ -627,7 +627,7 @@
   "title": "Time of Supply",
   "pages": 60,
   "week": 12,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-07",

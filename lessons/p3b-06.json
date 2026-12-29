@@ -1,0 +1,298 @@
+{
+ "id": "p3b-06",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "A supply happens over many days",
+    "kn": "ಸರಬರಾಜು ಹಲವು ದಿನಗಳಲ್ಲಿ",
+    "hi": "आपूर्ति कई दिनों में होती है"
+   },
+   "say": {
+    "en": "Order, dispatch, invoice, payment. Time of supply tells which of these days makes GST payable.",
+    "kn": "ಆದೇಶ, ರವಾನೆ, ಇನ್‌ವಾಯ್ಸ್, ಪಾವತಿ. ಯಾವ ದಿನ GST ಹೊಣೆ ಎಂಬುದು ಸರಬರಾಜಿನ ಸಮಯ.",
+    "hi": "आदेश, प्रेषण, बीजक, भुगतान। आपूर्ति का समय बताता है कि इनमें से किस दिन GST देय होता है।"
+   },
+   "items": [
+    {
+     "en": "Order and advance",
+     "kn": "ಆದೇಶ ಮತ್ತು ಮುಂಗಡ",
+     "hi": "आदेश और अग्रिम"
+    },
+    {
+     "en": "Removal or delivery of goods",
+     "kn": "ಸರಕು ತೆಗೆಯುವುದು",
+     "hi": "वस्तुओं को हटाना या सुपुर्दगी"
+    },
+    {
+     "en": "Invoice",
+     "kn": "ಇನ್‌ವಾಯ್ಸ್",
+     "hi": "बीजक"
+    },
+    {
+     "en": "Payment in books or bank",
+     "kn": "ಪಾವತಿ",
+     "hi": "बही या बैंक में भुगतान"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Advance received: goods or services?",
+    "kn": "ಮುಂಗಡ: ಸರಕು ಅಥವಾ ಸೇವೆ?",
+    "hi": "अग्रिम प्राप्त: वस्तुएँ या सेवाएँ?"
+   },
+   "say": {
+    "en": "For goods, no GST on advance because of Notification 66 of 2017. For services, the advance fixes the time of supply.",
+    "kn": "ಸರಕಿಗೆ ಮುಂಗಡ GST ಇಲ್ಲ; ಸೇವೆಗೆ ಇದೆ.",
+    "hi": "वस्तुओं हेतु अधिसूचना 66/2017 के कारण अग्रिम पर GST नहीं। सेवाओं हेतु अग्रिम आपूर्ति का समय तय करता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Goods",
+     "kn": "ಸರಕು",
+     "hi": "वस्तुएँ"
+    },
+    "p": {
+     "en": "No GST on advance",
+     "kn": "ಮುಂಗಡ GST ಇಲ್ಲ",
+     "hi": "अग्रिम पर GST नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Services",
+     "kn": "ಸೇವೆ",
+     "hi": "सेवाएँ"
+    },
+    "p": {
+     "en": "GST on advance",
+     "kn": "ಮುಂಗಡ GST ಇದೆ",
+     "hi": "अग्रिम पर GST"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Goods, forward charge: Bajrang Pvt Ltd",
+    "kn": "ಸರಕು: ಬಜರಂಗ್",
+    "hi": "वस्तुएँ, फ़ॉरवर्ड चार्ज: बजरंग प्रा. लि."
+   },
+   "say": {
+    "en": "Goods left the factory on 24 June, so the invoice was due that day. Time of supply is 24 June, even though the invoice came on 25 June.",
+    "kn": "24 ಜೂನ್ ತೆಗೆದದ್ದು; ಸಮಯ 24 ಜೂನ್.",
+    "hi": "वस्तुएँ 24 जून को कारखाने से निकलीं, अतः बीजक उसी दिन देय था। आपूर्ति का समय 24 जून, भले ही बीजक 25 जून को आया।"
+   },
+   "items": [
+    {
+     "y": "23 Jun",
+     "l": {
+      "en": "Agreement",
+      "kn": "ಒಪ್ಪಂದ",
+      "hi": "करार"
+     }
+    },
+    {
+     "y": "24 Jun",
+     "l": {
+      "en": "Removal: time of supply",
+      "kn": "ತೆಗೆದದ್ದು: ಸಮಯ",
+      "hi": "हटाना: आपूर्ति का समय"
+     }
+    },
+    {
+     "y": "25 Jun",
+     "l": {
+      "en": "Invoice (late)",
+      "kn": "ಇನ್‌ವಾಯ್ಸ್ (ತಡ)",
+      "hi": "बीजक (विलंबित)"
+     }
+    },
+    {
+     "y": "15 Jul",
+     "l": {
+      "en": "Payment",
+      "kn": "ಪಾವತಿ",
+      "hi": "भुगतान"
+     }
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Reverse charge on goods: pick the earliest",
+    "kn": "ಹಿಮ್ಮುಖ ಸರಕು: ಮೊದಲದ್ದು",
+    "hi": "वस्तुओं पर रिवर्स चार्ज: सबसे पहली चुनें"
+   },
+   "say": {
+    "en": "Three dates compete: receipt of goods, payment, and the 31st day after the invoice.",
+    "kn": "ಮೂರು ದಿನಾಂಕ: ಸ್ವೀಕೃತಿ, ಪಾವತಿ, 31ನೇ ದಿನ.",
+    "hi": "तीन तिथियाँ: वस्तु प्राप्ति, भुगतान, और बीजक के बाद 31वाँ दिन।"
+   },
+   "items": [
+    {
+     "k": "Receipt",
+     "l": {
+      "en": "Goods received",
+      "kn": "ಸರಕು ಸ್ವೀಕೃತಿ",
+      "hi": "वस्तुएँ प्राप्त"
+     }
+    },
+    {
+     "k": "Payment",
+     "l": {
+      "en": "Earlier of books and bank debit",
+      "kn": "ಪುಸ್ತಕ/ಬ್ಯಾಂಕ್",
+      "hi": "बही और बैंक नामे में पहले"
+     }
+    },
+    {
+     "k": "Day 31",
+     "l": {
+      "en": "Day after 30 days from invoice",
+      "kn": "30 ದಿನ ನಂತರ",
+      "hi": "बीजक से 30 दिन के बाद का दिन"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Services, forward charge: is the invoice in time?",
+    "kn": "ಸೇವೆ: ಇನ್‌ವಾಯ್ಸ್ ಸಮಯಕ್ಕೆ?",
+    "hi": "सेवाएँ, फ़ॉरवर्ड चार्ज: क्या बीजक समय पर है?"
+   },
+   "say": {
+    "en": "Invoice within 30 days: compare invoice with payment. Invoice late: compare service date with payment.",
+    "kn": "30 ದಿನದೊಳಗೆ: ಇನ್‌ವಾಯ್ಸ್ vs ಪಾವತಿ. ತಡ: ಸೇವೆ vs ಪಾವತಿ.",
+    "hi": "30 दिन में बीजक: बीजक की भुगतान से तुलना। बीजक विलंबित: सेवा तिथि की भुगतान से तुलना।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Service 1 Aug, invoice 7 Sep (late)",
+      "kn": "ಸೇವೆ 1 ಆಗ, ತಡ",
+      "hi": "सेवा 1 अग., बीजक 7 सित. (विलंबित)"
+     },
+     "v": "1 Aug",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Service 14 Aug, invoice 7 Sep (in time)",
+      "kn": "ಸೇವೆ 14 ಆಗ",
+      "hi": "सेवा 14 अग., बीजक 7 सित. (समय पर)"
+     },
+     "v": "7 Sep",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Advance 3 Aug, invoice 7 Sep",
+      "kn": "ಮುಂಗಡ 3 ಆಗ",
+      "hi": "अग्रिम 3 अग., बीजक 7 सित."
+     },
+     "v": "3 Aug"
+    },
+    {
+     "l": {
+      "en": "Advance 15 Sep, invoice 7 Sep",
+      "kn": "ಮುಂಗಡ 15 ಸೆಪ್ಟೆಂ",
+      "hi": "अग्रिम 15 सित., बीजक 7 सित."
+     },
+     "v": "7 Sep"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Services, reverse charge: the 61st day",
+    "kn": "ಹಿಮ್ಮುಖ ಸೇವೆ: 61ನೇ ದಿನ",
+    "hi": "सेवाएँ, रिवर्स चार्ज: 61वाँ दिन"
+   },
+   "say": {
+    "en": "A recovery agent invoiced an NBFC on 7 February. Payment came in April, after the 61st day, so the time of supply is 9 April.",
+    "kn": "ವಸೂಲಿ ಏಜೆಂಟ್: 7 ಫೆಬ್ರ ಇನ್‌ವಾಯ್ಸ್; ಸಮಯ 9 ಏಪ್ರಿಲ್.",
+    "hi": "वसूली एजेंट ने 7 फ़रवरी को NBFC को बीजक दिया। भुगतान अप्रैल में, 61वें दिन के बाद आया, अतः आपूर्ति का समय 9 अप्रैल।"
+   },
+   "items": [
+    {
+     "y": "15 Jan",
+     "l": {
+      "en": "Service",
+      "kn": "ಸೇವೆ",
+      "hi": "सेवा"
+     }
+    },
+    {
+     "y": "7 Feb",
+     "l": {
+      "en": "Invoice",
+      "kn": "ಇನ್‌ವಾಯ್ಸ್",
+      "hi": "बीजक"
+     }
+    },
+    {
+     "y": "9 Apr",
+     "l": {
+      "en": "61st day: time of supply",
+      "kn": "61ನೇ ದಿನ: ಸಮಯ",
+      "hi": "61वाँ दिन: आपूर्ति का समय"
+     }
+    },
+    {
+     "y": "18 Apr",
+     "l": {
+      "en": "Payment in books",
+      "kn": "ಪಾವತಿ",
+      "hi": "बही में भुगतान"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Day count under reverse charge",
+    "kn": "ಹಿಮ್ಮುಖ ದಿನ ಎಣಿಕೆ",
+    "hi": "रिवर्स चार्ज में दिन गणना"
+   },
+   "say": {
+    "en": "Goods use 30 days from the invoice. Services use 60 days.",
+    "kn": "ಸರಕು 30 ದಿನ; ಸೇವೆ 60 ದಿನ.",
+    "hi": "वस्तुएँ बीजक से 30 दिन प्रयोग करती हैं। सेवाएँ 60 दिन।"
+   },
+   "left": {
+    "h": {
+     "en": "Goods: 31st day",
+     "kn": "ಸರಕು: 31ನೇ ದಿನ",
+     "hi": "वस्तुएँ: 31वाँ दिन"
+    },
+    "p": {
+     "en": "Plus receipt of goods",
+     "kn": "ಸ್ವೀಕೃತಿ ಸಹ",
+     "hi": "साथ में वस्तु प्राप्ति"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Services: 61st day",
+     "kn": "ಸೇವೆ: 61ನೇ ದಿನ",
+     "hi": "सेवाएँ: 61वाँ दिन"
+    },
+    "p": {
+     "en": "No receipt test",
+     "kn": "ಸ್ವೀಕೃತಿ ಪರೀಕ್ಷೆ ಇಲ್ಲ",
+     "hi": "प्राप्ति परीक्षण नहीं"
+    }
+   },
+   "pick": "left"
+  }
+ ]
+}
