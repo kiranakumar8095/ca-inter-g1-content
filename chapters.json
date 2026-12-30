@@ -636,7 +636,7 @@
   "title": "Value of Supply",
   "pages": 46,
   "week": 12,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-08",
@@ -645,7 +645,7 @@
   "title": "Input Tax Credit",
   "pages": 214,
   "week": 12,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p3b-09",

@@ -1,0 +1,318 @@
+{
+ "id": "p3b-07",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Is it transaction value?",
+    "kn": "ಇದು ವ್ಯವಹಾರ ಮೌಲ್ಯವೇ?",
+    "hi": "क्या यह संव्यवहार मूल्य है?"
+   },
+   "say": {
+    "en": "Check two things: are the parties unrelated, and is price the only consideration? If yes, value is the price paid or payable, plus inclusions, minus allowed discounts.",
+    "kn": "ಸಂಬಂಧವಿಲ್ಲವೇ? ಬೆಲೆಯೇ ಏಕೈಕ ಪ್ರತಿಫಲವೇ? ಹೌದಾದರೆ ವ್ಯವಹಾರ ಮೌಲ್ಯ.",
+    "hi": "दो बातें जाँचें: क्या पक्ष असंबंधित हैं, और क्या मूल्य ही एकमात्र प्रतिफल है? हाँ तो मूल्य चुकाया या देय मूल्य, जमा समावेशन, घटा अनुमत छूट।"
+   },
+   "items": [
+    {
+     "en": "Parties not related",
+     "kn": "ಸಂಬಂಧವಿಲ್ಲ",
+     "hi": "पक्ष संबंधित नहीं"
+    },
+    {
+     "en": "Price is sole consideration",
+     "kn": "ಬೆಲೆ ಮಾತ್ರ",
+     "hi": "मूल्य ही एकमात्र प्रतिफल"
+    },
+    {
+     "en": "Add s.15(2) items",
+     "kn": "15(2) ಸೇರಿಸಿ",
+     "hi": "धारा 15(2) की मदें जोड़ें"
+    },
+    {
+     "en": "Less s.15(3) discounts",
+     "kn": "15(3) ಕಳೆ",
+     "hi": "धारा 15(3) की छूट घटाएँ"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Five things added to value",
+    "kn": "ಮೌಲ್ಯಕ್ಕೆ ಐದು ಸೇರ್ಪಡೆ",
+    "hi": "मूल्य में जुड़ने वाली पाँच चीज़ें"
+   },
+   "say": {
+    "en": "Other taxes charged separately, supplier's costs paid by the buyer, incidental charges, interest for delay, and non-Government price-linked subsidies.",
+    "kn": "ಇತರ ತೆರಿಗೆ, ಮೂರನೇ ವ್ಯಕ್ತಿ ಪಾವತಿ, ಆನುಷಂಗಿಕ, ಬಡ್ಡಿ, ಸರ್ಕಾರೇತರ ಸಬ್ಸಿಡಿ.",
+    "hi": "अलग से वसूले अन्य कर, क्रेता द्वारा चुकाई आपूर्तिकर्ता की लागत, आनुषंगिक प्रभार, विलंब पर ब्याज, और गैर-सरकारी मूल्य-संबद्ध सब्सिडी।"
+   },
+   "items": [
+    {
+     "k": "(a)",
+     "l": {
+      "en": "Other taxes, e.g. municipal tax",
+      "kn": "ಇತರ ತೆರಿಗೆ",
+      "hi": "अन्य कर, जैसे नगरपालिका कर"
+     }
+    },
+    {
+     "k": "(b)",
+     "l": {
+      "en": "Supplier's liability paid by buyer",
+      "kn": "ಮೂರನೇ ವ್ಯಕ್ತಿ ಪಾವತಿ",
+      "hi": "क्रेता द्वारा चुकाया आपूर्तिकर्ता का दायित्व"
+     }
+    },
+    {
+     "k": "(c)",
+     "l": {
+      "en": "Packing, commission, installation",
+      "kn": "ಪ್ಯಾಕಿಂಗ್, ಅಳವಡಿಕೆ",
+      "hi": "पैकिंग, कमीशन, स्थापना"
+     }
+    },
+    {
+     "k": "(d)",
+     "l": {
+      "en": "Interest or late fee",
+      "kn": "ಬಡ್ಡಿ",
+      "hi": "ब्याज या विलंब शुल्क"
+     }
+    },
+    {
+     "k": "(e)",
+     "l": {
+      "en": "NGO price-linked subsidy",
+      "kn": "NGO ಸಬ್ಸಿಡಿ",
+      "hi": "NGO मूल्य-संबद्ध सब्सिडी"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Notebook subsidy: who pays?",
+    "kn": "ನೋಟ್‌ಬುಕ್ ಸಬ್ಸಿಡಿ: ಯಾರು?",
+    "hi": "नोटबुक सब्सिडी: कौन देता है?"
+   },
+   "say": {
+    "en": "If an NGO pays 30 rupees of a 50 rupee notebook, value is 50. If the Government pays it, value is only 20.",
+    "kn": "NGO ಕೊಟ್ಟರೆ 50; ಸರ್ಕಾರ ಕೊಟ್ಟರೆ 20.",
+    "hi": "यदि 50 रुपये की नोटबुक के 30 रुपये NGO दे तो मूल्य 50। सरकार दे तो मूल्य केवल 20।"
+   },
+   "left": {
+    "h": {
+     "en": "Government subsidy",
+     "kn": "ಸರ್ಕಾರಿ",
+     "hi": "सरकारी सब्सिडी"
+    },
+    "p": {
+     "en": "Value ₹20",
+     "kn": "ಮೌಲ್ಯ ₹20",
+     "hi": "मूल्य ₹20"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "NGO subsidy",
+     "kn": "NGO",
+     "hi": "NGO सब्सिडी"
+    },
+    "p": {
+     "en": "Value ₹50",
+     "kn": "ಮೌಲ್ಯ ₹50",
+     "hi": "मूल्य ₹50"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Interest received as a lump sum",
+    "kn": "ಒಟ್ಟು ಮೊತ್ತದ ಬಡ್ಡಿ",
+    "hi": "एकमुश्त प्राप्त ब्याज"
+   },
+   "say": {
+    "en": "Bhoora Ltd gets 5,000 rupees interest but the buyer will not pay tax on it. Treat it as tax-inclusive and take out 18 percent.",
+    "kn": "5,000 ಬಡ್ಡಿ, ತೆರಿಗೆ ಸೇರಿದೆ ಎಂದು ತೆಗೆದುಕೊಳ್ಳಿ.",
+    "hi": "भूरा लि. को 5,000 रुपये ब्याज मिलता है पर क्रेता उस पर कर नहीं देगा। इसे कर सहित मानें और 18 प्रतिशत निकालें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Price",
+      "kn": "ಬೆಲೆ",
+      "hi": "मूल्य"
+     },
+     "v": "5,00,000"
+    },
+    {
+     "l": {
+      "en": "Interest 5,000 × 100/118",
+      "kn": "ಬಡ್ಡಿ",
+      "hi": "ब्याज 5,000 × 100/118"
+     },
+     "v": "+4,237",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Value of supply",
+      "kn": "ಮೌಲ್ಯ",
+      "hi": "आपूर्ति मूल्य"
+     },
+     "v": "5,04,237",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Discount after supply: allowed or not?",
+    "kn": "ನಂತರದ ರಿಯಾಯಿತಿ: ಅನುಮತಿ?",
+    "hi": "आपूर्ति के बाद छूट: अनुमत या नहीं?"
+   },
+   "say": {
+    "en": "A cash discount promised in the terms of supply, with credit note and ITC reversal, reduces value. A discount negotiated later does not.",
+    "kn": "ಒಪ್ಪಂದದ ರಿಯಾಯಿತಿ + ITC ಹಿಂತಿರುಗಿಸುವಿಕೆ ಕಳೆ; ನಂತರದ ಮಾತುಕತೆ ಇಲ್ಲ.",
+    "hi": "आपूर्ति शर्तों में वादा की नकद छूट, क्रेडिट नोट और ITC उलटने सहित, मूल्य घटाती है। बाद में तय छूट नहीं।"
+   },
+   "left": {
+    "h": {
+     "en": "Agreed in advance + ITC reversed",
+     "kn": "ಮುಂಚೆ ಒಪ್ಪಂದ",
+     "hi": "पहले से सहमत + ITC उलटा"
+    },
+    "p": {
+     "en": "Deducted",
+     "kn": "ಕಳೆ",
+     "hi": "घटाई जाती है"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Negotiated at payment",
+     "kn": "ಪಾವತಿಯಲ್ಲಿ ಮಾತುಕತೆ",
+     "hi": "भुगतान पर तय"
+    },
+    "p": {
+     "en": "Not deducted",
+     "kn": "ಕಳೆಯಬೇಡಿ",
+     "hi": "नहीं घटाई जाती"
+    }
+   },
+   "pick": "left"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Black and White Pvt Ltd",
+    "kn": "ಬ್ಲ್ಯಾಕ್ ಅಂಡ್ ವೈಟ್",
+    "hi": "ब्लैक एंड व्हाइट प्रा. लि."
+   },
+   "say": {
+    "en": "Add municipal tax, packing and the NGO subsidy, then deduct the invoice discount.",
+    "kn": "ತೆರಿಗೆ, ಪ್ಯಾಕಿಂಗ್, ಸಬ್ಸಿಡಿ ಸೇರಿಸಿ, ರಿಯಾಯಿತಿ ಕಳೆ.",
+    "hi": "नगरपालिका कर, पैकिंग और NGO सब्सिडी जोड़ें, फिर बीजक छूट घटाएँ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "List price",
+      "kn": "ಪಟ್ಟಿ ಬೆಲೆ",
+      "hi": "सूची मूल्य"
+     },
+     "v": "50,000"
+    },
+    {
+     "l": {
+      "en": "Municipal tax",
+      "kn": "ಪುರಸಭೆ ತೆರಿಗೆ",
+      "hi": "नगरपालिका कर"
+     },
+     "v": "+5,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Packing",
+      "kn": "ಪ್ಯಾಕಿಂಗ್",
+      "hi": "पैकिंग"
+     },
+     "v": "+1,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "NGO subsidy",
+      "kn": "NGO ಸಬ್ಸಿಡಿ",
+      "hi": "NGO सब्सिडी"
+     },
+     "v": "+2,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Discount 2%",
+      "kn": "ರಿಯಾಯಿತಿ 2%",
+      "hi": "छूट 2%"
+     },
+     "v": "−1,000",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Value",
+      "kn": "ಮೌಲ್ಯ",
+      "hi": "मूल्य"
+     },
+     "v": "57,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Free delivery or charged freight?",
+    "kn": "ಉಚಿತ ವಿತರಣೆ ಅಥವಾ ಶುಲ್ಕ?",
+    "hi": "मुफ़्त सुपुर्दगी या वसूला भाड़ा?"
+   },
+   "say": {
+    "en": "Furniture Wala bears the cost of free delivery, so value stays 2 lakh. When it charges 300 rupees freight, value becomes 2,00,300.",
+    "kn": "ಉಚಿತ: 2,00,000; ಶುಲ್ಕ: 2,00,300.",
+    "hi": "फ़र्नीचर वाला मुफ़्त सुपुर्दगी की लागत स्वयं वहन करता है, अतः मूल्य 2 लाख रहता है। जब 300 रुपये भाड़ा वसूलता है, मूल्य 2,00,300 हो जाता है।"
+   },
+   "left": {
+    "h": {
+     "en": "Free delivery (18 km)",
+     "kn": "ಉಚಿತ (18 ಕಿಮೀ)",
+     "hi": "मुफ़्त सुपुर्दगी (18 किमी)"
+    },
+    "p": {
+     "en": "₹2,00,000",
+     "kn": "₹2,00,000",
+     "hi": "₹2,00,000"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Freight charged (50 km)",
+     "kn": "ಶುಲ್ಕ (50 ಕಿಮೀ)",
+     "hi": "भाड़ा वसूला (50 किमी)"
+    },
+    "p": {
+     "en": "₹2,00,300",
+     "kn": "₹2,00,300",
+     "hi": "₹2,00,300"
+    }
+   },
+   "pick": "right"
+  }
+ ]
+}

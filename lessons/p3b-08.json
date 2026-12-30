@@ -1,0 +1,297 @@
+{
+ "id": "p3b-08",
+ "scenes": [
+  {
+   "type": "calc",
+   "title": {
+    "en": "Why credit? Tax only on value added",
+    "kn": "ಕ್ರೆಡಿಟ್ ಏಕೆ? ಮೌಲ್ಯವರ್ಧನೆಗೆ ಮಾತ್ರ ತೆರಿಗೆ",
+    "hi": "क्रेडिट क्यों? केवल मूल्य संवर्धन पर कर"
+   },
+   "say": {
+    "en": "A maker pays 18 rupees GST on inputs worth 100 and sells for 150 with 27 rupees GST. Using the credit, only 9 rupees goes in cash, which is tax on the 50 rupees added.",
+    "kn": "ಇನ್‌ಪುಟ್ GST 18, ಮಾರಾಟ GST 27, ನಗದು 9.",
+    "hi": "एक निर्माता 100 के इनपुट पर 18 रुपये GST चुकाता है और 27 रुपये GST सहित 150 में बेचता है। क्रेडिट से केवल 9 रुपये नकद जाते हैं, जो जोड़े गए 50 रुपये पर कर है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "GST on sale 150 × 18%",
+      "kn": "ಮಾರಾಟ GST",
+      "hi": "बिक्री पर GST 150 × 18%"
+     },
+     "v": "27"
+    },
+    {
+     "l": {
+      "en": "Less ITC on inputs",
+      "kn": "ITC ಕಳೆ",
+      "hi": "घटाएँ इनपुट पर ITC"
+     },
+     "v": "−18",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Cash payable",
+      "kn": "ನಗದು",
+      "hi": "नकद देय"
+     },
+     "v": "9",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Six gates before credit [s.16(2)]",
+    "kn": "ಕ್ರೆಡಿಟ್‌ಗೆ ಆರು ಬಾಗಿಲು",
+    "hi": "क्रेडिट से पहले छह द्वार [धारा 16(2)]"
+   },
+   "say": {
+    "en": "Invoice in hand, shown in GSTR-2B, goods received, not restricted, tax paid by supplier, and your own return filed.",
+    "kn": "ಇನ್‌ವಾಯ್ಸ್, GSTR-2B, ಸ್ವೀಕೃತಿ, ನಿರ್ಬಂಧವಿಲ್ಲ, ತೆರಿಗೆ ಪಾವತಿ, ರಿಟರ್ನ್.",
+    "hi": "हाथ में बीजक, GSTR-2B में दिखा, वस्तुएँ प्राप्त, प्रतिबंधित नहीं, आपूर्तिकर्ता ने कर चुकाया, और अपनी विवरणी दाखिल।"
+   },
+   "items": [
+    {
+     "en": "(a) Invoice or document",
+     "kn": "(a) ಇನ್‌ವಾಯ್ಸ್",
+     "hi": "(a) बीजक या दस्तावेज़"
+    },
+    {
+     "en": "(aa) In GSTR-2B",
+     "kn": "(aa) GSTR-2B",
+     "hi": "(aa) GSTR-2B में"
+    },
+    {
+     "en": "(b) Goods or services received",
+     "kn": "(b) ಸ್ವೀಕೃತಿ",
+     "hi": "(b) वस्तुएँ या सेवाएँ प्राप्त"
+    },
+    {
+     "en": "(ba) Not restricted",
+     "kn": "(ba) ನಿರ್ಬಂಧವಿಲ್ಲ",
+     "hi": "(ba) प्रतिबंधित नहीं"
+    },
+    {
+     "en": "(c) Tax paid by supplier",
+     "kn": "(c) ತೆರಿಗೆ ಪಾವತಿ",
+     "hi": "(c) आपूर्तिकर्ता ने कर चुकाया"
+    },
+    {
+     "en": "(d) Return filed",
+     "kn": "(d) ರಿಟರ್ನ್",
+     "hi": "(d) विवरणी दाखिल"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Which vehicle gets credit?",
+    "kn": "ಯಾವ ವಾಹನಕ್ಕೆ ಕ್ರೆಡಿಟ್?",
+    "hi": "किस वाहन पर क्रेडिट?"
+   },
+   "say": {
+    "en": "A five-seater car for directors is blocked. A truck carrying goods is allowed.",
+    "kn": "ನಿರ್ದೇಶಕರ ಕಾರು ನಿರ್ಬಂಧ; ಸರಕು ಟ್ರಕ್ ಅನುಮತಿ.",
+    "hi": "निदेशकों की पाँच सीट कार अवरुद्ध। माल ढोने वाला ट्रक अनुमत।"
+   },
+   "left": {
+    "h": {
+     "en": "5-seater car for directors",
+     "kn": "5 ಆಸನ ಕಾರು",
+     "hi": "निदेशकों हेतु 5 सीट कार"
+    },
+    "p": {
+     "en": "Blocked",
+     "kn": "ನಿರ್ಬಂಧ",
+     "hi": "अवरुद्ध"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Truck for goods",
+     "kn": "ಸರಕು ಟ್ರಕ್",
+     "hi": "माल हेतु ट्रक"
+    },
+    "p": {
+     "en": "Allowed",
+     "kn": "ಅನುಮತಿ",
+     "hi": "अनुमत"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Common blocked credits [s.17(5)]",
+    "kn": "ಸಾಮಾನ್ಯ ನಿರ್ಬಂಧಿತ ಕ್ರೆಡಿಟ್",
+    "hi": "सामान्य अवरुद्ध क्रेडिट [धारा 17(5)]"
+   },
+   "say": {
+    "en": "Remember these: small passenger vehicles, food and health, club membership, building construction, personal use, and free samples or gifts.",
+    "kn": "ಸಣ್ಣ ವಾಹನ, ಆಹಾರ, ಕ್ಲಬ್, ಕಟ್ಟಡ, ವೈಯಕ್ತಿಕ, ಉಚಿತ ಮಾದರಿ.",
+    "hi": "याद रखें: छोटे यात्री वाहन, भोजन और स्वास्थ्य, क्लब सदस्यता, भवन निर्माण, व्यक्तिगत उपयोग, और मुफ़्त नमूने या उपहार।"
+   },
+   "items": [
+    {
+     "k": "(a)",
+     "l": {
+      "en": "Cars up to 13 seats",
+      "kn": "13 ಆಸನ ಕಾರು",
+      "hi": "13 सीट तक कारें"
+     }
+    },
+    {
+     "k": "(b)",
+     "l": {
+      "en": "Food, health, club, LTC",
+      "kn": "ಆಹಾರ, ಕ್ಲಬ್",
+      "hi": "भोजन, स्वास्थ्य, क्लब, LTC"
+     }
+    },
+    {
+     "k": "(c)(d)",
+     "l": {
+      "en": "Building construction",
+      "kn": "ಕಟ್ಟಡ ನಿರ್ಮಾಣ",
+      "hi": "भवन निर्माण"
+     }
+    },
+    {
+     "k": "(g)",
+     "l": {
+      "en": "Personal use",
+      "kn": "ವೈಯಕ್ತಿಕ",
+      "hi": "व्यक्तिगत उपयोग"
+     }
+    },
+    {
+     "k": "(h)",
+     "l": {
+      "en": "Free samples, gifts, lost goods",
+      "kn": "ಉಚಿತ ಮಾದರಿ",
+      "hi": "मुफ़्त नमूने, उपहार, खोई वस्तुएँ"
+     }
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Construction: building or machine foundation?",
+    "kn": "ನಿರ್ಮಾಣ: ಕಟ್ಟಡ ಅಥವಾ ಯಂತ್ರ ಅಡಿಪಾಯ?",
+    "hi": "निर्माण: भवन या मशीन की नींव?"
+   },
+   "say": {
+    "en": "Cement for a staff building is blocked. Cement for the foundation of a machine is part of plant and machinery, so credit is allowed.",
+    "kn": "ಕಟ್ಟಡ ನಿರ್ಬಂಧ; ಯಂತ್ರ ಅಡಿಪಾಯ ಅನುಮತಿ.",
+    "hi": "कर्मचारी भवन हेतु सीमेंट अवरुद्ध। मशीन की नींव हेतु सीमेंट संयंत्र और मशीनरी का भाग है, अतः क्रेडिट अनुमत।"
+   },
+   "left": {
+    "h": {
+     "en": "Staff building",
+     "kn": "ಸಿಬ್ಬಂದಿ ಕಟ್ಟಡ",
+     "hi": "कर्मचारी भवन"
+    },
+    "p": {
+     "en": "Blocked",
+     "kn": "ನಿರ್ಬಂಧ",
+     "hi": "अवरुद्ध"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Machine foundation",
+     "kn": "ಯಂತ್ರ ಅಡಿಪಾಯ",
+     "hi": "मशीन की नींव"
+    },
+    "p": {
+     "en": "Allowed",
+     "kn": "ಅನುಮತಿ",
+     "hi": "अनुमत"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Composition to regular: Vrinda Enterprises",
+    "kn": "ಸಂಯೋಜನೆ → ಸಾಮಾನ್ಯ: ವೃಂದಾ",
+    "hi": "कंपोज़िशन से नियमित: वृंदा एंटरप्राइज़ेज़"
+   },
+   "say": {
+    "en": "Stock gets full credit. Machinery loses 5 percentage points for each quarter or part since purchase.",
+    "kn": "ದಾಸ್ತಾನು ಪೂರ್ಣ; ಯಂತ್ರ 5% ಕಡಿಮೆ.",
+    "hi": "स्टॉक को पूरा क्रेडिट। मशीनरी खरीद से हर तिमाही या उसके भाग हेतु 5 प्रतिशत अंक खोती है।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Stock 16,00,000 × 18%",
+      "kn": "ದಾಸ್ತಾನು",
+      "hi": "स्टॉक 16,00,000 × 18%"
+     },
+     "v": "2,88,000"
+    },
+    {
+     "l": {
+      "en": "Machinery 1,11,600 less 5%",
+      "kn": "ಯಂತ್ರ",
+      "hi": "मशीनरी 1,11,600 घटा 5%"
+     },
+     "v": "1,06,020"
+    },
+    {
+     "l": {
+      "en": "Total ITC",
+      "kn": "ಒಟ್ಟು",
+      "hi": "कुल ITC"
+     },
+     "v": "3,94,020",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Order of using credit",
+    "kn": "ಕ್ರೆಡಿಟ್ ಬಳಕೆ ಕ್ರಮ",
+    "hi": "क्रेडिट उपयोग का क्रम"
+   },
+   "say": {
+    "en": "Use IGST credit fully first. Then CGST credit for CGST, SGST credit for SGST. CGST and SGST never cross. Above 50 lakh a month, keep 1 percent for cash.",
+    "kn": "ಮೊದಲು IGST; CGST↔SGST ಇಲ್ಲ; 50 ಲಕ್ಷ ಮೀರಿದರೆ 1% ನಗದು.",
+    "hi": "पहले IGST क्रेडिट पूरा प्रयोग करें। फिर CGST क्रेडिट CGST हेतु, SGST क्रेडिट SGST हेतु। CGST और SGST कभी नहीं मिलते। माह में 50 लाख से अधिक पर 1 प्रतिशत नकद रखें।"
+   },
+   "items": [
+    {
+     "en": "IGST credit: IGST, then CGST/SGST",
+     "kn": "IGST ಕ್ರೆಡಿಟ್",
+     "hi": "IGST क्रेडिट: IGST, फिर CGST/SGST"
+    },
+    {
+     "en": "CGST credit: CGST, then IGST",
+     "kn": "CGST ಕ್ರೆಡಿಟ್",
+     "hi": "CGST क्रेडिट: CGST, फिर IGST"
+    },
+    {
+     "en": "SGST credit: SGST, then IGST",
+     "kn": "SGST ಕ್ರೆಡಿಟ್",
+     "hi": "SGST क्रेडिट: SGST, फिर IGST"
+    },
+    {
+     "en": "Rule 86B: 1% in cash",
+     "kn": "86B: 1% ನಗದು",
+     "hi": "नियम 86B: 1% नकद"
+    }
+   ]
+  }
+ ]
+}
