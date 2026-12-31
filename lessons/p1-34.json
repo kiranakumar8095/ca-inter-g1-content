@@ -1,0 +1,337 @@
+{
+ "id": "p1-34",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "Three steps in every amalgamation question",
+    "kn": "ಪ್ರತಿ ಪ್ರಶ್ನೆಯಲ್ಲಿ ಮೂರು ಹಂತ",
+    "hi": "हर समामेलन प्रश्न में तीन चरण"
+   },
+   "say": {
+    "en": "Find the purchase consideration, close the seller's books, then record the business in the buyer's books.",
+    "kn": "ಪರಿಗಣನೆ, ಮಾರಾಟಗಾರ ಪುಸ್ತಕ ಮುಚ್ಚು, ಖರೀದಿದಾರ ಪುಸ್ತಕದಲ್ಲಿ ದಾಖಲಿಸು.",
+    "hi": "क्रय प्रतिफल निकालें, विक्रेता की पुस्तकें बंद करें, फिर क्रेता की पुस्तकों में व्यवसाय दर्ज करें।"
+   },
+   "items": [
+    {
+     "en": "Purchase consideration",
+     "kn": "ಖರೀದಿ ಪರಿಗಣನೆ",
+     "hi": "क्रय प्रतिफल"
+    },
+    {
+     "en": "Transferor: Realisation A/c",
+     "kn": "ವರ್ಗಾಯಿಸುವ: ರಿಯಲೈಸೇಶನ್",
+     "hi": "अंतरक: वसूली खाता"
+    },
+    {
+     "en": "Transferee: entries",
+     "kn": "ಪಡೆಯುವ: ನಮೂದು",
+     "hi": "अंतरिती: प्रविष्टियाँ"
+    },
+    {
+     "en": "Adjustments and balance sheet",
+     "kn": "ಹೊಂದಾಣಿಕೆ, ಆಸ್ತಿ ಪಟ್ಟಿ",
+     "hi": "समायोजन और तुलन पत्र"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "S Ltd: purchase consideration",
+    "kn": "S ಲಿ.: ಪರಿಗಣನೆ",
+    "hi": "S लि.: क्रय प्रतिफल"
+   },
+   "say": {
+    "en": "Add only what goes to shareholders. Debenture holders are left out.",
+    "kn": "ಷೇರುದಾರರಿಗೆ ಮಾತ್ರ ಸೇರಿಸಿ. ಡಿಬೆಂಚರ್ ಬಿಡಿ.",
+    "hi": "केवल अंशधारकों को जाने वाला जोड़ें। डिबेंचर धारक बाहर।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Preference: 2,000 × 3/4 × 100",
+      "kn": "ಆದ್ಯತಾ",
+      "hi": "अधिमान: 2,000 × 3/4 × 100"
+     },
+     "v": "1,50,000"
+    },
+    {
+     "l": {
+      "en": "Equity cash: 5,000 × 20",
+      "kn": "ಈಕ್ವಿಟಿ ನಗದು",
+      "hi": "इक्विटी नकद: 5,000 × 20"
+     },
+     "v": "1,00,000"
+    },
+    {
+     "l": {
+      "en": "Equity shares: 6,000 × 125",
+      "kn": "ಈಕ್ವಿಟಿ ಷೇರು",
+      "hi": "इक्विटी अंश: 6,000 × 125"
+     },
+     "v": "7,50,000"
+    },
+    {
+     "l": {
+      "en": "Purchase consideration",
+      "kn": "ಒಟ್ಟು",
+      "hi": "क्रय प्रतिफल"
+     },
+     "v": "10,00,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Debentures",
+      "kn": "ಡಿಬೆಂಚರ್",
+      "hi": "डिबेंचर"
+     },
+     "v": "Excluded",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Pooling or purchase?",
+    "kn": "ಸಂಗ್ರಹವೇ ಖರೀದಿಯೇ?",
+    "hi": "संयोजन या क्रय?"
+   },
+   "say": {
+    "en": "92% holders join but assets are revalued. One condition fails, so use the purchase method.",
+    "kn": "92% ಸೇರಿದರೂ ಮರುಮೌಲ್ಯ: ಖರೀದಿ ವಿಧಾನ.",
+    "hi": "92% धारक जुड़ें पर आस्तियाँ पुनर्मूल्यांकित। एक शर्त विफल, अतः क्रय विधि।"
+   },
+   "left": {
+    "h": {
+     "en": "Pooling",
+     "kn": "ಸಂಗ್ರಹ",
+     "hi": "संयोजन"
+    },
+    "p": {
+     "en": "Book values, reserves kept, no goodwill",
+     "kn": "ಪುಸ್ತಕ ಮೌಲ್ಯ",
+     "hi": "बही मूल्य, संचय यथावत, ख्याति नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Purchase",
+     "kn": "ಖರೀದಿ",
+     "hi": "क्रय"
+    },
+    "p": {
+     "en": "Fair values, goodwill or capital reserve",
+     "kn": "ನ್ಯಾಯ ಮೌಲ್ಯ",
+     "hi": "उचित मूल्य, ख्याति या पूँजी संचय"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Zed Ltd: Realisation A/c",
+    "kn": "ಜೆಡ್: ರಿಯಲೈಸೇಶನ್",
+    "hi": "ज़ेड लि.: वसूली खाता"
+   },
+   "say": {
+    "en": "Assets out, liabilities and price in. What is left is profit for equity shareholders.",
+    "kn": "ಆಸ್ತಿ ಹೊರಗೆ, ಹೊಣೆ ಮತ್ತು ಬೆಲೆ ಒಳಗೆ; ಉಳಿದದ್ದು ಲಾಭ.",
+    "hi": "आस्तियाँ बाहर, दायित्व और मूल्य अंदर। बचा इक्विटी अंशधारकों का लाभ।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Purchase consideration",
+      "kn": "ಪರಿಗಣನೆ",
+      "hi": "क्रय प्रतिफल"
+     },
+     "v": "17,20,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Liabilities taken over",
+      "kn": "ಹೊಣೆ",
+      "hi": "लिए गए दायित्व"
+     },
+     "v": "3,25,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Assets at book value",
+      "kn": "ಆಸ್ತಿ",
+      "hi": "बही मूल्य पर आस्तियाँ"
+     },
+     "v": "(16,20,000)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Preference extra + own expenses",
+      "kn": "ಆದ್ಯತಾ + ವೆಚ್ಚ",
+      "hi": "अधिमान अतिरिक्त + अपने व्यय"
+     },
+     "v": "(42,500)",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Realisation profit",
+      "kn": "ಲಾಭ",
+      "hi": "वसूली लाभ"
+     },
+     "v": "3,82,500"
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Wye Ltd: goodwill",
+    "kn": "ವೈ: ಸುನಾಮ",
+    "hi": "वाई लि.: ख्याति"
+   },
+   "say": {
+    "en": "Goodwill is the balancing figure. Liquidation expenses paid for Zed are added to it.",
+    "kn": "ಸುನಾಮ ಬಾಕಿ ಅಂಕಿ; ವಿಸರ್ಜನಾ ವೆಚ್ಚ ಸೇರಿಸಿ.",
+    "hi": "ख्याति संतुलन अंक है। ज़ेड हेतु चुकाए परिसमापन व्यय इसमें जुड़ते हैं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Assets at agreed values",
+      "kn": "ಒಪ್ಪಿದ ಆಸ್ತಿ",
+      "hi": "सहमत मूल्य पर आस्तियाँ"
+     },
+     "v": "15,50,000"
+    },
+    {
+     "l": {
+      "en": "Less: liabilities",
+      "kn": "ಹೊಣೆ ಕಳೆ",
+      "hi": "घटाएँ: दायित्व"
+     },
+     "v": "(3,35,000)"
+    },
+    {
+     "l": {
+      "en": "Net assets",
+      "kn": "ನಿವ್ವಳ ಆಸ್ತಿ",
+      "hi": "शुद्ध आस्तियाँ"
+     },
+     "v": "12,15,000"
+    },
+    {
+     "l": {
+      "en": "Goodwill: 17,20,000 − 12,15,000",
+      "kn": "ಸುನಾಮ",
+      "hi": "ख्याति: 17,20,000 − 12,15,000"
+     },
+     "v": "5,05,000"
+    },
+    {
+     "l": {
+      "en": "Plus liquidation expenses",
+      "kn": "ವೆಚ್ಚ ಸೇರಿಸಿ",
+      "hi": "जोड़ें: परिसमापन व्यय"
+     },
+     "v": "5,15,000",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Adjustments in the buyer's books",
+    "kn": "ಖರೀದಿದಾರ ಹೊಂದಾಣಿಕೆ",
+    "hi": "क्रेता की पुस्तकों में समायोजन"
+   },
+   "say": {
+    "en": "Do these after the main entries.",
+    "kn": "ಮುಖ್ಯ ನಮೂದಿನ ನಂತರ.",
+    "hi": "ये मुख्य प्रविष्टियों के बाद करें।"
+   },
+   "items": [
+    {
+     "k": "Owing",
+     "l": {
+      "en": "Trade payables Dr, To Trade receivables",
+      "kn": "ಪಾವತಿ Dr To ಸ್ವೀಕಾರ",
+      "hi": "व्यापार देय Dr, To व्यापार प्राप्य"
+     }
+    },
+    {
+     "k": "Stock",
+     "l": {
+      "en": "Goodwill Dr, To Inventory (unrealised profit)",
+      "kn": "ಸುನಾಮ Dr To ಸ್ಟಾಕ್",
+      "hi": "ख्याति Dr, To स्टॉक (अप्राप्त लाभ)"
+     }
+    },
+    {
+     "k": "Costs",
+     "l": {
+      "en": "Goodwill Dr, To Cash (liquidation expenses)",
+      "kn": "ಸುನಾಮ Dr To ನಗದು",
+      "hi": "ख्याति Dr, To नकद (परिसमापन व्यय)"
+     }
+    },
+    {
+     "k": "Statutory",
+     "l": {
+      "en": "Amalgamation Adjustment Reserve Dr, To Statutory Reserve",
+      "kn": "ಹೊಂದಾಣಿಕೆ ಮೀಸಲು Dr",
+      "hi": "समामेलन समायोजन संचय Dr, To सांविधिक संचय"
+     }
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Exam checklist",
+    "kn": "ಪರೀಕ್ಷಾ ಪಟ್ಟಿ",
+    "hi": "परीक्षा जाँच-सूची"
+   },
+   "say": {
+    "en": "State the type, compute consideration, prepare ledger accounts, pass entries, and draw the balance sheet with notes.",
+    "kn": "ಪ್ರಕಾರ, ಪರಿಗಣನೆ, ಖಾತೆಗಳು, ನಮೂದು, ಆಸ್ತಿ ಪಟ್ಟಿ.",
+    "hi": "प्रकार बताएँ, प्रतिफल निकालें, खाते बनाएँ, प्रविष्टियाँ करें, और टिप्पणियों सहित तुलन पत्र बनाएँ।"
+   },
+   "items": [
+    {
+     "en": "Merger or purchase?",
+     "kn": "ವಿಲೀನವೇ ಖರೀದಿಯೇ?",
+     "hi": "विलय या क्रय?"
+    },
+    {
+     "en": "Purchase consideration table",
+     "kn": "ಪರಿಗಣನೆ ಪಟ್ಟಿ",
+     "hi": "क्रय प्रतिफल तालिका"
+    },
+    {
+     "en": "Realisation and shareholders A/c",
+     "kn": "ರಿಯಲೈಸೇಶನ್, ಷೇರುದಾರರು",
+     "hi": "वसूली और अंशधारक खाते"
+    },
+    {
+     "en": "Transferee entries",
+     "kn": "ಪಡೆಯುವ ನಮೂದು",
+     "hi": "अंतरिती प्रविष्टियाँ"
+    },
+    {
+     "en": "Balance sheet with notes",
+     "kn": "ಆಸ್ತಿ ಪಟ್ಟಿ",
+     "hi": "टिप्पणियों सहित तुलन पत्र"
+    }
+   ]
+  }
+ ]
+}

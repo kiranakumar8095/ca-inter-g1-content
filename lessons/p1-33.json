@@ -1,0 +1,317 @@
+{
+ "id": "p1-33",
+ "scenes": [
+  {
+   "type": "flow",
+   "title": {
+    "en": "What is buy-back?",
+    "kn": "ಮರುಖರೀದಿ ಎಂದರೇನು?",
+    "hi": "पुनर्खरीद क्या है?"
+   },
+   "say": {
+    "en": "A company buys its own shares from shareholders and cancels them.",
+    "kn": "ಕಂಪನಿ ತನ್ನ ಷೇರು ಖರೀದಿಸಿ ರದ್ದು ಮಾಡುತ್ತದೆ.",
+    "hi": "कंपनी अपने अंश अंशधारकों से खरीदकर रद्द करती है।"
+   },
+   "items": [
+    {
+     "en": "Shareholders sell",
+     "kn": "ಷೇರುದಾರರು ಮಾರುತ್ತಾರೆ",
+     "hi": "अंशधारक बेचते हैं"
+    },
+    {
+     "en": "Company pays cash",
+     "kn": "ಕಂಪನಿ ನಗದು ಪಾವತಿ",
+     "hi": "कंपनी नकद चुकाती है"
+    },
+    {
+     "en": "Shares cancelled",
+     "kn": "ಷೇರು ರದ್ದು",
+     "hi": "अंश रद्द"
+    },
+    {
+     "en": "CRR created",
+     "kn": "CRR ರಚನೆ",
+     "hi": "CRR बनता है"
+    }
+   ]
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Where can the money come from?",
+    "kn": "ಹಣ ಎಲ್ಲಿಂದ?",
+    "hi": "पैसा कहाँ से?"
+   },
+   "say": {
+    "en": "Free reserves, securities premium, or a fresh issue of a different kind of security.",
+    "kn": "ಮುಕ್ತ ಮೀಸಲು, ಪ್ರೀಮಿಯಂ, ಬೇರೆ ರೀತಿಯ ಹೊಸ ವಿತರಣೆ.",
+    "hi": "मुक्त संचय, प्रतिभूति प्रीमियम, या अलग प्रकार की प्रतिभूति का नया निर्गम।"
+   },
+   "items": [
+    {
+     "k": "OK",
+     "l": {
+      "en": "Free reserves",
+      "kn": "ಮುಕ್ತ ಮೀಸಲು",
+      "hi": "मुक्त संचय"
+     }
+    },
+    {
+     "k": "OK",
+     "l": {
+      "en": "Securities premium",
+      "kn": "ಭದ್ರತಾ ಪ್ರೀಮಿಯಂ",
+      "hi": "प्रतिभूति प्रीमियम"
+     }
+    },
+    {
+     "k": "OK",
+     "l": {
+      "en": "Issue of other securities",
+      "kn": "ಬೇರೆ ಭದ್ರತೆ ವಿತರಣೆ",
+      "hi": "अन्य प्रतिभूति निर्गम"
+     }
+    },
+    {
+     "k": "NO",
+     "l": {
+      "en": "Revaluation reserve",
+      "kn": "ಮರುಮೌಲ್ಯ ಮೀಸಲು",
+      "hi": "पुनर्मूल्यांकन संचय"
+     }
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Limits and time rules",
+    "kn": "ಮಿತಿ ಮತ್ತು ಕಾಲ",
+    "hi": "सीमाएँ और समय नियम"
+   },
+   "say": {
+    "en": "Remember 10, 25, 2:1, then 12 months, 7 days, 6 months and 1 year.",
+    "kn": "10, 25, 2:1, 12 ತಿಂಗಳು, 7 ದಿನ, 6 ತಿಂಗಳು, 1 ವರ್ಷ.",
+    "hi": "10, 25, 2:1, फिर 12 माह, 7 दिन, 6 माह और 1 वर्ष याद रखें।"
+   },
+   "items": [
+    {
+     "y": "10%",
+     "l": {
+      "en": "Board resolution enough",
+      "kn": "ಮಂಡಳಿ ನಿರ್ಣಯ ಸಾಕು",
+      "hi": "बोर्ड संकल्प पर्याप्त"
+     }
+    },
+    {
+     "y": "25%",
+     "l": {
+      "en": "Maximum with special resolution",
+      "kn": "ವಿಶೇಷ ನಿರ್ಣಯದೊಂದಿಗೆ ಗರಿಷ್ಠ",
+      "hi": "विशेष संकल्प से अधिकतम"
+     }
+    },
+    {
+     "y": "2:1",
+     "l": {
+      "en": "Debt-equity after buy-back",
+      "kn": "ಮರುಖರೀದಿ ನಂತರ ಸಾಲ-ಈಕ್ವಿಟಿ",
+      "hi": "पुनर्खरीद के बाद ऋण-इक्विटी"
+     }
+    },
+    {
+     "y": "12 m",
+     "l": {
+      "en": "Complete the buy-back",
+      "kn": "ಪೂರ್ಣಗೊಳಿಸಿ",
+      "hi": "पुनर्खरीद पूर्ण करें"
+     }
+    },
+    {
+     "y": "7 d",
+     "l": {
+      "en": "Destroy certificates",
+      "kn": "ಪ್ರಮಾಣಪತ್ರ ನಾಶ",
+      "hi": "प्रमाणपत्र नष्ट करें"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "SMM Ltd: three tests",
+    "kn": "SMM: ಮೂರು ಪರೀಕ್ಷೆ",
+    "hi": "SMM लि.: तीन परीक्षण"
+   },
+   "say": {
+    "en": "Work out all three tests and take the smallest answer.",
+    "kn": "ಮೂರೂ ಲೆಕ್ಕಿಸಿ ಕನಿಷ್ಠ ತೆಗೆದುಕೊಳ್ಳಿ.",
+    "hi": "तीनों परीक्षण निकालें और सबसे छोटा उत्तर लें।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Shares outstanding test",
+      "kn": "ಷೇರು ಪರೀಕ್ಷೆ",
+      "hi": "बकाया अंश परीक्षण"
+     },
+     "v": "30 crore"
+    },
+    {
+     "l": {
+      "en": "Resources test: 720 ÷ 30",
+      "kn": "ಸಂಪನ್ಮೂಲ",
+      "hi": "संसाधन परीक्षण: 720 ÷ 30"
+     },
+     "v": "24 crore",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Debt-equity test (loans 3,200)",
+      "kn": "ಸಾಲ-ಈಕ್ವಿಟಿ",
+      "hi": "ऋण-इक्विटी परीक्षण (ऋण 3,200)"
+     },
+     "v": "32 crore"
+    },
+    {
+     "l": {
+      "en": "If loans were 6,000",
+      "kn": "ಸಾಲ 6,000 ಆದರೆ",
+      "hi": "यदि ऋण 6,000 हो"
+     },
+     "v": "Nil",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "M Ltd: journal entries (₹'000)",
+    "kn": "M ಲಿ.: ನಮೂದು",
+    "hi": "M लि.: प्रविष्टियाँ (₹'000)"
+   },
+   "say": {
+    "en": "Face value goes out of capital, premium out of securities premium, and the same face value moves to CRR.",
+    "kn": "ಮುಖಬೆಲೆ ಬಂಡವಾಳದಿಂದ, ಪ್ರೀಮಿಯಂ ಭದ್ರತಾ ಪ್ರೀಮಿಯಂನಿಂದ, ಅದೇ ಮುಖಬೆಲೆ CRR ಗೆ.",
+    "hi": "अंकित मूल्य पूँजी से, प्रीमियम प्रतिभूति प्रीमियम से, और वही अंकित मूल्य CRR में।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Shares bought back: 60,000 at ₹15",
+      "kn": "60,000 ಷೇರು ₹15",
+      "hi": "पुनर्खरीदे अंश: 60,000 ₹15 पर"
+     },
+     "v": "900"
+    },
+    {
+     "l": {
+      "en": "Equity share capital Dr",
+      "kn": "ಈಕ್ವಿಟಿ ಬಂಡವಾಳ Dr",
+      "hi": "इक्विटी अंश पूँजी Dr"
+     },
+     "v": "600"
+    },
+    {
+     "l": {
+      "en": "Securities premium Dr",
+      "kn": "ಭದ್ರತಾ ಪ್ರೀಮಿಯಂ Dr",
+      "hi": "प्रतिभूति प्रीमियम Dr"
+     },
+     "v": "300"
+    },
+    {
+     "l": {
+      "en": "Revenue reserve to CRR",
+      "kn": "ಆದಾಯ ಮೀಸಲು → CRR",
+      "hi": "राजस्व संचय → CRR"
+     },
+     "v": "600",
+     "good": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Can partly paid shares be bought back?",
+    "kn": "ಭಾಗಶಃ ಪಾವತಿ ಷೇರು ಮರುಖರೀದಿ?",
+    "hi": "क्या आंशिक प्रदत्त अंश वापस खरीदे जा सकते हैं?"
+   },
+   "say": {
+    "en": "No. Only fully paid shares can be bought back.",
+    "kn": "ಇಲ್ಲ. ಪೂರ್ಣ ಪಾವತಿ ಮಾತ್ರ.",
+    "hi": "नहीं। केवल पूर्ण प्रदत्त अंश वापस खरीदे जा सकते हैं।"
+   },
+   "left": {
+    "h": {
+     "en": "Yes",
+     "kn": "ಹೌದು",
+     "hi": "हाँ"
+    },
+    "p": {
+     "en": "Any shares can be bought back",
+     "kn": "ಯಾವುದೇ ಷೇರು",
+     "hi": "कोई भी अंश"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "No",
+     "kn": "ಇಲ್ಲ",
+     "hi": "नहीं"
+    },
+    "p": {
+     "en": "All shares must be fully paid",
+     "kn": "ಪೂರ್ಣ ಪಾವತಿ ಬೇಕು",
+     "hi": "सभी अंश पूर्ण प्रदत्त हों"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Exam steps",
+    "kn": "ಪರೀಕ್ಷಾ ಹಂತಗಳು",
+    "hi": "परीक्षा चरण"
+   },
+   "say": {
+    "en": "Test the limits, sell investments if needed, pass entries, create CRR, then draw the balance sheet.",
+    "kn": "ಮಿತಿ, ಹೂಡಿಕೆ ಮಾರಾಟ, ನಮೂದು, CRR, ಆಸ್ತಿ ಪಟ್ಟಿ.",
+    "hi": "सीमाएँ जाँचें, आवश्यक हो तो निवेश बेचें, प्रविष्टियाँ, CRR, फिर तुलन पत्र।"
+   },
+   "items": [
+    {
+     "en": "Three tests",
+     "kn": "ಮೂರು ಪರೀಕ್ಷೆ",
+     "hi": "तीन परीक्षण"
+    },
+    {
+     "en": "Raise cash",
+     "kn": "ನಗದು ಸಂಗ್ರಹ",
+     "hi": "नकद जुटाएँ"
+    },
+    {
+     "en": "Buy-back entries",
+     "kn": "ಮರುಖರೀದಿ ನಮೂದು",
+     "hi": "पुनर्खरीद प्रविष्टियाँ"
+    },
+    {
+     "en": "CRR transfer",
+     "kn": "CRR ವರ್ಗಾವಣೆ",
+     "hi": "CRR अंतरण"
+    },
+    {
+     "en": "Balance sheet",
+     "kn": "ಆಸ್ತಿ ಪಟ್ಟಿ",
+     "hi": "तुलन पत्र"
+    }
+   ]
+  }
+ ]
+}

@@ -294,7 +294,7 @@
   "title": "Buy-back of Securities",
   "pages": 52,
   "week": 13,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-34",
@@ -303,7 +303,7 @@
   "title": "Amalgamation of Companies",
   "pages": 103,
   "week": 13,
-  "ready": false
+  "ready": true
  },
  {
   "id": "p1-35",
