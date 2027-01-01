@@ -1,0 +1,297 @@
+{
+ "id": "p2-12",
+ "scenes": [
+  {
+   "type": "versus",
+   "title": {
+    "en": "LLP or partnership firm?",
+    "kn": "LLP ಅಥವಾ ಪಾಲುದಾರಿಕೆ?",
+    "hi": "LLP या भागीदारी फर्म?"
+   },
+   "say": {
+    "en": "An LLP is a body corporate with limited liability. A firm has unlimited liability.",
+    "kn": "LLP ನಿಗಮಿತ, ಸೀಮಿತ ಹೊಣೆ. ಸಂಸ್ಥೆ ಅಪರಿಮಿತ.",
+    "hi": "LLP सीमित दायित्व वाला निगमित निकाय है। फर्म का दायित्व असीमित।"
+   },
+   "left": {
+    "h": {
+     "en": "Partnership firm",
+     "kn": "ಪಾಲುದಾರಿಕೆ",
+     "hi": "भागीदारी फर्म"
+    },
+    "p": {
+     "en": "Unlimited liability, no separate entity",
+     "kn": "ಅಪರಿಮಿತ",
+     "hi": "असीमित दायित्व, पृथक इकाई नहीं"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "LLP",
+     "kn": "LLP",
+     "hi": "LLP"
+    },
+    "p": {
+     "en": "Limited liability, perpetual succession",
+     "kn": "ಸೀಮಿತ, ಶಾಶ್ವತ",
+     "hi": "सीमित दायित्व, शाश्वत उत्तराधिकार"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "boxes",
+   "title": {
+    "en": "Who can be a partner?",
+    "kn": "ಯಾರು ಪಾಲುದಾರ?",
+    "hi": "भागीदार कौन?"
+   },
+   "say": {
+    "en": "Individuals and bodies corporate can. An HUF or cooperative society cannot.",
+    "kn": "ವ್ಯಕ್ತಿ, ನಿಗಮಿತ ಹೌದು; HUF, ಸಹಕಾರಿ ಇಲ್ಲ.",
+    "hi": "व्यक्ति और निगमित निकाय हो सकते हैं। HUF या सहकारी समिति नहीं।"
+   },
+   "items": [
+    {
+     "k": "Yes",
+     "l": {
+      "en": "Individual (even foreign national)",
+      "kn": "ವ್ಯಕ್ತಿ",
+      "hi": "व्यक्ति (विदेशी नागरिक भी)"
+     }
+    },
+    {
+     "k": "Yes",
+     "l": {
+      "en": "Company or another LLP",
+      "kn": "ಕಂಪನಿ/LLP",
+      "hi": "कंपनी या अन्य LLP"
+     }
+    },
+    {
+     "k": "No",
+     "l": {
+      "en": "Hindu Undivided Family",
+      "kn": "HUF",
+      "hi": "हिंदू अविभाजित परिवार"
+     }
+    },
+    {
+     "k": "No",
+     "l": {
+      "en": "Undischarged insolvent",
+      "kn": "ದಿವಾಳಿ",
+      "hi": "अनुन्मोचित दिवालिया"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Designated partners check",
+    "kn": "ನಿಯೋಜಿತ ಪರಿಶೀಲನೆ",
+    "hi": "नामित भागीदार जाँच"
+   },
+   "say": {
+    "en": "At least two individuals, and at least one resident in India for 120 days or more.",
+    "kn": "ಕನಿಷ್ಠ 2, 1 ನಿವಾಸಿ (120 ದಿನ).",
+    "hi": "कम से कम दो व्यक्ति, और कम से कम एक 120 दिन या अधिक भारत निवासी।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Rahul (non-resident) + Raheem (resident)",
+      "kn": "ರಾಹುಲ್ + ರಹೀಮ್",
+      "hi": "राहुल (अनिवासी) + रहीम (निवासी)"
+     },
+     "v": "OK",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "A + B (both non-resident)",
+      "kn": "ಇಬ್ಬರೂ ಅನಿವಾಸಿ",
+      "hi": "A + B (दोनों अनिवासी)"
+     },
+     "v": "Not OK",
+     "bad": true
+    },
+    {
+     "l": {
+      "en": "Only one designated partner left",
+      "kn": "ಒಬ್ಬರೇ",
+      "hi": "केवल एक नामित भागीदार बचा"
+     },
+     "v": "All partners deemed"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": {
+    "en": "Key time limits",
+    "kn": "ಪ್ರಮುಖ ಕಾಲಮಿತಿ",
+    "hi": "मुख्य समय-सीमाएँ"
+   },
+   "say": {
+    "en": "15 days for a partner's change, 30 days for the LLP to tell the Registrar, 60 days for the annual return, 6 months for the Statement of Account and Solvency.",
+    "kn": "15, 30, 60 ದಿನ, 6 ತಿಂಗಳು.",
+    "hi": "भागीदार परिवर्तन हेतु 15 दिन, रजिस्ट्रार को LLP हेतु 30 दिन, वार्षिक विवरणी 60 दिन, लेखा और शोधन क्षमता विवरण 6 माह।"
+   },
+   "items": [
+    {
+     "y": "15 d",
+     "l": {
+      "en": "Partner tells LLP of new address",
+      "kn": "ಪಾಲುದಾರ ವಿಳಾಸ",
+      "hi": "भागीदार LLP को नया पता बताता"
+     }
+    },
+    {
+     "y": "30 d",
+     "l": {
+      "en": "LLP notifies ROC of partner change",
+      "kn": "ROC ಸೂಚನೆ",
+      "hi": "LLP ROC को भागीदार परिवर्तन सूचित करती"
+     }
+    },
+    {
+     "y": "60 d",
+     "l": {
+      "en": "Annual return",
+      "kn": "ವಾರ್ಷಿಕ ರಿಟರ್ನ್",
+      "hi": "वार्षिक विवरणी"
+     }
+    },
+    {
+     "y": "6 m",
+     "l": {
+      "en": "Statement of Account and Solvency",
+      "kn": "ಖಾತೆ ಹೇಳಿಕೆ",
+      "hi": "लेखा और शोधन क्षमता विवरण"
+     }
+    }
+   ]
+  },
+  {
+   "type": "calc",
+   "title": {
+    "en": "Creditor Mudit's claim",
+    "kn": "ಮುದಿತ್ ದಾವೆ",
+    "hi": "लेनदार मुदित का दावा"
+   },
+   "say": {
+    "en": "The LLP pays from its own property. Partners are not personally liable for the shortfall unless there is fraud.",
+    "kn": "LLP ಆಸ್ತಿಯಿಂದ; ವಂಚನೆ ಇಲ್ಲದಿದ್ದರೆ ಪಾಲುದಾರರು ಹೊಣೆ ಅಲ್ಲ.",
+    "hi": "LLP अपनी संपत्ति से चुकाती है। कपट न हो तो कमी हेतु भागीदार व्यक्तिगत उत्तरदायी नहीं।"
+   },
+   "rows": [
+    {
+     "l": {
+      "en": "Claim",
+      "kn": "ದಾವೆ",
+      "hi": "दावा"
+     },
+     "v": "₹10,00,000"
+    },
+    {
+     "l": {
+      "en": "LLP assets",
+      "kn": "LLP ಆಸ್ತಿ",
+      "hi": "LLP आस्तियाँ"
+     },
+     "v": "₹7,00,000",
+     "good": true
+    },
+    {
+     "l": {
+      "en": "Shortfall from partners?",
+      "kn": "ಪಾಲುದಾರರಿಂದ?",
+      "hi": "भागीदारों से कमी?"
+     },
+     "v": "No",
+     "bad": true
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "title": {
+    "en": "Ketan bought 20% of Roy's profit rights",
+    "kn": "ಕೇತನ್ 20% ಲಾಭ ಹಕ್ಕು",
+    "hi": "केतन ने रॉय के 20% लाभ अधिकार लिए"
+   },
+   "say": {
+    "en": "A transferee gets profits only. He cannot manage or see the LLP's information.",
+    "kn": "ಲಾಭ ಮಾತ್ರ, ನಿರ್ವಹಣೆ ಇಲ್ಲ.",
+    "hi": "अंतरिती को केवल लाभ मिलता है। वह प्रबंधन नहीं कर सकता न LLP की जानकारी देख सकता।"
+   },
+   "left": {
+    "h": {
+     "en": "Can manage",
+     "kn": "ನಿರ್ವಹಿಸಬಹುದು",
+     "hi": "प्रबंधन कर सकता"
+    },
+    "p": {
+     "en": "Becomes a partner",
+     "kn": "ಪಾಲುದಾರ",
+     "hi": "भागीदार बनता"
+    }
+   },
+   "right": {
+    "h": {
+     "en": "Profit only",
+     "kn": "ಲಾಭ ಮಾತ್ರ",
+     "hi": "केवल लाभ"
+    },
+    "p": {
+     "en": "No management, no access [s.42]",
+     "kn": "ನಿರ್ವಹಣೆ ಇಲ್ಲ",
+     "hi": "प्रबंधन नहीं, पहुँच नहीं [धारा 42]"
+    }
+   },
+   "pick": "right"
+  },
+  {
+   "type": "flow",
+   "title": {
+    "en": "Life of an LLP",
+    "kn": "LLP ಜೀವನ",
+    "hi": "LLP का जीवन"
+   },
+   "say": {
+    "en": "Reserve a name, incorporate, file the agreement, file returns every year, and wind up when needed.",
+    "kn": "ಹೆಸರು, ನೋಂದಣಿ, ಒಪ್ಪಂದ, ವಾರ್ಷಿಕ ಸಲ್ಲಿಕೆ, ಮುಕ್ತಾಯ.",
+    "hi": "नाम आरक्षित करें, निगमित करें, करार दाखिल करें, हर वर्ष विवरणियाँ दाखिल करें, और आवश्यक हो तो समापन।"
+   },
+   "items": [
+    {
+     "en": "RUN-LLP name (3 months)",
+     "kn": "ಹೆಸರು",
+     "hi": "RUN-LLP नाम (3 माह)"
+    },
+    {
+     "en": "FiLLiP incorporation",
+     "kn": "ನೋಂದಣಿ",
+     "hi": "FiLLiP निगमन"
+    },
+    {
+     "en": "LLP agreement in 30 days",
+     "kn": "30 ದಿನ ಒಪ್ಪಂದ",
+     "hi": "30 दिन में LLP करार"
+    },
+    {
+     "en": "Annual filings",
+     "kn": "ವಾರ್ಷಿಕ ಸಲ್ಲಿಕೆ",
+     "hi": "वार्षिक दाखिले"
+    },
+    {
+     "en": "Winding up (voluntary or Tribunal)",
+     "kn": "ಮುಕ್ತಾಯ",
+     "hi": "समापन (स्वैच्छिक या अधिकरण)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
 "files": {
-"chapters.json": "45dcb10e6158d3fc",
+"chapters.json": "053b9a015ad57c57",
 "index.html": "47cb7d175da20972",
 "lessons/p1-01.json": "801efb33158e7139",
 "lessons/p1-02.json": "71ad9671f7b716e7",
@@ -46,6 +46,8 @@
 "lessons/p2-08.json": "35d9c64a5a6231d4",
 "lessons/p2-09.json": "5bdc9e18c2ec7ccf",
 "lessons/p2-10.json": "ed3934d7d79ca19d",
+"lessons/p2-11.json": "e94ae3bfee393e91",
+"lessons/p2-12.json": "22b2dc6fc5342a00",
 "lessons/p3a-01.json": "70f02de6d7cf77c8",
 "lessons/p3a-02.json": "ab85bfe2e4ed7514",
 "lessons/p3a-03.json": "fadc5105dbd6227e",
@@ -199,6 +201,12 @@
 "notes/p2-10.hi.json": "401eb1285987a2b1",
 "notes/p2-10.json": "498db0ad9ee3c836",
 "notes/p2-10.kn.json": "8953bc0f1ff92f36",
+"notes/p2-11.hi.json": "a330ff2ae70aed9f",
+"notes/p2-11.json": "fbb8ab8095433cea",
+"notes/p2-11.kn.json": "ad50628e86f3022f",
+"notes/p2-12.hi.json": "8d68b36274929e6f",
+"notes/p2-12.json": "a00728cffed671d9",
+"notes/p2-12.kn.json": "9bf4fe6c6e344100",
 "notes/p3a-01.hi.json": "a559d7574ec3767c",
 "notes/p3a-01.json": "be322712d03b13f0",
 "notes/p3a-01.kn.json": "fe0291b17f64df79",
@@ -394,6 +402,12 @@
 "print/p2-10-en.pdf": "a8988f46b2837e8a",
 "print/p2-10-hi.pdf": "ded40208dc21b069",
 "print/p2-10-kn.pdf": "8b748ed5323db0a3",
+"print/p2-11-en.pdf": "65bdd7ea5757d783",
+"print/p2-11-hi.pdf": "d1210bc2f9e197ff",
+"print/p2-11-kn.pdf": "b0ff6729ee63b541",
+"print/p2-12-en.pdf": "acba70aeef3c5838",
+"print/p2-12-hi.pdf": "e56e60ab06d9ef25",
+"print/p2-12-kn.pdf": "08a763a22951e1f4",
 "print/p3a-01-en.pdf": "9170385b9b428f28",
 "print/p3a-01-hi.pdf": "cf3f268e0afd2bb7",
 "print/p3a-01-kn.pdf": "70f3891e1fd9f3fd",
@@ -458,5 +472,5 @@
 "print/p3b-08-hi.pdf": "5c76be4d8b5d3cc6",
 "print/p3b-08-kn.pdf": "914dea39f499bb31"
 },
-"v": 1798746504
+"v": 1798832915
 }
